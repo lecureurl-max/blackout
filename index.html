@@ -967,6 +967,13 @@ details.list li b{color:var(--gold)}
 .item .buy.on,.col-info .buy.on{font:800 14px Manrope,sans-serif;padding:9px 14px;border-radius:10px}
 .item .buy.on::before,.col-info .buy.on::before{content:"✓ "}
 .item .buy.on,.col-info .buy.on{opacity:1;color:var(--win);border:1.5px solid var(--win);background:rgba(95,211,154,.14)}
+.xfer{display:grid;gap:10px}
+.xf-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.xf-btns>button{min-height:46px}
+.xf-code{width:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--ink);background:rgba(10,8,20,.6);border:1.5px solid var(--line);border-radius:12px;padding:10px;resize:vertical;word-break:break-all}
+.xf-code:focus{outline:2px solid var(--pink);outline-offset:1px}
+.xf-confirm{display:grid;gap:6px;padding:12px;border-radius:14px;border:1.5px solid var(--gold);background:rgba(242,184,75,.08)}
+.xf-msg{margin:0;font-weight:700;color:#ff8a8a}.xf-msg.ok{color:var(--win)}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -2483,8 +2490,48 @@ function renderProfile(){
   <section><p class="label">Prochains paliers</p><div class="road">${road.map(l=>{const r=rewardOf(l);return `<div class="step ${tierOf(l)}"><span class="step-l">Niv. ${l}</span><span class="step-r">${coinsHTML(r.coins)}${r.pack?'<span class="rw">Pack Soirée offert</span>':''}${r.title?`<span class="rw t">Titre « ${r.title} »</span>`:''}</span></div>`}).join('')}</div></section>
   <section><p class="label">Statistiques</p><div class="pstats">${stat(st.games,'parties')}${stat(st.rounds,'manches')}${stat(st.wins,'mains gagnées')}${stat(st.losses,'mains perdues')}${stat(rate+' %','de victoires')}${stat(st.bj,'blackjacks')}${stat(st.busts,'busts')}${stat(st.drank,'gorgées bues')}${stat(st.given,'gorgées distribuées')}</div></section>
   <section><p class="label">Titres</p><div class="titles">${TITLES.map(([l,t])=>`<span class="ttl${L.lvl>=l?' on':''}">${t}<small>Niv. ${l}</small></span>`).join('')}</div></section>
+  ${xferHTML()}
   <p class="note">Ton profil est enregistré sur ce téléphone. En partie locale, tu es toujours le joueur 1 avec ce pseudo. En ligne, tu gagnes l’XP de ta place.</p>
   ${tabbar('profile')}`;
+}
+/* ---------- Transfert de compte entre l'appli et claude.ai : un code à copier-coller ---------- */
+function xferCode(){const body={v:1,savedAt:Date.now(),profile:S.profile,wallet:S.wallet};return 'BLK1:'+btoa(unescape(encodeURIComponent(JSON.stringify(body))))}
+function xferParse(t){
+  t=String(t||'').replace(/\s+/g,'');const i=t.indexOf('BLK1:');if(i<0)return null;
+  try{const d=JSON.parse(decodeURIComponent(escape(atob(t.slice(i+5)))));
+    if(d&&d.profile&&d.wallet&&typeof d.profile.xp==='number'&&typeof d.wallet.coins==='number'&&Array.isArray(d.wallet.owned))return d}catch(e){}
+  return null}
+function xferHTML(){
+  const m=S.xfer,msg=S.xferMsg?`<p class="xf-msg${S.xferOk?' ok':''}" role="status">${esc(S.xferMsg)}</p>`:'';
+  let body=`<p class="note">Pour retrouver ton profil, tes pièces et ta collection sur un autre téléphone, ou entre l’appli et claude.ai.</p>
+    <div class="xf-btns"><button class="ghost" data-action="xferOut">Envoyer mon compte</button><button class="ghost" data-action="xferIn">Récupérer un compte</button></div>${msg}`;
+  if(m==='out')body=`<p class="note">1. Copie ce code. 2. Sur l’autre appareil, va dans Profil, « Récupérer un compte », et colle-le.</p>
+    <textarea class="xf-code" id="xf-out" readonly rows="4" aria-label="Code de ton compte">${esc(xferCode())}</textarea>
+    <div class="xf-btns"><button class="primary" data-action="xferCopy">Copier le code</button><button class="ghost" data-action="xferClose">Fermer</button></div>${msg}`;
+  else if(m==='in')body=`<p class="note">Colle ici le code copié depuis ton autre appareil (Profil, « Envoyer mon compte »).</p>
+    <textarea class="xf-code" id="xf-in" rows="4" placeholder="BLK1:…" aria-label="Code à coller">${esc(S.xferIn||'')}</textarea>
+    ${S.xferData?`<div class="xf-confirm"><b>Compte trouvé : ${esc(S.xferData.profile.name||'Joueur')}</b><span>Niveau ${levelOf(S.xferData.profile.xp).lvl} · ${fmt(S.xferData.wallet.coins)} pièces</span><span class="note">Il va remplacer le profil de ce téléphone (${esc(S.profile.name)}).</span>
+      <div class="xf-btns"><button class="primary" data-action="xferApply">Remplacer</button><button class="ghost" data-action="xferClose">Annuler</button></div></div>`
+    :`<div class="xf-btns"><button class="primary" data-action="xferCheck">Récupérer</button><button class="ghost" data-action="xferClose">Fermer</button></div>`}${msg}`;
+  return `<section class="xfer"><p class="label">Transférer mon compte</p>${body}</section>`;
+}
+function xferAction(a){
+  S.xferMsg='';S.xferOk=false;
+  if(a==='xferOut'){S.xfer='out'}
+  else if(a==='xferIn'){S.xfer='in';S.xferData=null;S.xferIn=''}
+  else if(a==='xferClose'){S.xfer=null;S.xferData=null;S.xferIn=''}
+  else if(a==='xferCopy'){const ta=document.getElementById('xf-out');const done=()=>{S.xferMsg='Code copié. Colle-le sur ton autre appareil.';S.xferOk=true;render()};
+    const fallback=()=>{try{ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length);if(document.execCommand('copy')){done();return}}catch(e){}S.xferMsg='Copie automatique impossible ici : appuie longuement sur le code, « Tout sélectionner », puis « Copier ».';render()};
+    try{navigator.clipboard.writeText(ta.value).then(done,fallback)}catch(e){fallback()}return}
+  else if(a==='xferCheck'){S.xferIn=document.getElementById('xf-in')?.value||'';const d=xferParse(S.xferIn);
+    if(d)S.xferData=d;else S.xferMsg='Code incomplet ou incorrect. Vérifie que tu as bien tout copié, depuis « BLK1: » jusqu’à la fin.'}
+  else if(a==='xferApply'){const d=S.xferData;if(!d)return;
+    try{localStorage.setItem(PROFILE_KEY,JSON.stringify(d.profile));localStorage.setItem(WALLET_KEY,JSON.stringify(d.wallet))}catch(e){}
+    S.profile=loadProfile();S.wallet=loadWallet();
+    {const f=ITEMS.find(i=>i.cat==='face'&&i.id===S.wallet.eq.face);if(!f||!owns(f))S.wallet.eq.face='std'}
+    S.names[0]=S.profile.name;saveProfile();saveWallet();try{pushScore()}catch(e){}
+    S.xfer=null;S.xferData=null;S.xferIn='';S.xferMsg='Compte récupéré ! Bon retour, '+S.profile.name+'.';S.xferOk=true}
+  render();
 }
 function levelUpHTML(){
   const u=S.levelUp;if(!u)return '';
@@ -2843,6 +2890,7 @@ function handleAction(a,ds){
     case 'bjRule':S.bjRule=v==='fr'?'fr':'us';try{localStorage.setItem('blackout.bjrule',S.bjRule)}catch(e){}render();break;
     case 'rankTab':S.rankTab=v==='given'?'given':'drank';render();break;
     case 'profEdit':case 'profSave':case 'profColor':case 'lvlOk':case 'photoRemove':profileAction(a,ds);break;
+    case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
     case 'shop':case 'shopTab':case 'freePack':case 'buyPack':case 'packQty':case 'colOpen':case 'closePack':case 'equip':case 'buyItem':case 'shopBack':shopAction(a,v);break;
     case 'sheet':case 'closeSheet':case 'colTab':case 'snd':case 'sndv':case 'rulesBO':case 'rulesTab':case 'rulesParty':case 'rulesOpen':case 'players':case 'playersDone':case 'soon':case 'shopGo':case 'tab':homeAction(a,v);break;
     case 'next':S.autoDeal=true;toBetting();
