@@ -54,12 +54,12 @@ rep('avec BLACKOUT ouvert dans claude.ai', 'avec l’appli BLACKOUT')
 title_end = s.index('</title>') + len('</title>')
 head_extra = '''
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f0a1d">
 <meta name="description" content="Le blackjack des soirées entre potes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="BLACKOUT">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -71,7 +71,7 @@ s = '<!doctype html>\n<html lang="fr">\n<head>\n' + s[:title_end] + head_extra +
 # polices et styles du jeu restent dans le head, le reste va dans le body
 body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>')
 # en plein écran sur téléphone, le haut passe sous l'heure et la batterie : on décale le contenu
-s = s[:body_start] + '\n<style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}</style>' + s[body_start:]
+s = s[:body_start] + '\n<style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>' + s[body_start:]
 body_start = s.index('</style>', body_start + 10) + len('</style>')
 s = s[:body_start] + '\n</head>\n<body>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
