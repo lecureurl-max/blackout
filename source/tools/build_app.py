@@ -64,12 +64,15 @@ head_extra = '''
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<style>html,body{margin:0;background:#0f0a1d;color-scheme:dark;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}body{font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>'''
+<style>html,body{margin:0;color-scheme:dark;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}body{font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>'''
 sw = '''
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
 s = '<!doctype html>\n<html lang="fr">\n<head>\n' + s[:title_end] + head_extra + s[title_end:]
 # polices et styles du jeu restent dans le head, le reste va dans le body
 body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>')
+# en plein écran sur téléphone, le haut passe sous l'heure et la batterie : on décale le contenu
+s = s[:body_start] + '\n<style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}</style>' + s[body_start:]
+body_start = s.index('</style>', body_start + 10) + len('</style>')
 s = s[:body_start] + '\n</head>\n<body>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 
