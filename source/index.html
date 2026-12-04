@@ -1135,10 +1135,10 @@ const pad=n=>String(n).padStart(2,'0');
 
 /* ---------- Moteur blackjack ---------- */
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-/* BLACKOUT : 4 jeux de 52, dont un Valet, une Dame, un Roi et un As spéciaux par couleur (16), + la carte maudite BLACKOUT (un 3) = 209 cartes */
+/* BLACKOUT : 4 jeux de 52 ; dans 2 des jeux, Valets, Dames, Rois et As sont spéciaux (32), + 2 cartes maudites BLACKOUT (des 3) = 34 cartes spéciales sur 210 */
 function newShoe(){const s=[],bo=S.mode==='blackout',nd=bo?4:DECKS;
-  for(let d=0;d<nd;d++)for(const su of SUITS)for(const r of RANKS){const c={r,s:su};if(bo&&d===0&&['J','Q','K','A'].includes(r))c.sp=true;s.push(c)}
-  if(bo)s.push({r:'3',s:'♠',bo:true});
+  for(let d=0;d<nd;d++)for(const su of SUITS)for(const r of RANKS){const c={r,s:su};if(bo&&d<2&&['J','Q','K','A'].includes(r))c.sp=true;s.push(c)}
+  if(bo)s.push({r:'3',s:'♠',bo:true},{r:'3',s:'♥',bo:true});
   return shuffle(s)}
 function draw(){if(!S.shoe.length)S.shoe=newShoe();const c=S.shoe.pop();c.fresh=true;return c}
 const spFam=c=>c&&c.sp?{J:'v',Q:'d'}[c.r]||null:null;
@@ -2246,7 +2246,7 @@ const CLASSIC_RULES=`<div class="crules">
 </div>`;
 function BO_RULES(){
   const g=f=>Object.entries(POW).filter(([,v])=>v.f===f).map(([k,v])=>`<li><b>${k==='BO'?'BLACKOUT (un 3 unique)':k.replace('J','Valet ').replace('Q','Dame ').replace('K','Roi ').replace('A','As ')} · ${v.n}</b><span>${v.t}${v.tmp?' <em>(pouvoir provisoire)</em>':''}</span></li>`).join('');
-  return `<p class="note">Blackjack normal, mais 17 cartes ont un pouvoir. Le pouvoir appartient au joueur qui a la carte dans sa main à la fin de la manche. Les cartes spéciales du croupier n’ont pas d’effet. Une pénalité = des gorgées venant d’un pouvoir. Les cartes spéciales n’arrivent que dans les 2 premières cartes des joueurs, jamais en tirant ni chez le croupier. On ne peut pas avoir une Dame (défense) et un Valet (attaque) dans la même main.</p>
+  return `<p class="note">Blackjack normal, mais 34 cartes ont un pouvoir : 2 exemplaires de chacune des 17 cartes spéciales. Le pouvoir appartient au joueur qui a la carte dans sa main à la fin de la manche. Les cartes spéciales du croupier n’ont pas d’effet. Une pénalité = des gorgées venant d’un pouvoir. Les cartes spéciales n’arrivent que dans les 2 premières cartes des joueurs, jamais en tirant ni chez le croupier. On ne peut pas avoir une Dame (défense) et un Valet (attaque) dans la même main.</p>
   ${[['v','Valets · offensifs'],['d','Dames · défensives (valables pendant la manche où tu les as)'],['r','Rois · malus'],['a','As · légendaires'],['bo','Carte maudite']].map(([f,t])=>`<p class="label" style="margin-top:6px">${t}</p><ol class="hm-rules">${g(f)}</ol>`).join('')}`;
 }
 function sheetHTML(){
@@ -2264,8 +2264,8 @@ function sheetHTML(){
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
       <section><p class="label">Mise de chaque joueur</p>${sips}</section>${bjRuleHTML()}
-      <p class="note">Paquet de 209 cartes : 4 jeux, dont 16 cartes spéciales (Valets, Dames, Rois, As) et la carte maudite BLACKOUT. Les cartes spéciales ne tombent que dans les 2 premières cartes de chaque joueur. Les pouvoirs s’appliquent à la fin de la manche.</p>${payout}
-      <button class="ghost" data-action="rulesBO">Voir les 17 cartes spéciales</button>`;
+      <p class="note">Paquet de 210 cartes : 4 jeux, dont 32 cartes spéciales (2 exemplaires de chaque Valet, Dame, Roi et As) et 2 cartes maudites BLACKOUT, soit 34 cartes spéciales. Les cartes spéciales ne tombent que dans les 2 premières cartes de chaque joueur. Les pouvoirs s’appliquent à la fin de la manche.</p>${payout}
+      <button class="ghost" data-action="rulesBO">Voir les 17 cartes spéciales (×2)</button>`;
     cta=`<button class="primary" data-action="start">Lancer · ${cleanNames().length} joueur${cleanNames().length>1?'s':''}</button>`;}
   else if(S.sheet==='party'){title='PARTY';
     body=`<section><p class="label">Mise de chaque joueur</p>${sips}</section>${bjRuleHTML()}
@@ -2300,7 +2300,7 @@ function renderSetup(){
       <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta"><span>1 à 6 joueurs</span><span>Bilan de fin</span></span></span>
       ${fanHTML([['10','♣'],['A','♥']],'<em class="hm-chip"><i>BJ</i></em>')}</button>
     <button class="hm-mode blackout" data-action="sheet" data-v="blackout"><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
-      <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Nouveau</span><h2>BLACKOUT</h2><p>17 cartes à pouvoirs mélangées au paquet. Gare à la carte maudite.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
+      <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Nouveau</span><h2>BLACKOUT</h2><p>34 cartes à pouvoirs mélangées au paquet. Gare aux cartes maudites.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
       ${fanHTML([['J','♦'],['A','♠'],['back']])}</button>
   </section>`}
   <p class="hm-legal">Jetons virtuels, aucun argent réel. L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
@@ -2522,7 +2522,7 @@ function seatList(){
 }
 function renderLobby(){
   const host=NET.role==='host';
-  const lm=[['party','PARTY','Une règle folle par manche',[['A','♥'],['K','♠'],['Q','♦']]],['classic','CLASSIQUE','Le vrai blackjack',[['10','♣'],['A','♥']]],['blackout','BLACKOUT','17 cartes à pouvoirs',[['J','♦'],['A','♠'],['back']]]];
+  const lm=[['party','PARTY','Une règle folle par manche',[['A','♥'],['K','♠'],['Q','♦']]],['classic','CLASSIQUE','Le vrai blackjack',[['10','♣'],['A','♥']]],['blackout','BLACKOUT','34 cartes à pouvoirs',[['J','♦'],['A','♠'],['back']]]];
   const settings=host?`<section class="lobby-set"><p class="label">Mode</p><div class="lm-modes" role="radiogroup" aria-label="Mode de jeu">
       ${lm.map(([k,t,d,f])=>`<button class="hm-mode lm ${k}${S.mode===k?' on':''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${S.mode===k}"><span class="hm-txt"><h2 style="display:flex;align-items:center">${t}${S.mode===k?'<span class="lm-ok">✓</span>':''}</h2><p>${d}</p></span>${fanHTML(f)}</button>`).join('')}</div>
       ${S.mode!=='party'?`<p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}`:''}
