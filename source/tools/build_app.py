@@ -54,7 +54,7 @@ rep('avec BLACKOUT ouvert dans claude.ai', 'avec l’appli BLACKOUT')
 title_end = s.index('</title>') + len('</title>')
 head_extra = '''
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <meta name="theme-color" content="#0f0a1d">
 <meta name="description" content="Le blackjack des soirées entre potes">
 <meta name="apple-mobile-web-app-capable" content="yes">
