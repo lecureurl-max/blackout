@@ -1054,6 +1054,38 @@ details.list li b{color:var(--gold)}
 @keyframes bgWarpS{0%{transform:translateX(3px) scaleX(.1);opacity:0}15%{opacity:1}100%{transform:translateX(110px) scaleX(1.4);opacity:1}}
 .bgx-hyper .core{position:absolute;left:50%;top:42%;width:40%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(79,216,255,.35),rgba(255,79,154,.12) 45%,transparent 70%);animation:bgPulse 2.4s ease-in-out infinite alternate}
 @keyframes bgPulse{to{transform:scale(1.25);opacity:.7}}
+.bgx-fworks{background:linear-gradient(#05030f 0,#120a2e 55%,#2a1240 82%,#3a1a3a 100%)}
+.bgx-fworks .burst{position:absolute;width:0;height:0}
+.bgx-fworks .burst i{position:absolute;left:0;top:0;width:var(--len);height:3px;margin-top:-1.5px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--c));transform-origin:0 50%;rotate:var(--a);animation:bgBoom var(--d) cubic-bezier(.15,.7,.3,1) infinite;animation-delay:var(--dl);opacity:0}
+.bgx-fworks.sm .burst i{height:2px;margin-top:-1px}
+.bgx-fworks .burst b{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#fff,var(--c) 40%,transparent 70%);animation:bgFlash var(--d) ease-out infinite;animation-delay:var(--dl);opacity:0}
+.bgx-fworks.sm .burst b{left:-6px;top:-6px;width:12px;height:12px}
+@keyframes bgBoom{0%{transform:translateX(0) scaleX(.2);opacity:0}6%{opacity:1}55%{opacity:1}100%{transform:translateX(var(--r)) translateY(18px) scaleX(.6);opacity:0}}
+@keyframes bgFlash{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1.4)}25%,100%{opacity:0;transform:scale(.6)}}
+.bgx-fworks svg.city{left:0;bottom:0;width:100%;height:24%}
+.bgx-fworks .glowc{position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,rgba(255,79,154,.16))}
+.bgx-arcade{background:#06030c}
+.bgx-arcade .px{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--cols),1fr);grid-template-rows:repeat(var(--rows),1fr);gap:3px;padding:3px}
+.bgprev .bgx-arcade .px{gap:2px;padding:2px}
+.bgx-arcade .px i{border-radius:2px;background:var(--c);opacity:.06;animation:bgPix var(--d) steps(1) infinite;animation-delay:var(--dl)}
+@keyframes bgPix{0%,70%{opacity:.06}72%,90%{opacity:.85;box-shadow:0 0 10px var(--c)}92%,100%{opacity:.06}}
+.bgx-arcade .scan{position:absolute;inset:0;background:repeating-linear-gradient(rgba(0,0,0,.35) 0 1px,transparent 1px 3px)}
+.bgx-arcade .bar{position:absolute;left:0;right:0;top:0;height:18%;background:linear-gradient(transparent,rgba(79,216,255,.08),transparent);animation:bgRoll 4s linear infinite}
+@keyframes bgRoll{from{transform:translateY(-110%)}to{transform:translateY(620%)}}
+.bgx-arcade .crt{position:absolute;inset:0;background:radial-gradient(90% 70% at 50% 50%,transparent 55%,rgba(0,0,0,.7))}
+.bgx-abyss{background:linear-gradient(#0a3b5c 0,#04213a 35%,#020f1f 70%,#01060f 100%)}
+.bgx-abyss .rays{position:absolute;left:-30%;right:-30%;top:-5%;height:75%;background:repeating-linear-gradient(100deg,transparent 0 26px,rgba(160,230,255,.10) 26px 46px,transparent 46px 80px);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent);transform-origin:50% 0;animation:bgRsway 9s ease-in-out infinite alternate}
+.bgx-abyss.sm .rays{background:repeating-linear-gradient(100deg,transparent 0 9px,rgba(160,230,255,.12) 9px 16px,transparent 16px 28px)}
+@keyframes bgRsway{from{transform:skewX(-8deg)}to{transform:skewX(8deg)}}
+.bgx-abyss .jel{position:absolute;width:var(--w);animation:bgSwim var(--d) ease-in-out infinite alternate;animation-delay:var(--dl)}
+.bgx-abyss .jel svg{position:relative;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 8px var(--c))}
+.bgx-abyss .jel .dome{animation:bgPulseJ 1.8s ease-in-out infinite alternate;transform-origin:50% 40%;transform-box:fill-box}
+@keyframes bgPulseJ{to{transform:scale(1.12,.86)}}
+@keyframes bgSwim{from{transform:translate(0,0)}to{transform:translate(var(--x),var(--y))}}
+.bgx-abyss .snow{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(220,240,255,.6);animation:bgFall var(--d) linear infinite;animation-delay:var(--dl)}
+.bgx-abyss.sm .snow{width:1.5px;height:1.5px;animation-name:bgFallS}
+@keyframes bgFall{from{transform:translateY(0)}to{transform:translateY(105vh)}}
+@keyframes bgFallS{from{transform:translateY(0)}to{transform:translateY(160px)}}
 /* booster du Pack Fonds : coucher de soleil rétro */
 .bs-fonds{--f1:#ff4f9a;--f2:#2a0748;--f3:#ffb04a;--ink2:#fff}
 .bs-fonds .bs-body{background:linear-gradient(#12002b 0%,#4a0f6b 38%,#ff4f9a 70%,#ffb04a 100%)}
@@ -1870,6 +1902,19 @@ function bgMarkup(id,small){
   if(id==='hyper'){let x=13;const r=()=>(x=x*16807%2147483647)/2147483647;const HC=['#ffffff','#ffffff','#bfefff','#4fd8ff','#ff9ac6'];let k='';
     for(let i=0;i<(small?40:90);i++)k+=`<span class="ray" style="--r:${(r()*360).toFixed(1)}deg"><i style="--w:${((small?14:40)+r()*(small?30:90)).toFixed(0)}px;--c:${HC[i%HC.length]};--d:${(.8+r()*1.2).toFixed(2)}s;--dl:-${(r()*2).toFixed(2)}s"></i></span>`;
     return `<div class="bgx bgx-hyper${small?' sm':''}"><div class="core"></div>${k}</div>`}
+  if(id==='fworks'){let x=21;const r=()=>(x=x*16807%2147483647)/2147483647;const C=['#ff4f9a','#f2b84b','#4fd8ff','#b26bff','#5fd39a'],k=small?.45:1.4;let h='';
+    [[30,20],[70,14],[52,34],[22,42],[78,40],[46,10]].forEach(([px,py],j)=>{const R=(40+r()*30)*k;let q='';
+      for(let i=0;i<16;i++)q+=`<i style="--a:${(i*22.5+r()*8).toFixed(1)}deg;--len:${((10+r()*10)*k).toFixed(0)}px;--r:${(R*(0.8+r()*0.4)).toFixed(0)}px"></i>`;
+      h+=`<span class="burst" style="left:${px}%;top:${py}%;--c:${C[j%5]};--d:${(3.2+r()*1.2).toFixed(2)}s;--dl:-${(j*0.7).toFixed(2)}s"><b></b>${q}</span>`});
+    return `<div class="bgx bgx-fworks${small?' sm':''}"><div class="glowc"></div>${h}<svg class="city" viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 30V18h6v-6h5v9h4V8h7v10h3v-5h6v8h4V4h6v14h3V10h7v9h4v-7h5v10h4V6h6v12h4V14h6v-4h5v9h4V9h5v12h3V30Z" fill="#07050f"/><g fill="#f2b84b" opacity=".7"><rect x="17" y="11" width="1.2" height="1.2"/><rect x="19.5" y="14" width="1.2" height="1.2"/><rect x="41" y="8" width="1.2" height="1.2"/><rect x="43" y="12" width="1.2" height="1.2"/><rect x="58" y="13" width="1.2" height="1.2"/><rect x="80" y="10" width="1.2" height="1.2"/><rect x="82" y="15" width="1.2" height="1.2"/><rect x="41" y="16" width="1.2" height="1.2"/><rect x="92" y="12" width="1.2" height="1.2"/></g></svg></div>`}
+  if(id==='arcade'){let x=23;const r=()=>(x=x*16807%2147483647)/2147483647;const PC=['#ff4f9a','#4fd8ff','#f2b84b','#5fd39a','#b26bff'],cols=small?8:10,rows=small?14:22;let h='';
+    for(let i=0;i<cols*rows;i++)h+=`<i style="--c:${PC[Math.floor(r()*5)]};--d:${(3+r()*6).toFixed(1)}s;--dl:-${(r()*9).toFixed(1)}s"></i>`;
+    return `<div class="bgx bgx-arcade"><div class="px" style="--cols:${cols};--rows:${rows}">${h}</div><div class="bar"></div><div class="scan"></div><div class="crt"></div></div>`}
+  if(id==='abyss'){let x=29;const r=()=>(x=x*16807%2147483647)/2147483647;const k=small?.45:1.3;let h='';
+    const jel=c=>`<svg viewBox="0 0 40 70"><g class="dome"><path d="M2 20C2 8 10 1 20 1s18 7 18 19c-4 2-8-1-12 1s-6-1-6-1-2 3-6 1-8 1-12-1Z" fill="${c}" fill-opacity=".55" stroke="${c}" stroke-width="1"/></g><g fill="none" stroke="${c}" stroke-opacity=".7" stroke-width="1.2" stroke-linecap="round"><path d="M10 22c-2 10 3 18 0 30"/><path d="M16 23c1 12-3 20 1 34"/><path d="M24 23c-1 12 3 20-1 34"/><path d="M30 22c2 10-3 18 0 30"/></g></svg>`;
+    [['#ff7ac0',24,22,58],['#4fd8ff',70,48,44],['#b98bff',40,64,36],['#7affd6',12,74,30]].forEach(([c,px,py,w])=>{h+=`<span class="jel" style="left:${px}%;top:${py}%;--w:${(w*k).toFixed(0)}px;--c:${c};--x:${((r()*30-15)*k).toFixed(0)}px;--y:${(-60*k).toFixed(0)}px;--d:${(6+r()*4).toFixed(1)}s;--dl:-${(r()*6).toFixed(1)}s">${jel(c)}</span>`});
+    for(let i=0;i<(small?12:34);i++)h+=`<i class="snow" style="left:${(r()*100).toFixed(1)}%;top:-2%;--d:${(9+r()*10).toFixed(1)}s;--dl:-${(r()*18).toFixed(1)}s"></i>`;
+    return `<div class="bgx bgx-abyss${small?' sm':''}"><div class="rays"></div>${h}</div>`}
   return small?'<div class="bgx bgx-base"></div>':'<i></i><i></i><i></i><i></i><i></i><b></b>';
 }
 let BG_ON='base';
@@ -1963,6 +2008,9 @@ const ITEMS=[
  {cat:'bg',id:'guing',name:'Guinguette',rar:'r'},
  {cat:'bg',id:'tropic',name:'Nuit tropicale',rar:'e'},
  {cat:'bg',id:'hyper',name:'Hyperespace',rar:'l'},
+ {cat:'bg',id:'fworks',name:'Feux d’artifice',rar:'l'},
+ {cat:'bg',id:'arcade',name:'Arcade',rar:'r'},
+ {cat:'bg',id:'abyss',name:'Abysses',rar:'e'},
 ];
 const PACKS=[
  {id:'soiree',name:'Pack Soirée',price:250,n:3,desc:'3 objets au hasard.'},
