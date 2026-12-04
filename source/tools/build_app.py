@@ -1,0 +1,105 @@
+"""Fabrique la version appli (PWA) de BLACKOUT dans le dossier app/ à partir de index.html.
+Relancer après chaque changement du jeu :  python3 tools/build_app.py"""
+import os, re, json, hashlib, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, 'index.html')
+OUT = os.path.join(ROOT, 'app')
+os.makedirs(os.path.join(OUT, 'fonts'), exist_ok=True)
+os.makedirs(os.path.join(OUT, 'icons'), exist_ok=True)
+
+s = open(SRC, encoding='utf-8').read()
+
+# 1. polices hébergées avec l'appli (marche hors connexion)
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
+css_url = 'https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Manrope:wght@400;600;800&display=swap'
+fonts_css_path = os.path.join(OUT, 'fonts', 'fonts.css')
+try:
+    css = urllib.request.urlopen(urllib.request.Request(css_url, headers={'User-Agent': UA}), timeout=20).read().decode()
+    blocks = re.findall(r'/\* ([\w-]+) \*/\s*(@font-face \{.*?\})', css, re.S)
+    keep = []
+    for subset, block in blocks:
+        if subset not in ('latin', 'latin-ext'):
+            continue
+        url = re.search(r'url\((https://[^)]+)\)', block).group(1)
+        name = hashlib.md5(url.encode()).hexdigest()[:10] + '.woff2'
+        dst = os.path.join(OUT, 'fonts', name)
+        if not os.path.exists(dst):
+            open(dst, 'wb').write(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=20).read())
+        keep.append(block.replace(url, name))
+    open(fonts_css_path, 'w').write('\n'.join(keep) + '\n')
+except Exception as e:
+    if not os.path.exists(fonts_css_path):
+        raise
+    print('polices : on garde la version déjà téléchargée', e)
+
+s = re.sub(r'<link rel="preconnect"[^>]*>\s*', '', s)
+s = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', s)
+s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
+
+# 2. textes : le mode en ligne et le classement dépendent de claude.ai pour l'instant
+def rep(a, b):
+    global s
+    if a in s:
+        s = s.replace(a, b)
+    else:
+        print('texte introuvable (à vérifier) :', a[:60])
+rep('Le jeu en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, connecté à ton compte.',
+    'Le jeu en ligne arrive bientôt dans l’appli. En attendant, jouez à plusieurs sur ce téléphone.')
+rep('Le classement en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, connecté à ton compte.',
+    'Le classement en ligne arrive bientôt dans l’appli.')
+rep('avec BLACKOUT ouvert dans claude.ai', 'avec l’appli BLACKOUT')
+
+# 3. document complet avec manifeste, icônes et service worker
+title_end = s.index('</title>') + len('</title>')
+head_extra = '''
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0a1d">
+<meta name="description" content="Le blackjack des soirées entre potes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BLACKOUT">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>html,body{margin:0;background:#0f0a1d;color-scheme:dark;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}body{font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>'''
+sw = '''
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
+s = '<!doctype html>\n<html lang="fr">\n<head>\n' + s[:title_end] + head_extra + s[title_end:]
+# polices et styles du jeu restent dans le head, le reste va dans le body
+body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>')
+s = s[:body_start] + '\n</head>\n<body>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
+open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
+
+# 4. manifeste
+manifest = {
+    'name': 'BLACKOUT', 'short_name': 'BLACKOUT', 'description': 'Le blackjack des soirées entre potes',
+    'lang': 'fr', 'start_url': './', 'scope': './', 'display': 'standalone', 'orientation': 'portrait',
+    'background_color': '#0f0a1d', 'theme_color': '#0f0a1d',
+    'icons': [
+        {'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
+        {'src': 'icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+        {'src': 'icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'},
+    ],
+}
+open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+# 5. service worker : tout est mis en cache, la version change à chaque build
+files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css'] + \
+        ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
+        ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']]
+ver = hashlib.md5(s.encode()).hexdigest()[:8]
+open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */
+const CACHE='blackout-{ver}';
+const FILES={json.dumps(files)};
+self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))}});
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))}});
+/* réseau d'abord (pour recevoir les mises à jour), cache si pas de connexion */
+self.addEventListener('fetch',e=>{{
+  if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
+  e.respondWith(fetch(e.request).then(r=>{{const cp=r.clone();caches.open(CACHE).then(c=>c.put(e.request,cp));return r}}).catch(()=>caches.match(e.request,{{ignoreSearch:true}}).then(r=>r||caches.match('index.html'))));
+}});
+''')
+print('appli construite dans', OUT, '· version', ver)
