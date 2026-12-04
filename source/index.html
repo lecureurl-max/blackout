@@ -91,19 +91,19 @@ details.list li b{color:var(--gold)}
 .cards.many .card+.card{margin-left:calc(var(--cw)*-.4)}
 .dealer-zone{position:relative;display:grid;justify-items:center;gap:10px;padding:16px 12px 18px;border-radius:0 0 50% 50%/0 0 28px 28px;background:radial-gradient(120% 140% at 50% 0%,rgba(20,64,59,.85),rgba(12,39,36,.8));border-bottom:2px solid var(--pink);box-shadow:0 6px 24px -8px var(--pink);--cw:58px}
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg);pointer-events:none}
-.bg i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.42;will-change:transform;animation:15s ease-in-out infinite alternate}
-.bg i:nth-child(1){width:70vmax;height:70vmax;left:-30vmax;top:-25vmax;background:var(--pink);animation-name:drift1}
-.bg i:nth-child(2){width:60vmax;height:60vmax;right:-28vmax;top:20vh;background:var(--cyan);opacity:.3;animation-name:drift2;animation-duration:19s;animation-delay:-6s}
-.bg i:nth-child(3){width:65vmax;height:65vmax;left:-10vmax;bottom:-35vmax;background:var(--purple);opacity:.48;animation-name:drift3;animation-duration:23s;animation-delay:-11s}
-.bg i:nth-child(4){width:30vmax;height:30vmax;right:5vmax;top:-8vmax;background:var(--gold);opacity:.24;animation-name:drift4;animation-duration:13s;animation-delay:-4s}
-.bg i:nth-child(5){width:36vmax;height:36vmax;left:30vw;top:45vh;background:var(--pink);opacity:.2;animation-name:drift2;animation-duration:17s;animation-direction:alternate-reverse}
-.bg b{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:46px 46px;opacity:.08;mask-image:linear-gradient(to bottom,#000,transparent 70%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%)}
+.bg>i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.42;will-change:transform;animation:15s ease-in-out infinite alternate}
+.bg>i:nth-child(1){width:70vmax;height:70vmax;left:-30vmax;top:-25vmax;background:var(--pink);animation-name:drift1}
+.bg>i:nth-child(2){width:60vmax;height:60vmax;right:-28vmax;top:20vh;background:var(--cyan);opacity:.3;animation-name:drift2;animation-duration:19s;animation-delay:-6s}
+.bg>i:nth-child(3){width:65vmax;height:65vmax;left:-10vmax;bottom:-35vmax;background:var(--purple);opacity:.48;animation-name:drift3;animation-duration:23s;animation-delay:-11s}
+.bg>i:nth-child(4){width:30vmax;height:30vmax;right:5vmax;top:-8vmax;background:var(--gold);opacity:.24;animation-name:drift4;animation-duration:13s;animation-delay:-4s}
+.bg>i:nth-child(5){width:36vmax;height:36vmax;left:30vw;top:45vh;background:var(--pink);opacity:.2;animation-name:drift2;animation-duration:17s;animation-direction:alternate-reverse}
+.bg>b{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:46px 46px;opacity:.08;mask-image:linear-gradient(to bottom,#000,transparent 70%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%)}
 /* les lumières du fond dérivent lentement, comme des projecteurs de soirée */
 @keyframes drift1{0%{transform:translate(0,0) scale(1)}33%{transform:translate(22vmax,10vmax) scale(1.15)}66%{transform:translate(8vmax,28vmax) scale(.9)}100%{transform:translate(-6vmax,14vmax) scale(1.08)}}
 @keyframes drift2{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-24vmax,14vmax) scale(1.2)}100%{transform:translate(-10vmax,-12vmax) scale(.88)}}
 @keyframes drift3{0%{transform:translate(0,0) scale(1)}50%{transform:translate(20vmax,-18vmax) scale(1.12)}100%{transform:translate(-8vmax,-6vmax) scale(.95)}}
 @keyframes drift4{0%{transform:translate(0,0) scale(1);opacity:.24}50%{transform:translate(-30vmax,20vmax) scale(1.3);opacity:.34}100%{transform:translate(-14vmax,40vmax) scale(.9);opacity:.18}}
-@media (prefers-reduced-motion:reduce){.bg i{animation-duration:60s!important}}
+@media (prefers-reduced-motion:reduce){.bg>i{animation-duration:60s!important}}
 .dealer-zone .cards{padding-right:0}
 .dealer-zone:has(.d21),.fz-mat:has(.d21){padding-bottom:86px}
 .shoe{position:absolute;top:14px;right:14px;width:34px;height:46px;border-radius:5px;box-shadow:3px 3px 0 rgba(0,0,0,.35),6px 6px 0 rgba(0,0,0,.25);--cw:34px}
@@ -362,7 +362,7 @@ details.list li b{color:var(--gold)}
 .open-box h2{margin:0;font-family:var(--display);font-size:22px;font-weight:400}
 .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .slot{perspective:800px;min-width:0}
-.slot .in{position:relative;height:190px;transform-style:preserve-3d;animation:flip .7s cubic-bezier(.3,.7,.3,1.2) both;animation-delay:calc(var(--i) * var(--step,.5s) + 2.25s)}
+.slot .in{position:relative;height:190px;transform-style:preserve-3d;animation:flip .7s cubic-bezier(.3,.7,.3,1.2) both;animation-delay:calc(var(--i) * var(--step,.5s) + 2.25s - var(--skip,0s))}
 @keyframes flip{from{transform:rotateY(0)}to{transform:rotateY(180deg)}}
 .slot .f,.slot .b{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center}
 .slot .f{background:linear-gradient(150deg,var(--pink),var(--purple));font-family:var(--display);font-size:30px;color:#fff;box-shadow:0 10px 24px -8px var(--pink)}
@@ -388,8 +388,8 @@ details.list li b{color:var(--gold)}
 .slot .nm{font-size:12px;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
 .slot .tag{font-size:11px;font-weight:700}
 .slot .tag.new{color:var(--win)}.slot .tag.dup{color:var(--gold)}
-.open .total{margin:0;color:var(--muted);animation:fadeup .4s both;animation-delay:calc(var(--n) * var(--step,.5s) + 2.5s)}
-.open .primary{animation:fadeup .4s both;animation-delay:calc(var(--n) * var(--step,.5s) + 2.5s)}
+.open .total{margin:0;color:var(--muted);animation:fadeup .4s both;animation-delay:calc((var(--n) - 1) * var(--step,.5s) + 3s - var(--skip,0s))}
+.open .primary{animation:fadeup .4s both;animation-delay:calc((var(--n) - 1) * var(--step,.5s) + 3s - var(--skip,0s))}
 @keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
 @media (prefers-reduced-motion:reduce){.slot .in{animation-duration:.01s;animation-delay:0s}.open .total,.open .primary{animation:none}}
 .end-hero h2{margin:0;font-family:var(--display);font-size:24px;font-weight:400}
@@ -741,13 +741,13 @@ details.list li b{color:var(--gold)}
 .bs-count{margin-top:3px;font-size:calc(var(--bw)*.085);font-weight:800;padding:2px 7px;border-radius:999px;background:rgba(0,0,0,.28)}
 .bs-vipc .bs-count{background:rgba(42,29,5,.15)}
 .pack{grid-template-columns:auto 1fr}
-.tear{position:absolute;left:50%;top:44%;translate:-50% -50%;z-index:3;pointer-events:none;width:150px;height:225px;animation:tearpack 2.3s cubic-bezier(.4,0,.2,1) forwards}
+.tear{position:absolute;left:50%;top:44%;translate:-50% -50%;z-index:3;pointer-events:none;width:150px;height:225px;animation:tearpack 2.3s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(0s - var(--skip,0s))}
 .tear .booster{position:absolute;inset:0;transform:none;filter:none}
 .tr-bot,.tr-top{position:absolute;inset:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
 /* ligne de déchirure irrégulière, partagée par les deux morceaux */
-.tr-top{clip-path:polygon(0 0,100% 0,100% 19%,96% 21.5%,92% 18.5%,88% 22%,83% 19%,79% 23%,74% 19.5%,69% 21%,65% 17.5%,60% 21.5%,55% 18%,50% 22.5%,45% 19%,40% 21%,35% 17.5%,30% 22%,25% 19%,20% 21.5%,15% 18%,10% 22%,5% 19%,0 21%);transform-origin:2% 20%;animation:peel 2.3s forwards}
+.tr-top{clip-path:polygon(0 0,100% 0,100% 19%,96% 21.5%,92% 18.5%,88% 22%,83% 19%,79% 23%,74% 19.5%,69% 21%,65% 17.5%,60% 21.5%,55% 18%,50% 22.5%,45% 19%,40% 21%,35% 17.5%,30% 22%,25% 19%,20% 21.5%,15% 18%,10% 22%,5% 19%,0 21%);transform-origin:2% 20%;animation:peel 2.3s forwards;animation-delay:calc(0s - var(--skip,0s))}
 .tr-bot{clip-path:polygon(0 21%,5% 19%,10% 22%,15% 18%,20% 21.5%,25% 19%,30% 22%,35% 17.5%,40% 21%,45% 19%,50% 22.5%,55% 18%,60% 21.5%,65% 17.5%,69% 21%,74% 19.5%,79% 23%,83% 19%,88% 22%,92% 18.5%,96% 21.5%,100% 19%,100% 100%,0 100%)}
-.tr-glow{position:absolute;left:6%;right:6%;top:15%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,230,160,.5) 40%,transparent);opacity:0;animation:tearglow 2.3s forwards;mix-blend-mode:screen}
+.tr-glow{position:absolute;left:6%;right:6%;top:15%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,230,160,.5) 40%,transparent);opacity:0;animation:tearglow 2.3s forwards;animation-delay:calc(0s - var(--skip,0s));mix-blend-mode:screen}
 .tr-qty{position:absolute;right:-10px;top:-10px;z-index:2;padding:5px 9px;border-radius:999px;background:var(--gold);color:var(--gold-ink);font-family:var(--display);font-size:14px;box-shadow:0 6px 14px rgba(0,0,0,.45)}
 @keyframes tearpack{0%{transform:scale(.55) rotate(-8deg);opacity:0}12%{transform:scale(1.04) rotate(1deg);opacity:1}18%{transform:scale(1) rotate(0)}
   24%{transform:rotate(-2deg) translateX(-2px)}29%{transform:rotate(2.5deg) translateX(2px)}34%{transform:rotate(-1.5deg)}39%{transform:rotate(1.5deg)}44%{transform:rotate(0)}
@@ -762,7 +762,7 @@ details.list li b{color:var(--gold)}
   100%{transform:rotate(-150deg) translate(-110px,70px);opacity:0}}
 @keyframes tearglow{0%,50%{opacity:0;transform:scaleX(.3)}62%{opacity:1;transform:scaleX(1)}80%{opacity:.7}100%{opacity:0;transform:scaleX(1.2)}}
 .open-box{position:relative}
-.open .slot{animation:fadeup .35s both;animation-delay:2.1s}
+.open .slot{animation:fadeup .35s both;animation-delay:calc(2.1s - var(--skip,0s))}
 @media (prefers-reduced-motion:reduce){.bs-body::after{animation:none}.tear{display:none}.open .slot{animation-delay:0s!important}.open .total,.open .primary{animation-delay:0s!important}.slot .in{animation-delay:0s!important}}
 /* ---------- Classique : duel + rail ---------- */
 .app:has(.du-body){gap:12px}
@@ -918,7 +918,8 @@ details.list li b{color:var(--gold)}
 .hm-tb{font-size:9.5px!important;letter-spacing:0!important;min-height:52px!important;padding:5px 0!important}
 .hm-tb svg{width:20px!important;height:20px!important}
 /* ---------- Page Collection ---------- */
-.col-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.col-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.col-sum .cs-box{padding:10px 4px;font-size:11px}.col-sum .cs-box b{font-size:17px}
 .cs-box{display:grid;gap:2px;justify-items:center;padding:12px 6px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--muted);font-size:12px;font-weight:700}
 .cs-box b{font-family:var(--display);font-weight:400;font-size:20px;color:var(--ink)}
 .cs-box b small{font-size:12px;color:var(--muted)}
@@ -961,9 +962,58 @@ details.list li b{color:var(--gold)}
 .xf-code:focus{outline:2px solid var(--pink);outline-offset:1px}
 .xf-confirm{display:grid;gap:6px;padding:12px;border-radius:14px;border:1.5px solid var(--gold);background:rgba(242,184,75,.08)}
 .xf-msg{margin:0;font-weight:700;color:#ff8a8a}.xf-msg.ok{color:var(--win)}
+
+/* ---------- Fonds d'appli (boutique) ---------- */
+.bgx{position:absolute;inset:0;overflow:hidden}
+.bgprev{position:relative;padding:0;height:150px;width:72%;margin:0 auto;border-radius:16px;border:3px solid #05030a;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.slot .b .prev.bgprev{height:84px;width:44%;border-width:2px;border-radius:10px;flex:none}
+.slots.many .slot .b .prev.bgprev{height:58px;width:44%}
+.bgx-base{background:radial-gradient(60% 40% at 15% 10%,rgba(255,79,154,.55),transparent 70%),radial-gradient(55% 40% at 95% 45%,rgba(79,216,255,.35),transparent 70%),radial-gradient(60% 45% at 40% 100%,rgba(143,107,255,.55),transparent 70%),#0f0a1d}
+.bgx-neon{background:radial-gradient(120% 60% at 50% 105%,#3a0d4f 0,transparent 60%),linear-gradient(#07040f,#0d0620)}
+.bgx-neon .beam{position:absolute;top:-4%;left:50%;width:34%;height:125%;transform-origin:50% 0;clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);animation:bgSweep var(--d) ease-in-out infinite alternate}
+.bgx-neon .beam.p{background:linear-gradient(rgba(255,79,154,.6),rgba(255,79,154,0) 85%)}
+.bgx-neon .beam.c{background:linear-gradient(rgba(79,216,255,.55),rgba(79,216,255,0) 85%)}
+.bgx-neon .beam.v{background:linear-gradient(rgba(143,107,255,.55),rgba(143,107,255,0) 85%)}
+@keyframes bgSweep{from{transform:translateX(-50%) rotate(var(--a))}to{transform:translateX(-50%) rotate(var(--b))}}
+.bgx-neon .ball{position:absolute;top:3.5%;left:50%;width:9%;max-width:44px;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#9aa0b8 45%,#3b3f52);box-shadow:0 0 18px rgba(255,255,255,.5)}
+.bgx-neon .haze{position:absolute;inset:auto 0 0 0;height:35%;background:linear-gradient(transparent,rgba(255,79,154,.18))}
+.bgx-casino{background:radial-gradient(90% 70% at 50% 40%,#1c5a45 0,#0b3024 60%,#05170f 100%)}
+.bgx-casino .deco{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(circle at 50% 100%,transparent 0 44%,rgba(242,184,75,.38) 45% 47%,transparent 48% 60%,rgba(242,184,75,.22) 61% 62%,transparent 63%);background-size:44px 22px}
+.bgx-casino .deco.d2{background-position:22px 11px}
+.bgx-casino .vig{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 45%,transparent 40%,rgba(0,0,0,.65))}
+.bgx-casino .frame{position:absolute;inset:2.5%;border:2px solid rgba(242,184,75,.45);border-radius:24px;box-shadow:inset 0 0 0 5px rgba(5,23,15,.6),inset 0 0 0 6px rgba(242,184,75,.25)}
+.bgprev .bgx-casino .frame{inset:5%;border-radius:8px;border-width:1px;box-shadow:none}
+.bgx-casino .shine{position:absolute;top:-20%;left:-60%;width:45%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,226,160,.16),transparent);transform:rotate(18deg);animation:bgShine 7s ease-in-out infinite}
+@keyframes bgShine{0%,55%{translate:0 0}100%{translate:420% 0}}
+.bgx-synth{background:linear-gradient(#0c0122 0,#2a0748 30%,#7a1d78 46%,#ff4f9a 56%,#ff9a4a 60%,#140228 60.2%,#0b0118 100%)}
+.bgx-synth .sun{position:absolute;left:50%;top:34%;width:56%;max-width:300px;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:linear-gradient(#ffe36b,#ff8a3d 55%,#ff4f9a);clip-path:inset(0 0 53.5% 0);
+  -webkit-mask:linear-gradient(#000 0 30%,transparent 30% 33%,#000 33% 38%,transparent 38% 41%,#000 41% 45%,transparent 45% 47%,#000 47%);mask:linear-gradient(#000 0 30%,transparent 30% 33%,#000 33% 38%,transparent 38% 41%,#000 41% 45%,transparent 45% 47%,#000 47%)}
+.bgx-synth .sunglow{position:absolute;left:50%;top:28%;width:90%;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,rgba(255,79,154,.35),transparent 60%)}
+.bgx-synth .floor{position:absolute;left:-60%;right:-60%;top:60%;height:80%;transform-origin:50% 0;transform:perspective(220px) rotateX(62deg);background-image:linear-gradient(rgba(255,79,154,.8) 2px,transparent 2px),linear-gradient(90deg,rgba(255,79,154,.8) 2px,transparent 2px);background-size:34px 34px;animation:bgGrid 1.4s linear infinite}
+.bgprev .bgx-synth .floor{background-size:14px 14px;background-image:linear-gradient(rgba(255,79,154,.8) 1px,transparent 1px),linear-gradient(90deg,rgba(255,79,154,.8) 1px,transparent 1px);animation-name:bgGridS}
+@keyframes bgGrid{to{background-position:0 34px}}
+@keyframes bgGridS{to{background-position:0 14px}}
+.bgx-synth .fade{position:absolute;left:0;right:0;top:60%;height:12%;background:linear-gradient(rgba(255,79,154,.45),transparent)}
+.bgx-synth .stars{position:absolute;inset:0 0 50% 0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 30% 8%,#fff,transparent),radial-gradient(1.4px 1.4px at 72% 14%,#fff,transparent),radial-gradient(1px 1px at 86% 30%,#fff,transparent),radial-gradient(1px 1px at 52% 26%,#fff,transparent),radial-gradient(1.3px 1.3px at 20% 38%,#fff,transparent),radial-gradient(1px 1px at 92% 6%,#fff,transparent);animation:bgTwinkle 3s ease-in-out infinite alternate}
+@keyframes bgTwinkle{to{opacity:.45}}
+.bgx-champ{background:radial-gradient(100% 60% at 50% 110%,#7a5413 0,transparent 60%),linear-gradient(#1c0716,#3a0f26 55%,#4a2412)}
+.bgx-champ .bw{position:absolute;bottom:-8%;width:var(--z);height:100%;animation:bgRise var(--d) linear infinite;animation-delay:var(--dl)}
+.bgx-champ .bw::after{content:"";position:absolute;left:0;bottom:0;width:var(--z);height:var(--z);border-radius:50%;border:1.5px solid rgba(255,236,190,.7);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.55),rgba(255,236,190,.08) 45%,transparent 60%);box-sizing:border-box}
+@keyframes bgRise{0%{transform:translate(0,0)}25%{transform:translate(6px,-28%)}50%{transform:translate(-5px,-56%)}75%{transform:translate(5px,-84%)}100%{transform:translate(0,-112%)}}
+.bgx-champ .gl{position:absolute;width:5px;height:5px;background:#f2d27a;border-radius:1px;animation:bgSpark var(--d) ease-in-out infinite alternate;animation-delay:var(--dl)}
+@keyframes bgSpark{from{opacity:.15;transform:rotate(0) scale(.6)}to{opacity:1;transform:rotate(90deg) scale(1.1)}}
+.bgx-champ .glow{position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(242,184,75,.16))}
+@media (prefers-reduced-motion:reduce){.bgx *,.bgx *::after{animation:none!important}}
+/* booster du Pack Fonds : coucher de soleil rétro */
+.bs-fonds{--f1:#ff4f9a;--f2:#2a0748;--f3:#ffb04a;--ink2:#fff}
+.bs-fonds .bs-body{background:linear-gradient(#12002b 0%,#4a0f6b 38%,#ff4f9a 70%,#ffb04a 100%)}
+.bs-fonds .bs-crimp{background:repeating-linear-gradient(90deg,#ffb04a 0 2px,#4a0f6b 2px 4px)}
+.bs-fonds .bs-brand i{color:#4a0f6b}
+.bs-sun{position:absolute;width:calc(var(--bw)*.42);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffe36b,#ff8a3d);clip-path:inset(0 0 45% 0);transform:translateY(-6%);box-shadow:0 0 18px rgba(255,180,80,.6)}
+.bs-grid{position:absolute;bottom:0;width:100%;height:42%;background-image:linear-gradient(rgba(255,255,255,.55) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.55) 1px,transparent 1px);background-size:calc(var(--bw)*.09) calc(var(--bw)*.07);transform:perspective(60px) rotateX(40deg);transform-origin:50% 0}
 </style>
 
-<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+<div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
 <div class="app" id="app"></div>
 
 <script>
@@ -1745,6 +1795,21 @@ function showNextGift(){
 /* les animations en boucle (reflets, néons, lave…) restent calées sur une horloge commune :
    quand l'écran se redessine, elles reprennent là où elles en étaient au lieu de repartir de zéro */
 function syncLoops(){try{for(const a of document.getAnimations()){if(typeof CSSAnimation!=='undefined'&&a instanceof CSSAnimation&&a.effect&&a.effect.getTiming().iterations===Infinity&&a.startTime!==0)a.startTime=0}}catch(e){}}
+/* ---------- Fonds d'appli ---------- */
+function bgMarkup(id,small){
+  if(id==='neon')return `<div class="bgx bgx-neon"><div class="haze"></div><i class="beam p" style="--a:-38deg;--b:22deg;--d:5.5s"></i><i class="beam c" style="--a:30deg;--b:-26deg;--d:6.8s"></i><i class="beam v" style="--a:-12deg;--b:40deg;--d:8s"></i><i class="beam p" style="--a:44deg;--b:-8deg;--d:7.2s"></i><i class="ball"></i></div>`;
+  if(id==='casino')return `<div class="bgx bgx-casino"><div class="deco"></div><div class="deco d2"></div><div class="vig"></div><div class="shine"></div><div class="frame"></div></div>`;
+  if(id==='synth')return `<div class="bgx bgx-synth"><div class="stars"></div><div class="sunglow"></div><div class="sun"></div><div class="floor"></div><div class="fade"></div></div>`;
+  if(id==='champ'){let x=7;const r=()=>(x=x*16807%2147483647)/2147483647;let h='';
+    for(let i=0;i<(small?10:26);i++){const z=(small?3:5)+r()*(small?6:12);h+=`<i class="bw" style="left:${(r()*94).toFixed(1)}%;--z:${z.toFixed(1)}px;--d:${(6+r()*7).toFixed(1)}s;--dl:-${(r()*12).toFixed(1)}s"></i>`}
+    for(let i=0;i<(small?8:22);i++)h+=`<i class="gl" style="left:${(r()*96).toFixed(1)}%;top:${(r()*92).toFixed(1)}%;--d:${(1.2+r()*1.8).toFixed(1)}s;--dl:-${(r()*3).toFixed(1)}s"></i>`;
+    return `<div class="bgx bgx-champ"><div class="glow"></div>${h}</div>`}
+  return small?'<div class="bgx bgx-base"></div>':'<i></i><i></i><i></i><i></i><i></i><b></b>';
+}
+let BG_ON='base';
+function applyBg(){const id=(S.wallet&&S.wallet.eq&&S.wallet.eq.bg)||'base';if(id===BG_ON)return;const el=document.getElementById('appbg');if(!el)return;
+  const it=ITEMS.find(i=>i.cat==='bg'&&i.id===id);if(!it||!owns(it)){S.wallet.eq.bg='base';if(BG_ON==='base')return}
+  BG_ON=S.wallet.eq.bg;el.innerHTML=bgMarkup(BG_ON,false)}
 function render(){
   /* écran de règle déjà ouvert : on garde son fond animé et sa position de défilement
      (sinon chaque choix, ex. « La revanche », relance la fête et remonte l'écran) */
@@ -1755,6 +1820,7 @@ function render(){
   {const nFx=document.getElementById('rv-fx');if(nFx&&oldFx&&oldFx.dataset.on&&nFx!==oldFx)nFx.replaceWith(oldFx);
    const nRv=document.querySelector('.rv');if(nRv&&oldRv&&rvTop)nRv.scrollTop=rvTop}
   S.rvShown=!!document.querySelector('.rv');
+  applyBg();
   netDecorate();
   checkGifts();
   syncLoops();
@@ -1772,7 +1838,7 @@ function render(){
 
 /* ---------- Boutique : catalogue, portefeuille, packs ---------- */
 const RAR={c:{name:'Commun',price:120,dup:25,w:60},r:{name:'Rare',price:300,dup:60,w:28},e:{name:'Épique',price:700,dup:150,w:10},l:{name:'Légendaire',price:1500,dup:400,w:2}};
-const CATS={back:'Dos de cartes',felt:'Tapis',face:'Collections de cartes'};
+const CATS={back:'Dos de cartes',felt:'Tapis',face:'Collections de cartes',bg:'Fond d’appli'};
 const ITEMS=[
  {cat:'back',id:'classic',name:'Classique',rar:'c',def:true},
  {cat:'back',id:'rose',name:'Néon rose',rar:'c'},
@@ -1822,12 +1888,18 @@ const ITEMS=[
  {cat:'face',id:'lave',name:'Lave',rar:'e'},
  {cat:'face',id:'aurore',name:'Aurore',rar:'e'},
  {cat:'face',id:'diamant',name:'Diamant',rar:'l'},
+ {cat:'bg',id:'base',name:'Soirée',rar:'c',def:true},
+ {cat:'bg',id:'neon',name:'Néon Club',rar:'r'},
+ {cat:'bg',id:'casino',name:'Casino Royal',rar:'e'},
+ {cat:'bg',id:'synth',name:'Synthwave',rar:'e'},
+ {cat:'bg',id:'champ',name:'Champagne',rar:'l'},
 ];
 const PACKS=[
  {id:'soiree',name:'Pack Soirée',price:250,n:3,desc:'3 objets au hasard.'},
  {id:'vipc',name:'Pack VIP Cartes',price:650,n:5,vip:true,cards:true,odds:{c:30,r:30,e:30,l:10},desc:'5 cartes de collection, avec de meilleures chances d’Épique et de Légendaire.'},
  {id:'vipo',name:'Pack VIP Objets',price:650,n:5,vip:true,items:true,odds:{c:30,r:30,e:30,l:10},desc:'5 dos de cartes ou tapis, avec de meilleures chances d’Épique et de Légendaire.'},
  {id:'coll',name:'Pack Collection',price:180,n:5,cards:true,desc:'5 cartes de collection, à l’unité, parmi les 54 de chaque jeu.'},
+ {id:'fonds',name:'Pack Fonds',price:400,n:1,bgs:true,odds:{c:0,r:50,e:40,l:10},desc:'1 fond d’appli animé, qui change le décor de tout le jeu.'},
 ];
 /* collections : chaque jeu de cartes (sauf le Classique) se débloque en réunissant ses 54 cartes (52 + 2 jokers) */
 const DECK_SIZE=54,CARD_DUP={c:5,r:10,e:25,l:60};
@@ -1851,7 +1923,7 @@ const WALLET_KEY='blackout.wallet.v1';
 const key=it=>it.cat+':'+it.id;
 function loadWallet(){
   let w=null;try{w=JSON.parse(localStorage.getItem(WALLET_KEY))}catch(e){}
-  const base={coins:800,owned:ITEMS.filter(i=>i.def).map(key),eq:{back:'classic',felt:'casino',face:'std'},cards:{}};
+  const base={coins:800,owned:ITEMS.filter(i=>i.def).map(key),eq:{back:'classic',felt:'casino',face:'std',bg:'base'},cards:{}};
   if(!w||typeof w.coins!=='number')return base;
   w.owned=Array.from(new Set([...(w.owned||[]),...base.owned]));w.eq={...base.eq,...(w.eq||{})};w.cards=w.cards&&typeof w.cards==='object'?w.cards:{};return w;
 }
@@ -1874,38 +1946,40 @@ function openPack(pk,free){
   S.wallet.coins-=cost;const out=[];
   for(let q=0;q<qty;q++)for(let k=0;k<pk.n;k++){
     const rar=rollRarity(pk.odds);
-    if(pk.cards||(!pk.items&&Math.random()<.5)){dropCard(rar,out);continue}
-    const pool=ITEMS.filter(i=>i.rar===rar&&!i.def&&i.cat!=='face');const it=pool[Math.floor(Math.random()*pool.length)];
+    if(pk.cards||(!pk.items&&!pk.bgs&&Math.random()<.5)){dropCard(rar,out);continue}
+    let pool=pk.bgs?ITEMS.filter(i=>i.cat==='bg'&&!i.def&&i.rar===rar):ITEMS.filter(i=>i.rar===rar&&!i.def&&i.cat!=='face'&&i.cat!=='bg');
+    if(!pool.length)pool=ITEMS.filter(i=>i.cat==='bg'&&!i.def);const it=pool[Math.floor(Math.random()*pool.length)];
     const dup=owns(it)||out.some(o=>o.it===it);
     if(dup)S.wallet.coins+=RAR[rar].dup;else S.wallet.owned.push(key(it));
     out.push({kind:'item',it,dup});
   }
-  saveWallet();S.shopMsg='';S.opening={pack:pk,out,qty};render();
+  saveWallet();S.shopMsg='';S.opening={pack:pk,out,qty,t0:0};render();S.opening.t0=Date.now();
 }
 function previewHTML(it){
+  if(it.cat==='bg')return `<div class="prev bgprev">${bgMarkup(it.id,true)}</div>`;
   if(it.cat==='back')return `<div class="prev"><div class="card back cb-${it.id}"></div></div>`;
   if(it.cat==='face')return `<div class="prev"><div class="cards">${faceCard('A','♥',it.id)}${faceCard('K','♠',it.id)}</div></div>`;
   return `<div class="prev"><div class="dealer-zone felt tf-${it.id}"><div class="cards">${faceCard('10','♦',S.wallet.eq.face)}<div class="card back cb-${S.wallet.eq.back}"></div></div></div></div>`;
 }
 function faceCard(r,s,f){const red=s==='♥'||s==='♦';return `<div class="card cf-${f}${red?' red':''}"><span class="cr">${r}<br>${s}</span><span class="cs">${s}</span></div>`}
 function boosterHTML(p,size){
-  const k=p.vip?(p.cards?'vipc':'vipo'):p.cards?'coll':'soiree',n=p.n;
+  const k=p.bgs?'fonds':p.vip?(p.cards?'vipc':'vipo'):p.cards?'coll':'soiree',n=p.n;
   return `<div class="booster ${size} bs-${k}" aria-hidden="true"><span class="bs-crimp top"></span><span class="bs-body"><span class="bs-brand">BLACK<i>OUT</i></span>
-    <span class="bs-art">${k==='vipc'?'<span class="bs-c c1">A</span><span class="bs-c c2">K</span><span class="bs-c c3">♛</span>':k==='vipo'?'<span class="bs-felt"></span><span class="bs-back"></span>':p.cards?'<span class="bs-c c1">A</span><span class="bs-c c2">K</span><span class="bs-c c3">★</span>':'<span class="bs-c c1">B</span><span class="bs-c c2">J</span>'}</span>
-    ${p.vip?'<span class="bs-vip-tag">VIP</span>':''}<span class="bs-name">${p.name.replace('Pack ','').replace('VIP ','')}</span><span class="bs-count">${n} ${p.cards?'cartes':'objets'}</span></span><span class="bs-crimp bot"></span></div>`;
+    <span class="bs-art">${k==='fonds'?'<span class="bs-sun"></span><span class="bs-grid"></span>':k==='vipc'?'<span class="bs-c c1">A</span><span class="bs-c c2">K</span><span class="bs-c c3">♛</span>':k==='vipo'?'<span class="bs-felt"></span><span class="bs-back"></span>':p.cards?'<span class="bs-c c1">A</span><span class="bs-c c2">K</span><span class="bs-c c3">★</span>':'<span class="bs-c c1">B</span><span class="bs-c c2">J</span>'}</span>
+    ${p.vip?'<span class="bs-vip-tag">VIP</span>':''}<span class="bs-name">${p.name.replace('Pack ','').replace('VIP ','')}</span><span class="bs-count">${n} ${p.bgs?(n>1?'fonds':'fond'):p.cards?'cartes':'objets'}</span></span><span class="bs-crimp bot"></span></div>`;
 }
 /* offres du jour : 4 objets en vente directe (dos ou tapis, jamais Légendaire), qui changent chaque jour */
 function dailyOffers(){
   const day=Math.floor(Date.now()/864e5);let x=day*2654435761>>>0;const rnd=()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296};
-  const pool=ITEMS.filter(i=>i.cat!=='face'&&!i.def&&i.rar!=='l');const pick=[];
+  const pool=ITEMS.filter(i=>(i.cat==='back'||i.cat==='felt')&&!i.def&&i.rar!=='l');const pick=[];
   for(const cat of ['back','back','felt','felt']){const c=pool.filter(i=>i.cat===cat&&!pick.includes(i));if(c.length)pick.push(c[Math.floor(rnd()*c.length)])}
   return pick;
 }
 function renderCollection(){
-  const tab=['back','felt','face'].includes(S.colTab)?S.colTab:'back';
+  const tab=['back','felt','face','bg'].includes(S.colTab)?S.colTab:'back';
   const cnt=c=>{const L=ITEMS.filter(i=>i.cat===c);return [L.filter(owns).length,L.length]};
   const cards=COL_DECKS.reduce((a,d)=>a+Math.min(DECK_SIZE,deckCards(d.id).length),0);
-  const tabs=[['back','Dos de cartes',cnt('back')],['felt','Tapis',cnt('felt')],['face','Jeux de cartes',cnt('face')]];
+  const tabs=[['back','Dos de cartes',cnt('back')],['felt','Tapis',cnt('felt')],['face','Jeux de cartes',cnt('face')],['bg','Fonds',cnt('bg')]];
   const head=`<div class="col-sum">${tabs.map(([k,l,[a,b]])=>`<button class="cs-box${tab===k?' on':''}" data-action="colTab" data-v="${k}"><b class="num">${a}<small>/${b}</small></b><span>${l}</span></button>`).join('')}</div>`;
   let body;
   if(tab==='face'){
@@ -1914,7 +1988,7 @@ function renderCollection(){
     const byR=['l','e','r','c'].map(r=>[r,ITEMS.filter(i=>i.cat===tab&&i.rar===r)]).filter(([,L])=>L.length);
     body=byR.map(([r,L])=>`<p class="label" style="margin:6px 0 8px">${RAR[r].name} · ${L.filter(owns).length}/${L.length}</p><div class="items">${L.map(it=>{const o=owns(it),e=eqd(it);
       return `<div class="item r-${it.rar}${o?' owned':' locked'}${e?' eq':''}">${previewHTML(it)}<span class="name">${it.name}</span>
-      ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>`:`<span class="lock-t">${ICON.lock} ${it.rar==='l'?'Packs uniquement':'Dans les packs ou en offre'}</span>`}</div>`}).join('')}</div>`).join('');
+      ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>`:`<span class="lock-t">${ICON.lock} ${it.cat==='bg'?'Dans le Pack Fonds':it.rar==='l'?'Packs uniquement':'Dans les packs ou en offre'}</span>`}</div>`}).join('')}</div>`).join('');
   }
   return `<div class="topbar"><span class="t">Collection</span>${coinsHTML(S.wallet.coins)}</div>${head}${body}
   <button class="ghost" data-action="tab" data-v="shop" style="width:100%">Ouvrir des packs</button>${tabbar('collection')}`;
@@ -1947,7 +2021,7 @@ function renderShop(){
       ${!p.vip&&S.profile.freePacks>0?`<button class="buy" data-action="freePack" data-v="${p.id}">Ouvrir ${Math.min(packQty(p.id),S.profile.freePacks)} gratuitement (${S.profile.freePacks} offert${S.profile.freePacks>1?'s':''})</button>`:`<button class="buy" data-action="buyPack" data-v="${p.id}">Ouvrir ${packQty(p.id)>1?packQty(p.id)+' packs':''} · ${fmt(p.price*packQty(p.id))} jetons</button>`}</div></div>`).join('')}</div>
       <section class="rules"><p class="label">Chances par objet</p><table class="odds"><tr><td></td><td>Soirée / Coll.</td><td>VIP</td><td>Doublon</td></tr>
       ${Object.entries(RAR).map(([k,r])=>`<tr><td>${r.name}</td><td>${r.w} %</td><td>${PACKS.find(x=>x.vip).odds[k]} %</td><td>+${r.dup}</td></tr>`).join('')}</table>
-      <p class="note" style="margin-top:8px">Dans le Pack Soirée, chaque objet a 1 chance sur 2 d’être une carte de collection. Le VIP Cartes ne donne que des cartes, le VIP Objets que des dos de cartes et des tapis. Le jeu de la carte est tiré parmi les collections de sa rareté : ${Object.entries(RAR).map(([k,r])=>`${r.name} (${COL_DECKS.filter(d=>d.rar===k).map(d=>d.name).join(', ')})`).join(' · ')}. Carte en double : +${CARD_DUP.c} à +${CARD_DUP.l} jetons. Un objet déjà possédé est converti en jetons. Tout est uniquement cosmétique : aucun avantage en partie.</p></section>`;
+      <p class="note" style="margin-top:8px">Dans le Pack Soirée, chaque objet a 1 chance sur 2 d’être une carte de collection. Le VIP Cartes ne donne que des cartes, le VIP Objets que des dos de cartes et des tapis. Le Pack Fonds ne donne que des fonds d’appli (Rare 50 %, Épique 40 %, Légendaire 10 %). Le jeu de la carte est tiré parmi les collections de sa rareté : ${Object.entries(RAR).map(([k,r])=>`${r.name} (${COL_DECKS.filter(d=>d.rar===k).map(d=>d.name).join(', ')})`).join(' · ')}. Carte en double : +${CARD_DUP.c} à +${CARD_DUP.l} jetons. Un objet déjà possédé est converti en jetons. Tout est uniquement cosmétique : aucun avantage en partie.</p></section>`;
   }else if(S.shopTab==='offers'){
     const off=dailyOffers();
     body=`<p class="note">4 objets en vente directe aujourd’hui. Ils changent chaque jour. Les objets Légendaires ne s’obtiennent que dans les packs.</p>
@@ -1972,11 +2046,11 @@ function renderShop(){
       ${e?`<button class="buy on" disabled>Équipé</button>`:o?`<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>`:`<button class="buy" data-action="buyItem" data-v="${key(it)}">Acheter · ${fmt(pr)}</button>`}</div>`}).join('')}</div>`;
   }
   const op=S.opening;
-  const overlay=op?`<div class="open" role="dialog" aria-modal="true" aria-label="Ouverture du pack"><div class="open-box" style="--n:${op.out.length}"><h2>${op.pack.name}${op.qty>1?` ×${op.qty}`:''}</h2><div class="tear"><div class="tr-bot">${boosterHTML(op.pack,'lg')}</div><div class="tr-top">${boosterHTML(op.pack,'lg')}</div><span class="tr-glow"></span>${op.qty>1?`<span class="tr-qty">×${op.qty}</span>`:''}</div>
-    <div class="slots${op.out.length>5?' many':op.out.length>3?' five':''}" style="--step:${op.out.length>5?'.1s':'.5s'}">${op.out.map((o,i)=>`<div class="slot r-${o.it.rar}" style="--i:${i}"><div class="in"><div class="f">${op.pack.vip?'VIP':op.pack.cards?'★':'B'}</div><div class="b"><span class="rbadge">${RAR[o.it.rar].name}</span>${o.kind==='card'?`<div class="prev"><div class="cards">${collCard(o.it.id,o.idx)}</div></div>
+  const overlay=op?`<div class="open" role="dialog" aria-modal="true" aria-label="Ouverture du pack"><div class="open-box" style="--n:${op.out.length};--step:${op.out.length>5?'.1s':'.5s'};--skip:${op.t0?Math.min(30,(Date.now()-op.t0)/1000).toFixed(2):0}s"><h2>${op.pack.name}${op.qty>1?` ×${op.qty}`:''}</h2><div class="tear"><div class="tr-bot">${boosterHTML(op.pack,'lg')}</div><div class="tr-top">${boosterHTML(op.pack,'lg')}</div><span class="tr-glow"></span>${op.qty>1?`<span class="tr-qty">×${op.qty}</span>`:''}</div>
+    <div class="slots${op.out.length>5?' many':op.out.length>3?' five':''}">${op.out.map((o,i)=>`<div class="slot r-${o.it.rar}" style="--i:${i}"><div class="in"><div class="f">${op.pack.vip?'VIP':op.pack.cards?'★':op.pack.bgs?'✦':'B'}</div><div class="b"><span class="rbadge">${RAR[o.it.rar].name}</span>${o.kind==='card'?`<div class="prev"><div class="cards">${collCard(o.it.id,o.idx)}</div></div>
       <span class="nm">${cardName(o.idx)}</span><span class="sub2">Jeu ${o.it.name}</span>
       <span class="tag ${o.dup?'dup':'new'}">${o.completed?'Jeu complet !':o.dup?`Doublon · +${CARD_DUP[o.it.rar]}`:`Nouvelle · ${o.count}/${DECK_SIZE}`}</span>`:`${previewHTML(o.it)}
-      <span class="nm">${o.it.name}</span><span class="sub2">${CATS[o.it.cat]==='Dos de cartes'?'Dos de cartes':'Tapis'}</span>
+      <span class="nm">${o.it.name}</span><span class="sub2">${CATS[o.it.cat]}</span>
       <span class="tag ${o.dup?'dup':'new'}">${o.dup?`Doublon · +${RAR[o.it.rar].dup} jetons`:'Nouveau !'}</span>`}</div></div></div>`).join('')}</div>
     ${op.out.some(o=>o.completed)?`<p class="shop-ok">Collection complète : le jeu ${op.out.filter(o=>o.completed).map(o=>o.it.name).join(', ')} est débloqué !</p>`:''}
     <p class="total">Solde : ${coinsHTML(w.coins)}</p><button class="primary" data-action="closePack">Continuer</button></div></div>`:'';
