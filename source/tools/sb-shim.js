@@ -13,14 +13,17 @@
 
   const user={id:async()=>(await auth()).id,isOwner:async()=>false};
 
-  const SCORE_F=['name','lvl','color','drank','given'];
+  const SCORE_F=['name','lvl','color','drank','given','photo'];
+  const PH_RE=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;let NO_PHOTO=false;
+  const noPhotoCol=e=>/photo/i.test(String(e&&e.message||''));
   const db={
     doc(path){
       const p=String(path).split('/');
       if(p[0]==='scores')return{
         async set(o){const u=await auth();const row={uid:u.id,updated_at:new Date().toISOString()};for(const k of SCORE_F)if(o[k]!=null)row[k]=o[k];
+          if(!(typeof row.photo==='string'&&row.photo.length<16000&&PH_RE.test(row.photo))||NO_PHOTO)row.photo=null;
           row.name=String(row.name||'Joueur').slice(0,20);row.lvl=Math.max(1,Math.min(200,row.lvl|0));row.color=Math.abs(row.color|0)%6;row.drank=Math.max(0,row.drank|0);row.given=Math.max(0,row.given|0);
-          const {error}=await client().from('scores').upsert(row);if(error)fail(error);RANKS.refresh()},
+          let {error}=await client().from('scores').upsert(row);if(error&&noPhotoCol(error)){NO_PHOTO=true;delete row.photo;({error}=await client().from('scores').upsert(row))}if(error)fail(error);RANKS.refresh()},
         async get(){const {data,error}=await client().from('scores').select('*').eq('uid',p[1]).maybeSingle();if(error)fail(error);return{exists:!!data,data:()=>data}}};
       if(p[0]==='data'&&p[1]==='users'&&p[3]==='save')return{
         async set(o){const u=await auth();const {error}=await client().from('saves').upsert({uid:u.id,data:o,saved_at:Math.floor(+o.savedAt||Date.now()),updated_at:new Date().toISOString()});if(error)fail(error)},
@@ -37,7 +40,8 @@
   /* classement : rechargé à l'ouverture, toutes les 20 s quand l'appli est visible, et après chaque score envoyé */
   const RANKS={subs:[],t:0,
     watch(name,order,lim,cb,err){const s={name,order,lim,cb,err,on:true};this.subs.push(s);this.load(s);if(!this.t)this.t=setInterval(()=>{if(!document.hidden)this.refresh()},20000);return()=>{s.on=false}},
-    async load(s){try{await auth();const {data,error}=await client().from(s.name).select('uid,name,lvl,color,drank,given').order(s.order,{ascending:false}).limit(s.lim);if(error)throw error;
+    async load(s){try{await auth();let {data,error}=await client().from(s.name).select(NO_PHOTO?'uid,name,lvl,color,drank,given':'uid,name,lvl,color,drank,given,photo').order(s.order,{ascending:false}).limit(s.lim);
+        if(error&&noPhotoCol(error)){NO_PHOTO=true;({data,error}=await client().from(s.name).select('uid,name,lvl,color,drank,given').order(s.order,{ascending:false}).limit(s.lim))}if(error)throw error;
         if(s.on)s.cb({docs:(data||[]).map(r=>({id:r.uid,data:()=>r})),metadata:{fromCache:false}})}catch(e){if(s.on&&s.err)s.err(e)}},
     refresh(){for(const s of this.subs)if(s.on)this.load(s)}};
 
@@ -94,14 +98,15 @@
     async anon(){const u=await auth();return !!u.is_anonymous||!u.email},
     async me(prof){const u=await auth(),c=client();if(this._uid!==u.id){this._me=null;this._uid=u.id;this.unsubscribe()}
       const body={name:String(prof.name||'Joueur').slice(0,20),color:Math.abs(prof.color|0)%6,lvl:Math.max(1,Math.min(200,prof.lvl|0)),status:String(prof.status||'').slice(0,40),seen_at:new Date().toISOString()};
+      if(!NO_PHOTO)body.photo=typeof prof.photo==='string'&&prof.photo.length<16000&&PH_RE.test(prof.photo)?prof.photo:null;
       let {data,error}=await c.from('players').select('*').eq('uid',u.id).maybeSingle();if(error)throw error;
-      if(!data){for(let i=0;i<6&&!data;i++){const r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single();if(!r.error)data=r.data;else if(!/duplicate|unique/i.test(r.error.message||''))throw r.error}}
-      else{const r=await c.from('players').update(body).eq('uid',u.id).select().single();if(!r.error)data=r.data}
+      if(!data){for(let i=0;i<6&&!data;i++){let r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single();if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;delete body.photo;r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single()}if(!r.error)data=r.data;else if(!/duplicate|unique/i.test(r.error.message||''))throw r.error}}
+      else{let r=await c.from('players').update(body).eq('uid',u.id).select().single();if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;delete body.photo;r=await c.from('players').update(body).eq('uid',u.id).select().single()}if(!r.error)data=r.data}
       this._me=data;return data},
     async lists(){const u=await auth(),c=client();
       const fr=await c.from('friendships').select('*');if(fr.error)throw fr.error;
       const ids=[...new Set((fr.data||[]).flatMap(f=>[f.a,f.b]).filter(x=>x!==u.id))];const players={};
-      if(ids.length){const r=await c.from('players').select('uid,name,color,lvl,code,status,seen_at').in('uid',ids);for(const p of r.data||[])players[p.uid]=p}
+      if(ids.length){let r=await c.from('players').select(NO_PHOTO?'uid,name,color,lvl,code,status,seen_at':'uid,name,color,lvl,code,status,seen_at,photo').in('uid',ids);if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;r=await c.from('players').select('uid,name,color,lvl,code,status,seen_at').in('uid',ids)}for(const p of r.data||[])players[p.uid]=p}
       const ms=await c.from('messages').select('id,sender,receiver,body,kind,created_at,read_at').order('created_at',{ascending:false}).limit(500);
       return {me:u.id,friendships:fr.data||[],players,messages:ms.data||[],now:Date.now()}},
     async addByCode(code){const u=await auth(),c=client();code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(code.length!==8)throw {code:'format'};code=code.slice(0,4)+'-'+code.slice(4);

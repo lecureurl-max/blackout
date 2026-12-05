@@ -2838,6 +2838,15 @@ function achRound(pl){const P=S.profile;if(!P.ach||!pl)return;const c=P.ach.c,hs
 setTimeout(()=>{try{achCheck(true)}catch(e){}},1800);
 const PHOTO_RE=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;
 const photoOK=()=>typeof S.profile.photo==='string'&&PHOTO_RE.test(S.profile.photo);
+/* miniature 64 px de la photo, envoyée au classement et aux amis */
+var THUMB='';
+function makeThumb(){
+  const src=photoOK()?S.profile.photo:'';if(!src){if(THUMB){THUMB='';thumbChanged()}return}
+  const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=c.height=64;c.getContext('2d').drawImage(img,0,0,64,64);
+    const t=c.toDataURL('image/jpeg',0.7);if(t!==THUMB&&PHOTO_RE.test(t)){THUMB=t;thumbChanged()}};img.src=src}
+function thumbChanged(){try{pushScore()}catch(e){}if(window.BLKSOC&&window.BLKSOC._me){window.BLKSOC._me=null;setTimeout(()=>socLoad(),300)}}
+setTimeout(makeThumb,1200);
+const photoCss=ph=>typeof ph==='string'&&ph.length<20000&&PHOTO_RE.test(ph)?`background-image:url(${ph});background-size:cover;background-position:center;color:transparent;`:'';
 function photoStyle(){return `background:${AV_COLS[S.profile.color%6]} url(${S.profile.photo}) center/cover no-repeat`}
 function avatarHTML(size,cls=''){
   const l=myLevel(),P=S.profile,ph=photoOK();
@@ -2852,7 +2861,7 @@ function loadPhoto(file){
     const side=Math.min(img.naturalWidth,img.naturalHeight),sx=(img.naturalWidth-side)/2,sy=(img.naturalHeight-side)/2;
     ctx.drawImage(img,sx,sy,side,side,0,0,n,n);URL.revokeObjectURL(url);
     const old=S.profile.photo;S.profile.photo=c.toDataURL('image/jpeg',0.82);
-    try{localStorage.setItem(PROFILE_KEY,JSON.stringify(S.profile));hsay('Photo de profil mise à jour')}
+    try{localStorage.setItem(PROFILE_KEY,JSON.stringify(S.profile));hsay('Photo de profil mise à jour');saveProfile();makeThumb()}
     catch(e){S.profile.photo=old;hsay('Impossible d’enregistrer cette photo sur ce téléphone.')}
     render();
   };
@@ -3045,7 +3054,7 @@ async function socLoad(){
   try{
     if(await window.BLKSOC.anon()){S.soc.state='anon';S.soc.model=null}
     else{
-      if(!window.BLKSOC._me){const pl=await window.BLKSOC.me({name:S.profile.name,color:S.profile.color,lvl:myLevel(),status:socStatus()});S.soc.code=pl&&pl.code||''}
+      if(!window.BLKSOC._me){const pl=await window.BLKSOC.me({name:S.profile.name,color:S.profile.color,lvl:myLevel(),status:socStatus(),photo:THUMB||''});S.soc.code=pl&&pl.code||''}
       const before=S.soc.model;S.soc.model=socModel(await window.BLKSOC.lists());S.soc.state='ok';
       window.BLKSOC.subscribe(socLive);
       if(S.soc.chat&&S.phase==='social'&&S.soc.model.unread(S.soc.chat)){window.BLKSOC.markRead(S.soc.chat);const c=S.soc.model.conv[S.soc.chat]||[];c.forEach(m=>{if(m.receiver===S.soc.model.me)m.read_at=m.read_at||new Date().toISOString()});S.soc.model.unreadTotal=S.soc.model.friends.reduce((n,f)=>n+S.soc.model.unread(f.uid),0)}
@@ -3070,7 +3079,7 @@ function socLive(kind,row){
   socLoad();
 }
 const socTime=t=>{const d=new Date(t),n=new Date(),hm=d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});if(d.toDateString()===n.toDateString())return hm;const y=new Date(n);y.setDate(n.getDate()-1);if(d.toDateString()===y.toDateString())return 'Hier';return (n-d<6*864e5)?d.toLocaleDateString('fr-FR',{weekday:'short'}):d.toLocaleDateString('fr-FR',{day:'2-digit',month:'2-digit'})};
-const socAv=(p,big)=>`<span class="soc-av${p.online?' on':''}${big?' big':''}" style="background:${AV_COLS[Math.abs(p.color|0)%6]}">${esc(((p.name||'?').trim()[0]||'?').toUpperCase())}</span>`;
+const socAv=(p,big)=>`<span class="soc-av${p.online?' on':''}${big?' big':''}" style="background:${AV_COLS[Math.abs(p.color|0)%6]};${photoCss(p.photo)}">${esc(((p.name||'?').trim()[0]||'?').toUpperCase())}</span>`;
 const socSub=p=>p.online?(p.status?esc(p.status):'En ligne'):(p.seen_at?`Vu ${socTime(p.seen_at)==='Hier'?'hier':socTime(p.seen_at).includes(':')?'à '+socTime(p.seen_at):'le '+socTime(p.seen_at)}`:'Hors ligne');
 const socInv=b=>{try{const d=JSON.parse(b);return d&&/^[A-Z0-9]{4}$/.test(d.code)?d:null}catch(e){return null}};
 const canInvite=()=>NET.on&&NET.role==='host'&&S.phase==='lobby';
@@ -3155,7 +3164,7 @@ function profileAction(a,ds){
   else if(a==='profSave'){const v=cleanName(document.getElementById('prof-name')?.value);if(v){P.name=v;S.names[0]=v;saveProfile();pushScore()}S.editName=false}
   else if(a==='profColor'){P.color=(+ds.v)%6;saveProfile();pushScore()}
   else if(a==='lvlOk')S.levelUp=null;
-  else if(a==='photoRemove'){P.photo='';saveProfile()}
+  else if(a==='photoRemove'){P.photo='';saveProfile();makeThumb()}
   render();
 }
 
@@ -3202,9 +3211,9 @@ S.rankTab='drank';
     if(user&&!S.wallet.gift100k&&await user.isOwner()){S.wallet.coins+=100000;S.wallet.gift100k=true;saveWallet();hsay('+100 000 pièces ajoutées');if(['setup','shop','profile'].includes(S.phase))render()}
     if(!db||!uid){CLOUD.unavailable=true}else{CLOUD.db=db;CLOUD.uid=uid;CLOUD.ready=true;pushScore()}
   }catch(e){CLOUD.unavailable=true}
-  if(S.phase==='rank')render();
+  if(S.phase==='rank'||(S.phase==='social'&&S.soc&&S.soc.tab==='rank'))render();
 })();
-function scoreBody(){const P=S.profile;return {name:cleanName(P.name)||'Joueur',lvl:myLevel(),color:P.color%6,drank:P.stats.drank|0,given:P.stats.given|0}}
+function scoreBody(){const P=S.profile;return {name:cleanName(P.name)||'Joueur',lvl:myLevel(),color:P.color%6,drank:P.stats.drank|0,given:P.stats.given|0,photo:THUMB||''}}
 function pushScore(){
   if(!CLOUD.ready)return;const st=S.profile.stats;if(!(st.rounds>0||st.drank>0||st.given>0))return;
   const body=scoreBody(),key=JSON.stringify(body);if(key===CLOUD.lastSent)return;CLOUD.lastSent=key;
@@ -3219,16 +3228,17 @@ function subscribeRanks(){
     CLOUD.db.collection('scores').orderBy(f,'desc').limit(100).onSnapshot(snap=>{
       CLOUD.lists[f]=snap.docs.map(d=>({id:d.id,...d.data()}));
       if(!snap.metadata.fromCache){CLOUD.loaded[f]=true;clearTimeout(timer);CLOUD.slow=false}
-      if(S.phase==='rank')render();
+      if(S.phase==='rank'||(S.phase==='social'&&S.soc&&S.soc.tab==='rank'))render();
     },()=>{CLOUD.loaded[f]=true;clearTimeout(timer);if(S.phase==='rank')render()});
   }
 }
 function rankRow(r,i,f){
   const me=r.id===CLOUD.uid,n=String(r.name||'Joueur').slice(0,14),c=AV_COLS[Math.abs(r.color|0)%6],v=Math.max(0,r[f]|0),l=Math.max(1,Math.min(MAX_LVL,r.lvl|0));
-  const av=me&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${c}">${esc((n[0]||'?').toUpperCase())}</span>`;
+  const av=me&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${c};${photoCss(r.photo)}">${esc((n[0]||'?').toUpperCase())}</span>`;
   return `<li class="rk${i<3?' top t'+(i+1):''}${me?' me':''}"><span class="rk-n num">${i+1}</span>${av}<span class="rk-who"><b>${esc(n)}</b><small>Niv. ${l}${me?' · toi':''}</small></span><span class="rk-v num">${fmt(v)}<small>${v>1?'gorgées':'gorgée'}</small></span></li>`;
 }
 function renderRank(embedded){
+  if(CLOUD.ready&&!CLOUD.subscribed)setTimeout(subscribeRanks,0);
   const f=S.rankTab==='given'?'given':'drank';
   const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button></div>`;
   let body;
