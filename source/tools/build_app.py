@@ -37,7 +37,7 @@ s = re.sub(r'<link rel="preconnect"[^>]*>\s*', '', s)
 s = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', s)
 s = s.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 
-# 2. textes : le mode en ligne et le classement dépendent de claude.ai pour l'instant
+# 2. textes : dans l'appli, le mode en ligne, le classement et la sauvegarde passent par Supabase (tools/sb-shim.js)
 def rep(a, b):
     global s
     if a in s:
@@ -45,9 +45,9 @@ def rep(a, b):
     else:
         print('texte introuvable (à vérifier) :', a[:60])
 rep('Le jeu en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, connecté à ton compte.',
-    'Le jeu en ligne arrive bientôt dans l’appli. En attendant, jouez à plusieurs sur ce téléphone.')
+    'Connexion impossible. Vérifie ta connexion internet et réessaie.')
 rep('Le classement en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, connecté à ton compte.',
-    'Le classement en ligne arrive bientôt dans l’appli.')
+    'Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.')
 rep('avec BLACKOUT ouvert dans claude.ai', 'avec l’appli BLACKOUT')
 
 # 3. document complet avec manifeste, icônes et service worker
@@ -73,7 +73,11 @@ body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>'
 # en plein écran sur téléphone, le haut passe sous l'heure et la batterie : on décale le contenu
 s = s[:body_start] + '\n<style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>' + s[body_start:]
 body_start = s.index('</style>', body_start + 10) + len('</style>')
-s = s[:body_start] + '\n</head>\n<body>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
+s = s[:body_start] + '\n</head>\n<body>\n<script src="vendor/supabase.js"></script>\n<script src="sb-shim.js"></script>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
+import shutil
+os.makedirs(os.path.join(OUT, 'vendor'), exist_ok=True)
+shutil.copy(os.path.join(ROOT, 'tools', 'vendor', 'supabase.js'), os.path.join(OUT, 'vendor', 'supabase.js'))
+shutil.copy(os.path.join(ROOT, 'tools', 'sb-shim.js'), os.path.join(OUT, 'sb-shim.js'))
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 
 # 4. manifeste
@@ -90,10 +94,10 @@ manifest = {
 open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, ensure_ascii=False, indent=2))
 
 # 5. service worker : tout est mis en cache, la version change à chaque build
-files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css'] + \
+files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
         ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']]
-ver = hashlib.md5(s.encode()).hexdigest()[:8]
+ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read()).encode()).hexdigest()[:8]
 open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */
 const CACHE='blackout-{ver}';
 const FILES={json.dumps(files)};

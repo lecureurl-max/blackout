@@ -1097,6 +1097,8 @@ details.list li b{color:var(--gold)}
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
 <body>
+<script src="vendor/supabase.js"></script>
+<script src="sb-shim.js"></script>
 
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -2585,7 +2587,7 @@ function netSheet(){
 }
 function netAction(a,ds){
   if(a==='where'){S.where=ds.v;NET.err='';render();
-    if(ds.v==='online')roomApi().then(R=>{if(!R){NET.err='Le jeu en ligne arrive bientôt dans l’appli. En attendant, jouez à plusieurs sur ce téléphone.';render()}});return}
+    if(ds.v==='online')roomApi().then(R=>{if(!R){NET.err='Connexion impossible. Vérifie ta connexion internet et réessaie.';render()}});return}
   if(a==='netCreate'){const n=document.getElementById('net-name')?.value;netCreate(n);return}
   if(a==='netJoin'){netJoin(document.getElementById('net-code')?.value,document.getElementById('net-name')?.value);return}
   if(a==='lobbyMode'){S.mode=['classic','blackout'].includes(ds.v)?ds.v:'party';render();return}
@@ -2828,7 +2830,7 @@ function renderRank(){
   const f=S.rankTab==='given'?'given':'drank';
   const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button></div>`;
   let body;
-  if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement en ligne arrive bientôt dans l’appli.</p></section>`;
+  if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.</p></section>`;
   else if(!CLOUD.ready)body=`<p class="status">Connexion au classement…</p>`;
   else{
     const list=CLOUD.lists[f].filter(r=>(r[f]|0)>0);
