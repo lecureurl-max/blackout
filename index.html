@@ -1102,6 +1102,21 @@ details.list li b{color:var(--gold)}
 @keyframes bgBlinkF{0%,40%{opacity:.15}60%,100%{opacity:1}}
 .bgx-ffly .mist{position:absolute;left:-20%;right:-20%;bottom:12%;height:18%;background:radial-gradient(60% 50% at 50% 50%,rgba(180,230,210,.12),transparent 70%);animation:bgMist 12s ease-in-out infinite alternate}
 @keyframes bgMist{to{transform:translateX(12%)}}
+.bgx-sakura{background:linear-gradient(#140a2a 0,#3a1446 50%,#6a2350 80%,#2a0f2a 100%)}
+.bgx-sakura .moon{position:absolute;left:18%;top:9%;width:30%;max-width:150px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#fff3f8,#ffd6e6 70%);box-shadow:0 0 50px 14px rgba(255,190,220,.3)}
+.bgx-sakura.sm .moon{box-shadow:0 0 16px 4px rgba(255,190,220,.3)}
+.bgx-sakura svg.br{width:80%;height:auto}
+.bgx-sakura svg.br.b1{right:-6%;top:12%}
+.bgx-sakura svg.br.b2{left:-12%;bottom:16%;width:62%;transform:scaleX(-1)}
+.bgx-sakura .pt{position:absolute;top:-6%;width:var(--z);height:calc(var(--z) * .7);border-radius:100% 0 100% 0;background:linear-gradient(135deg,#ffe1ee,#ff9fc6);opacity:.9;animation:bgPetal var(--d) linear infinite;animation-delay:var(--dl)}
+.bgx-sakura.sm .pt{animation-name:bgPetalS}
+@keyframes bgPetal{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(22px,28vh) rotate(110deg)}50%{transform:translate(-10px,56vh) rotate(220deg)}75%{transform:translate(18px,84vh) rotate(330deg)}100%{transform:translate(0,112vh) rotate(440deg)}}
+@keyframes bgPetalS{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(-4px,80px) rotate(220deg)}100%{transform:translate(0,165px) rotate(440deg)}}
+.bgx-hearts{background:radial-gradient(90% 60% at 50% 100%,#4a0a32 0,transparent 70%),linear-gradient(#0d0414,#1c0626)}
+.bgx-hearts .hw{position:absolute;bottom:-12%;width:var(--z);height:100%;animation:bgUp var(--d) linear infinite;animation-delay:var(--dl)}
+.bgx-hearts .hw svg{position:absolute;left:0;bottom:0;width:var(--z);height:auto;overflow:visible;filter:drop-shadow(0 0 6px var(--c)) drop-shadow(0 0 14px var(--c));animation:bgBeat 1.2s ease-in-out infinite}
+@keyframes bgUp{0%{transform:translate(0,0);opacity:0}10%{opacity:1}50%{transform:translate(var(--x),-55%)}90%{opacity:1}100%{transform:translate(0,-110%);opacity:0}}
+@keyframes bgBeat{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(.95)}}
 /* booster du Pack Fonds : coucher de soleil rétro */
 .bs-fonds{--f1:#ff4f9a;--f2:#2a0748;--f3:#ffb04a;--ink2:#fff}
 .bs-fonds .bs-body{background:linear-gradient(#12002b 0%,#4a0f6b 38%,#ff4f9a 70%,#ffb04a 100%)}
@@ -1947,6 +1962,15 @@ function bgMarkup(id,small){
   if(id==='ffly'){let x=37;const r=()=>(x=x*16807%2147483647)/2147483647;const k=small?.35:1;let h='';
     for(let i=0;i<(small?10:26);i++){const m=()=>((r()*80-40)*k).toFixed(0)+'px';h+=`<i class="ff" style="left:${(5+r()*90).toFixed(1)}%;top:${(30+r()*62).toFixed(1)}%;--x1:${m()};--y1:${m()};--x2:${m()};--y2:${m()};--d:${(6+r()*6).toFixed(1)}s;--b:${(1+r()*1.5).toFixed(1)}s;--dl:-${(r()*6).toFixed(1)}s"></i>`}
     return `<div class="bgx bgx-ffly${small?' sm':''}"><div class="moon"></div><div class="mist"></div><svg class="trees" viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M0 60V18l4-10 4 10V12l5-12 5 12v14l4-8 4 8V60Z" fill="#061712"/><path d="M78 60V20l4-12 4 12V10l5-10 5 10v12l4-6V60Z" fill="#061712"/><path d="M0 60V42c10-6 20-4 30-1s22 3 34-1 24-4 36 2V60Z" fill="#030b08"/></svg>${h}</div>`}
+  if(id==='sakura'){let x=41;const r=()=>(x=x*16807%2147483647)/2147483647;
+    const fl=()=>[[180,10],[160,16],[140,24],[122,34],[108,46],[94,56],[78,68],[60,80],[44,90],[30,96],[132,46],[134,64],[112,66],[128,70],[64,94],[70,106]].map(([fx,fy])=>{const z=4+r()*4;
+      return `<g transform="translate(${fx} ${fy})">${[0,72,144,216,288].map(a=>`<ellipse rx="${(z*.55).toFixed(1)}" ry="${(z*.9).toFixed(1)}" cy="${(-z*.8).toFixed(1)}" transform="rotate(${a})" fill="${r()<.5?'#ffc6dc':'#ffb0cf'}"/>`).join('')}<circle r="${(z*.35).toFixed(1)}" fill="#ffe9a8"/></g>`}).join('');
+    const br=c=>`<svg class="br ${c}" viewBox="0 0 200 140"><path d="M200 8C160 14 120 30 90 58 70 76 50 90 20 100M130 34c-6 18-4 34 6 48M92 56c10 10 26 14 44 12M60 82c-2 14 4 26 14 34" fill="none" stroke="#2a0e1e" stroke-width="5" stroke-linecap="round"/>${fl()}</svg>`;
+    let h='';for(let i=0;i<(small?10:26);i++)h+=`<i class="pt" style="left:${(r()*100).toFixed(1)}%;--z:${((small?3:7)+r()*(small?3:7)).toFixed(1)}px;--d:${(7+r()*6).toFixed(1)}s;--dl:-${(r()*12).toFixed(1)}s"></i>`;
+    return `<div class="bgx bgx-sakura${small?' sm':''}"><div class="moon"></div>${br('b1')}${br('b2')}${h}</div>`}
+  if(id==='hearts'){let x=43;const r=()=>(x=x*16807%2147483647)/2147483647;const HC=['#ff4f9a','#ff3b5c','#b26bff','#ff7ac0'],k=small?.4:1;let h='';
+    for(let i=0;i<(small?8:16);i++){const z=(14+r()*26)*k,c=HC[i%4];h+=`<span class="hw" style="left:${(r()*90).toFixed(1)}%;--z:${z.toFixed(0)}px;--c:${c};--x:${((r()*40-20)*k).toFixed(0)}px;--d:${(7+r()*7).toFixed(1)}s;--dl:-${(r()*14).toFixed(1)}s"><svg viewBox="0 0 32 29"><path d="M16 28C7 20 1 15 1 8.5 1 4 4.5 1 8.5 1c3 0 5.6 1.8 7.5 4.3C17.9 2.8 20.5 1 23.5 1 27.5 1 31 4 31 8.5 31 15 25 20 16 28Z" fill="none" stroke="${c}" stroke-width="2.4"/></svg></span>`}
+    return `<div class="bgx bgx-hearts">${h}</div>`}
   return small?'<div class="bgx bgx-base"></div>':'<i></i><i></i><i></i><i></i><i></i><b></b>';
 }
 let BG_ON='base';
@@ -2045,6 +2069,8 @@ const ITEMS=[
  {cat:'bg',id:'abyss',name:'Abysses',rar:'e'},
  {cat:'bg',id:'galaxy',name:'Galaxie',rar:'l'},
  {cat:'bg',id:'ffly',name:'Lucioles',rar:'r'},
+ {cat:'bg',id:'sakura',name:'Cerisiers',rar:'e'},
+ {cat:'bg',id:'hearts',name:'Cœurs néon',rar:'r'},
 ];
 const PACKS=[
  {id:'soiree',name:'Pack Soirée',price:250,n:3,desc:'3 objets au hasard.'},
