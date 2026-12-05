@@ -72,7 +72,9 @@
     async signUp(email,pw){const c=client();await auth();
       let r=await c.auth.updateUser({email,password:pw});
       if(r.error&&/password/i.test(r.error.message||'')){r=await c.auth.updateUser({email});if(!r.error)r=await c.auth.updateUser({password:pw})}
-      if(r.error)throw r.error;const u=r.data.user;if(!u||u.email!==email.toLowerCase()&&u.email!==email)throw {message:'confirm'};
+      if(r.error)throw r.error;let u=r.data.user;if(!u||u.email!==email.toLowerCase()&&u.email!==email)throw {message:'confirm'};
+      /* nouveau jeton : le compte n'est plus marqué « invité » pour la sécurité du serveur */
+      try{const rr=await c.auth.refreshSession();if(rr.data&&rr.data.user)u=rr.data.user}catch(e){}
       authP=Promise.resolve(u);return u},
     async signIn(email,pw){const c=client();const cur=await auth().catch(()=>null);
       /* on vérifie d'abord le mot de passe à part, pour ne rien changer sur ce téléphone en cas d'erreur */
@@ -85,6 +87,44 @@
       authP=Promise.resolve(r.data.user);RANKS.refresh();return r.data.user},
     async signOut(){const c=client();try{await c.auth.signOut()}catch(e){}authP=null;const u=await auth();RANKS.refresh();return u}
   };
+  /* Social : profils publics, amis, messages (tables players, friendships, messages, reports) */
+  const genCode=()=>{const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let c='';for(let i=0;i<8;i++){c+=A[Math.floor(Math.random()*A.length)];if(i===3)c+='-'}return c};
+  const pair=(x,y)=>x<y?[x,y]:[y,x];
+  const SOC={_me:null,_sub:null,_uid:null,
+    async anon(){const u=await auth();return !!u.is_anonymous||!u.email},
+    async me(prof){const u=await auth(),c=client();if(this._uid!==u.id){this._me=null;this._uid=u.id;this.unsubscribe()}
+      const body={name:String(prof.name||'Joueur').slice(0,20),color:Math.abs(prof.color|0)%6,lvl:Math.max(1,Math.min(200,prof.lvl|0)),status:String(prof.status||'').slice(0,40),seen_at:new Date().toISOString()};
+      let {data,error}=await c.from('players').select('*').eq('uid',u.id).maybeSingle();if(error)throw error;
+      if(!data){for(let i=0;i<6&&!data;i++){const r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single();if(!r.error)data=r.data;else if(!/duplicate|unique/i.test(r.error.message||''))throw r.error}}
+      else{const r=await c.from('players').update(body).eq('uid',u.id).select().single();if(!r.error)data=r.data}
+      this._me=data;return data},
+    async lists(){const u=await auth(),c=client();
+      const fr=await c.from('friendships').select('*');if(fr.error)throw fr.error;
+      const ids=[...new Set((fr.data||[]).flatMap(f=>[f.a,f.b]).filter(x=>x!==u.id))];const players={};
+      if(ids.length){const r=await c.from('players').select('uid,name,color,lvl,code,status,seen_at').in('uid',ids);for(const p of r.data||[])players[p.uid]=p}
+      const ms=await c.from('messages').select('id,sender,receiver,body,kind,created_at,read_at').order('created_at',{ascending:false}).limit(500);
+      return {me:u.id,friendships:fr.data||[],players,messages:ms.data||[],now:Date.now()}},
+    async addByCode(code){const u=await auth(),c=client();code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(code.length!==8)throw {code:'format'};code=code.slice(0,4)+'-'+code.slice(4);
+      const {data:p}=await c.from('players').select('uid,name').eq('code',code).maybeSingle();if(!p)throw {code:'notfound'};if(p.uid===u.id)throw {code:'self'};
+      const [a,b]=pair(u.id,p.uid);const {data:ex}=await c.from('friendships').select('*').eq('a',a).eq('b',b).maybeSingle();
+      if(ex){if(ex.status==='accepted')throw {code:'already',name:p.name};if(ex.status==='blocked')throw {code:'blocked'};
+        if(ex.requester!==u.id){const r=await c.from('friendships').update({status:'accepted'}).eq('a',a).eq('b',b);if(r.error)throw r.error;return {accepted:true,name:p.name}}throw {code:'pending',name:p.name}}
+      const r=await c.from('friendships').insert({a,b,requester:u.id,status:'pending'});if(r.error)throw r.error;return {sent:true,name:p.name}},
+    async accept(uid){const u=await auth();const [a,b]=pair(u.id,uid);const r=await client().from('friendships').update({status:'accepted'}).eq('a',a).eq('b',b);if(r.error)throw r.error},
+    async remove(uid){const u=await auth();const [a,b]=pair(u.id,uid);const r=await client().from('friendships').delete().eq('a',a).eq('b',b);if(r.error)throw r.error},
+    async block(uid){const u=await auth(),c=client();const [a,b]=pair(u.id,uid);const {data:ex}=await c.from('friendships').select('a').eq('a',a).eq('b',b).maybeSingle();
+      if(!ex){const r=await c.from('friendships').insert({a,b,requester:u.id,status:'pending'});if(r.error)throw r.error}
+      const r=await c.from('friendships').update({status:'blocked',blocked_by:u.id}).eq('a',a).eq('b',b);if(r.error)throw r.error},
+    async send(uid,body,kind){const r=await client().from('messages').insert({receiver:uid,body:String(body).slice(0,300),kind:kind||'text'});if(r.error)throw r.error},
+    async markRead(uid){try{await client().rpc('mark_read',{p_other:uid})}catch(e){}},
+    async report(uid,reason){const r=await client().from('reports').insert({reported:uid,reason:String(reason||'').slice(0,200)});if(r.error)throw r.error},
+    async heartbeat(status){if(!this._me)return;const u=await auth();try{await client().from('players').update({status:String(status||'').slice(0,40),seen_at:new Date().toISOString()}).eq('uid',u.id)}catch(e){}},
+    async subscribe(cb){if(this._sub)return;const u=await auth(),c=client();
+      this._sub=c.channel('soc:'+u.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'messages',filter:'receiver=eq.'+u.id},p=>cb('msg',p.new))
+        .on('postgres_changes',{event:'*',schema:'public',table:'friendships'},p=>cb('fr',p.new||p.old)).subscribe()},
+    unsubscribe(){if(this._sub){try{client().removeChannel(this._sub)}catch(e){}this._sub=null}}
+  };
+  window.BLKSOC=SOC;
   /* la partie « Mon compte » n'apparaît que si Supabase crée les comptes sans e-mail de confirmation */
   fetch(URL+'/auth/v1/settings',{headers:{apikey:KEY}}).then(r=>r.json()).then(d=>{if(d&&d.mailer_autoconfirm)window.BLKACC=ACC}).catch(()=>{});
   window.claude={use:async n=>{if(!client())return null;return n==='room'?room:n==='db'?db:n==='user'?user:null}};
