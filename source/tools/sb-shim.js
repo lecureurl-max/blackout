@@ -66,5 +66,26 @@
         async leave(){live=false;try{await ch.untrack()}catch(e){}try{await c.removeChannel(ch)}catch(e){}}};
     }
   };
+  /* compte e-mail + mot de passe : le compte invité devient un vrai compte (même identifiant), ou on se connecte à un compte existant */
+  const ACC={
+    async info(){const u=await auth().catch(()=>null);return u?{email:u.email||null,anon:!!u.is_anonymous||!u.email}:null},
+    async signUp(email,pw){const c=client();await auth();
+      let r=await c.auth.updateUser({email,password:pw});
+      if(r.error&&/password/i.test(r.error.message||'')){r=await c.auth.updateUser({email});if(!r.error)r=await c.auth.updateUser({password:pw})}
+      if(r.error)throw r.error;const u=r.data.user;if(!u||u.email!==email.toLowerCase()&&u.email!==email)throw {message:'confirm'};
+      authP=Promise.resolve(u);return u},
+    async signIn(email,pw){const c=client();const cur=await auth().catch(()=>null);
+      /* on vérifie d'abord le mot de passe à part, pour ne rien changer sur ce téléphone en cas d'erreur */
+      const t=window.supabase.createClient(URL,KEY,{auth:{persistSession:false,autoRefreshToken:false,storageKey:'blackout.sb.check'}});
+      const chk=await t.auth.signInWithPassword({email,password:pw});if(chk.error)throw chk.error;
+      /* l'ancien compte invité de ce téléphone disparaît du classement */
+      if(cur&&(cur.is_anonymous||!cur.email)&&cur.id!==chk.data.user.id){try{await c.from('scores').delete().eq('uid',cur.id);await c.from('saves').delete().eq('uid',cur.id)}catch(e){}}
+      try{await t.auth.signOut({scope:'local'})}catch(e){}
+      const r=await c.auth.signInWithPassword({email,password:pw});if(r.error)throw r.error;
+      authP=Promise.resolve(r.data.user);RANKS.refresh();return r.data.user},
+    async signOut(){const c=client();try{await c.auth.signOut()}catch(e){}authP=null;const u=await auth();RANKS.refresh();return u}
+  };
+  /* la partie « Mon compte » n'apparaît que si Supabase crée les comptes sans e-mail de confirmation */
+  fetch(URL+'/auth/v1/settings',{headers:{apikey:KEY}}).then(r=>r.json()).then(d=>{if(d&&d.mailer_autoconfirm)window.BLKACC=ACC}).catch(()=>{});
   window.claude={use:async n=>{if(!client())return null;return n==='room'?room:n==='db'?db:n==='user'?user:null}};
 })();

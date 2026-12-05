@@ -1093,6 +1093,9 @@ details.list li b{color:var(--gold)}
 .bs-fonds .bs-brand i{color:#4a0f6b}
 .bs-sun{position:absolute;width:calc(var(--bw)*.42);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffe36b,#ff8a3d);clip-path:inset(0 0 45% 0);transform:translateY(-6%);box-shadow:0 0 18px rgba(255,180,80,.6)}
 .bs-grid{position:absolute;bottom:0;width:100%;height:42%;background-image:linear-gradient(rgba(255,255,255,.55) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.55) 1px,transparent 1px);background-size:calc(var(--bw)*.09) calc(var(--bw)*.07);transform:perspective(60px) rotateX(40deg);transform-origin:50% 0}
+.acc-form{display:grid;gap:10px}
+.acc-form .txt{width:100%;box-sizing:border-box;font-size:16px}
+.acc-who{margin:0;font-size:15px}.acc-who b{color:var(--gold);overflow-wrap:anywhere}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -2356,7 +2359,7 @@ function homeAction(a,v){
   else if(a==='tab'){S.sheet=null;
     if(v==='setup'){S.phase='setup';S.opening=null}
     else if(v==='shop'){S.phase='shop';S.shopMsg=''}
-    else if(v==='profile'){S.phase='profile';S.editName=false}
+    else if(v==='profile'){S.phase='profile';S.editName=false;accRefresh()}
     else if(v==='rank'){S.phase='rank';subscribeRanks()}
     else if(v==='collection'){S.phase='collection';S.opening=null}
     else if(v==='rules'){S.phase='rules'}}
@@ -2674,10 +2677,69 @@ function renderProfile(){
   <section><p class="label">Prochains paliers</p><div class="road">${road.map(l=>{const r=rewardOf(l);return `<div class="step ${tierOf(l)}"><span class="step-l">Niv. ${l}</span><span class="step-r">${coinsHTML(r.coins)}${r.pack?'<span class="rw">Pack Soirée offert</span>':''}${r.title?`<span class="rw t">Titre « ${r.title} »</span>`:''}</span></div>`}).join('')}</div></section>
   <section><p class="label">Statistiques</p><div class="pstats">${stat(st.games,'parties')}${stat(st.rounds,'manches')}${stat(st.wins,'mains gagnées')}${stat(st.losses,'mains perdues')}${stat(rate+' %','de victoires')}${stat(st.bj,'blackjacks')}${stat(st.busts,'busts')}${stat(st.drank,'gorgées bues')}${stat(st.given,'gorgées distribuées')}</div></section>
   <section><p class="label">Titres</p><div class="titles">${TITLES.map(([l,t])=>`<span class="ttl${L.lvl>=l?' on':''}">${t}<small>Niv. ${l}</small></span>`).join('')}</div></section>
-  ${xferHTML()}
+  ${accountHTML()}${xferHTML()}
   <p class="note">Ton profil est enregistré sur ce téléphone. En partie locale, tu es toujours le joueur 1 avec ce pseudo. En ligne, tu gagnes l’XP de ta place.</p>
   ${tabbar('profile')}`;
 }
+/* ---------- Compte e-mail (appli) : retrouver sa progression sur n'importe quel téléphone ---------- */
+S.acc={mode:null,msg:'',ok:false,busy:false,info:null};
+function accRefresh(){if(!window.BLKACC)return;window.BLKACC.info().then(i=>{S.acc.info=i;if(S.phase==='profile')render()}).catch(()=>{})}
+function accountHTML(){
+  if(!window.BLKACC)return '';const A=S.acc,i=A.info,msg=A.msg?`<p class="xf-msg${A.ok?' ok':''}" role="status">${esc(A.msg)}</p>`:'';
+  let body;
+  if(i&&!i.anon){
+    body=A.mode==='out'?`<p class="note">Tu vas te déconnecter. Ta progression reste sauvegardée sur ton compte : tu la retrouveras en te reconnectant. Ce téléphone repartira d'un profil neuf.</p>
+      <div class="xf-btns"><button class="primary" data-action="accOutOk" ${A.busy?'disabled':''}>Se déconnecter</button><button class="ghost" data-action="accCancel">Annuler</button></div>`
+      :`<p class="acc-who">Connecté avec <b>${esc(i.email)}</b></p><p class="note">Ta progression est sauvegardée sur ton compte. Connecte-toi avec le même e-mail sur un autre téléphone pour la retrouver.</p>
+      <button class="ghost" data-action="accOut" style="width:100%">Se déconnecter</button>`;
+  }else if(A.mode==='up'||A.mode==='in'){
+    body=`<p class="note">${A.mode==='up'?'Ton profil, tes pièces et ta collection actuels seront liés à ce compte.':'Ta progression enregistrée sur ce compte remplacera celle de ce téléphone.'}</p>
+      <form class="acc-form" data-form="acc"><input class="txt" id="acc-email" type="email" autocomplete="email" inputmode="email" placeholder="ton@email.fr" aria-label="E-mail" value="${esc(A.email||'')}">
+      <input class="txt" id="acc-pw" type="password" autocomplete="${A.mode==='up'?'new-password':'current-password'}" placeholder="Mot de passe (6 caractères min.)" aria-label="Mot de passe" minlength="6">
+      <div class="xf-btns"><button class="primary" type="submit" ${A.busy?'disabled':''}>${A.busy?'Patiente…':A.mode==='up'?'Créer mon compte':'Me connecter'}</button><button class="ghost" type="button" data-action="accCancel">Annuler</button></div></form>`;
+  }else{
+    body=`<p class="note">Pour l'instant, ta progression est liée à ce téléphone. Crée un compte avec ton e-mail pour la retrouver sur n'importe quel téléphone.</p>
+      <div class="xf-btns"><button class="primary" data-action="accUp">Créer un compte</button><button class="ghost" data-action="accIn">J'ai déjà un compte</button></div>`;
+  }
+  return `<section class="xfer acc"><p class="label">Mon compte</p>${body}${msg}</section>`;
+}
+const ACC_ERR=e=>{const m=String((e&&(e.code||e.message))||'');
+  if(/invalid_credentials|Invalid login/i.test(m))return 'E-mail ou mot de passe incorrect.';
+  if(/email_exists|already (been )?registered|already exists/i.test(m))return 'Un compte existe déjà avec cet e-mail : choisis « J’ai déjà un compte ».';
+  if(/weak_password|at least 6|Password should/i.test(m))return 'Mot de passe trop court : 6 caractères minimum.';
+  if(/email_address_invalid|invalid.*email|validate email/i.test(m))return 'Adresse e-mail invalide.';
+  if(/confirm/i.test(m))return 'Le serveur demande une confirmation par e-mail : il faut désactiver « Confirm email » dans Supabase.';
+  if(/rate|too many/i.test(m))return 'Trop d’essais : réessaie dans quelques minutes.';
+  return 'Connexion impossible pour le moment. Vérifie ta connexion internet.'};
+async function accountSwitched(mode){
+  const user=await window.claude.use('user');const uid=await user.id();CLOUD.uid=uid;CLOUD.lastSent='';CLOUD.saveReady=true;
+  if(mode==='in'){const snap=await CLOUD.db.doc('data/users/'+uid+'/save').get();const d=snap.exists?snap.data():null;
+    if(d&&d.profile&&d.wallet&&typeof d.profile.xp==='number'&&typeof d.wallet.coins==='number'){
+      try{localStorage.setItem(PROFILE_KEY,JSON.stringify(d.profile));localStorage.setItem(WALLET_KEY,JSON.stringify(d.wallet))}catch(e){}
+      S.profile=loadProfile();S.wallet=loadWallet();{const f=ITEMS.find(i=>i.cat==='face'&&i.id===S.wallet.eq.face);if(!f||!owns(f))S.wallet.eq.face='std'}}}
+  if(mode==='out'){try{localStorage.removeItem(PROFILE_KEY);localStorage.removeItem(WALLET_KEY);localStorage.removeItem(SAVED_KEY)}catch(e){}S.profile=loadProfile();S.wallet=loadWallet()}
+  S.names[0]=S.profile.name;saveProfile();saveWallet();cloudSave();pushScore();
+}
+async function accAction(a){
+  const A=S.acc;A.msg='';A.ok=false;
+  if(a==='accUp'||a==='accIn'){A.mode=a==='accUp'?'up':'in'}
+  else if(a==='accCancel'){A.mode=null}
+  else if(a==='accOut'){A.mode='out'}
+  else if(a==='accGo'||a==='accOutOk'){
+    const email=(document.getElementById('acc-email')?.value||'').trim(),pw=document.getElementById('acc-pw')?.value||'';
+    if(a==='accGo'){A.email=email;if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){A.msg='Adresse e-mail invalide.';render();return}if(pw.length<6){A.msg='Mot de passe trop court : 6 caractères minimum.';render();return}}
+    A.busy=true;render();
+    try{
+      if(a==='accOutOk'){await window.BLKACC.signOut();await accountSwitched('out');A.msg='Déconnecté. Ce téléphone repart d’un profil neuf.';A.ok=true}
+      else if(A.mode==='up'){await window.BLKACC.signUp(email,pw);await accountSwitched('up');A.msg='Compte créé ! Ta progression est maintenant liée à '+email+'.';A.ok=true}
+      else{await window.BLKACC.signIn(email,pw);await accountSwitched('in');A.msg='Connecté ! Bon retour, '+S.profile.name+'.';A.ok=true}
+      A.mode=null;A.info=await window.BLKACC.info();
+    }catch(e){A.msg=ACC_ERR(e)}
+    A.busy=false;
+  }
+  render();
+}
+
 /* ---------- Transfert de compte entre l'appli et claude.ai : un code à copier-coller ---------- */
 /* Code court : sans la photo, collections complètes notées 1, compressé, en base64 « sûre » (lettres, chiffres, - et _).
    Format BLK2:<longueur>:<données> pour savoir s'il manque un morceau après un copier-coller. */
@@ -2709,7 +2771,7 @@ async function xferParse(t){
 }
 function xferHTML(){
   const m=S.xfer,msg=S.xferMsg?`<p class="xf-msg${S.xferOk?' ok':''}" role="status">${esc(S.xferMsg)}</p>`:'';
-  let body=`<p class="note">Pour retrouver ton profil, tes pièces et ta collection sur un autre téléphone, ou entre l’appli et claude.ai.</p>
+  let body=`<p class="note">Pour retrouver ton profil, tes pièces et ta collection sur un autre téléphone.</p>
     <div class="xf-btns"><button class="ghost" data-action="xferOut">Envoyer mon compte</button><button class="ghost" data-action="xferIn">Récupérer un compte</button></div>${msg}`;
   if(m==='out')body=`<p class="note">1. Copie ce code. 2. Sur l’autre appareil, va dans Profil, « Récupérer un compte », et colle-le. La photo de profil n’est pas transférée.</p>
     <textarea class="xf-code" id="xf-out" readonly rows="4" aria-label="Code de ton compte">${esc(S.xferCode||'Création du code…')}</textarea>
@@ -3044,6 +3106,7 @@ function audioSettingsHTML(){const p=SND.pref;
     <p class="note" style="margin-top:6px">Pas de son ? Monte le volume du téléphone. Sur iPhone, désactive aussi le mode silencieux (bouton sur le côté).</p></section>`;
 }
 /* ---------- Interactions ---------- */
+$app.addEventListener('submit',e=>{if(e.target&&e.target.dataset.form==='acc'){e.preventDefault();accAction('accGo')}});
 $app.addEventListener('change',e=>{if(e.target.id==='prof-photo'){loadPhoto(e.target.files&&e.target.files[0]);e.target.value=''}});
 $app.addEventListener('input',e=>{if(e.target.dataset.idx!=null&&e.target.tagName==='INPUT'){S.names[+e.target.dataset.idx]=e.target.value;const av=e.target.previousElementSibling;if(av&&av.classList.contains('hm-av'))av.textContent=(e.target.value.trim()[0]||'?').toUpperCase()}});
 $app.addEventListener('click',e=>{
@@ -3099,6 +3162,7 @@ function handleAction(a,ds){
     case 'rankTab':S.rankTab=v==='given'?'given':'drank';render();break;
     case 'profEdit':case 'profSave':case 'profColor':case 'lvlOk':case 'photoRemove':profileAction(a,ds);break;
     case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
+    case 'accUp':case 'accIn':case 'accCancel':case 'accOut':case 'accOutOk':case 'accGo':accAction(a);break;
     case 'shop':case 'shopTab':case 'freePack':case 'buyPack':case 'packQty':case 'colOpen':case 'closePack':case 'equip':case 'buyItem':case 'shopBack':shopAction(a,v);break;
     case 'sheet':case 'closeSheet':case 'colTab':case 'snd':case 'sndv':case 'rulesBO':case 'rulesTab':case 'rulesParty':case 'rulesOpen':case 'players':case 'playersDone':case 'soon':case 'shopGo':case 'tab':homeAction(a,v);break;
     case 'next':S.autoDeal=true;toBetting();

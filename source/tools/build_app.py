@@ -49,6 +49,7 @@ rep('Le jeu en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, 
 rep('Le classement en ligne n’est pas disponible ici. Ouvre BLACKOUT dans claude.ai, connecté à ton compte.',
     'Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.')
 rep('avec BLACKOUT ouvert dans claude.ai', 'avec l’appli BLACKOUT')
+rep('sur un autre téléphone, ou entre l’appli et claude.ai.', 'sur un autre téléphone.')
 
 # 3. document complet avec manifeste, icônes et service worker
 title_end = s.index('</title>') + len('</title>')
