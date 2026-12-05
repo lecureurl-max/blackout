@@ -1073,6 +1073,22 @@ details.list li b{color:var(--gold)}
 .bgx-abyss.sm .snow{width:1.5px;height:1.5px;animation-name:bgFallS}
 @keyframes bgFall{from{transform:translateY(0)}to{transform:translateY(105vh)}}
 @keyframes bgFallS{from{transform:translateY(0)}to{transform:translateY(160px)}}
+.bgx-galaxy{background:radial-gradient(circle at 50% 45%,#1b0f3a 0,#05030c 65%)}
+.bgx-galaxy .stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 8% 12%,#fff,transparent),radial-gradient(1.3px 1.3px at 22% 70%,#fff,transparent),radial-gradient(1px 1px at 40% 20%,#fff,transparent),radial-gradient(1px 1px at 62% 82%,#fff,transparent),radial-gradient(1.3px 1.3px at 78% 30%,#fff,transparent),radial-gradient(1px 1px at 90% 60%,#fff,transparent),radial-gradient(1px 1px at 14% 44%,#fff,transparent),radial-gradient(1.2px 1.2px at 52% 56%,#fff,transparent),radial-gradient(1px 1px at 70% 8%,#fff,transparent),radial-gradient(1px 1px at 34% 92%,#fff,transparent);animation:bgTwinkle 3s ease-in-out infinite alternate}
+.bgx-galaxy .tilt{position:absolute;left:50%;top:44%;width:150%;aspect-ratio:1;translate:-50% -50%;transform:rotate(-24deg) scaleY(.46)}
+.bgx-galaxy .spiral{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff6e0 0,#ffd27a 4%,rgba(255,140,200,.55) 12%,transparent 46%),repeating-conic-gradient(from 0deg,rgba(143,107,255,0) 0 20deg,rgba(143,107,255,.65) 40deg,rgba(255,79,154,.55) 60deg,rgba(79,216,255,0) 90deg);-webkit-mask:radial-gradient(circle,#000 18%,rgba(0,0,0,.7) 35%,transparent 62%);mask:radial-gradient(circle,#000 18%,rgba(0,0,0,.7) 35%,transparent 62%);animation:bgSpin 60s linear infinite}
+.bgx-galaxy .spiral.s2{background:repeating-conic-gradient(from 45deg,transparent 0 30deg,rgba(79,216,255,.25) 50deg,transparent 80deg);animation-duration:90s}
+@keyframes bgSpin{to{transform:rotate(1turn)}}
+.bgx-galaxy .neb{position:absolute;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 65%);opacity:.35}
+.bgx-ffly{background:linear-gradient(#030c14 0,#082028 45%,#0c2a24 75%,#04100c 100%)}
+.bgx-ffly .moon{position:absolute;right:16%;top:10%;width:18%;max-width:90px;aspect-ratio:1;border-radius:50%;background:#e9f3dc;box-shadow:0 0 30px 8px rgba(220,255,200,.25)}
+.bgx-ffly svg.trees{left:0;bottom:0;width:100%;height:58%}
+.bgx-ffly .ff{position:absolute;width:6px;height:6px;border-radius:50%;background:#e8ff8a;box-shadow:0 0 8px 3px rgba(220,255,120,.7),0 0 20px 6px rgba(220,255,120,.25);animation:bgFly var(--d) ease-in-out infinite alternate,bgBlinkF var(--b) ease-in-out infinite alternate;animation-delay:var(--dl),var(--dl)}
+.bgx-ffly.sm .ff{width:3px;height:3px;box-shadow:0 0 4px 2px rgba(220,255,120,.7)}
+@keyframes bgFly{0%{transform:translate(0,0)}33%{transform:translate(var(--x1),var(--y1))}66%{transform:translate(var(--x2),var(--y2))}100%{transform:translate(var(--x1),calc(var(--y2) * -1))}}
+@keyframes bgBlinkF{0%,40%{opacity:.15}60%,100%{opacity:1}}
+.bgx-ffly .mist{position:absolute;left:-20%;right:-20%;bottom:12%;height:18%;background:radial-gradient(60% 50% at 50% 50%,rgba(180,230,210,.12),transparent 70%);animation:bgMist 12s ease-in-out infinite alternate}
+@keyframes bgMist{to{transform:translateX(12%)}}
 /* booster du Pack Fonds : coucher de soleil rétro */
 .bs-fonds{--f1:#ff4f9a;--f2:#2a0748;--f3:#ffb04a;--ink2:#fff}
 .bs-fonds .bs-body{background:linear-gradient(#12002b 0%,#4a0f6b 38%,#ff4f9a 70%,#ffb04a 100%)}
@@ -1908,6 +1924,10 @@ function bgMarkup(id,small){
     [['#ff7ac0',24,22,58],['#4fd8ff',70,48,44],['#b98bff',40,64,36],['#7affd6',12,74,30]].forEach(([c,px,py,w])=>{h+=`<span class="jel" style="left:${px}%;top:${py}%;--w:${(w*k).toFixed(0)}px;--c:${c};--x:${((r()*30-15)*k).toFixed(0)}px;--y:${(-60*k).toFixed(0)}px;--d:${(6+r()*4).toFixed(1)}s;--dl:-${(r()*6).toFixed(1)}s">${jel(c)}</span>`});
     for(let i=0;i<(small?12:34);i++)h+=`<i class="snow" style="left:${(r()*100).toFixed(1)}%;top:-2%;--d:${(9+r()*10).toFixed(1)}s;--dl:-${(r()*18).toFixed(1)}s"></i>`;
     return `<div class="bgx bgx-abyss${small?' sm':''}"><div class="rays"></div>${h}</div>`}
+  if(id==='galaxy')return `<div class="bgx bgx-galaxy"><div class="stars"></div><i class="neb" style="left:-20%;top:60%;width:80%;--c:#ff4f9a"></i><i class="neb" style="right:-25%;top:5%;width:70%;--c:#4fd8ff"></i><div class="tilt"><div class="spiral"></div><div class="spiral s2"></div></div></div>`;
+  if(id==='ffly'){let x=37;const r=()=>(x=x*16807%2147483647)/2147483647;const k=small?.35:1;let h='';
+    for(let i=0;i<(small?10:26);i++){const m=()=>((r()*80-40)*k).toFixed(0)+'px';h+=`<i class="ff" style="left:${(5+r()*90).toFixed(1)}%;top:${(30+r()*62).toFixed(1)}%;--x1:${m()};--y1:${m()};--x2:${m()};--y2:${m()};--d:${(6+r()*6).toFixed(1)}s;--b:${(1+r()*1.5).toFixed(1)}s;--dl:-${(r()*6).toFixed(1)}s"></i>`}
+    return `<div class="bgx bgx-ffly${small?' sm':''}"><div class="moon"></div><div class="mist"></div><svg class="trees" viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M0 60V18l4-10 4 10V12l5-12 5 12v14l4-8 4 8V60Z" fill="#061712"/><path d="M78 60V20l4-12 4 12V10l5-10 5 10v12l4-6V60Z" fill="#061712"/><path d="M0 60V42c10-6 20-4 30-1s22 3 34-1 24-4 36 2V60Z" fill="#030b08"/></svg>${h}</div>`}
   return small?'<div class="bgx bgx-base"></div>':'<i></i><i></i><i></i><i></i><i></i><b></b>';
 }
 let BG_ON='base';
@@ -2004,6 +2024,8 @@ const ITEMS=[
  {cat:'bg',id:'fworks',name:'Feux d’artifice',rar:'l'},
  {cat:'bg',id:'arcade',name:'Arcade',rar:'r'},
  {cat:'bg',id:'abyss',name:'Abysses',rar:'e'},
+ {cat:'bg',id:'galaxy',name:'Galaxie',rar:'l'},
+ {cat:'bg',id:'ffly',name:'Lucioles',rar:'r'},
 ];
 const PACKS=[
  {id:'soiree',name:'Pack Soirée',price:250,n:3,desc:'3 objets au hasard.'},
