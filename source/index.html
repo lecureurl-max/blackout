@@ -1971,6 +1971,7 @@ function render(){
   /* écran de règle déjà ouvert : on garde son fond animé et sa position de défilement
      (sinon chaque choix, ex. « La revanche », relance la fête et remonte l'écran) */
   const oldFx=document.getElementById('rv-fx'),oldRv=document.querySelector('.rv'),rvTop=oldRv?oldRv.scrollTop:0;
+  if(S.phase!=='collection'&&S.newShown&&S.newShown.size)S.newShown.clear();
   $app.innerHTML=S.phase==='setup'?renderSetup():S.phase==='shop'?renderShop():S.phase==='players'?renderPlayers():S.phase==='lobby'?renderLobby():S.phase==='profile'?renderProfile():S.phase==='rank'?renderRank():S.phase==='collection'?renderCollection():S.phase==='rules'?renderRulesPage():S.phase==='netwait'?renderNetWait():S.phase==='end'?renderEnd():S.phase==='bet'?renderBet():renderTable();
   /* les passages de niveau s'affichent une fois la partie finie (bilan, menu, salon) */
   if(S.levelUp&&['end','setup','lobby','profile'].includes(S.phase))$app.insertAdjacentHTML('beforeend',levelUpHTML());
@@ -2167,7 +2168,7 @@ function renderCollection(){
   }else{
     const byR=['l','e','r','c'].map(r=>[r,ITEMS.filter(i=>i.cat===tab&&i.rar===r)]).filter(([,L])=>L.length);
     body=byR.map(([r,L])=>`<p class="label" style="margin:6px 0 8px">${RAR[r].name} · ${L.filter(owns).length}/${L.length}</p><div class="items">${L.map(it=>{const o=owns(it),e=eqd(it);
-      return `<div class="item r-${it.rar}${o?' owned':' locked'}${e?' eq':''}">${o&&isNew(it)?'<span class="new-tag">Nouveau</span>':''}${previewHTML(it)}<span class="name">${it.name}</span>
+      return `<div class="item r-${it.rar}${o?' owned':' locked'}${e?' eq':''}"${o&&isNew(it)?` data-newkey="${key(it)}"`:''}>${o&&isNew(it)?'<span class="new-tag">Nouveau</span>':''}${previewHTML(it)}<span class="name">${it.name}</span>
       ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>`:`<span class="lock-t">${ICON.lock} ${it.cat==='bg'?'Dans le Pack Fonds':it.rar==='l'?'Packs uniquement':'Dans les packs ou en offre'}</span>`}</div>`}).join('')}</div>`).join('');
   }
   return `<div class="topbar"><span class="t">Collection</span>${coinsHTML(S.wallet.coins)}</div>${head}${body}
@@ -2178,7 +2179,7 @@ function renderDecks(){
   return `<div class="coldeck owned${eqd(std)?' eq':''}"><div class="col-head">${previewHTML(std)}<div class="col-info"><b>${std.name}</b><span class="note">Jeu de base, toujours disponible</span>
       ${eqd(std)?'<button class="buy on" disabled>Équipé</button>':`<button class="buy ghost-b" data-action="equip" data-v="${key(std)}">Équiper</button>`}</div></div></div>
     ${['c','r','e','l'].map(r=>{const L=COL_DECKS.filter(d=>d.rar===r);if(!L.length)return '';return `<p class="label" style="margin:14px 0 8px">${RAR[r].name} · ${L.filter(owns).length}/${L.length}</p>`+L.map(d=>{const have=deckCards(d.id),n=have.length,o=owns(d),e=eqd(d),open=S.colOpen===d.id;
-      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}">${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
+      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}"${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?` data-newkey="${key(d)}"`:''}>${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
         <div class="col-prog"><div class="track"><i style="width:${Math.min(100,n/DECK_SIZE*100)}%"></i></div><span class="num">${Math.min(n,DECK_SIZE)}/${DECK_SIZE}</span></div>
         ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(d)}">Équiper</button>`:`<span class="note">Encore ${DECK_SIZE-n} carte${DECK_SIZE-n>1?'s':''} pour débloquer ce jeu</span>`}
         <button class="small-btn" data-action="colOpen" data-v="${d.id}" aria-expanded="${open}">${open?'Masquer les cartes':'Voir les cartes'}</button></div></div>
@@ -2216,7 +2217,7 @@ function renderShop(){
     <div class="coldeck owned${eqd(std)?' eq':''}"><div class="col-head">${previewHTML(std)}<div class="col-info"><b>${std.name}</b><span class="note">Jeu de base, toujours disponible</span>
       ${eqd(std)?'<button class="buy on" disabled>Équipé</button>':`<button class="buy ghost-b" data-action="equip" data-v="${key(std)}">Équiper</button>`}</div></div></div>
     ${[...COL_DECKS].sort((x,y)=>'crel'.indexOf(x.rar)-'crel'.indexOf(y.rar)).map(d=>{const have=deckCards(d.id),n=have.length,o=owns(d),e=eqd(d),open=S.colOpen===d.id;
-      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}">${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
+      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}"${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?` data-newkey="${key(d)}"`:''}>${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
         <div class="col-prog"><div class="track"><i style="width:${Math.min(100,n/DECK_SIZE*100)}%"></i></div><span class="num">${Math.min(n,DECK_SIZE)}/${DECK_SIZE}</span></div>
         ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(d)}">Équiper</button>`:`<span class="note">Encore ${DECK_SIZE-n} carte${DECK_SIZE-n>1?'s':''} pour débloquer ce jeu</span>`}
         <button class="small-btn" data-action="colOpen" data-v="${d.id}" aria-expanded="${open}">${open?'Masquer les cartes':'Voir les cartes'}</button></div></div>
@@ -2248,7 +2249,7 @@ function shopAction(a,v){
   else if(a==='buyPack')return openPack(PACKS.find(p=>p.id===v));
   else if(a==='freePack')return openPack(PACKS.find(p=>p.id===v),true);
   else if(a==='closePack')S.opening=null;
-  else if(a==='equip'){const it=ITEMS.find(i=>key(i)===v);if(it&&owns(it)){S.wallet.eq[it.cat]=it.id;saveWallet()}}
+  else if(a==='equip'){const it=ITEMS.find(i=>key(i)===v);S.newShown.delete(v);if(it&&owns(it)){S.wallet.eq[it.cat]=it.id;saveWallet()}}
   else if(a==='buyItem'){const it=ITEMS.find(i=>key(i)===v);if(!it||it.cat==='face'||!dailyOffers().includes(it))return;const pr=RAR[it.rar].price;
     if(S.wallet.coins<pr)S.shopMsg=`Il te manque ${fmt(pr-S.wallet.coins)} jetons pour « ${it.name} ».`;
     else{S.wallet.coins-=pr;S.wallet.owned.push(v);S.wallet.eq[it.cat]=it.id;S.shopMsg='';saveWallet()}}
@@ -3158,6 +3159,7 @@ function audioSettingsHTML(){const p=SND.pref;
     <p class="note" style="margin-top:6px">Pas de son ? Monte le volume du téléphone. Sur iPhone, désactive aussi le mode silencieux (bouton sur le côté).</p></section>`;
 }
 /* ---------- Interactions ---------- */
+$app.addEventListener('click',e=>{const it=e.target.closest&&e.target.closest('[data-newkey]');if(!it)return;S.newShown.delete(it.dataset.newkey);const t=it.querySelector('.new-tag');if(t)t.remove();it.removeAttribute('data-newkey')},true);
 $app.addEventListener('submit',e=>{if(e.target&&e.target.dataset.form==='acc'){e.preventDefault();accAction('accGo')}});
 $app.addEventListener('change',e=>{if(e.target.id==='prof-photo'){loadPhoto(e.target.files&&e.target.files[0]);e.target.value=''}});
 $app.addEventListener('input',e=>{if(e.target.dataset.idx!=null&&e.target.tagName==='INPUT'){S.names[+e.target.dataset.idx]=e.target.value;const av=e.target.previousElementSibling;if(av&&av.classList.contains('hm-av'))av.textContent=(e.target.value.trim()[0]||'?').toUpperCase()}});
