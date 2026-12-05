@@ -1191,7 +1191,7 @@ function pickRule(){
 }
 function toBetting(){
   S.round++;S.phase='bet';S.peekSeat=null;S.distDraft={};S.bpending=[];S.bpSel={};S.resolved=false;for(const p of S.players){p.miracle=false;p.shields=[]}S.dealer={cards:[],hidden:true,extra:null};S.toast='';S.duel=-1;S.r=null;
-  for(const p of S.players){p.hands=[];p.log=[];p.recv=0;p.dist=null;p.distDone=false;p.firstAct=null;p.bonus=null;p.jokerUsed=false;p.hasJoker=false;p.init=null;
+  for(const p of S.players){p.hands=[];p.log=[];p.recv=0;p.dist=null;p.distDone=false;S.distOpen={};p.firstAct=null;p.bonus=null;p.jokerUsed=false;p.hasJoker=false;p.init=null;
     if(party())p.bet=p.lastBet;else{p.bet=Math.min(p.lastBet,p.chips);if(p.bet<MIN_BET)p.bet=0}}
   if(rules())pickRule();
   if(S.shoe.length<DECKS*52*.25)S.shoe=newShoe();
@@ -1596,6 +1596,8 @@ function distHTML(){
   const givers=S.players.map((p,i)=>i).filter(i=>(S.players[i].giveRound|0)>0);
   if(!givers.length)return '';
   const rows=givers.map(g=>{const G=S.players[g],n=G.giveRound|0;
+    if(G.distDone&&anonOn())return `<div class="dist done"><b>${N(g)}</b> a distribué ${n>1?'ses '+gs(n):'sa gorgée'} en secret</div>`;
+    if(!G.distDone&&anonOn()&&!NET.on&&!(S.distOpen&&S.distOpen[g]))return `<div class="dist secret"><div class="dist-head"><b>${N(g)} distribue ${gs(n)} en secret</b></div><p class="note" style="margin:0">Passe le téléphone à ${N(g)}. Les autres ne regardent pas !</p><button class="primary" data-action="distOpen" data-g="${g}">Distribuer en secret</button></div>`;
     if(G.distDone){const parts=Object.entries(G.dist||{}).filter(([,v])=>v>0).map(([t,v])=>`${N(+t)} ${v}`);
       return `<div class="dist done"><b>${N(g)}</b> a distribué : ${parts.length?parts.join(', '):'personne ne pouvait recevoir'}</div>`}
     if(!canDistribute(g))return `<div class="dist wait"><b>${N(g)}</b> distribue ses ${gs(n)}…</div>`;
@@ -1607,12 +1609,17 @@ function distHTML(){
   const kingNote=(rules()&&S.king>=0?`<p class="note">${N(S.king)} est Roi/Reine : ne peut pas recevoir de gorgées distribuées.</p>`:'')+S.players.map((_,i)=>damed(i)?`<p class="note">${N(i)} est protégé par sa Dame : ne peut pas recevoir de gorgées distribuées.</p>`:'').join('');
   return `<section class="dist-zone"><p class="label">Distribuer les gorgées gagnées</p>${rows}${kingNote}</section>`;
 }
+/* Classique : distribution secrète, personne ne voit qui lui donne des gorgées */
+const ANON_WHY='Gorgées reçues en secret';
+const anonOn=()=>S.mode==='classic'&&!!S.anonDist;
+function anonHTML(){return `<section><p class="label">Distribution des gorgées</p><div class="opts"><button class="opt${S.anonDist?'':' on'}" data-action="anonSet" data-v="0" aria-pressed="${!S.anonDist}">Visible</button><button class="opt${S.anonDist?' on':''}" data-action="anonSet" data-v="1" aria-pressed="${!!S.anonDist}">Secrète</button></div>
+  <p class="note">${S.anonDist?'Personne ne sait qui lui a donné ses gorgées : chacun voit seulement combien il en a reçu.':'Chacun voit qui lui donne ses gorgées.'}</p></section>`}
 function applyDist(g,alloc){
   const G=S.players[g];if(!G||G.distDone||!(G.giveRound>0))return false;
   const tg=distTargets(g),clean={};let sum=0;
   for(const t of tg){const v=Math.max(0,Math.floor(+((alloc||{})[t])||0));if(v){clean[t]=v;sum+=v}}
   if(tg.length&&sum!==G.giveRound)return false;
-  for(const [t,v] of Object.entries(clean)){const P=S.players[+t];P.log.push({t:'drink',n:v,why:`Reçu de ${G.name}`,from:g});P.drinkRound=(P.drinkRound|0)+v;P.sips+=v;P.recv=(P.recv|0)+v;
+  for(const [t,v] of Object.entries(clean)){const P=S.players[+t];P.log.push(anonOn()?{t:'drink',n:v,why:ANON_WHY}:{t:'drink',n:v,why:`Reçu de ${G.name}`,from:g});P.drinkRound=(P.drinkRound|0)+v;P.sips+=v;P.recv=(P.recv|0)+v;
     if(+t===profileIndex()&&NET.role!=='client'){S.profile.stats.drank+=v;saveProfile();pushScore()}}
   G.dist=clean;G.distDone=true;if(S.distDraft)delete S.distDraft[g];
   return true;
@@ -1843,7 +1850,7 @@ function renderTable(){
 function checkGifts(){
   if(!NET.on||NET.mySeat<0||S.phase!=='result')return;const me=S.players[NET.mySeat];if(!me)return;
   const key=S.round;if(S.giftRound!==key){S.giftRound=key;S.giftSeen=0}
-  const L=me.log.filter(e=>e.t==='drink'&&e.n>0&&e.from>=0&&e.from!==NET.mySeat);
+  const L=me.log.filter(e=>e.t==='drink'&&e.n>0&&((e.from>=0&&e.from!==NET.mySeat)||e.why===ANON_WHY));
   if(L.length<=S.giftSeen)return;
   const fresh=L.slice(S.giftSeen);S.giftSeen=L.length;
   for(const e of fresh)S.giftQueue=(S.giftQueue||[]).concat([{from:e.from,n:e.n,why:e.why}]);
@@ -1851,12 +1858,12 @@ function checkGifts(){
 }
 function showNextGift(){
   const g=(S.giftQueue||[]).shift();if(!g){S.giftShowing=false;return}S.giftShowing=true;
-  const P=S.players[g.from];const el=document.createElement('div');el.className='gift';el.setAttribute('role','status');
+  const P=g.from>=0?S.players[g.from]:null;const el=document.createElement('div');el.className='gift';el.setAttribute('role','status');
   const dist=/^Reçu de/.test(g.why);
-  el.innerHTML=`<div class="gift-card"><span class="gift-av" style="background:${AV_COLS[g.from%6]}"></span><b class="gift-n">+${g.n}</b><span class="gift-t"></span><small></small></div>`;
+  el.innerHTML=`<div class="gift-card"><span class="gift-av" style="background:${P?AV_COLS[g.from%6]:'#8f6bff'}"></span><b class="gift-n">+${g.n}</b><span class="gift-t"></span><small></small></div>`;
   el.querySelector('.gift-av').textContent=((P&&P.name.trim()[0])||'?').toUpperCase();
   el.querySelector('.gift-t').textContent=`${P?P.name:'Quelqu’un'} t’a donné ${g.n} gorgée${g.n>1?'s':''}`;
-  el.querySelector('small').textContent=dist?'Gorgées distribuées':g.why;
+  el.querySelector('small').textContent=g.why===ANON_WHY?'Distribution secrète':dist?'Gorgées distribuées':g.why;
   document.body.appendChild(el);SND.fx.pop();try{navigator.vibrate&&navigator.vibrate([40,30,80])}catch(e){}
   el.addEventListener('click',()=>{el.remove();showNextGift()});
   setTimeout(()=>{if(el.isConnected){el.classList.add('out');setTimeout(()=>{el.remove();showNextGift()},350)}},2800);
@@ -2258,7 +2265,7 @@ function sheetHTML(){
   else if(S.sheet==='classic'){title='Classique';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
-      <section><p class="label">Mise de chaque joueur</p>${sips}</section>${bjRuleHTML()}${payout}`;
+      <section><p class="label">Mise de chaque joueur</p>${sips}</section>${anonHTML()}${bjRuleHTML()}${payout}`;
     cta=`<button class="primary" data-action="start">Lancer · ${cleanNames().length} joueur${cleanNames().length>1?'s':''}</button>`;}
   else if(S.sheet==='blackout'){title='BLACKOUT';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
@@ -2400,13 +2407,13 @@ const cs=c=>c.r+c.s+(c.bo?'!':c.sp?'*':'');
 function snapshot(){
   const r=S.r;
   return {host:true,code:NET.code,seats:NET.seats.map(s=>({n:s.name,p:s.peer,off:!!s.off,l:s.lvl||1})),
-    ph:S.phase,mode:S.mode,round:S.round,max:S.maxRounds,pt:S.partyTotal|0,inv:!!S.inverted,bet:S.defBet,order:S.order,turn:S.turn,toast:S.toast,king:S.king,custom:S.custom,duel:S.duel,rr:!!S.ruleReveal,mirror:S.mirror,rc:S.ruleTimes||1,bjr:S.bjRule,bp:(S.bpending||[]).map(x=>[x.id,x.owner,x.code,x.n,x.k,x.kind==='curse'?1:0]),hp:S.handPause?{p:S.handPause.p,h:S.handPause.h,k:S.handPause.kind,t:S.handPause.total,l:Math.max(0,S.handPause.until-Date.now())}:null,df:S.dealerFlash||null,
+    ph:S.phase,mode:S.mode,round:S.round,max:S.maxRounds,pt:S.partyTotal|0,inv:!!S.inverted,bet:S.defBet,order:S.order,turn:S.turn,toast:S.toast,king:S.king,custom:S.custom,duel:S.duel,rr:!!S.ruleReveal,mirror:S.mirror,rc:S.ruleTimes||1,bjr:S.bjRule,ad:S.anonDist?1:0,bp:(S.bpending||[]).map(x=>[x.id,x.owner,x.code,x.n,x.k,x.kind==='curse'?1:0]),hp:S.handPause?{p:S.handPause.p,h:S.handPause.h,k:S.handPause.kind,t:S.handPause.total,l:Math.max(0,S.handPause.until-Date.now())}:null,df:S.dealerFlash||null,
     left:S.phase==='play'&&S.deadline?Math.max(0,S.deadline-Date.now()):0,
     r:r?{id:r.id,a:r.a,b:r.b,ch:r.ch,th:r.thieves,jk:r.jokers,sec:S.phase==='result'?r.secret:null}:null,
     st:S.steal?{k:S.steal.k,step:S.steal.step,v:S.steal.victim,ci:S.steal.ci}:null,
     d:{c:S.dealer.cards.map(cs),h:S.dealer.hidden,x:!!S.dealer.extra},
     P:S.players.map(p=>({n:p.name,s:p.sips,g:p.given,st:[p.stats.rounds,p.stats.wins,p.stats.bj,p.stats.busts],dr:p.drinkRound||0,gr:p.giveRound||0,
-      rv:p.recv|0,dd:p.distDone?1:0,da:p.distDone?p.dist:null,sh:p.shields||[],cu:p.curse|0,lg:(p.log||[]).map(e=>e.from>=0?[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why,e.from]:[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why]),b:p.bonus?[cs(p.bonus.card),p.bonus.done?1:0]:null,j:p.hasJoker?(p.jokerUsed?2:1):0,fa:p.firstAct||null,
+      rv:p.recv|0,dd:p.distDone?1:0,da:p.distDone&&!anonOn()?p.dist:null,sh:p.shields||[],cu:p.curse|0,lg:(p.log||[]).map(e=>e.from>=0?[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why,e.from]:[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why]),b:p.bonus?[cs(p.bonus.card),p.bonus.done?1:0]:null,j:p.hasJoker?(p.jokerUsed?2:1):0,fa:p.firstAct||null,
       H:p.hands.map(h=>({c:h.cards.map(cs),bet:h.bet,f:(h.done?1:0)|(h.bust?2:0)|(h.split?4:0)|(h.don?8:0)|(h.doubled?16:0)|(h.jokerPrompt?32:0)|(h.lastHit?64:0),r:h.result||0}))}))};
 }
 function broadcast(now){
@@ -2444,7 +2451,7 @@ function applySnap(d){
   NET.mySeat=NET.seats.findIndex(s=>s.peer&&s.peer===NET.peer);
   if(NET.mySeat<0&&NET.myName)NET.mySeat=-1;
   S.mode=['classic','blackout'].includes(d.mode)?d.mode:'party';S.round=d.round|0;S.maxRounds=d.max|0;S.partyTotal=d.pt|0;S.inverted=!!d.inv;S.defBet=d.bet|0;S.order=d.order||[];S.turn=d.turn||{p:-1,h:0};
-  S.toast=d.toast||'';S.king=d.king??-1;S.custom=d.custom||[];S.duel=d.duel??-1;S.ruleReveal=!!d.rr;S.mirror=d.mirror||null;S.ruleTimes=d.rc===2?2:1;S.bjRule=d.bjr==='fr'?'fr':'us';S.bpending=Array.isArray(d.bp)?d.bp.filter(x=>POW[x[2]]).map(x=>({id:x[0]|0,owner:x[1]|0,code:x[2],n:x[3]|0,k:x[4]|0,kind:x[5]?'curse':'pen',why:POW[x[2]].n})):[];S.bpSel=S.bpSel||{};S.handPause=d.hp&&['bust','bj','21','stop'].includes(d.hp.k)?{p:d.hp.p|0,h:d.hp.h|0,kind:d.hp.k,total:d.hp.t|0,until:Date.now()+(+d.hp.l||0)}:null;S.dealerFlash=d.df==='bj'||d.df==='21'?d.df:null;
+  S.toast=d.toast||'';S.king=d.king??-1;S.custom=d.custom||[];S.duel=d.duel??-1;S.ruleReveal=!!d.rr;S.mirror=d.mirror||null;S.ruleTimes=d.rc===2?2:1;S.bjRule=d.bjr==='fr'?'fr':'us';S.anonDist=!!d.ad;S.bpending=Array.isArray(d.bp)?d.bp.filter(x=>POW[x[2]]).map(x=>({id:x[0]|0,owner:x[1]|0,code:x[2],n:x[3]|0,k:x[4]|0,kind:x[5]?'curse':'pen',why:POW[x[2]].n})):[];S.bpSel=S.bpSel||{};S.handPause=d.hp&&['bust','bj','21','stop'].includes(d.hp.k)?{p:d.hp.p|0,h:d.hp.h|0,kind:d.hp.k,total:d.hp.t|0,until:Date.now()+(+d.hp.l||0)}:null;S.dealerFlash=d.df==='bj'||d.df==='21'?d.df:null;
   if(d.round!==NET.lastRound){S.revealSpun=false;NET.lastRound=d.round;S.peekSeat=null}
   S.r=d.r?{id:d.r.id,a:d.r.a,b:d.r.b,ch:d.r.ch||{},thieves:d.r.th||[],jokers:d.r.jk||[],secret:d.r.sec}:null;
   S.steal=d.st?{k:d.st.k,step:d.st.step,victim:d.st.v,ci:d.st.ci}:null;
@@ -2526,7 +2533,7 @@ function renderLobby(){
   const settings=host?`<section class="lobby-set"><p class="label">Mode</p><div class="lm-modes" role="radiogroup" aria-label="Mode de jeu">
       ${lm.map(([k,t,d,f])=>`<button class="hm-mode lm ${k}${S.mode===k?' on':''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${S.mode===k}"><span class="hm-txt"><h2 style="display:flex;align-items:center">${t}${S.mode===k?'<span class="lm-ok">✓</span>':''}</h2><p>${d}</p></span>${fanHTML(f)}</button>`).join('')}</div>
       ${S.mode!=='party'?`<p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}`:''}
-      <p class="label">Mise de chaque joueur</p>${stepperHTML('defbet',S.defBet,1,MAX_SIPS,S.defBet>1?'gorgées':'gorgée')}${bjRuleHTML()}</section>`
+      <p class="label">Mise de chaque joueur</p>${stepperHTML('defbet',S.defBet,1,MAX_SIPS,S.defBet>1?'gorgées':'gorgée')}${S.mode==='classic'?anonHTML():''}${bjRuleHTML()}</section>`
     :`<section class="lobby-set"><p class="label">Réglages de l’hôte</p><p class="status">${S.mode==='party'?'PARTY · une règle par manche':`${MODE_NAME[S.mode]} · ${S.maxRounds} manche${S.maxRounds>1?'s':''}`} · ${S.defBet} gorgée${S.defBet>1?'s':''} par main · règles ${S.bjRule==='fr'?'françaises':'américaines'}</p></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer le salon':'Quitter'}</button><span class="t">Salon</span><span class="badge">${NET.seats.length}/6</span></div>
   <section class="code-card"><p class="label">Code du salon</p><div class="code">${esc(NET.code)}</div>
@@ -3038,6 +3045,8 @@ function handleAction(a,ds){
     case 'rm':S.names.splice(i,1);render();break;
     case 'rounds':S.maxRounds=Math.min(50,Math.max(1,S.maxRounds+ +v));render();break;
     case 'roundsSet':S.maxRounds=+v;render();break;
+    case 'anonSet':S.anonDist=v==='1';render();break;
+    case 'distOpen':S.distOpen=Object.assign({},S.distOpen,{[+ds.g]:true});render();break;
     case 'end':S.phase='end';render();break;
     case 'replay':S.autoDeal=true;startGame();break;
     case 'menu':S.phase='setup';S.names=S.players.map(p=>p.name);render();break;
