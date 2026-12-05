@@ -1127,6 +1127,15 @@ details.list li b{color:var(--gold)}
 .acc-form{display:grid;gap:10px}
 .acc-form .txt{width:100%;box-sizing:border-box;font-size:16px}
 .acc-who{margin:0;font-size:15px}.acc-who b{color:var(--gold);overflow-wrap:anywhere}
+.tb-dot{position:absolute;top:3px;right:calc(50% - 22px);min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:#ff3b30;color:#fff;font:800 10px/17px Manrope,sans-serif;font-style:normal;text-align:center;box-shadow:0 0 0 2px #120b22,0 0 10px rgba(255,59,48,.7);animation:dotPop .4s cubic-bezier(.2,.9,.3,1.4) both;pointer-events:none}
+.tb-dot.dot{min-width:11px;width:11px;height:11px;padding:0;top:6px;right:calc(50% - 16px)}
+@keyframes dotPop{from{transform:scale(0)}}
+.cs-box{position:relative}.cs-box .tb-dot{top:-5px;right:-4px}
+.tabs .tab{position:relative}.tabs .tab .tb-dot{top:-3px;right:-3px}
+.item,.coldeck{position:relative}
+.new-tag{position:absolute;top:-7px;left:50%;translate:-50% 0;z-index:3;padding:2px 9px;border-radius:999px;background:#ff3b30;color:#fff;font:800 10px/1.5 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 0 12px rgba(255,59,48,.6);pointer-events:none}
+.coldeck .new-tag{left:auto;right:12px;translate:none}
+@media (prefers-reduced-motion:reduce){.tb-dot{animation:none}}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -2111,6 +2120,16 @@ const owns=it=>it.cat==='face'&&!it.def?((S.wallet.cards&&S.wallet.cards[it.id])
 /* un jeu équipé sans ses 54 cartes (acheté avant les collections) revient au jeu Classique */
 {const f=ITEMS.find(i=>i.cat==='face'&&i.id===S.wallet.eq.face);if(!f||!owns(f)){S.wallet.eq.face='std'}S.wallet.owned=S.wallet.owned.filter(k=>!k.startsWith('face:')||k==='face:std');saveWallet()}
 const eqd=it=>S.wallet.eq[it.cat]===it.id;
+/* ---------- Pastilles « nouveau » sur Collection et Boutique ---------- */
+const dayNo=()=>Math.floor(Date.now()/864e5);
+const seenL=()=>{const w=S.wallet;if(!Array.isArray(w.seen)){w.seen=ITEMS.filter(i=>!i.def&&owns(i)).map(key);if(!Array.isArray(w.packsSeen))w.packsSeen=PACKS.map(p=>p.id)}return w.seen};
+seenL();saveWallet();
+S.newShown=new Set();
+const unseenItems=cat=>ITEMS.filter(i=>!i.def&&(!cat||i.cat===cat)&&owns(i)&&!seenL().includes(key(i)));
+const shopNews=()=>{const w=S.wallet;return {packs:PACKS.some(p=>!(w.packsSeen||[]).includes(p.id))||(S.profile.freePacks|0)>0,offers:w.offSeen!==dayNo()}};
+const tbBadge=k=>{if(k==='collection'){const n=unseenItems().length;return n?`<i class="tb-dot" aria-label="${n} nouveauté${n>1?'s':''}">${n>9?'9+':n}</i>`:''}
+  if(k==='shop'){const sn=shopNews();return sn.packs||sn.offers?'<i class="tb-dot dot" aria-label="Nouveautés dans la boutique"></i>':''}return ''};
+function markSeenCat(cat){const L=unseenItems(cat);if(!L.length)return;for(const it of L){seenL().push(key(it));S.newShown.add(key(it))}saveWallet()}
 const coinsHTML=n=>`<span class="coins">${fmt(n)}</span>`;
 function rollRarity(odds){const pool=Object.keys(RAR).map(k=>[k,odds?odds[k]||0:RAR[k].w]);const tot=pool.reduce((a,[,w])=>a+w,0);let x=Math.random()*tot;for(const [k,w] of pool){if((x-=w)<0)return k}return pool[0][0]}
 S.packQty={};
@@ -2158,14 +2177,16 @@ function renderCollection(){
   const cnt=c=>{const L=ITEMS.filter(i=>i.cat===c);return [L.filter(owns).length,L.length]};
   const cards=COL_DECKS.reduce((a,d)=>a+Math.min(DECK_SIZE,deckCards(d.id).length),0);
   const tabs=[['back','Dos de cartes',cnt('back')],['felt','Tapis',cnt('felt')],['face','Jeux de cartes',cnt('face')],['bg','Fonds',cnt('bg')]];
-  const head=`<div class="col-sum">${tabs.map(([k,l,[a,b]])=>`<button class="cs-box${tab===k?' on':''}" data-action="colTab" data-v="${k}"><b class="num">${a}<small>/${b}</small></b><span>${l}</span></button>`).join('')}</div>`;
+  const head=`<div class="col-sum">${tabs.map(([k,l,[a,b]])=>{const nu=k!==tab&&unseenItems(k).length;return `<button class="cs-box${tab===k?' on':''}" data-action="colTab" data-v="${k}"><b class="num">${a}<small>/${b}</small></b><span>${l}</span>${nu?`<i class="tb-dot">${nu}</i>`:''}</button>`}).join('')}</div>`;
+  const isNew=it=>!it.def&&(!seenL().includes(key(it))||S.newShown.has(key(it)));
+  setTimeout(()=>{if(S.phase==='collection'){const had=unseenItems(tab).length;markSeenCat(tab);if(had){const b=document.querySelector('.hm-tb[data-v=collection]');if(b){const d=b.querySelector('.tb-dot');if(d)d.remove();b.insertAdjacentHTML('beforeend',tbBadge('collection'))}}}},0);
   let body;
   if(tab==='face'){
     body=`<p class="note">Un jeu se débloque quand tu as ses 54 cartes (52 + 2 jokers). Cartes réunies : <b class="num">${cards}/${COL_DECKS.length*DECK_SIZE}</b>.</p>`+renderDecks();
   }else{
     const byR=['l','e','r','c'].map(r=>[r,ITEMS.filter(i=>i.cat===tab&&i.rar===r)]).filter(([,L])=>L.length);
     body=byR.map(([r,L])=>`<p class="label" style="margin:6px 0 8px">${RAR[r].name} · ${L.filter(owns).length}/${L.length}</p><div class="items">${L.map(it=>{const o=owns(it),e=eqd(it);
-      return `<div class="item r-${it.rar}${o?' owned':' locked'}${e?' eq':''}">${previewHTML(it)}<span class="name">${it.name}</span>
+      return `<div class="item r-${it.rar}${o?' owned':' locked'}${e?' eq':''}">${o&&isNew(it)?'<span class="new-tag">Nouveau</span>':''}${previewHTML(it)}<span class="name">${it.name}</span>
       ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>`:`<span class="lock-t">${ICON.lock} ${it.cat==='bg'?'Dans le Pack Fonds':it.rar==='l'?'Packs uniquement':'Dans les packs ou en offre'}</span>`}</div>`}).join('')}</div>`).join('');
   }
   return `<div class="topbar"><span class="t">Collection</span>${coinsHTML(S.wallet.coins)}</div>${head}${body}
@@ -2176,7 +2197,7 @@ function renderDecks(){
   return `<div class="coldeck owned${eqd(std)?' eq':''}"><div class="col-head">${previewHTML(std)}<div class="col-info"><b>${std.name}</b><span class="note">Jeu de base, toujours disponible</span>
       ${eqd(std)?'<button class="buy on" disabled>Équipé</button>':`<button class="buy ghost-b" data-action="equip" data-v="${key(std)}">Équiper</button>`}</div></div></div>
     ${['c','r','e','l'].map(r=>{const L=COL_DECKS.filter(d=>d.rar===r);if(!L.length)return '';return `<p class="label" style="margin:14px 0 8px">${RAR[r].name} · ${L.filter(owns).length}/${L.length}</p>`+L.map(d=>{const have=deckCards(d.id),n=have.length,o=owns(d),e=eqd(d),open=S.colOpen===d.id;
-      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}"><div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
+      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}">${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
         <div class="col-prog"><div class="track"><i style="width:${Math.min(100,n/DECK_SIZE*100)}%"></i></div><span class="num">${Math.min(n,DECK_SIZE)}/${DECK_SIZE}</span></div>
         ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(d)}">Équiper</button>`:`<span class="note">Encore ${DECK_SIZE-n} carte${DECK_SIZE-n>1?'s':''} pour débloquer ce jeu</span>`}
         <button class="small-btn" data-action="colOpen" data-v="${d.id}" aria-expanded="${open}">${open?'Masquer les cartes':'Voir les cartes'}</button></div></div>
@@ -2191,7 +2212,9 @@ function renderRulesPage(){
 function renderShop(){
   const w=S.wallet,collect=ITEMS.filter(owns).length;
   if(!['packs','offers'].includes(S.shopTab))S.shopTab='packs';
-  const tabs=[['packs','Packs'],['offers','Offres du jour']].map(([k,l])=>`<button class="tab${S.shopTab===k?' on':''}" data-action="shopTab" data-v="${k}">${l}</button>`).join('');
+  const sn=shopNews();
+  const tabs=[['packs','Packs'],['offers','Offres du jour']].map(([k,l])=>`<button class="tab${S.shopTab===k?' on':''}" data-action="shopTab" data-v="${k}">${l}${S.shopTab!==k&&sn[k]?'<i class="tb-dot dot"></i>':''}</button>`).join('');
+  {let ch=false;if(S.shopTab==='packs'&&PACKS.some(p=>!(w.packsSeen||[]).includes(p.id))){w.packsSeen=PACKS.map(p=>p.id);ch=true}if(S.shopTab==='offers'&&w.offSeen!==dayNo()){w.offSeen=dayNo();ch=true}if(ch)setTimeout(saveWallet,0)}
   let body;
   if(S.shopTab==='packs'){
     body=`<div class="packs">${PACKS.map(p=>`<div class="pack${p.vip?' vip':''}${p.items?' obj':''}">${boosterHTML(p,'sm')}<div><h3>${p.name}</h3><p>${p.desc}</p>
@@ -2212,7 +2235,7 @@ function renderShop(){
     <div class="coldeck owned${eqd(std)?' eq':''}"><div class="col-head">${previewHTML(std)}<div class="col-info"><b>${std.name}</b><span class="note">Jeu de base, toujours disponible</span>
       ${eqd(std)?'<button class="buy on" disabled>Équipé</button>':`<button class="buy ghost-b" data-action="equip" data-v="${key(std)}">Équiper</button>`}</div></div></div>
     ${[...COL_DECKS].sort((x,y)=>'crel'.indexOf(x.rar)-'crel'.indexOf(y.rar)).map(d=>{const have=deckCards(d.id),n=have.length,o=owns(d),e=eqd(d),open=S.colOpen===d.id;
-      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}"><div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
+      return `<div class="coldeck r-${d.rar}${o?' owned':''}${e?' eq':''}">${o&&(!seenL().includes(key(d))||S.newShown.has(key(d)))?'<span class="new-tag">Nouveau</span>':''}<div class="col-head">${previewHTML(d)}<div class="col-info"><b>${d.name}</b><span class="rar">${RAR[d.rar].name}</span>
         <div class="col-prog"><div class="track"><i style="width:${Math.min(100,n/DECK_SIZE*100)}%"></i></div><span class="num">${Math.min(n,DECK_SIZE)}/${DECK_SIZE}</span></div>
         ${e?'<button class="buy on" disabled>Équipé</button>':o?`<button class="buy ghost-b" data-action="equip" data-v="${key(d)}">Équiper</button>`:`<span class="note">Encore ${DECK_SIZE-n} carte${DECK_SIZE-n>1?'s':''} pour débloquer ce jeu</span>`}
         <button class="small-btn" data-action="colOpen" data-v="${d.id}" aria-expanded="${open}">${open?'Masquer les cartes':'Voir les cartes'}</button></div></div>
@@ -2286,7 +2309,7 @@ function hsay(m){let t=document.getElementById('hm-toast');if(!t){t=document.cre
   t.textContent=m;t.hidden=false;clearTimeout(hsay.tt);hsay.tt=setTimeout(()=>t.hidden=true,1800)}
 function tabbar(cur){
   const t=[['setup','Jouer',ICON.play],['shop','Boutique',ICON.bag],['collection','Collection',ICON.stack],['rank','Classement',ICON.cup],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
-  return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>`<button class="hm-tb${cur===k?' on':''}" data-action="tab" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic}<span>${l}</span></button>`).join('')}</nav></div>`;
+  return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>`<button class="hm-tb${cur===k?' on':''}" data-action="tab" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic}<span>${l}</span>${tbBadge(k)}</button>`).join('')}</nav></div>`;
 }
 const cleanNames=()=>S.names.map(n=>n.trim()).filter(Boolean);
 function fanHTML(cards,extra=''){return `<span class="hm-fan" aria-hidden="true">${extra}${cards.map(([r,s])=>r==='back'?'<span class="hm-c back"></span>':`<span class="hm-c${s==='♥'||s==='♦'?' red':''}"><b>${r}</b><i>${s}</i></span>`).join('')}</span>`}
