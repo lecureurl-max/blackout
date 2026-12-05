@@ -2838,9 +2838,10 @@ function renderProfile(){
   </section>
   <section><p class="label">Gagner de l’XP</p><div class="xp-rules"><span><b>+${XP_ROUND}</b> par manche jouée</span><span><b>+${XP_WIN}</b> par main gagnée</span><span><b>+${XP_BJ}</b> par Blackjack</span></div></section>
   <section><p class="label">Prochains paliers</p><div class="road">${road.map(l=>{const r=rewardOf(l);return `<div class="step ${tierOf(l)}"><span class="step-l">Niv. ${l}</span><span class="step-r">${coinsHTML(r.coins)}${r.pack?'<span class="rw">Pack Soirée offert</span>':''}${r.title?`<span class="rw t">Titre « ${r.title} »</span>`:''}</span></div>`}).join('')}</div></section>
+  ${achSummaryHTML()}
   <section><p class="label">Statistiques</p><div class="pstats">${stat(st.games,'parties')}${stat(st.rounds,'manches')}${stat(st.wins,'mains gagnées')}${stat(st.losses,'mains perdues')}${stat(rate+' %','de victoires')}${stat(st.bj,'blackjacks')}${stat(st.busts,'busts')}${stat(st.drank,'gorgées bues')}${stat(st.given,'gorgées distribuées')}</div></section>
   <section><p class="label">Titres</p><div class="titles">${TITLES.map(([l,t])=>`<span class="ttl${L.lvl>=l?' on':''}">${t}<small>Niv. ${l}</small></span>`).join('')}</div></section>
-  ${achSummaryHTML()}${accountHTML()}${xferHTML()}
+  ${accountHTML()}${xferHTML()}
   <p class="note">Ton profil est enregistré sur ce téléphone. En partie locale, tu es toujours le joueur 1 avec ce pseudo. En ligne, tu gagnes l’XP de ta place.</p>
   ${tabbar('profile')}`;
 }
