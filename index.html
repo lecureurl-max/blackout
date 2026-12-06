@@ -1360,6 +1360,85 @@ details.list li b{color:var(--gold)}
 .dk-info .buy.on{font:800 13px Manrope,sans-serif;opacity:1;color:var(--win);border:1.5px solid var(--win);background:rgba(95,211,154,.14)}
 .dk-info .buy.on::before{content:"✓ "}
 .cs-box .cs-l{min-height:2.3em;display:grid;place-items:center}
+
+/* ===== Boutique : nouveau design ===== */
+.stabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stab{position:relative;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;text-align:left;background:linear-gradient(180deg,rgba(40,27,68,.94),rgba(24,16,44,.94));border:1.5px solid rgba(255,255,255,.1);color:var(--muted);cursor:pointer}
+.stab b{display:block;font-size:14px;color:var(--ink)}
+.stab small{font-size:11px;font-weight:700}
+.stab.on{border-color:var(--gold);background:linear-gradient(180deg,rgba(92,66,40,.96),rgba(40,28,40,.96));box-shadow:0 0 22px -10px var(--gold)}
+.stab .tb-dot{top:-4px;right:-3px}
+.si-pack{flex:none;width:22px;height:28px;border-radius:4px;background:linear-gradient(160deg,#ff8fc2,#ff4f9a 50%,#8f3bd1);box-shadow:0 0 0 2px rgba(255,255,255,.25) inset,0 4px 10px rgba(255,79,154,.5);position:relative}
+.si-pack::before{content:'';position:absolute;left:0;right:0;top:3px;height:2px;background:repeating-linear-gradient(90deg,#fff8 0 2px,transparent 2px 4px)}
+.si-clock{flex:none;width:26px;height:26px;border-radius:50%;border:2.5px solid var(--gold);position:relative;box-shadow:0 0 10px rgba(242,184,75,.45)}
+.si-clock::before,.si-clock::after{content:'';position:absolute;left:50%;bottom:50%;width:2.5px;border-radius:2px;background:var(--gold);transform-origin:bottom}
+.si-clock::before{height:8px;translate:-50% 0}.si-clock::after{height:6px;translate:-50% 0;rotate:110deg}
+.sh-col{display:flex;align-items:center;gap:12px;width:100%;padding:10px 14px;border-radius:16px;background:linear-gradient(90deg,rgba(40,27,68,.9),rgba(24,16,44,.9));border:1.5px dashed rgba(255,255,255,.14);text-align:left;cursor:pointer;color:var(--ink)}
+.sh-col .ci-back{position:relative;width:30px;height:24px;flex:none}
+.sh-col b{display:block;font-size:14px}.sh-col small{font-size:11px;color:var(--muted);font-weight:700}
+.sh-go{margin-left:auto;font-size:24px;color:var(--gold);line-height:1}
+.coin-i{display:inline-block;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c4,#f2b84b 45%,#b07a17);box-shadow:inset 0 0 0 1.5px rgba(122,80,10,.6);vertical-align:-2px;margin-right:5px}
+
+.pk-hero{--pc:#f2b84b;position:relative;display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;padding:18px 14px 16px;border-radius:24px;overflow:hidden;border:1.5px solid color-mix(in srgb,var(--pc) 70%,transparent);background:radial-gradient(90% 120% at 18% 50%,color-mix(in srgb,var(--pc) 40%,transparent),transparent 70%),linear-gradient(140deg,rgba(54,36,30,.97),rgba(20,12,34,.97));box-shadow:0 0 0 1px rgba(0,0,0,.3),0 20px 40px -18px color-mix(in srgb,var(--pc) 80%,transparent)}
+.pk-rays{position:absolute;left:-60px;top:50%;width:300px;height:300px;translate:0 -50%;background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--pc) 22%,transparent) 0 8deg,transparent 8deg 22deg);border-radius:50%;mask:radial-gradient(circle,#000 20%,transparent 68%);-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);animation:pkSpin 30s linear infinite;pointer-events:none}
+@keyframes pkSpin{to{rotate:360deg}}
+.pk-hero-art{position:relative;display:grid;place-items:center}
+.pk-hero-art .booster.lg{--bw:118px;transform:rotate(-6deg);animation:pkFloat 4s ease-in-out infinite}
+@keyframes pkFloat{50%{transform:rotate(-3deg) translateY(-6px)}}
+.pk-hero-txt{position:relative;display:grid;gap:5px;justify-items:start;min-width:0}
+.pk-k{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--pc);color:#2a1d05}
+.pk-hero h3{margin:2px 0 0;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.05}
+.pk-hero p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.35}
+.pk-chips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0}
+.pk-chip{font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid color-mix(in srgb,var(--pc) 45%,transparent);color:color-mix(in srgb,var(--pc) 70%,#fff)}
+.pk-buy{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin-top:6px;padding:10px 12px 10px 14px;border-radius:14px;border:0;cursor:pointer;font:800 14px Manrope,sans-serif;color:#2a1d05;background:linear-gradient(180deg,#ffd77a,#f2b84b 55%,#d99a2a);box-shadow:0 6px 18px -6px rgba(242,184,75,.9),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(120,70,0,.35);transition:transform .12s}
+.pk-buy:active{transform:scale(.97)}
+.pk-buy.big{padding:12px 14px;font-size:15px}
+.pk-price{display:inline-flex;align-items:center;padding:4px 9px;border-radius:99px;background:rgba(40,24,0,.18);font-variant-numeric:tabular-nums}
+.pk-buy.sm{justify-content:center;padding:8px 10px;margin-top:7px}
+.pk-buy.sm .pk-price{background:none;padding:0}
+.pk-buy.poor{filter:saturate(.35) brightness(.75)}
+.pk-buy.free{color:#fff;background:linear-gradient(180deg,#5fe3a6,#2fb879);box-shadow:0 6px 18px -6px rgba(95,211,154,.9),inset 0 1px 0 rgba(255,255,255,.4)}
+.pk-buy small{font-size:11px;opacity:.85}
+.pk-qty{display:flex;gap:3px;padding:3px;border-radius:12px;background:rgba(0,0,0,.28);margin-top:4px;width:100%}
+.pk-qty .qb{flex:1;min-width:0;padding:5px 0;border:0;border-radius:9px;font-size:12px;background:transparent;color:var(--muted)}
+.pk-qty .qb.on{background:color-mix(in srgb,var(--pc) 90%,#fff);color:#1b1026;box-shadow:0 2px 8px -2px var(--pc)}
+
+.packs.pk2{gap:12px}
+.pack.pk-card{--pc:#ff4f9a;position:relative;grid-template-columns:104px 1fr;gap:12px;padding:14px 14px 14px 10px;border-radius:22px;overflow:hidden;border:1.5px solid color-mix(in srgb,var(--pc) 45%,transparent);background:radial-gradient(70% 90% at 0% 50%,color-mix(in srgb,var(--pc) 30%,transparent),transparent 70%),linear-gradient(180deg,rgba(40,27,68,.95),rgba(20,13,38,.96));box-shadow:0 14px 30px -18px color-mix(in srgb,var(--pc) 80%,transparent)}
+.pk-card.pk-soiree,.pk-hero.pk-soiree{--pc:#ff4f9a}.pk-card.pk-vipc,.pk-hero.pk-vipc{--pc:#f2b84b}.pk-card.pk-vipo,.pk-hero.pk-vipo{--pc:#e9cf86}.pk-card.pk-coll,.pk-hero.pk-coll{--pc:#4fc3ff}.pk-card.pk-fonds,.pk-hero.pk-fonds{--pc:#ff8a3d}
+.pk-art{position:relative;display:grid;place-items:center;align-self:stretch}
+.pk-art::before{content:'';position:absolute;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--pc) 55%,transparent),transparent 70%);filter:blur(4px)}
+.pk-art .booster{--bw:80px}
+.pk-body{display:grid;gap:4px;min-width:0}
+.pk-body h3{margin:0;font-family:var(--display);font-weight:400;font-size:17px}
+.pk-body p{margin:0;font-size:12px;color:var(--muted);line-height:1.35}
+.pk-ribbon{position:absolute;top:12px;right:-30px;rotate:40deg;width:110px;text-align:center;padding:3px 0;font:900 10px Manrope,sans-serif;letter-spacing:.2em;color:#2a1d05;background:linear-gradient(90deg,#ffe9a8,#f2b84b);box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.pack.pk-card.vip::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,236,180,.12) 50%,transparent 60%);background-size:250% 100%;animation:itShine 4.5s ease-in-out infinite;pointer-events:none}
+
+.pk-odds{display:grid;gap:8px;padding:14px;border-radius:20px;background:linear-gradient(180deg,rgba(40,27,68,.94),rgba(20,13,38,.95));border:1.5px solid rgba(255,255,255,.1)}
+.pk-odds .label{margin:0 0 2px}
+.od-row{--rc:#b9b3c9;display:grid;grid-template-columns:12px 78px 1fr 40px;gap:8px;align-items:center;font-size:12px}
+.od-row.r-r{--rc:var(--cyan)}.od-row.r-e{--rc:var(--violet)}.od-row.r-l{--rc:var(--gold)}
+.od-row>b{color:var(--rc);font-size:12px}
+.od-bars{display:grid;gap:3px}
+.od-b{position:relative;height:14px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.od-b i{position:absolute;inset:0 auto 0 0;border-radius:inherit;background:color-mix(in srgb,var(--rc) 75%,transparent);min-width:6px}
+.od-b.vip i{background:repeating-linear-gradient(135deg,var(--rc) 0 4px,color-mix(in srgb,var(--rc) 60%,transparent) 4px 8px)}
+.od-b em{position:relative;display:block;padding-left:6px;font:800 10px/14px Manrope,sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.7)}
+.od-dup{text-align:right;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+.od-leg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:2px}
+.od-leg span{display:flex;align-items:center;gap:5px}
+.od-sw{width:14px;height:8px;border-radius:4px;background:rgba(185,179,201,.75)}
+.od-sw.vip{background:repeating-linear-gradient(135deg,#b9b3c9 0 3px,#6c6680 3px 6px)}
+.od-more summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--gold);padding:4px 0}
+.od-more .note{margin:6px 0 0}
+
+.of-head{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:radial-gradient(80% 140% at 0% 50%,rgba(242,184,75,.22),transparent 70%),linear-gradient(180deg,rgba(40,27,68,.94),rgba(20,13,38,.95));border:1.5px solid rgba(242,184,75,.35)}
+.of-head b{display:block;font-size:14px}.of-head small{display:block;font-size:11.5px;color:var(--muted);line-height:1.35;margin-top:2px}
+.of-clock{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--gold);position:relative;box-shadow:0 0 16px rgba(242,184,75,.5)}
+.of-clock::before,.of-clock::after{content:'';position:absolute;left:50%;bottom:50%;width:3px;border-radius:2px;background:var(--gold);transform-origin:bottom;translate:-50% 0}
+.of-clock::before{height:12px;animation:pkSpin 8s linear infinite}.of-clock::after{height:8px;rotate:120deg}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -2487,22 +2566,31 @@ function renderShop(){
   const w=S.wallet,collect=ITEMS.filter(owns).length;
   if(!['packs','offers'].includes(S.shopTab))S.shopTab='packs';
   const sn=shopNews();
-  const tabs=[['packs','Packs'],['offers','Offres du jour']].map(([k,l])=>`<button class="tab${S.shopTab===k?' on':''}" data-action="shopTab" data-v="${k}">${l}${S.shopTab!==k&&sn[k]?'<i class="tb-dot dot"></i>':''}</button>`).join('');
+  const left=864e5-Date.now()%864e5,lh=Math.floor(left/36e5),lm=Math.floor(left%36e5/6e4);
+  const tabs=[['packs','Packs','<i class="si-pack"></i>',`${PACKS.length} packs`],['offers','Offres du jour','<i class="si-clock"></i>',`Encore ${lh} h ${pad(lm)}`]].map(([k,l,ic,sub])=>`<button class="stab${S.shopTab===k?' on':''}" data-action="shopTab" data-v="${k}" role="tab" aria-selected="${S.shopTab===k}">${ic}<span><b>${l}</b><small>${sub}</small></span>${S.shopTab!==k&&sn[k]?'<i class="tb-dot dot"></i>':''}</button>`).join('');
   {let ch=false;if(S.shopTab==='packs'&&PACKS.some(p=>!(w.packsSeen||[]).includes(p.id))){w.packsSeen=PACKS.map(p=>p.id);ch=true}if(S.shopTab==='offers'&&w.offSeen!==dayNo()){w.offSeen=dayNo();ch=true}if(ch)setTimeout(saveWallet,0)}
   let body;
   if(S.shopTab==='packs'){
-    body=`<div class="packs">${PACKS.map(p=>`<div class="pack${p.vip?' vip':''}${p.items?' obj':''}">${boosterHTML(p,'sm')}<div><h3>${p.name}</h3><p>${p.desc}</p>
-      <div class="qty" role="group" aria-label="Nombre de packs">${[1,2,3,4,5].map(n=>`<button class="qb${packQty(p.id)===n?' on':''}" data-action="packQty" data-v="${p.id}:${n}" aria-pressed="${packQty(p.id)===n}">×${n}</button>`).join('')}</div>
-      ${!p.vip&&S.profile.freePacks>0?`<button class="buy" data-action="freePack" data-v="${p.id}">Ouvrir ${Math.min(packQty(p.id),S.profile.freePacks)} gratuitement (${S.profile.freePacks} offert${S.profile.freePacks>1?'s':''})</button>`:`<button class="buy" data-action="buyPack" data-v="${p.id}">Ouvrir ${packQty(p.id)>1?packQty(p.id)+' packs':''} · ${fmt(p.price*packQty(p.id))} jetons</button>`}</div></div>`).join('')}</div>
-      <section class="rules"><p class="label">Chances par objet</p><table class="odds"><tr><td></td><td>Soirée / Coll.</td><td>VIP</td><td>Doublon</td></tr>
-      ${Object.entries(RAR).map(([k,r])=>`<tr><td>${r.name}</td><td>${r.w} %</td><td>${PACKS.find(x=>x.vip).odds[k]} %</td><td>+${r.dup}</td></tr>`).join('')}</table>
-      <p class="note" style="margin-top:8px">Dans le Pack Soirée, chaque objet a 1 chance sur 2 d’être une carte de collection. Le VIP Cartes ne donne que des cartes, le VIP Objets que des dos de cartes et des tapis. Le Pack Fonds ne donne que des fonds d’appli (Rare 50 %, Épique 40 %, Légendaire 10 %). Le jeu de la carte est tiré parmi les collections de sa rareté : ${Object.entries(RAR).map(([k,r])=>`${r.name} (${COL_DECKS.filter(d=>d.rar===k).map(d=>d.name).join(', ')})`).join(' · ')}. Carte en double : +${CARD_DUP.c} à +${CARD_DUP.l} jetons. Un objet déjà possédé est converti en jetons. Tout est uniquement cosmétique : aucun avantage en partie.</p></section>`;
+    const buyBtn=(p,big)=>!p.vip&&S.profile.freePacks>0?`<button class="pk-buy free${big?' big':''}" data-action="freePack" data-v="${p.id}">🎁 Ouvrir ${Math.min(packQty(p.id),S.profile.freePacks)} gratuit${Math.min(packQty(p.id),S.profile.freePacks)>1?'s':''}<small>${S.profile.freePacks} offert${S.profile.freePacks>1?'s':''}</small></button>`
+      :`<button class="pk-buy${big?' big':''}${w.coins<p.price*packQty(p.id)?' poor':''}" data-action="buyPack" data-v="${p.id}">Ouvrir${packQty(p.id)>1?' ×'+packQty(p.id):''}<span class="pk-price"><i class="coin-i"></i>${fmt(p.price*packQty(p.id))}</span></button>`;
+    const qtyH=p=>`<div class="pk-qty" role="group" aria-label="Nombre de packs">${[1,2,3,4,5].map(n=>`<button class="qb${packQty(p.id)===n?' on':''}" data-action="packQty" data-v="${p.id}:${n}" aria-pressed="${packQty(p.id)===n}">×${n}</button>`).join('')}</div>`;
+    const chips=p=>[`${p.n} ${p.bgs?(p.n>1?'fonds':'fond animé'):p.cards?'cartes':'objets'}`,p.odds?`${p.odds.l} % Légendaire`:p.cards?'Pour finir tes jeux':'Dos, tapis ou cartes'].map(t=>`<span class="pk-chip">${t}</span>`).join('');
+    const fp=PACKS.find(x=>x.vip&&x.cards)||PACKS[0];
+    body=`<section class="pk-hero pk-${fp.id}"><span class="pk-rays" aria-hidden="true"></span><div class="pk-hero-art">${boosterHTML(fp,'lg')}</div>
+      <div class="pk-hero-txt"><span class="pk-k">★ Pack vedette</span><h3>${fp.name.replace('Pack ','')}</h3><p>${fp.desc}</p><div class="pk-chips">${chips(fp)}</div>${qtyH(fp)}${buyBtn(fp,true)}</div></section>
+      <div class="packs pk2">${PACKS.filter(p=>p!==fp).map(p=>`<div class="pack pk-card pk-${p.id}${p.vip?' vip':''}">${p.vip?'<span class="pk-ribbon">VIP</span>':''}<div class="pk-art">${boosterHTML(p,'sm')}</div><div class="pk-body"><h3>${p.name.replace('Pack ','')}</h3><p>${p.desc}</p><div class="pk-chips">${chips(p)}</div>
+      ${qtyH(p)}${buyBtn(p)}</div></div>`).join('')}</div>
+      <section class="pk-odds"><p class="label">Chances par objet</p>
+      ${Object.entries(RAR).map(([k,r])=>{const v=PACKS.find(x=>x.vip).odds[k];return `<div class="od-row r-${k}"><i class="rar-gem"></i><b>${r.name}</b><div class="od-bars"><span class="od-b"><i style="width:${r.w}%"></i><em>${r.w} %</em></span><span class="od-b vip"><i style="width:${v}%"></i><em>${v} %</em></span></div><span class="od-dup">+${r.dup}</span></div>`}).join('')}
+      <div class="od-leg"><span><i class="od-sw"></i>Soirée / Collection</span><span><i class="od-sw vip"></i>VIP</span><span>Doublon en jetons</span></div>
+      <details class="od-more"><summary>Tous les détails</summary><p class="note">Dans le Pack Soirée, chaque objet a 1 chance sur 2 d’être une carte de collection. Le VIP Cartes ne donne que des cartes, le VIP Objets que des dos de cartes et des tapis. Le Pack Fonds ne donne que des fonds d’appli (Rare 50 %, Épique 40 %, Légendaire 10 %). Le jeu de la carte est tiré parmi les collections de sa rareté : ${Object.entries(RAR).map(([k,r])=>`${r.name} (${COL_DECKS.filter(d=>d.rar===k).map(d=>d.name).join(', ')})`).join(' · ')}. Carte en double : +${CARD_DUP.c} à +${CARD_DUP.l} jetons. Un objet déjà possédé est converti en jetons. Tout est uniquement cosmétique : aucun avantage en partie.</p></details></section>`;
   }else if(S.shopTab==='offers'){
     const off=dailyOffers();
-    body=`<p class="note">4 objets en vente directe aujourd’hui. Ils changent chaque jour. Les objets Légendaires ne s’obtiennent que dans les packs.</p>
-    <div class="items">${off.map(it=>{const o=owns(it),pr=RAR[it.rar].price;
-      return `<div class="item r-${it.rar}${o?' owned':''}">${previewHTML(it)}<span class="name">${it.name}</span><span class="rar">${RAR[it.rar].name} · ${it.cat==='back'?'Dos de cartes':'Tapis'}</span>
-      ${o?'<button class="buy on" disabled>Déjà dans ta collection</button>':`<button class="buy" data-action="buyItem" data-v="${key(it)}">Acheter · ${fmt(pr)}</button>`}</div>`}).join('')}</div>`;
+    body=`<section class="of-head"><span class="of-clock" aria-hidden="true"></span><div><b>Nouvelles offres dans ${lh} h ${pad(lm)}</b><small>4 objets en vente directe, qui changent chaque jour. Les Légendaires ne s’obtiennent que dans les packs.</small></div></section>
+    <div class="items it2-grid">${off.map(it=>{const o=owns(it),pr=RAR[it.rar].price;
+      return `<div class="item it2 c-${it.cat} r-${it.rar}${o?' owned':''}"><div class="it-art">${artHTML(it)}${o?'<span class="it-eq" aria-label="Déjà à toi">✓</span>':''}</div>
+      <div class="it-foot"><span class="name">${it.name}</span><span class="it-rar">${RAR[it.rar].name} · ${it.cat==='back'?'Dos':'Tapis'}</span>
+      ${o?'<button class="buy on" disabled>Déjà à toi</button>':`<button class="pk-buy sm${w.coins<pr?' poor':''}" data-action="buyItem" data-v="${key(it)}"><span class="pk-price"><i class="coin-i"></i>${fmt(pr)}</span></button>`}</div></div>`}).join('')}</div>`;
   }else if(S.shopTab==='face'){
     const std=ITEMS.find(i=>i.cat==='face'&&i.def);
     body=`<p class="note">Chaque jeu se débloque quand tu as ses 54 cartes : 52 cartes et 2 jokers. Les cartes s’obtiennent une par une dans les packs.</p>
@@ -2530,8 +2618,8 @@ function renderShop(){
     ${op.out.some(o=>o.completed)?`<p class="shop-ok">Collection complète : le jeu ${op.out.filter(o=>o.completed).map(o=>o.it.name).join(', ')} est débloqué !</p>`:''}
     <p class="total">Solde : ${coinsHTML(w.coins)}</p><button class="primary" data-action="closePack">Continuer</button></div></div>`:'';
   return `<div class="topbar"><button class="small-btn" data-action="shopBack">← Retour</button><span class="t">Boutique</span>${coinsHTML(w.coins)}</div>
-  <button class="ghost" data-action="tab" data-v="collection" style="width:100%">Voir ma collection</button>
-  <div class="tabs" role="tablist">${tabs}</div>${S.shopMsg?`<p class="shop-msg">${esc(S.shopMsg)}</p>`:''}${body}
+  <div class="stabs" role="tablist">${tabs}</div>
+  <button class="sh-col" data-action="tab" data-v="collection"><span class="ci-back" aria-hidden="true"></span><span><b>Ma collection</b><small>${collect} / ${ITEMS.length} objets</small></span><span class="sh-go">›</span></button>${S.shopMsg?`<p class="shop-msg">${esc(S.shopMsg)}</p>`:''}${body}
   <p class="note">Gagne des jetons en montant de niveau : chaque niveau rapporte des jetons, et un Pack Soirée est offert tous les 5 niveaux. Jetons virtuels, aucun argent réel.</p>${tabbar('shop')}${overlay}`;
 }
 function shopAction(a,v){
