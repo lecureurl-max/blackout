@@ -1439,6 +1439,51 @@ details.list li b{color:var(--gold)}
 .of-clock{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--gold);position:relative;box-shadow:0 0 16px rgba(242,184,75,.5)}
 .of-clock::before,.of-clock::after{content:'';position:absolute;left:50%;bottom:50%;width:3px;border-radius:2px;background:var(--gold);transform-origin:bottom;translate:-50% 0}
 .of-clock::before{height:12px;animation:pkSpin 8s linear infinite}.of-clock::after{height:8px;rotate:120deg}
+
+/* ===== Classement épuré ===== */
+.rk2-badge{font-size:12px;font-weight:800;color:var(--muted)}
+.rk2-scope{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:rgba(0,0,0,.25);margin-bottom:8px}
+.rk2-scope button{padding:8px;border-radius:10px;border:0;background:none;color:var(--muted);font:800 13px Manrope,sans-serif;cursor:pointer}
+.rk2-scope button.on{background:rgba(255,255,255,.1);color:var(--ink)}
+.rk2-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(255,255,255,.1)}
+.rk2-tabs button{position:relative;display:grid;justify-items:center;gap:2px;padding:6px 2px 10px;border:0;background:none;color:var(--muted);font:800 12.5px Manrope,sans-serif;cursor:pointer;transition:color .15s}
+.rk2-tabs button span{font-size:18px;filter:grayscale(.8);opacity:.6;transition:.15s}
+.rk2-tabs button.on{color:var(--ink)}
+.rk2-tabs button.on span{filter:none;opacity:1}
+.rk2-tabs button.on::after{content:'';position:absolute;left:28%;right:28%;bottom:-1px;height:3px;border-radius:3px;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.rk2-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:10px 0 4px}
+.rk2-per{display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(0,0,0,.28)}
+.rk2-per button{padding:5px 12px;border:0;border-radius:99px;background:none;color:var(--muted);font:800 12px Manrope,sans-serif;cursor:pointer}
+.rk2-per button.on{background:var(--ink);color:#1b1026}
+.rk2-cap{font-size:11.5px;font-weight:700;color:var(--muted)}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:8px;margin:14px 0 6px}
+.pd{--m:var(--gold);position:relative;display:grid;justify-items:center;gap:3px;min-width:0;text-align:center}
+.pd2{--m:#cfd6e4}.pd3{--m:#e0a06a}
+.pd .hm-av.pd-av{width:52px;height:52px;font-size:20px;border:3px solid var(--m);box-shadow:0 0 18px -4px var(--m);color:#140b26}
+.pd1 .hm-av.pd-av{width:68px;height:68px;font-size:26px}
+.pd-crown{position:absolute;top:-20px;font-size:20px;filter:drop-shadow(0 2px 6px rgba(242,184,75,.7))}
+.pd-name{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13.5px;margin-top:4px}
+.pd.me .pd-name{color:var(--cyan)}
+.pd-v{font-family:var(--display);font-size:16px;line-height:1;color:var(--m)}
+.pd-v small{display:block;font-family:var(--body);font-size:10px;font-weight:700;color:var(--muted);margin-top:2px}
+.pd-rw{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:99px;background:rgba(242,184,75,.14);color:var(--gold)}
+.pd-rw .coin-i{width:11px;height:11px;margin-right:3px}
+.pd-step{display:grid;place-items:center;width:100%;margin-top:6px;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,color-mix(in srgb,var(--m) 30%,transparent),color-mix(in srgb,var(--m) 6%,transparent));border-top:2px solid color-mix(in srgb,var(--m) 70%,transparent)}
+.pd-step em{font-style:normal;font-family:var(--display);font-size:22px;color:var(--m);opacity:.9}
+.pd1 .pd-step{height:64px}.pd2 .pd-step{height:44px}.pd3 .pd-step{height:32px}
+.pd3 .pd-step em{font-size:17px}
+.rk2-me{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;margin:8px 0;background:linear-gradient(90deg,rgba(79,216,255,.16),rgba(79,216,255,.04));border:1.5px solid rgba(79,216,255,.45)}
+.rk2-pos{font-family:var(--display);font-size:17px;color:var(--cyan);min-width:2.6ch}
+.rk2-list{list-style:none;margin:6px 0 0;padding:4px 14px;border-radius:18px;background:rgba(14,9,28,.55);border:1px solid rgba(255,255,255,.07)}
+.rk2-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);min-width:0}
+.rk2-list li:last-child{border-bottom:0}
+.rk2-list li.me{margin:0 -14px;padding:10px 14px;background:rgba(79,216,255,.1)}
+.rk2-n{width:2.2ch;text-align:center;font-size:13px;font-weight:800;color:var(--muted);flex:none}
+.rk2-list .hm-av,.rk2-me .hm-av{width:34px;height:34px;font-size:13px;border:0}
+.rk2-who{flex:1;min-width:0;display:grid}
+.rk2-who b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk2-who small{font-size:11px;color:var(--muted);font-weight:600}
+.rk2-v{font-family:var(--display);font-size:16px;flex:none}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -3479,8 +3524,8 @@ function friendsRankHTML(f){
   const M=S.soc.model,me={uid:'me',name:S.profile.name,color:S.profile.color,lvl:myLevel(),photo:THUMB,v:f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.statsS.points|0,me:true};
   const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:f==='given'?p.card.gv:p.card.p)|0:0}))].sort((a,b)=>b.v-a.v);
   const tabs=`<div class="seg seg3 rk-tabs" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">🍺 Assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">🎁 Généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points">🥤 Sans alcool</button></div>`;
-  return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':f==='given'?'Qui a distribué le plus parmi tes amis.':'Les meilleurs scores sans alcool parmi tes amis.'}</p>${tabs}
-    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${f==='points'?(Math.abs(r.v)>1?'pièces':'pièce'):(r.v>1?'gorgées':'gorgée')}</small></span></li>`).join('')}</ol>`
+  return `${rkTabsHTML(f)}<div class="rk2-bar"><span class="rk2-cap">${f==='drank'?'Qui a bu le plus parmi tes amis':f==='given'?'Qui a distribué le plus parmi tes amis':'Les meilleurs gains sans alcool entre amis'}</span></div>
+    ${M.friends.length?rankBoard(L.map(r=>({...r,ph:r.me&&photoOK()?photoStyle():photoCss(r.photo)})),f,{click:true})
       :`<section class="focus soc-empty"><h2>Pas encore d’amis</h2><p class="status">Ajoute des amis dans l’onglet Amis pour vous comparer.</p></section>`}`;
 }
 function socProfileHTML(){
@@ -3733,6 +3778,19 @@ async function lbClaim(){
       saveProfile()}catch(e){}}
 }
 setTimeout(()=>{lbClaim()},6000);setInterval(()=>{lbClaim()},30*60000);
+/* ---- classement épuré : onglets, podium, ta position, liste ---- */
+const rkUnit=(v,f)=>f==='points'?(Math.abs(v)>1?'pièces':'pièce'):(v>1?'gorgées':'gorgée');
+function rkTabsHTML(f){return `<nav class="rk2-tabs" role="tablist">${[['drank','🍺','Assoiffés'],['given','🎁','Généreux'],['points','🥤','Sans alcool']].map(([k,e,l])=>`<button class="${f===k?'on':''}" data-action="rankTab" data-v="${k}" role="tab" aria-selected="${f===k}"><span>${e}</span>${l}</button>`).join('')}</nav>`}
+function rkAv(r,cls){return `<span class="hm-av ${cls||''}" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.ph||''}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span>`}
+function rankBoard(E,f,o){o=o||{};
+  const nm=r=>esc(String(r.name||'Joueur').slice(0,14)),cl=r=>o.click&&!r.me?` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`:'';
+  const top=E.slice(0,3),rest=E.slice(3),mi=E.findIndex(r=>r.me);
+  const pod=[1,0,2].filter(i=>top[i]).map(i=>{const r=top[i],rw=o.weekly&&LB_REW[i];return `<div class="pd pd${i+1}${r.me?' me':''}"${cl(r)}>${i===0?'<span class="pd-crown" aria-hidden="true">👑</span>':''}${rkAv(r,'pd-av')}
+    <b class="pd-name">${nm(r)}</b><span class="pd-v num">${fmt(r.v)}<small> ${rkUnit(r.v,f)}</small></span>${rw?`<span class="pd-rw"><i class="coin-i"></i>+${fmt(rw.c)}</span>`:''}<span class="pd-step"><em>${i+1}</em></span></div>`}).join('');
+  const meBar=mi>=3?`<div class="rk2-me"><span class="rk2-pos num">#${mi+1}</span>${rkAv(E[mi])}<span class="rk2-who"><b>Ta position</b><small>${mi===3?'Plus qu’une place pour le podium':`${fmt(E[2].v-E[mi].v)} ${rkUnit(E[2].v-E[mi].v,f)} du podium`}</small></span><span class="rk2-v num">${fmt(E[mi].v)}</span></div>`
+    :o.myVal>0&&mi<0?`<div class="rk2-me"><span class="rk2-pos">—</span>${rkAv({name:S.profile.name,color:S.profile.color,ph:photoOK()?photoStyle():''})}<span class="rk2-who"><b>Pas encore classé</b><small>Il faut entrer dans le top 100</small></span><span class="rk2-v num">${fmt(o.myVal)}</span></div>`:'';
+  return `<section class="podium">${pod}</section>${meBar}${rest.length?`<ol class="rk2-list" start="4">${rest.map((r,k)=>`<li class="${r.me?'me':''}"${cl(r)}><span class="rk2-n num">${k+4}</span>${rkAv(r)}<span class="rk2-who"><b>${nm(r)}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk2-v num">${fmt(r.v)}</span></li>`).join('')}</ol>`:''}`;
+}
 function rankRow(r,i,f){
   const me=r.id===CLOUD.uid,n=String(r.name||'Joueur').slice(0,14),c=AV_COLS[Math.abs(r.color|0)%6],v=Math.max(0,r[f]|0),l=Math.max(1,Math.min(MAX_LVL,r.lvl|0));
   const av=me&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${c};${photoCss(r.photo)}">${esc((n[0]||'?').toUpperCase())}</span>`;
@@ -3744,9 +3802,9 @@ function renderRank(embedded){
   const weekly=!!window.BLKLB&&f!=='drank'&&S.rankPeriod!=='all';
   if(weekly&&!CLOUD.wlists[f]&&CLOUD.ready)loadWeek(f);
   const scope=window.BLKSOC&&embedded&&S.soc.model&&S.rankScope==='friends'?'friends':'world';
-  const scopeSeg=window.BLKSOC&&embedded&&S.soc.model?`<div class="seg rk-scope" role="tablist"><button class="${scope==='world'?'on':''}" data-action="rankScope" data-v="world">🌍 Mondial</button><button class="${scope==='friends'?'on':''}" data-action="rankScope" data-v="friends">👥 Entre amis</button></div>`:'';
+  const scopeSeg=window.BLKSOC&&embedded&&S.soc.model?`<div class="rk2-scope" role="tablist"><button class="${scope==='world'?'on':''}" data-action="rankScope" data-v="world">🌍 Mondial</button><button class="${scope==='friends'?'on':''}" data-action="rankScope" data-v="friends">👥 Entre amis</button></div>`:'';
   const tabs=`<div class="seg seg3 rk-tabs" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">🍺 Assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">🎁 Généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points" role="tab" aria-selected="${f==='points'}">🥤 Sans alcool</button></div>`;
-  const period=window.BLKLB&&f!=='drank'?`<div class="seg rk-period" role="tablist"><button class="${weekly?'on':''}" data-action="rankPeriod" data-v="week">🏆 Cette semaine</button><button class="${weekly?'':'on'}" data-action="rankPeriod" data-v="all">Depuis toujours</button></div>`:'';
+  const period=window.BLKLB&&f!=='drank'?`<button class="${weekly?'on':''}" data-action="rankPeriod" data-v="week">Semaine</button><button class="${weekly?'':'on'}" data-action="rankPeriod" data-v="all">Toujours</button>`:'';
   let body;
   if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.</p></section>`;
   else if(!CLOUD.ready)body=`<p class="status">Connexion au classement…</p>`;
@@ -3758,16 +3816,15 @@ function renderRank(embedded){
     const myVal=weekly?(f==='given'?W.given:W.points):f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.statsS.points;
     body=!loaded&&!list.length?`<p class="status">${CLOUD.slow?'Le classement ne répond pas pour le moment. Réessaie plus tard.':'Chargement du classement…'}</p>`
       :!list.length?`<section class="focus"><h2>Personne n’est encore classé</h2><p class="status">Joue une manche pour apparaître dans le classement.</p></section>`
-      :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':f==='given'?'gorgées distribuées':'pièces gagnées'} : pas encore dans le top 100.</p>`:''}`;
-    if(weekly)body=rewardBannerHTML(f)+body;
+      :rankBoard(list.map(r=>{const me=r.id===CLOUD.uid;return {uid:r.id,name:r.name,color:r.color,lvl:r.lvl,me,v:Math.max(0,r[f]|0),ph:me&&photoOK()?photoStyle():photoCss(r.photo)}}),f,{weekly,myVal});
     if(CLOUD.slow&&list.length)body=`<p class="note">Le classement peut ne pas être à jour.</p>`+body;
   }
   if(scope==='friends')return scopeSeg+friendsRankHTML(f);
-  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':f==='given'?(weekly?'Les joueurs qui ont distribué le plus de gorgées cette semaine.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'):(weekly?'Les plus grosses gains au blackjack sans alcool cette semaine : les pièces perdues sont déduites.':'Les plus gros gains au blackjack sans alcool : les pièces perdues sont déduites.')}</p>
-  ${tabs}${period}${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}
-  <p class="note">Tous les joueurs de BLACKOUT sont classés avec leur pseudo et leur niveau. Ton score se met à jour à chaque fin de manche.</p>`;
+  const cap=f==='drank'?'Gorgées bues depuis les débuts':f==='given'?'Gorgées distribuées':'Pièces gagnées au blackjack, pertes déduites';
+  const inner=scopeSeg+rkTabsHTML(f)+`<div class="rk2-bar">${period?`<div class="rk2-per">${period}</div>`:''}<span class="rk2-cap">${cap}${weekly?` · fin dans ${weekLeft()}`:''}</span></div>
+  ${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}`;
   if(embedded)return inner;
-  return `<div class="topbar"><span class="t">Classement</span><span class="badge">Mondial</span></div>${inner}
+  return `<div class="topbar"><span class="t">Classement</span><span class="rk2-badge">🌍 Mondial</span></div>${inner}
   ${tabbar('rank')}`;
 }
 
