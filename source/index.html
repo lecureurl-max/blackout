@@ -1229,7 +1229,11 @@ const rules=()=>S.mode==='party'; /* règles spéciales : PARTY uniquement */
 const has=id=>rules()&&S.r&&S.r.id===id;
 const N=i=>esc(S.players[i].name);
 const andList=a=>a.map(N).join(' et ');
-const gs=n=>`${n} gorgée${n>1?'s':''}`;
+const sober=()=>S.mode==='classic'&&!!S.sober;
+const gs=n=>sober()?`${n} point${n>1?'s':''}`:`${n} gorgée${n>1?'s':''}`;
+const pts=n=>`${n>0?'+':n<0?'−':''}${Math.abs(n)} point${Math.abs(n)>1?'s':''}`;
+function soberHTML(){return `<section><p class="label">Version</p><div class="opts"><button class="opt${S.sober?'':' on'}" data-action="soberSet" data-v="0" aria-pressed="${!S.sober}">🍺 Avec alcool</button><button class="opt${S.sober?' on':''}" data-action="soberSet" data-v="1" aria-pressed="${!!S.sober}">🥤 Sans alcool</button></div>
+  <p class="note">${S.sober?'On joue aux points : gagné +ta mise, Blackjack +le double, perdu −ta mise. Le meilleur score gagne la partie.':'On joue aux gorgées : perdu tu bois ta mise, gagné tu la distribues.'}</p></section>`}
 
 /* ---------- Les 26 règles PARTY ---------- */
 const RULES=[
@@ -1461,7 +1465,9 @@ function resolve(){
       if(r==='win'||r==='bj')p.stats.wins++;if(r==='bj')p.stats.bj++;if(r==='bust')p.stats.busts++;
       if(party()){
         const tag=p.hands.length>1?` (main ${p.hands.indexOf(h)+1})`:'';
-        if(r==='bj')give(i,h.bet*2,'Blackjack : mise doublée'+tag);
+        if(sober()){const d=r==='bj'?h.bet*2:r==='win'?h.bet:(r==='lose'||r==='bust')?-h.bet:0;
+          if(d)p.log.push({t:'pts',n:d,why:(r==='bj'?'Blackjack':r==='win'?'Main gagnée':r==='bust'?'Bust':'Main perdue')+tag})}
+        else if(r==='bj')give(i,h.bet*2,'Blackjack : mise doublée'+tag);
         else if(r==='win')give(i,h.bet,'Main gagnée'+tag);
         else if(r==='lose')drink(i,h.bet,'Main perdue'+tag);
         else if(r==='bust')drink(i,h.bet,'Bust'+tag);
@@ -1471,7 +1477,7 @@ function resolve(){
   });
   if(rules())ruleEffects();
   if(S.mode==='blackout')blackoutEffects();
-  S.players.forEach((p,i)=>{p.drinkRound=sum(i,'drink');p.giveRound=sum(i,'give');p.sips+=p.drinkRound;p.given+=p.giveRound});
+  S.players.forEach((p,i)=>{p.drinkRound=sum(i,'drink');p.giveRound=sum(i,'give');p.sips+=p.drinkRound;p.given+=p.giveRound;p.ptsRound=sum(i,'pts');p.points=(p.points|0)+p.ptsRound});
   const bjs=S.players.reduce((a,p)=>a+p.hands.filter(h=>h.result==='bj').length,0);
   grantXP(S.players[profileIndex()]);
   S.resolved=true;
@@ -1560,7 +1566,7 @@ const MODE_NAME={classic:'Classique',party:'PARTY',blackout:'BLACKOUT'};
 const crown=i=>rules()&&S.king===i?'<span class="crown">ROI/REINE</span>':'';
 
 function topbar(){
-  return `<div class="topbar"><span class="t">Manche ${S.round}/${rules()?S.partyTotal:S.maxRounds}</span><span class="badge">${MODE_NAME[S.mode]} · ${S.bjRule==='fr'?'FR':'US'}</span>
+  return `<div class="topbar"><span class="t">Manche ${S.round}/${rules()?S.partyTotal:S.maxRounds}</span><span class="badge">${MODE_NAME[S.mode]}${sober()?' · 🥤':''} · ${S.bjRule==='fr'?'FR':'US'}</span>
   <span class="tb-r"><button class="small-btn snd-btn" data-action="sndToggle" aria-label="${SND.pref.music?'Couper la musique':'Remettre la musique'}">${SND.pref.music?'♫':'♫̸'}</button><button class="small-btn${S.confirmQuit?' warn':''}" data-action="quit">${S.confirmQuit?'Quitter ?':'Menu'}</button></span></div>`;
 }
 function customHTML(){
@@ -1880,9 +1886,9 @@ function resultFocus(){
       ${party()?`<span></span>`:`<span class="delta num ${p.delta>0?'pos':p.delta<0?'neg':'zero'}">${p.delta>0?'+':''}${fmt(p.delta)}</span>`}
       <div class="tags">${p.hands.map(h=>`<span class="pill p-${h.result}">${LABEL[h.result]} · ${handValue(h.cards).total}</span>`).join('')}</div>
       ${party()?'':`<span class="num" style="text-align:right;color:var(--muted);font-size:13px">${fmt(p.chips)} jetons</span>`}
-      ${party()?`<div class="ledger">${p.drinkRound?`<span class="drink">Bois ${p.drinkRound}</span>`:''}${p.giveRound?`<span class="give">Distribue ${p.giveRound}</span>`:''}${!p.drinkRound&&!p.giveRound?'<span class="note">Rien cette manche</span>':''}</div>
+      ${sober()?`<div class="ledger">${p.ptsRound?`<span class="${p.ptsRound>0?'give':'drink'}">${pts(p.ptsRound)}</span>`:'<span class="note">Rien cette manche</span>'}</div>${p.log.length?`<ul class="why">${p.log.map(e=>`<li>${e.t==='pts'?`${pts(e.n)} · ${esc(e.why)}`:esc(e.why)}</li>`).join('')}</ul>`:''}`:party()?`<div class="ledger">${p.drinkRound?`<span class="drink">Bois ${p.drinkRound}</span>`:''}${p.giveRound?`<span class="give">Distribue ${p.giveRound}</span>`:''}${!p.drinkRound&&!p.giveRound?'<span class="note">Rien cette manche</span>':''}</div>
         ${p.log.length?`<ul class="why">${p.log.map(e=>`<li>${e.t==='info'?esc(e.why):`${e.t==='drink'?(e.n>0?'Boit':'Annule'):'Distribue'} ${Math.abs(e.n)} · ${esc(e.why)}`}</li>`).join('')}</ul>`:''}`:''}
-      <span class="sub num">${p.stats.wins} victoire${p.stats.wins>1?'s':''} · ${p.stats.bj} blackjack${p.stats.bj>1?'s':''} · ${p.stats.busts} bust${p.stats.busts>1?'s':''}${party()?` · ${p.sips} bues · ${p.given} distribuées`:''}</span></div>`).join('')}
+      <span class="sub num">${p.stats.wins} victoire${p.stats.wins>1?'s':''} · ${p.stats.bj} blackjack${p.stats.bj>1?'s':''} · ${p.stats.busts} bust${p.stats.busts>1?'s':''}${sober()?` · score ${p.points|0}`:party()?` · ${p.sips} bues · ${p.given} distribuées`:''}</span></div>`).join('')}
     </div>${extra}`;
 }
 function seatHideFn(i){
@@ -2366,6 +2372,14 @@ function renderEnd(){
   const P=S.players.map((p,i)=>({i,...p}));
   const best=(f,label,unit)=>{const top=Math.max(...P.map(f));if(top<=0)return '';const w=P.filter(p=>f(p)===top);
     return `<div class="award"><span class="label" style="margin:0">${label}</span><b>${w.map(p=>N(p.i)).join(', ')}</b><span class="num">${top} ${top>1?unit[1]:unit[0]}</span></div>`};
+  if(sober()){const rk=[...P].sort((a,b)=>(b.points|0)-(a.points|0)||b.stats.wins-a.stats.wins);
+    return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${S.round} manches</span><span></span></div>
+    <section class="end-hero"><h2>🏆 ${N(rk[0].i)} gagne !</h2><p class="status">${S.round} manches jouées en Classique sans alcool, avec ${rk[0].points|0} points.</p></section>
+    <section class="awards">${best(p=>p.points|0,'Meilleur score',['point','points'])}${best(p=>p.stats.wins,'Le plus chanceux',['victoire','victoires'])}${best(p=>p.stats.bj,'Roi du Blackjack',['blackjack','blackjacks'])}</section>
+    <section class="focus"><p class="label" style="margin:0">Classement (le plus de points en tête)</p>
+    <div class="scroll-x"><table class="end-table"><thead><tr><th>#</th><th>Joueur</th><th>Points</th><th>Vict.</th><th>BJ</th><th>Busts</th></tr></thead>
+    <tbody>${rk.map((p,k)=>`<tr><td>${k+1}</td><td>${N(p.i)}</td><td>${p.points|0}</td><td>${p.stats.wins}</td><td>${p.stats.bj}</td><td>${p.stats.busts}</td></tr>`).join('')}</tbody></table></div></section>
+    <div class="dock"><button class="primary" data-action="replay">Rejouer avec les mêmes joueurs</button><button class="small-btn" data-action="menu">Retour au menu</button></div>`}
   const rank=[...P].sort((a,b)=>a.sips-b.sips||b.given-a.given);
   return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${S.round} manches</span><span></span></div>
   <section class="end-hero"><h2>Bilan de la soirée</h2><p class="status">${S.round} manches jouées en mode ${MODE_NAME[S.mode]}.${rules()?' Les règles sont toutes sorties 2 fois.':''}</p></section>
@@ -2438,7 +2452,7 @@ function BO_RULES(){
 }
 function sheetHTML(){
   if(!S.sheet)return '';
-  const sips=stepperHTML('defbet',S.defBet,1,MAX_SIPS,S.defBet>1?'gorgées par main':'gorgée par main');
+  const sips=stepperHTML('defbet',S.defBet,1,MAX_SIPS,S.sheet==='classic'&&S.sober?(S.defBet>1?'points par main':'point par main'):(S.defBet>1?'gorgées par main':'gorgée par main'));
   const payout=`<p class="note">Perdu : tu bois ta mise. Gagné : tu la distribues. Blackjack : tu distribues le double. Égalité : rien.</p>`;
   let title,body,cta='';const ns=netSheet();
   if(ns){title=ns.title;body=ns.body;cta=ns.cta}
@@ -2446,7 +2460,7 @@ function sheetHTML(){
   else if(S.sheet==='classic'){title='Classique';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
-      <section><p class="label">Mise de chaque joueur</p>${sips}</section>${anonHTML()}${bjRuleHTML()}${payout}`;
+      ${soberHTML()}<section><p class="label">Mise de chaque joueur</p>${sips}</section>${S.sober?'':anonHTML()}${bjRuleHTML()}${S.sober?'<p class="note">Gagné : +ta mise. Blackjack : +le double. Perdu : −ta mise. Égalité : rien.</p>':payout}`;
     cta=`<button class="primary" data-action="start">Lancer · ${cleanNames().length} joueur${cleanNames().length>1?'s':''}</button>`;}
   else if(S.sheet==='blackout'){title='BLACKOUT';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
@@ -2486,7 +2500,7 @@ function renderSetup(){
       <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PARTY</h2><p>Une règle folle tirée à chaque manche. 26 règles à découvrir.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
       ${fanHTML([['A','♥'],['K','♠'],['Q','♦']])}</button>
     <button class="hm-mode classic" data-action="sheet" data-v="classic"><span class="hm-blob" style="width:140px;height:140px;right:-40px;bottom:-70px"></span>
-      <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta"><span>1 à 6 joueurs</span><span>Bilan de fin</span></span></span>
+      <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta"><span>1 à 6 joueurs</span><span>🥤 Sans alcool possible</span></span></span>
       ${fanHTML([['10','♣'],['A','♥']],'<em class="hm-chip"><i>BJ</i></em>')}</button>
     <button class="hm-mode blackout" data-action="sheet" data-v="blackout"><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
       <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Nouveau</span><h2>BLACKOUT</h2><p>34 cartes à pouvoirs mélangées au paquet. Gare aux cartes maudites.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
@@ -2595,13 +2609,13 @@ const cs=c=>c.r+c.s+(c.bo?'!':c.sp?'*':'');
 function snapshot(){
   const r=S.r;
   return {host:true,code:NET.code,seats:NET.seats.map(s=>({n:s.name,p:s.peer,off:!!s.off,l:s.lvl||1})),
-    ph:S.phase,mode:S.mode,round:S.round,max:S.maxRounds,pt:S.partyTotal|0,inv:!!S.inverted,bet:S.defBet,order:S.order,turn:S.turn,toast:S.toast,king:S.king,custom:S.custom,duel:S.duel,rr:!!S.ruleReveal,mirror:S.mirror,rc:S.ruleTimes||1,bjr:S.bjRule,ad:S.anonDist?1:0,bp:(S.bpending||[]).map(x=>[x.id,x.owner,x.code,x.n,x.k,x.kind==='curse'?1:0]),hp:S.handPause?{p:S.handPause.p,h:S.handPause.h,k:S.handPause.kind,t:S.handPause.total,l:Math.max(0,S.handPause.until-Date.now())}:null,df:S.dealerFlash||null,
+    ph:S.phase,mode:S.mode,round:S.round,max:S.maxRounds,pt:S.partyTotal|0,inv:!!S.inverted,bet:S.defBet,order:S.order,turn:S.turn,toast:S.toast,king:S.king,custom:S.custom,duel:S.duel,rr:!!S.ruleReveal,mirror:S.mirror,rc:S.ruleTimes||1,bjr:S.bjRule,ad:S.anonDist?1:0,sb:S.sober?1:0,bp:(S.bpending||[]).map(x=>[x.id,x.owner,x.code,x.n,x.k,x.kind==='curse'?1:0]),hp:S.handPause?{p:S.handPause.p,h:S.handPause.h,k:S.handPause.kind,t:S.handPause.total,l:Math.max(0,S.handPause.until-Date.now())}:null,df:S.dealerFlash||null,
     left:S.phase==='play'&&S.deadline?Math.max(0,S.deadline-Date.now()):0,
     r:r?{id:r.id,a:r.a,b:r.b,ch:r.ch,th:r.thieves,jk:r.jokers,sec:S.phase==='result'?r.secret:null}:null,
     st:S.steal?{k:S.steal.k,step:S.steal.step,v:S.steal.victim,ci:S.steal.ci}:null,
     d:{c:S.dealer.cards.map(cs),h:S.dealer.hidden,x:!!S.dealer.extra},
-    P:S.players.map(p=>({n:p.name,s:p.sips,g:p.given,st:[p.stats.rounds,p.stats.wins,p.stats.bj,p.stats.busts],dr:p.drinkRound||0,gr:p.giveRound||0,
-      rv:p.recv|0,dd:p.distDone?1:0,da:p.distDone&&!anonOn()?p.dist:null,sh:p.shields||[],cu:p.curse|0,lg:(p.log||[]).map(e=>e.from>=0?[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why,e.from]:[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why]),b:p.bonus?[cs(p.bonus.card),p.bonus.done?1:0]:null,j:p.hasJoker?(p.jokerUsed?2:1):0,fa:p.firstAct||null,
+    P:S.players.map(p=>({n:p.name,s:p.sips,g:p.given,pt:p.points|0,pr:p.ptsRound|0,st:[p.stats.rounds,p.stats.wins,p.stats.bj,p.stats.busts],dr:p.drinkRound||0,gr:p.giveRound||0,
+      rv:p.recv|0,dd:p.distDone?1:0,da:p.distDone&&!anonOn()?p.dist:null,sh:p.shields||[],cu:p.curse|0,lg:(p.log||[]).map(e=>e.from>=0?[e.t==='drink'?1:e.t==='info'?2:0,e.n,e.why,e.from]:[e.t==='drink'?1:e.t==='info'?2:e.t==='pts'?3:0,e.n,e.why]),b:p.bonus?[cs(p.bonus.card),p.bonus.done?1:0]:null,j:p.hasJoker?(p.jokerUsed?2:1):0,fa:p.firstAct||null,
       H:p.hands.map(h=>({c:h.cards.map(cs),bet:h.bet,f:(h.done?1:0)|(h.bust?2:0)|(h.split?4:0)|(h.don?8:0)|(h.doubled?16:0)|(h.jokerPrompt?32:0)|(h.lastHit?64:0),r:h.result||0}))}))};
 }
 function broadcast(now){
@@ -2639,7 +2653,7 @@ function applySnap(d){
   NET.mySeat=NET.seats.findIndex(s=>s.peer&&s.peer===NET.peer);
   if(NET.mySeat<0&&NET.myName)NET.mySeat=-1;
   S.mode=['classic','blackout'].includes(d.mode)?d.mode:'party';S.round=d.round|0;S.maxRounds=d.max|0;S.partyTotal=d.pt|0;S.inverted=!!d.inv;S.defBet=d.bet|0;S.order=d.order||[];S.turn=d.turn||{p:-1,h:0};
-  S.toast=d.toast||'';S.king=d.king??-1;S.custom=d.custom||[];S.duel=d.duel??-1;S.ruleReveal=!!d.rr;S.mirror=d.mirror||null;S.ruleTimes=d.rc===2?2:1;S.bjRule=d.bjr==='fr'?'fr':'us';S.anonDist=!!d.ad;S.bpending=Array.isArray(d.bp)?d.bp.filter(x=>POW[x[2]]).map(x=>({id:x[0]|0,owner:x[1]|0,code:x[2],n:x[3]|0,k:x[4]|0,kind:x[5]?'curse':'pen',why:POW[x[2]].n})):[];S.bpSel=S.bpSel||{};S.handPause=d.hp&&['bust','bj','21','stop'].includes(d.hp.k)?{p:d.hp.p|0,h:d.hp.h|0,kind:d.hp.k,total:d.hp.t|0,until:Date.now()+(+d.hp.l||0)}:null;S.dealerFlash=d.df==='bj'||d.df==='21'?d.df:null;
+  S.toast=d.toast||'';S.king=d.king??-1;S.custom=d.custom||[];S.duel=d.duel??-1;S.ruleReveal=!!d.rr;S.mirror=d.mirror||null;S.ruleTimes=d.rc===2?2:1;S.bjRule=d.bjr==='fr'?'fr':'us';S.anonDist=!!d.ad;S.sober=!!d.sb;S.bpending=Array.isArray(d.bp)?d.bp.filter(x=>POW[x[2]]).map(x=>({id:x[0]|0,owner:x[1]|0,code:x[2],n:x[3]|0,k:x[4]|0,kind:x[5]?'curse':'pen',why:POW[x[2]].n})):[];S.bpSel=S.bpSel||{};S.handPause=d.hp&&['bust','bj','21','stop'].includes(d.hp.k)?{p:d.hp.p|0,h:d.hp.h|0,kind:d.hp.k,total:d.hp.t|0,until:Date.now()+(+d.hp.l||0)}:null;S.dealerFlash=d.df==='bj'||d.df==='21'?d.df:null;
   if(d.round!==NET.lastRound){S.revealSpun=false;NET.lastRound=d.round;S.peekSeat=null}
   S.r=d.r?{id:d.r.id,a:d.r.a,b:d.r.b,ch:d.r.ch||{},thieves:d.r.th||[],jokers:d.r.jk||[],secret:d.r.sec}:null;
   S.steal=d.st?{k:d.st.k,step:d.st.step,victim:d.st.v,ci:d.st.ci}:null;
@@ -2647,7 +2661,7 @@ function applySnap(d){
   const dealing=d.ph==='dealt'&&S.phase!=='dealt';
   S.dealer={cards:fresh(d.d.c,dealing?null:prevD&&prevD.cards),hidden:!!d.d.h,extra:d.d.x?{r:'?',s:'?'}:null};
   S.players=(d.P||[]).map((p,i)=>{const op=prev&&prev[i];return {name:String(p.n),sips:p.s,given:p.g,stats:{rounds:p.st[0],wins:p.st[1],bj:p.st[2],busts:p.st[3]},
-    drinkRound:p.dr,giveRound:p.gr,shields:Array.isArray(p.sh)?p.sh.filter(x=>POW[x]):[],curse:p.cu|0,log:(p.lg||[]).map(e=>{const o={t:e[0]===2?'info':e[0]?'drink':'give',n:e[1],why:String(e[2]||'')};if(Number.isInteger(e[3]))o.from=e[3];return o}),
+    drinkRound:p.dr,giveRound:p.gr,points:p.pt|0,ptsRound:p.pr|0,shields:Array.isArray(p.sh)?p.sh.filter(x=>POW[x]):[],curse:p.cu|0,log:(p.lg||[]).map(e=>{const o={t:e[0]===3?'pts':e[0]===2?'info':e[0]?'drink':'give',n:e[1],why:String(e[2]||'')};if(Number.isInteger(e[3]))o.from=e[3];return o}),
     recv:p.rv|0,distDone:!!p.dd,dist:p.da&&typeof p.da==='object'?p.da:null,bonus:p.b?{card:parseCard(p.b[0]),done:!!p.b[1]}:null,hasJoker:p.j>0,jokerUsed:p.j===2,firstAct:p.fa,
     hands:p.H.map((h,k)=>{const oh=!dealing&&op&&op.hands[k];return {cards:fresh(h.c,oh&&oh.cards),bet:h.bet,done:!!(h.f&1),bust:!!(h.f&2),split:!!(h.f&4),don:!!(h.f&8),doubled:!!(h.f&16),jokerPrompt:!!(h.f&32),lastHit:!!(h.f&64),result:h.r||undefined}})}});
   if(d.ph==='result'&&NET.paidRound!==d.round){NET.paidRound=d.round;grantXP(S.players[NET.mySeat])}
@@ -2721,7 +2735,7 @@ function renderLobby(){
   const settings=host?`<section class="lobby-set"><p class="label">Mode</p><div class="lm-modes" role="radiogroup" aria-label="Mode de jeu">
       ${lm.map(([k,t,d,f])=>`<button class="hm-mode lm ${k}${S.mode===k?' on':''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${S.mode===k}"><span class="hm-txt"><h2 style="display:flex;align-items:center">${t}${S.mode===k?'<span class="lm-ok">✓</span>':''}</h2><p>${d}</p></span>${fanHTML(f)}</button>`).join('')}</div>
       ${S.mode!=='party'?`<p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}`:''}
-      <p class="label">Mise de chaque joueur</p>${stepperHTML('defbet',S.defBet,1,MAX_SIPS,S.defBet>1?'gorgées':'gorgée')}${S.mode==='classic'?anonHTML():''}${bjRuleHTML()}</section>`
+      ${S.mode==='classic'?soberHTML():''}<p class="label">Mise de chaque joueur</p>${stepperHTML('defbet',S.defBet,1,MAX_SIPS,sober()?(S.defBet>1?'points':'point'):(S.defBet>1?'gorgées':'gorgée'))}${S.mode==='classic'&&!S.sober?anonHTML():''}${bjRuleHTML()}</section>`
     :`<section class="lobby-set"><p class="label">Réglages de l’hôte</p><p class="status">${S.mode==='party'?'PARTY · une règle par manche':`${MODE_NAME[S.mode]} · ${S.maxRounds} manche${S.maxRounds>1?'s':''}`} · ${S.defBet} gorgée${S.defBet>1?'s':''} par main · règles ${S.bjRule==='fr'?'françaises':'américaines'}</p></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer le salon':'Quitter'}</button><span class="t">Salon</span><span class="badge">${NET.seats.length}/6</span></div>
   <section class="code-card"><p class="label">Code du salon</p><div class="code">${esc(NET.code)}</div>
@@ -3070,6 +3084,7 @@ function renderAch(){
   <section class="ach-list">${list}</section>${tabbar('profile')}`;
 }
 /* ---------- Social (appli) : amis, messages, invitations ---------- */
+try{S.sober=localStorage.getItem('blackout.sober')==='1'}catch(e){}
 S.soc={tab:'friends',model:null,state:'idle',chat:null,menu:false,msg:'',ok:false,code:'',busy:false};
 const SOC_ERR={format:'Un code ami ressemble à ABCD-1234.',notfound:'Aucun joueur avec ce code.',self:'C’est ton propre code 😄',already:'Vous êtes déjà amis.',pending:'Demande déjà envoyée, en attente de réponse.',blocked:'Impossible d’ajouter ce joueur.'};
 const socErr=e=>SOC_ERR[e&&e.code]||(/trop de messages/.test(String(e&&e.message))?'Doucement ! Attends un peu avant d’envoyer d’autres messages.':/relation|does not exist|schema cache/i.test(String(e&&e.message))?'Le Social n’est pas encore activé sur le serveur.':'Connexion impossible pour le moment.');
@@ -3615,6 +3630,7 @@ function handleAction(a,ds){
     case 'rounds':S.maxRounds=Math.min(50,Math.max(1,S.maxRounds+ +v));render();break;
     case 'roundsSet':S.maxRounds=+v;render();break;
     case 'anonSet':S.anonDist=v==='1';render();break;
+    case 'soberSet':S.sober=v==='1';try{localStorage.setItem('blackout.sober',S.sober?'1':'0')}catch(e){}render();break;
     case 'distOpen':S.distOpen=Object.assign({},S.distOpen,{[+ds.g]:true});render();break;
     case 'end':S.phase='end';render();break;
     case 'replay':S.autoDeal=true;startGame();break;
