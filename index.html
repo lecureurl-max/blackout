@@ -1224,6 +1224,7 @@ details.list li b{color:var(--gold)}
 .dq-btn{width:auto!important;padding:9px 12px!important;font-size:13px!important;min-height:0!important}
 .dq-bonus{margin-top:8px;border-style:dashed}.dq-bonus.ok{border-color:var(--gold);border-style:solid}.dq-bonus.got{opacity:.6}.dq-bonus>span{font-size:22px}.dq-bonus b{font-size:14px}.dq-bonus small{display:block;font-size:12px;color:var(--muted)}
 .rk-period{margin-top:-4px}
+.rk-tabs button{font-size:12.5px;padding-left:4px;padding-right:4px;white-space:nowrap}
 .lb-rew{display:grid;gap:8px;padding:12px;border-radius:16px;background:linear-gradient(135deg,rgba(242,184,75,.2),rgba(14,8,30,.7));border:1.5px solid rgba(242,184,75,.55);margin-bottom:10px}
 .lb-rew b{font-size:14px}.lb-rew>small{font-size:11px;color:var(--muted)}
 .lb-pods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
@@ -3197,7 +3198,7 @@ function renderSocial(){
 function friendsRankHTML(f){
   const M=S.soc.model,me={uid:'me',name:S.profile.name,color:S.profile.color,lvl:myLevel(),photo:THUMB,v:f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.stats.points|0,me:true};
   const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:f==='given'?p.card.gv:p.card.p)|0:0}))].sort((a,b)=>b.v-a.v);
-  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">Les plus généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points">🥤 Sans alcool</button></div>`;
+  const tabs=`<div class="seg seg3 rk-tabs" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">🍺 Assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">🎁 Généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points">🥤 Sans alcool</button></div>`;
   return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':f==='given'?'Qui a distribué le plus parmi tes amis.':'Les meilleurs scores sans alcool parmi tes amis.'}</p>${tabs}
     ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${f==='points'?(Math.abs(r.v)>1?'points':'point'):(r.v>1?'gorgées':'gorgée')}</small></span></li>`).join('')}</ol>`
       :`<section class="focus soc-empty"><h2>Pas encore d’amis</h2><p class="status">Ajoute des amis dans l’onglet Amis pour vous comparer.</p></section>`}`;
@@ -3440,7 +3441,7 @@ function renderRank(embedded){
   if(weekly&&!CLOUD.wlists[f]&&CLOUD.ready)loadWeek(f);
   const scope=window.BLKSOC&&embedded&&S.soc.model&&S.rankScope==='friends'?'friends':'world';
   const scopeSeg=window.BLKSOC&&embedded&&S.soc.model?`<div class="seg rk-scope" role="tablist"><button class="${scope==='world'?'on':''}" data-action="rankScope" data-v="world">🌍 Mondial</button><button class="${scope==='friends'?'on':''}" data-action="rankScope" data-v="friends">👥 Entre amis</button></div>`:'';
-  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points" role="tab" aria-selected="${f==='points'}">🥤 Sans alcool</button></div>`;
+  const tabs=`<div class="seg seg3 rk-tabs" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">🍺 Assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">🎁 Généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points" role="tab" aria-selected="${f==='points'}">🥤 Sans alcool</button></div>`;
   const period=window.BLKLB&&f!=='drank'?`<div class="seg rk-period" role="tablist"><button class="${weekly?'on':''}" data-action="rankPeriod" data-v="week">🏆 Cette semaine</button><button class="${weekly?'':'on'}" data-action="rankPeriod" data-v="all">Depuis toujours</button></div>`:'';
   let body;
   if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.</p></section>`;
