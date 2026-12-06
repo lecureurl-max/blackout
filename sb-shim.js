@@ -15,7 +15,7 @@
 
   const SCORE_F=['name','lvl','color','drank','given','photo'];
   const PH_RE=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;let NO_PHOTO=false;
-  const noPhotoCol=e=>/photo/i.test(String(e&&e.message||''));
+  const noPhotoCol=e=>/photo/i.test(String(e&&e.message||''));let NO_CARD=false;const noCardCol=e=>/card/i.test(String(e&&e.message||''));
   const db={
     doc(path){
       const p=String(path).split('/');
@@ -98,15 +98,19 @@
     async anon(){const u=await auth();return !!u.is_anonymous||!u.email},
     async me(prof){const u=await auth(),c=client();if(this._uid!==u.id){this._me=null;this._uid=u.id;this.unsubscribe()}
       const body={name:String(prof.name||'Joueur').slice(0,20),color:Math.abs(prof.color|0)%6,lvl:Math.max(1,Math.min(200,prof.lvl|0)),status:String(prof.status||'').slice(0,40),seen_at:new Date().toISOString()};
+      if(!NO_CARD&&prof.card)body.card=prof.card;
       if(!NO_PHOTO)body.photo=typeof prof.photo==='string'&&prof.photo.length<16000&&PH_RE.test(prof.photo)?prof.photo:null;
       let {data,error}=await c.from('players').select('*').eq('uid',u.id).maybeSingle();if(error)throw error;
-      if(!data){for(let i=0;i<6&&!data;i++){let r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single();if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;delete body.photo;r=await c.from('players').insert({uid:u.id,code:genCode(),...body}).select().single()}if(!r.error)data=r.data;else if(!/duplicate|unique/i.test(r.error.message||''))throw r.error}}
-      else{let r=await c.from('players').update(body).eq('uid',u.id).select().single();if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;delete body.photo;r=await c.from('players').update(body).eq('uid',u.id).select().single()}if(!r.error)data=r.data}
+      const fix=async q=>{let r=await q();if(r.error&&noCardCol(r.error)){NO_CARD=true;delete body.card;r=await q()}if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;delete body.photo;r=await q()}return r};
+      if(!data){for(let i=0;i<6&&!data;i++){const code=genCode();const r=await fix(()=>c.from('players').insert({uid:u.id,code,...body}).select().single());if(!r.error)data=r.data;else if(!/duplicate|unique/i.test(r.error.message||''))throw r.error}}
+      else{const r=await fix(()=>c.from('players').update(body).eq('uid',u.id).select().single());if(!r.error)data=r.data}
+      this._card=JSON.stringify(body.card||null);
       this._me=data;return data},
     async lists(){const u=await auth(),c=client();
       const fr=await c.from('friendships').select('*');if(fr.error)throw fr.error;
       const ids=[...new Set((fr.data||[]).flatMap(f=>[f.a,f.b]).filter(x=>x!==u.id))];const players={};
-      if(ids.length){let r=await c.from('players').select(NO_PHOTO?'uid,name,color,lvl,code,status,seen_at':'uid,name,color,lvl,code,status,seen_at,photo').in('uid',ids);if(r.error&&noPhotoCol(r.error)){NO_PHOTO=true;r=await c.from('players').select('uid,name,color,lvl,code,status,seen_at').in('uid',ids)}for(const p of r.data||[])players[p.uid]=p}
+      if(ids.length){const cols=()=>'uid,name,color,lvl,code,status,seen_at'+(NO_PHOTO?'':',photo')+(NO_CARD?'':',card');let r=await c.from('players').select(cols()).in('uid',ids);
+        for(let k=0;k<2&&r.error;k++){if(noCardCol(r.error))NO_CARD=true;else if(noPhotoCol(r.error))NO_PHOTO=true;else break;r=await c.from('players').select(cols()).in('uid',ids)}for(const p of r.data||[])players[p.uid]=p}
       const ms=await c.from('messages').select('id,sender,receiver,body,kind,created_at,read_at').order('created_at',{ascending:false}).limit(500);
       return {me:u.id,friendships:fr.data||[],players,messages:ms.data||[],now:Date.now()}},
     async addByCode(code){const u=await auth(),c=client();code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(code.length!==8)throw {code:'format'};code=code.slice(0,4)+'-'+code.slice(4);
@@ -123,7 +127,10 @@
     async send(uid,body,kind){const r=await client().from('messages').insert({receiver:uid,body:String(body).slice(0,300),kind:kind||'text'});if(r.error)throw r.error},
     async markRead(uid){try{await client().rpc('mark_read',{p_other:uid})}catch(e){}},
     async report(uid,reason){const r=await client().from('reports').insert({reported:uid,reason:String(reason||'').slice(0,200)});if(r.error)throw r.error},
-    async heartbeat(status){if(!this._me)return;const u=await auth();try{await client().from('players').update({status:String(status||'').slice(0,40),seen_at:new Date().toISOString()}).eq('uid',u.id)}catch(e){}},
+    async heartbeat(status,card,prof){if(!this._me)return;const u=await auth();const up={status:String(status||'').slice(0,40),seen_at:new Date().toISOString()};
+      if(prof){up.name=String(prof.name||'Joueur').slice(0,20);up.lvl=Math.max(1,Math.min(200,prof.lvl|0));up.color=Math.abs(prof.color|0)%6}
+      const cs=JSON.stringify(card||null);if(card&&!NO_CARD&&cs!==this._card)up.card=card;
+      try{let r=await client().from('players').update(up).eq('uid',u.id);if(r.error&&noCardCol(r.error)){NO_CARD=true;delete up.card;r=await client().from('players').update(up).eq('uid',u.id)}if(!r.error&&up.card)this._card=cs}catch(e){}},
     async subscribe(cb){if(this._sub)return;const u=await auth(),c=client();
       this._sub=c.channel('soc:'+u.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'messages',filter:'receiver=eq.'+u.id},p=>cb('msg',p.new))
         .on('postgres_changes',{event:'*',schema:'public',table:'friendships'},p=>cb('fr',p.new||p.old)).subscribe()},

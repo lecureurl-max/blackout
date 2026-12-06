@@ -1201,6 +1201,12 @@ details.list li b{color:var(--gold)}
 .soc-react button:active{transform:scale(.9)}
 .soc-compose{display:flex;gap:8px;align-items:stretch}.soc-compose .txt{flex:1;min-width:0;font-size:16px}.soc-compose .primary{width:52px;padding:0;font-size:18px}
 .lobby-inv{display:grid;gap:8px}
+.soc-open{cursor:pointer;min-width:0}
+.rk-scope{margin-bottom:4px}
+.fp-hero{display:grid;justify-items:center;gap:6px;text-align:center}
+.fp-av{width:96px;height:96px;font-size:38px}.fp-av.on::after{width:18px;height:18px;right:4px;bottom:4px}
+.fp-st{font-size:13px;color:var(--muted)}.fp-st.on{color:var(--win)}
+.fp-items{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -1906,9 +1912,17 @@ function bjRuleHTML(){
 }
 /* ---------- Classique local : écran « duel + rail des joueurs » ---------- */
 const duelOn=()=>!rules()&&!NET.on&&['dealt','play','dealer'].includes(S.phase);
+var PEER_PH={},PH_SENT=0;
+function sendPhoto(){if(!window.BLKSOC||!NET.room||!THUMB||Date.now()-PH_SENT<1500)return;PH_SENT=Date.now();NET.room.emit('ph',{ph:THUMB}).catch(()=>{})}
+/* photo d'un joueur de la table (ou '' s'il n'en a pas) */
+function seatPhoto(i){
+  if(!NET.on)return i===0&&photoOK()?(THUMB||S.profile.photo):'';
+  if(i===NET.mySeat)return photoOK()?(THUMB||S.profile.photo):'';
+  const st=NET.seats[i];if(!st)return '';const peer=st.peer||(i===0?NET.hostPeer:null);return (peer&&PEER_PH[peer])||'';
+}
 function railAv(i){
   const nm=S.players[i].name;
-  if(i===0&&photoOK())return `<span class="du-av" style="${photoStyle()}"></span>`;
+  if(seatPhoto(i))return `<span class="du-av" style="${photoCss(seatPhoto(i))}"></span>`;
   return `<span class="du-av" style="background:${AV_COLS[(i===0?S.profile.color:i)%6]}">${esc((nm.trim()[0]||'?').toUpperCase())}</span>`;
 }
 function railTot(i){
@@ -2533,7 +2547,12 @@ async function joinRoom(code){
   const R=await roomApi();if(!R)throw {code:'not_granted'};
   const nr=await R.join('blackout-'+code.toLowerCase());
   NET.room=nr;NET.code=code;NET.on=true;
-  nr.on('hello',m=>{if(m.isMe&&m.sameTab){NET.peer=m.peer;return}if(NET.role==='host')hostHello(m)});
+  nr.on('hello',m=>{if(m.isMe&&m.sameTab){NET.peer=m.peer;return}if(NET.role==='host')hostHello(m);sendPhoto()});
+  /* photos des joueurs (appli) : chacun envoie sa miniature, et la renvoie quand quelqu'un arrive */
+  nr.on('ph',m=>{const ph=m.data&&m.data.ph;if(m.isMe||typeof ph!=='string'||!PHOTO_RE.test(ph)||ph.length>20000)return;if(PEER_PH[m.peer]!==ph){PEER_PH[m.peer]=ph;render()}});
+  setTimeout(sendPhoto,800);
+  /* on la renvoie de temps en temps : un message peut se perdre quand la table est très active */
+  const phT=setInterval(()=>{if(NET.room!==nr){clearInterval(phT);return}PH_SENT=0;sendPhoto()},6000);
   return nr;
 }
 /* ----- hôte ----- */
@@ -2692,7 +2711,7 @@ function netDecorate(){
 }
 /* ----- écrans du salon ----- */
 function seatList(){
-  return `<div class="seats-list">${NET.seats.map((s,i)=>`<div class="seat-row${s.off?' off':''}"><span class="hm-av" style="background:${AV_COLS[i%6]}">${esc((s.name[0]||'?').toUpperCase())}</span>
+  return `<div class="seats-list">${NET.seats.map((s,i)=>`<div class="seat-row${s.off?' off':''}"><span class="hm-av" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}">${esc((s.name[0]||'?').toUpperCase())}</span>
     <b>${esc(s.name)}</b><span class="lvl-chip">Niv. ${s.lvl||1}</span>${i===0?'<span class="pill-h">Hôte</span>':''}${i===NET.mySeat?'<span class="pill-me">Toi</span>':''}${s.off?'<span class="note">Déconnecté</span>':''}</div>`).join('')}
     ${Array.from({length:Math.max(0,2-NET.seats.length)},()=>`<div class="seat-row empty"><span class="hm-av">?</span><span class="note">En attente d’un joueur…</span></div>`).join('')}</div>`;
 }
@@ -2706,7 +2725,7 @@ function renderLobby(){
     :`<section class="lobby-set"><p class="label">Réglages de l’hôte</p><p class="status">${S.mode==='party'?'PARTY · une règle par manche':`${MODE_NAME[S.mode]} · ${S.maxRounds} manche${S.maxRounds>1?'s':''}`} · ${S.defBet} gorgée${S.defBet>1?'s':''} par main · règles ${S.bjRule==='fr'?'françaises':'américaines'}</p></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer le salon':'Quitter'}</button><span class="t">Salon</span><span class="badge">${NET.seats.length}/6</span></div>
   <section class="code-card"><p class="label">Code du salon</p><div class="code">${esc(NET.code)}</div>
-    ${host?`<button class="small-btn" data-action="copyCode">Copier le code</button><p class="note">Tes potes ouvrent BLACKOUT, choisissent « En ligne », puis « Rejoindre » avec ce code.</p>`:''}</section>
+    ${host?`${window.BLKSOC?'<button class="primary" data-action="shareRoom" style="margin-bottom:8px">Partager le lien du salon</button>':''}<button class="small-btn" data-action="copyCode">Copier le code</button><p class="note">Tes potes ouvrent BLACKOUT, choisissent « En ligne », puis « Rejoindre » avec ce code.</p>`:''}</section>
   <section><p class="label">Joueurs</p>${seatList()}</section>
   ${lobbyInviteHTML()}
   ${settings}
@@ -2731,7 +2750,7 @@ function netSheet(){
   const def=cleanName(S.profile.name||S.names[0]||'');
   if(S.sheet==='host')return {title:'Créer un salon',body:`<section><p class="label">Ton prénom</p><input class="txt" id="net-name" maxlength="14" value="${esc(def)}" autocomplete="off"></section><p class="note">Tu choisiras le mode et la mise dans le salon.</p>`,
     cta:`<button class="primary" data-action="netCreate" ${NET.busy?'disabled':''}>${NET.busy?'Création…':'Créer le salon'}</button>`};
-  if(S.sheet==='join')return {title:'Rejoindre un salon',body:`<section><p class="label">Code du salon</p><input class="txt code-in" id="net-code" maxlength="4" placeholder="ABCD" autocomplete="off" autocapitalize="characters"></section>
+  if(S.sheet==='join')return {title:'Rejoindre un salon',body:`<section><p class="label">Code du salon</p><input class="txt code-in" id="net-code" maxlength="4" placeholder="ABCD" autocomplete="off" autocapitalize="characters" value="${esc(S.joinCode||'')}"></section>
     <section><p class="label">Ton prénom</p><input class="txt" id="net-name" maxlength="14" value="${esc(def)}" autocomplete="off"></section>`,
     cta:`<button class="primary" data-action="netJoin" ${NET.busy?'disabled':''}>${NET.busy?'Connexion…':'Rejoindre'}</button>`};
   return null;
@@ -2863,7 +2882,7 @@ function makeThumb(){
   const src=photoOK()?S.profile.photo:'';if(!src){if(THUMB){THUMB='';thumbChanged()}return}
   const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=c.height=64;c.getContext('2d').drawImage(img,0,0,64,64);
     const t=c.toDataURL('image/jpeg',0.7);if(t!==THUMB&&PHOTO_RE.test(t)){THUMB=t;thumbChanged()}};img.src=src}
-function thumbChanged(){try{pushScore()}catch(e){}if(window.BLKSOC&&window.BLKSOC._me){window.BLKSOC._me=null;setTimeout(()=>socLoad(),300)}}
+function thumbChanged(){try{pushScore()}catch(e){}PH_SENT=0;sendPhoto();if(window.BLKSOC&&window.BLKSOC._me){window.BLKSOC._me=null;setTimeout(()=>socLoad(),300)}}
 setTimeout(makeThumb,1200);
 const photoCss=ph=>typeof ph==='string'&&ph.length<20000&&PHOTO_RE.test(ph)?`background-image:url(${ph});background-size:cover;background-position:center;color:transparent;`:'';
 function photoStyle(){return `background:${AV_COLS[S.profile.color%6]} url(${S.profile.photo}) center/cover no-repeat`}
@@ -3073,12 +3092,12 @@ async function socLoad(){
   try{
     if(await window.BLKSOC.anon()){S.soc.state='anon';S.soc.model=null}
     else{
-      if(!window.BLKSOC._me){const pl=await window.BLKSOC.me({name:S.profile.name,color:S.profile.color,lvl:myLevel(),status:socStatus(),photo:THUMB||''});S.soc.code=pl&&pl.code||''}
+      if(!window.BLKSOC._me){const pl=await window.BLKSOC.me({name:S.profile.name,color:S.profile.color,lvl:myLevel(),status:socStatus(),photo:THUMB||'',card:socCard()});S.soc.code=pl&&pl.code||''}
       const before=S.soc.model;S.soc.model=socModel(await window.BLKSOC.lists());S.soc.state='ok';
       window.BLKSOC.subscribe(socLive);
       if(S.soc.chat&&S.phase==='social'&&S.soc.model.unread(S.soc.chat)){window.BLKSOC.markRead(S.soc.chat);const c=S.soc.model.conv[S.soc.chat]||[];c.forEach(m=>{if(m.receiver===S.soc.model.me)m.read_at=m.read_at||new Date().toISOString()});S.soc.model.unreadTotal=S.soc.model.friends.reduce((n,f)=>n+S.soc.model.unread(f.uid),0)}
       if(!SOC_T)SOC_T=setInterval(()=>{if(!document.hidden)socLoad()},20000);
-      if(!SOC_HB)SOC_HB=setInterval(()=>{if(!document.hidden&&window.BLKSOC)window.BLKSOC.heartbeat(socStatus())},60000);
+      if(!SOC_HB)SOC_HB=setInterval(()=>{if(!document.hidden&&window.BLKSOC)window.BLKSOC.heartbeat(socStatus(),socCard(),{name:S.profile.name,lvl:myLevel(),color:S.profile.color})},60000);
     }
   }catch(e){S.soc.state='err';S.soc.msg=socErr(e);S.soc.ok=false}
   SOC_BUSY=false;
@@ -3091,6 +3110,10 @@ async function socLoad(){
     if(atEnd)socScroll()}
   else{const b=document.querySelector('.hm-tb[data-v=social]');if(b){b.querySelector('.tb-dot')?.remove();b.insertAdjacentHTML('beforeend',tbBadge('social'))}}
 }
+/* résumé public envoyé à ses amis : stats, médailles, objets */
+function socCard(){const P=S.profile,st=P.stats,w=S.wallet;
+  const best=ITEMS.filter(i=>!i.def&&!i.excl&&owns(i)).sort((a,b)=>'lerc'.indexOf(a.rar)-'lerc'.indexOf(b.rar)).slice(0,6).map(key);
+  return {g:st.games|0,r:st.rounds|0,w:st.wins|0,bj:st.bj|0,d:st.drank|0,gv:st.given|0,m:P.ach?medalCount(P):0,mt:medalTotal(),c:ITEMS.filter(i=>!i.def&&owns(i)).length,ct:ITEMS.filter(i=>!i.def).length,best,eq:{back:w.eq.back,felt:w.eq.felt,face:w.eq.face,bg:w.eq.bg||'base'}}}
 function socStatus(){return ['play','dealt','result','steal','end'].includes(S.phase)&&S.mode?`En partie ${MODE_NAME[S.mode]||''}`:S.phase==='lobby'?'Dans un salon':''}
 function socLive(kind,row){
   if(kind==='msg'&&row&&!(S.phase==='social'&&S.soc.chat===row.sender)){const f=S.soc.model&&S.soc.model.friends.find(x=>x.uid===row.sender);
@@ -3104,6 +3127,7 @@ const socInv=b=>{try{const d=JSON.parse(b);return d&&/^[A-Z0-9]{4}$/.test(d.code
 const canInvite=()=>NET.on&&NET.role==='host'&&S.phase==='lobby';
 function renderSocial(){
   const T=S.soc,M=T.model,msg=T.msg?`<p class="xf-msg${T.ok?' ok':''}" role="status">${esc(T.msg)}</p>`:'';
+  if(T.profile&&M)return socProfileHTML();
   if(T.chat&&M&&T.tab!=='rank')return socChatHTML();
   const seg=`<div class="seg seg3" role="tablist">${[['friends','Amis',M?M.incoming.length:0],['msgs','Messages',M?M.unreadTotal:0],['rank','Classement',0]].map(([k,l,n])=>`<button class="${T.tab===k?'on':''}" data-action="socTab" data-v="${k}" role="tab" aria-selected="${T.tab===k}" style="position:relative">${l}${n?`<i class="tb-dot seg-dot">${n}</i>`:''}</button>`).join('')}</div>`;
   let body='';
@@ -3115,7 +3139,7 @@ function renderSocial(){
       <form class="soc-add" data-form="soc-add"><input class="txt" id="soc-code" placeholder="Code d’un ami (ex. ABCD-1234)" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" aria-label="Code ami"><button class="primary" type="submit" ${T.busy?'disabled':''}>Ajouter</button></form>${msg}
       ${M.incoming.length?`<p class="label">Demandes reçues · ${M.incoming.length}</p>${M.incoming.map(p=>`<div class="soc-row">${socAv(p)}<div><b>${esc(p.name)}</b><small>Niv. ${p.lvl|0} · veut t’ajouter</small></div><div class="soc-act"><button class="small-btn ok" data-action="socAccept" data-v="${p.uid}" aria-label="Accepter">✓</button><button class="small-btn" data-action="socRemove" data-v="${p.uid}" aria-label="Refuser">✕</button></div></div>`).join('')}`:''}
       <p class="label">Amis · ${M.friends.length}</p>
-      ${M.friends.length?M.friends.map(p=>`<div class="soc-row">${socAv(p)}<div><b>${esc(p.name)}</b><small>${socSub(p)} · Niv. ${p.lvl|0}</small></div><div class="soc-act">${canInvite()?`<button class="small-btn pk" data-action="socInvite" data-v="${p.uid}">Inviter</button>`:''}<button class="small-btn" data-action="socChat" data-v="${p.uid}" aria-label="Écrire à ${esc(p.name)}">💬${M.unread(p.uid)?`<i class="tb-dot">${M.unread(p.uid)}</i>`:''}</button></div></div>`).join('')
+      ${M.friends.length?M.friends.map(p=>`<div class="soc-row">${socAv(p)}<div class="soc-open" data-action="socProfile" data-v="${p.uid}" role="button" tabindex="0"><b>${esc(p.name)}</b><small>${socSub(p)} · Niv. ${p.lvl|0}</small></div><div class="soc-act">${canInvite()?`<button class="small-btn pk" data-action="socInvite" data-v="${p.uid}">Inviter</button>`:''}<button class="small-btn" data-action="socChat" data-v="${p.uid}" aria-label="Écrire à ${esc(p.name)}">💬${M.unread(p.uid)?`<i class="tb-dot">${M.unread(p.uid)}</i>`:''}</button></div></div>`).join('')
         :`<p class="note">Pas encore d’amis : partage ton code ou tape celui d’un pote.</p>`}
       ${M.outgoing.length?`<p class="label">En attente · ${M.outgoing.length}</p>${M.outgoing.map(p=>`<div class="soc-row dim">${socAv(p)}<div><b>${esc(p.name)}</b><small>Demande envoyée</small></div><button class="small-btn" data-action="socRemove" data-v="${p.uid}">Annuler</button></div>`).join('')}`:''}
       ${M.blocked.length?`<p class="label">Bloqués · ${M.blocked.length}</p>${M.blocked.map(p=>`<div class="soc-row dim">${socAv(p)}<div><b>${esc(p.name)}</b><small>Bloqué</small></div><button class="small-btn" data-action="socRemove" data-v="${p.uid}">Débloquer</button></div>`).join('')}`:''}`;
@@ -3127,13 +3151,38 @@ function renderSocial(){
   }
   return `<div class="topbar"><span class="t">Social</span>${coinsHTML(S.wallet.coins)}</div>${seg}<section class="soc">${body}</section>${tabbar('social')}`;
 }
+function friendsRankHTML(f){
+  const M=S.soc.model,me={uid:'me',name:S.profile.name,color:S.profile.color,lvl:myLevel(),photo:THUMB,v:f==='drank'?S.profile.stats.drank:S.profile.stats.given,me:true};
+  const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:p.card.gv)|0:0}))].sort((a,b)=>b.v-a.v);
+  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">Les plus généreux</button></div>`;
+  return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':'Qui a distribué le plus parmi tes amis.'}</p>${tabs}
+    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${r.v>1?'gorgées':'gorgée'}</small></span></li>`).join('')}</ol>`
+      :`<section class="focus soc-empty"><h2>Pas encore d’amis</h2><p class="status">Ajoute des amis dans l’onglet Amis pour vous comparer.</p></section>`}`;
+}
+function socProfileHTML(){
+  const T=S.soc,M=T.model,p=M&&M.friends.find(f=>f.uid===T.profile);if(!p){T.profile=null;return renderSocial()}
+  const c=p.card||null,l=Math.max(1,p.lvl|0),stat=(v,lb)=>`<div class="pstat"><b class="num">${fmt(v|0)}</b><span>${lb}</span></div>`;
+  const it=k=>ITEMS.find(i=>key(i)===k),eq=c&&c.eq?[['back',c.eq.back],['felt',c.eq.felt],['bg',c.eq.bg]].map(([cat,id])=>ITEMS.find(i=>i.cat===cat&&i.id===id)).filter(Boolean):[];
+  const best=c&&Array.isArray(c.best)?c.best.map(it).filter(Boolean):[];
+  const pc=c&&c.mt?Math.round(c.m/c.mt*100):0;
+  return `<div class="topbar"><button class="small-btn" data-action="socBackProfile">← Amis</button><span class="t">Profil</span><span></span></div>
+  <section class="phero fp-hero"><span class="soc-av fp-av${p.online?' on':''}" style="background:${AV_COLS[Math.abs(p.color|0)%6]};${photoCss(p.photo)}">${esc(((p.name||'?')[0]||'?').toUpperCase())}</span>
+    <h2 class="pname">${esc(p.name)}</h2><span class="ptitle">Niveau ${l} · ${titleOf(l)}</span><small class="fp-st${p.online?' on':''}">${socSub(p)}</small>
+    <div class="xf-btns" style="width:100%"><button class="primary" data-action="socChat" data-v="${p.uid}">💬 Écrire</button>${canInvite()?`<button class="ghost" data-action="socInvite" data-v="${p.uid}">🎲 Inviter</button>`:`<button class="ghost" data-action="socFromProfileMenu" data-v="${p.uid}">⋯ Options</button>`}</div></section>
+  ${c?`<section><p class="label">Succès</p><div class="ach-card" style="cursor:default"><span class="ach-ring" style="--p:${pc}"><b>${pc}%</b></span><span class="ach-sum-t"><strong>${c.m} médaille${c.m>1?'s':''} sur ${c.mt}</strong><small>Collection : ${c.c} objets sur ${c.ct}</small></span><span></span></div></section>
+  <section><p class="label">Statistiques</p><div class="pstats">${stat(c.g,'parties')}${stat(c.r,'manches')}${stat(c.w,'mains gagnées')}${stat(c.bj,'blackjacks')}${stat(c.d,'gorgées bues')}${stat(c.gv,'gorgées distribuées')}</div></section>
+  ${eq.length?`<section><p class="label">Son style</p><div class="items fp-items">${eq.map(i=>`<div class="item r-${i.rar}">${previewHTML(i)}<span class="name">${i.name}</span><span class="rar">${CATS[i.cat]}</span></div>`).join('')}</div></section>`:''}
+  ${best.length?`<section><p class="label">Ses plus beaux objets</p><div class="items fp-items">${best.map(i=>`<div class="item r-${i.rar}">${previewHTML(i)}<span class="name">${i.name}</span><span class="rar">${RAR[i.rar].name}</span></div>`).join('')}</div></section>`:''}`
+  :`<p class="note">${esc(p.name)} doit rouvrir l’appli pour que son profil complet s’affiche ici.</p>`}
+  ${tabbar('social')}`;
+}
 function socChatHTML(){
   const T=S.soc,M=T.model,p=M.friends.find(f=>f.uid===T.chat);if(!p){T.chat=null;return renderSocial()}
   const L=M.conv[p.uid]||[],lastMine=[...L].reverse().find(m=>m.sender===M.me);
   const bub=m=>{const me=m.sender===M.me,inv=m.kind==='invite'?socInv(m.body):null;
     if(inv)return `<div class="soc-inv${me?' me':''}"><b>🎲 Invitation à jouer</b><span>${me?'Tu as invité':esc(p.name)+' t’invite'} dans un salon ${esc(MODE_NAME[inv.mode]||'')}${inv.n?` · ${inv.n}/6 joueurs`:''}</span>${me?`<small>${socTime(m.created_at)}</small>`:`<button class="primary" data-action="socJoin" data-v="${esc(inv.code)}">Rejoindre le salon ${esc(inv.code)}</button>`}</div>`;
     return `<div class="soc-b${me?' me':''}">${esc(m.body)}<small>${socTime(m.created_at)}${me&&m===lastMine&&m.read_at?' · Lu':''}</small></div>`};
-  return `<div class="soc-chat"><div class="soc-chead"><button class="small-btn" data-action="socBack" aria-label="Retour">←</button>${socAv(p,true)}<div><b>${esc(p.name)}</b><small class="${p.online?'on':''}">${socSub(p)}</small></div><button class="small-btn" data-action="socMenu" aria-label="Options">⋯</button></div>
+  return `<div class="soc-chat"><div class="soc-chead"><button class="small-btn" data-action="socBack" aria-label="Retour">←</button>${socAv(p,true)}<div class="soc-open" data-action="socProfile" data-v="${p.uid}" role="button" tabindex="0"><b>${esc(p.name)}</b><small class="${p.online?'on':''}">${socSub(p)}</small></div><button class="small-btn" data-action="socMenu" aria-label="Options">⋯</button></div>
     ${T.menu?`<div class="soc-menu">${canInvite()?`<button class="ghost" data-action="socInvite" data-v="${p.uid}">🎲 Inviter dans mon salon</button>`:''}<button class="ghost" data-action="socRemove" data-v="${p.uid}" data-conf="1">Retirer des amis</button><button class="ghost" data-action="socBlock" data-v="${p.uid}">Bloquer</button><button class="ghost" data-action="socReport" data-v="${p.uid}">Signaler</button></div>`:''}
     ${T.msg?`<p class="xf-msg${T.ok?' ok':''}" role="status">${esc(T.msg)}</p>`:''}
     <div class="soc-msgs" id="soc-msgs">${L.length?L.map(bub).join(''):`<p class="note" style="text-align:center">Vous êtes amis : dis bonjour 👋</p>`}</div>
@@ -3143,7 +3192,10 @@ function socChatHTML(){
 async function socAction(a,ds){
   const T=S.soc,v=ds.v;T.msg='';T.ok=false;
   const run=async(fn,okMsg)=>{T.busy=true;render();try{const r=await fn();if(okMsg){T.msg=typeof okMsg==='function'?okMsg(r):okMsg;T.ok=true}}catch(e){T.msg=socErr(e)}T.busy=false;await socLoad();render()};
-  if(a==='socTab'){T.tab=v;T.chat=null;T.menu=false;render();return}
+  if(a==='socTab'){T.tab=v;T.chat=null;T.profile=null;T.menu=false;render();return}
+  if(a==='socProfile'){T.profile=v;T.chat=null;T.menu=false;render();scrollTo(0,0);return}
+  if(a==='socBackProfile'){T.profile=null;render();return}
+  if(a==='socFromProfileMenu'){T.profile=null;T.chat=v;T.menu=true;render();return}
   if(a==='socRetry'){T.state='idle';window.BLKSOC._me=null;socLoad();return}
   if(a==='socShare'){const txt=`Ajoute-moi sur BLACKOUT 🃏 Mon code ami : ${T.code}\nhttps://lecureurl-max.github.io/blackout/`;
     try{if(navigator.share){await navigator.share({text:txt});return}}catch(e){return}
@@ -3153,7 +3205,7 @@ async function socAction(a,ds){
   if(a==='socRemove'){if(ds.conf&&T.confirm!==v){T.confirm=v;T.msg='Touche encore « Retirer des amis » pour confirmer.';render();return}T.confirm=null;T.chat=null;T.menu=false;return run(()=>window.BLKSOC.remove(v))}
   if(a==='socBlock'){if(T.confirm!=='b'+v){T.confirm='b'+v;T.msg='Touche encore « Bloquer » pour confirmer : il ne pourra plus t’écrire.';render();return}T.confirm=null;T.chat=null;T.menu=false;return run(()=>window.BLKSOC.block(v),'Joueur bloqué.')}
   if(a==='socReport'){T.menu=false;return run(()=>window.BLKSOC.report(v,'Signalé depuis la conversation'),'Merci, le joueur a été signalé.')}
-  if(a==='socChat'){T.chat=v;T.menu=false;T.tab=T.tab==='rank'?'friends':T.tab;render();window.BLKSOC.markRead(v).then(socLoad);socScroll();return}
+  if(a==='socChat'){T.chat=v;T.profile=null;T.menu=false;T.tab=T.tab==='rank'?'friends':T.tab;render();window.BLKSOC.markRead(v).then(socLoad);socScroll();return}
   if(a==='socBack'){T.chat=null;T.menu=false;render();return}
   if(a==='socMenu'){T.menu=!T.menu;render();return}
   if(a==='socSend'||a==='socReact'){const inp=document.getElementById('soc-msg');const body=a==='socReact'?v:(inp?.value||'').trim();if(!body||!T.chat)return;
@@ -3163,6 +3215,12 @@ async function socAction(a,ds){
   if(a==='socJoin'){if(NET.on){T.msg='Tu es déjà dans un salon.';render();return}S.where='online';netJoin(v,S.profile.name);return}
 }
 function socScroll(){setTimeout(()=>{const el=document.getElementById('soc-msgs');if(el)el.scrollTop=el.scrollHeight;const c=document.querySelector('.soc-chat');if(c)scrollTo(0,document.body.scrollHeight)},30)}
+async function shareRoom(){const url=location.origin+location.pathname+'?salon='+NET.code,txt=`Rejoins ma partie BLACKOUT 🃏 (salon ${NET.code}) : ${url}`;
+  try{if(navigator.share){await navigator.share({text:txt});return}}catch(e){return}
+  try{await navigator.clipboard.writeText(txt);hsay('Lien copié : colle-le dans un message')}catch(e){hsay('Code du salon : '+NET.code)}}
+/* ouverture par un lien d'invitation : on propose de rejoindre le salon */
+(()=>{try{const m=/[?&]salon=([A-Za-z0-9]{4})/.exec(location.search);if(!m)return;S.joinCode=m[1].toUpperCase();history.replaceState(null,'',location.pathname);
+  setTimeout(()=>{if(NET.on)return;S.phase='setup';S.where='online';S.sheet='join';render();setTimeout(()=>{const n=document.getElementById('net-name');if(n&&!n.value)n.value=S.profile.name},50)},900)}catch(e){}})();
 function lobbyInviteHTML(){
   if(!window.BLKSOC||!canInvite()||!S.soc.model||!S.soc.model.friends.length)return '';
   return `<section class="lobby-inv"><p class="label">Inviter des amis</p>${S.soc.model.friends.slice(0,8).map(p=>`<div class="soc-row">${socAv(p)}<div><b>${esc(p.name)}</b><small>${socSub(p)}</small></div><button class="small-btn pk" data-action="socInvite" data-v="${p.uid}">Inviter</button></div>`).join('')}${S.soc.msg?`<p class="xf-msg${S.soc.ok?' ok':''}">${esc(S.soc.msg)}</p>`:''}</section>`;
@@ -3259,6 +3317,8 @@ function rankRow(r,i,f){
 function renderRank(embedded){
   if(CLOUD.ready&&!CLOUD.subscribed)setTimeout(subscribeRanks,0);
   const f=S.rankTab==='given'?'given':'drank';
+  const scope=window.BLKSOC&&embedded&&S.soc.model&&S.rankScope==='friends'?'friends':'world';
+  const scopeSeg=window.BLKSOC&&embedded&&S.soc.model?`<div class="seg rk-scope" role="tablist"><button class="${scope==='world'?'on':''}" data-action="rankScope" data-v="world">🌍 Mondial</button><button class="${scope==='friends'?'on':''}" data-action="rankScope" data-v="friends">👥 Entre amis</button></div>`:'';
   const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button></div>`;
   let body;
   if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.</p></section>`;
@@ -3272,7 +3332,8 @@ function renderRank(embedded){
       :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':'gorgées distribuées'} : pas encore dans le top 100.</p>`:''}`;
     if(CLOUD.slow&&list.length)body=`<p class="note">Le classement peut ne pas être à jour.</p>`+body;
   }
-  const inner=`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'}</p>
+  if(scope==='friends')return scopeSeg+friendsRankHTML(f);
+  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'}</p>
   ${tabs}${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}
   <p class="note">Tous les joueurs de BLACKOUT sont classés avec leur pseudo et leur niveau. Ton score se met à jour à chaque fin de manche.</p>`;
   if(embedded)return inner;
@@ -3292,10 +3353,10 @@ function renderFocus(){
   const others=S.order.filter(i=>i!==me);
   const done=i=>S.players[i].hands.every(h=>h.done);
   const faces=others.map(i=>{const q=S.players[i],st=S.phase==='play'&&i===actor?'now':done(i)?'ok':'wait';
-    return `<button class="fz-av ${st}${S.peekSeat===i?' sel':''}" data-action="peekSeat" data-v="${i}" style="background:${AV_COLS[i%6]}" aria-label="Voir la main de ${N(i)}" aria-pressed="${S.peekSeat===i}">${esc((q.name.trim()[0]||'?').toUpperCase())}</button>`}).join('');
+    return `<button class="fz-av ${st}${S.peekSeat===i?' sel':''}" data-action="peekSeat" data-v="${i}" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}" aria-label="Voir la main de ${N(i)}" aria-pressed="${S.peekSeat===i}">${esc((q.name.trim()[0]||'?').toUpperCase())}</button>`}).join('');
   const toPlay=S.phase==='play'?others.filter(i=>!done(i)).length:0;
   const peek=`<div class="fz-others${others.length>=4?' many':''}">${others.map(i=>{const q=S.players[i],hideF=seatHideFn(i),hid=hideF(1),st=S.phase==='play'&&i===actor?'now':done(i)?'ok':'wait';
-    return `<div class="fz-o ${st}"><div class="fz-o-h"><span class="fz-dot" style="background:${AV_COLS[i%6]}">${esc((q.name.trim()[0]||'?').toUpperCase())}</span><b>${N(i)}</b>${st==='now'?'<em>joue</em>':st==='ok'?'<em class="ok">✓</em>':''}</div>
+    return `<div class="fz-o ${st}"><div class="fz-o-h"><span class="fz-dot" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}">${esc((q.name.trim()[0]||'?').toUpperCase())}</span><b>${N(i)}</b>${st==='now'?'<em>joue</em>':st==='ok'?'<em class="ok">✓</em>':''}</div>
       ${q.hands.map(h=>`<span class="fz-ph">${cardsHTML(h.cards,hideF)}${hid||hideF(0)?'<span class="val">?</span>':tileVal(h)}</span>`).join('')}</div>`}).join('')}</div>`;
   let rule='';
   if(rules()&&S.r){const R=RULE(S.r.id),who=R.who?R.who(S.r):'';
@@ -3533,7 +3594,9 @@ function handleAction(a,ds){
     case 'rankTab':S.rankTab=v==='given'?'given':'drank';render();break;
     case 'profEdit':case 'profSave':case 'profColor':case 'lvlOk':case 'photoRemove':profileAction(a,ds);break;
     case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
-    case 'socTab':case 'socRetry':case 'socShare':case 'socAccept':case 'socRemove':case 'socBlock':case 'socReport':case 'socChat':case 'socBack':case 'socMenu':case 'socReact':case 'socInvite':case 'socJoin':socAction(a,ds);break;
+    case 'socProfile':case 'socBackProfile':case 'socFromProfileMenu':case 'socTab':case 'socRetry':case 'socShare':case 'socAccept':case 'socRemove':case 'socBlock':case 'socReport':case 'socChat':case 'socBack':case 'socMenu':case 'socReact':case 'socInvite':case 'socJoin':socAction(a,ds);break;
+    case 'rankScope':S.rankScope=v;render();break;
+    case 'shareRoom':shareRoom();break;
     case 'achOpen':S.phase='ach';S.achTab='Tous';render();scrollTo(0,0);break;
     case 'achBack':S.phase='profile';render();break;
     case 'achTab':S.achTab=v;render();break;
