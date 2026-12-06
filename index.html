@@ -1550,6 +1550,89 @@ details.list li b{color:var(--gold)}
 .pf-card~.xfer .label{margin-top:0}
 .pf-card~.xfer .ghost{border-style:solid;border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:var(--ink);font-size:14px;padding:11px 8px}
 .pf-step b .coins,.pf-step b>span{font-size:13px}
+
+/* ===== En ligne : nouveau design ===== */
+.on-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.on-act{--c1:#ff6aae;--c2:#b0359a;position:relative;display:grid;justify-items:start;gap:3px;padding:14px;border-radius:20px;border:0;text-align:left;color:#fff;cursor:pointer;overflow:hidden;background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 14px 30px -16px var(--c1),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .12s}
+.on-act:active{transform:scale(.97)}
+.on-act.join{--c1:#4fb8ff;--c2:#3b4fd1}
+.on-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;margin-bottom:6px;background:rgba(255,255,255,.22);font:900 20px Manrope,sans-serif}
+.on-act b{font-family:var(--display);font-weight:400;font-size:16px;line-height:1.1}
+.on-act small{font-size:11.5px;font-weight:600;opacity:.85}
+.on-quick{display:flex;align-items:center;gap:12px;width:100%;padding:14px;border-radius:20px;border:1.5px solid rgba(242,184,75,.6);cursor:pointer;text-align:left;color:var(--ink);background:radial-gradient(80% 140% at 0% 50%,rgba(242,184,75,.3),transparent 70%),linear-gradient(180deg,rgba(54,36,30,.96),rgba(24,15,38,.96));box-shadow:0 12px 30px -16px rgba(242,184,75,.8)}
+.oq-bolt{width:42px;height:42px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(180deg,#ffd77a,#e9a838);box-shadow:0 0 18px rgba(242,184,75,.6)}
+.oq-t{display:grid;flex:1;min-width:0}
+.oq-t b{font-family:var(--display);font-weight:400;font-size:15px;white-space:nowrap}
+.oq-t small{font-size:12px;color:var(--muted);font-weight:600}
+.oq-live,.lb2-live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--win);white-space:nowrap}
+.oq-live i,.lb2-live i{width:8px;height:8px;border-radius:50%;background:var(--win);box-shadow:0 0 0 0 rgba(95,211,154,.6);animation:livePulse 1.8s infinite}
+@keyframes livePulse{70%{box-shadow:0 0 0 7px rgba(95,211,154,0)}100%{box-shadow:0 0 0 0 rgba(95,211,154,0)}}
+.pub2{padding:4px 14px;border-radius:20px;background:rgba(14,9,28,.6);border:1px solid rgba(255,255,255,.08)}
+.pub2-head{display:flex;justify-content:space-between;align-items:center;padding:10px 0 6px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pub2-n{letter-spacing:0;text-transform:none}
+.pub2-list{list-style:none;margin:0;padding:0}
+.pub2-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+.pub2-list .hm-av{width:36px;height:36px;font-size:14px;border:0}
+.pub2-who{flex:1;min-width:0;display:grid;gap:3px}
+.pub2-who b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pub2-meta{display:flex;align-items:center;gap:6px;font-size:11px}
+.pub2-meta em{text-transform:uppercase}
+.pub2-meta em,.lb2-chips span{font-style:normal;font-weight:800;font-size:10px;letter-spacing:.06em;padding:2px 7px;border-radius:99px;background:rgba(255,255,255,.08)}
+.md-party{color:#ff8fc2!important;background:rgba(255,79,154,.16)!important}
+.md-classic{color:#7fe0b4!important;background:rgba(95,211,154,.14)!important}
+.md-blackout{color:#c9b7ff!important;background:rgba(155,120,255,.16)!important}
+.seats-dots{display:inline-flex;gap:3px}
+.seats-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.15)}
+.seats-dots i.on{background:var(--win)}
+.pub2-join{padding:7px 14px;border-radius:99px;border:0;cursor:pointer;font:800 12.5px Manrope,sans-serif;color:#fff;background:linear-gradient(180deg,#ff6aae,#e23d86);box-shadow:0 4px 12px -4px rgba(255,79,154,.8)}
+.pub2-empty{margin:0;padding:14px 0 16px;border-top:1px solid rgba(255,255,255,.06);text-align:center;font-size:12.5px;color:var(--muted);line-height:1.5}
+.on-note{margin:0;text-align:center;font-size:11.5px;color:var(--muted)}
+
+.code2{display:grid;justify-items:center;gap:10px;padding:16px 14px;border-radius:22px;background:radial-gradient(80% 100% at 50% 0%,rgba(79,216,255,.18),transparent 70%),linear-gradient(180deg,rgba(28,24,60,.96),rgba(18,12,36,.96));border:1.5px solid rgba(79,216,255,.35)}
+.code2-k{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.code2-tiles{display:flex;gap:8px}
+.code2-tiles span{width:56px;height:66px;display:grid;place-items:center;border-radius:14px;font-family:var(--display);font-size:34px;color:var(--cyan);background:rgba(0,0,0,.35);border:1.5px solid rgba(79,216,255,.4);box-shadow:inset 0 -3px 0 rgba(79,216,255,.25),0 0 18px -6px var(--cyan);text-shadow:0 0 14px rgba(79,216,255,.6)}
+.code2-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.c2b{padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:var(--ink);font:800 12.5px Manrope,sans-serif;cursor:pointer}
+.c2b.pk{border:0;background:linear-gradient(180deg,#ff6aae,#e23d86);box-shadow:0 4px 12px -4px rgba(255,79,154,.8)}
+.lb2-card{display:grid;gap:10px;padding:14px;border-radius:20px;background:linear-gradient(180deg,rgba(40,27,68,.94),rgba(20,13,38,.95));border:1.5px solid rgba(255,255,255,.09)}
+.lb2-card .label{margin:0}
+.lb2-head{display:flex;justify-content:space-between;align-items:center}
+.lb2-n{font-size:12px;font-weight:800;color:var(--muted)}
+.seat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sg{position:relative;display:grid;justify-items:center;gap:3px;padding:12px 4px 10px;border-radius:16px;background:rgba(0,0,0,.25);border:1.5px solid transparent;text-align:center;min-width:0}
+.sg .hm-av{width:44px;height:44px;font-size:17px;border:0}
+.sg b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;margin-top:3px}
+.sg small{font-size:10.5px;font-weight:700;color:var(--muted)}
+.sg.me{border-color:rgba(79,216,255,.5);background:rgba(79,216,255,.08)}
+.sg.me small{color:var(--cyan)}
+.sg.off{opacity:.45}
+.sg.empty{border:1.5px dashed rgba(255,255,255,.14);background:none}
+.sg.empty .hm-av{background:rgba(255,255,255,.05);color:var(--muted)}
+.sg-crown{position:absolute;top:4px;right:8px;font-size:14px}
+.pub-sw{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border-radius:14px;border:0;cursor:pointer;text-align:left;color:var(--ink);background:rgba(0,0,0,.25)}
+.pub-sw span{flex:1;display:grid}.pub-sw b{font-size:13.5px}.pub-sw small{font-size:11px;color:var(--muted);font-weight:600}
+.pub-sw .sw{position:relative;flex:none;width:46px;height:28px;border-radius:99px;background:rgba(255,255,255,.15);transition:.2s}
+.pub-sw .sw i{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);transition:.2s}
+.pub-sw.on .sw{background:var(--win)}
+.pub-sw.on .sw i{left:21px}
+.lm2-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lm2{position:relative;display:grid;gap:3px;justify-items:start;padding:12px 10px;border-radius:16px;border:1.5px solid rgba(255,255,255,.1);background:rgba(0,0,0,.25)!important;text-align:left;cursor:pointer;color:var(--ink)!important}
+.lm2 b{font:900 12.5px Manrope,sans-serif;letter-spacing:.04em;text-transform:uppercase;max-width:100%;overflow-wrap:anywhere}
+.lm2 small{font-size:10.5px;color:var(--muted);font-weight:600;line-height:1.25}
+.lm2.md-party.on{border-color:#ff4f9a;background:rgba(255,79,154,.16)!important}
+.lm2.md-classic.on{border-color:#5fd39a;background:rgba(95,211,154,.14)!important}
+.lm2.md-blackout.on{border-color:#9b78ff;background:rgba(155,120,255,.16)!important}
+.lm2.md-party b{color:#ff8fc2}.lm2.md-classic b{color:#7fe0b4}.lm2.md-blackout b{color:#c9b7ff}
+.lm2.locked{opacity:.45}
+.lm2-ok{position:absolute;bottom:8px;right:8px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#1b1026;font:900 11px Manrope,sans-serif}
+.lb2-chips{display:flex;flex-wrap:wrap;gap:6px}
+.lb2-chips span{font-size:11px;padding:4px 10px;letter-spacing:0;color:var(--ink)}
+.lb2-wait{display:flex;align-items:center;justify-content:center;gap:10px}
+.lb2-wait .dots{display:inline-flex;gap:4px}
+.lb2-wait .dots i{width:6px;height:6px;border-radius:50%;background:currentColor;animation:wDot 1.2s infinite}
+.lb2-wait .dots i:nth-child(2){animation-delay:.2s}.lb2-wait .dots i:nth-child(3){animation-delay:.4s}
+@keyframes wDot{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -3107,27 +3190,27 @@ function netDecorate(){
 }
 /* ----- écrans du salon ----- */
 function seatList(){
-  return `<div class="seats-list">${NET.seats.map((s,i)=>`<div class="seat-row${s.off?' off':''}"><span class="hm-av" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}">${esc((s.name[0]||'?').toUpperCase())}</span>
-    <b>${esc(s.name)}</b><span class="lvl-chip">Niv. ${s.lvl||1}</span>${i===0?'<span class="pill-h">Hôte</span>':''}${i===NET.mySeat?'<span class="pill-me">Toi</span>':''}${s.off?'<span class="note">Déconnecté</span>':''}</div>`).join('')}
-    ${Array.from({length:Math.max(0,2-NET.seats.length)},()=>`<div class="seat-row empty"><span class="hm-av">?</span><span class="note">En attente d’un joueur…</span></div>`).join('')}</div>`;
+  return `<div class="seat-grid">${NET.seats.map((s,i)=>`<div class="sg${s.off?' off':''}${i===NET.mySeat?' me':''}">${i===0?'<span class="sg-crown" aria-label="Hôte">👑</span>':''}<span class="hm-av" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}">${esc((s.name[0]||'?').toUpperCase())}</span>
+    <b>${esc(s.name)}</b><small>${s.off?'Déconnecté':i===NET.mySeat?'Toi · niv. '+(s.lvl||1):'Niv. '+(s.lvl||1)}</small></div>`).join('')}
+    ${Array.from({length:Math.max(0,6-NET.seats.length)},()=>`<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>`).join('')}</div>`;
 }
 function renderLobby(){
   const host=NET.role==='host';
   const lm=[['party','PARTY','Une règle folle par manche',[['A','♥'],['K','♠'],['Q','♦']]],['classic','CLASSIQUE','Le vrai blackjack',[['10','♣'],['A','♥']]],['blackout','BLACKOUT','34 cartes à pouvoirs',[['J','♦'],['A','♠'],['back']]]];
-  const settings=host?`<section class="lobby-set"><p class="label">Mode</p><div class="lm-modes" role="radiogroup" aria-label="Mode de jeu">
-      ${lm.map(([k,t,d,f])=>`<button class="hm-mode lm ${k}${S.mode===k?' on':''}${univLocked(k)?' locked':''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${S.mode===k}"><span class="hm-txt"><h2 style="display:flex;align-items:center">${t}${S.mode===k?'<span class="lm-ok">✓</span>':''}</h2><p>${d}</p></span>${fanHTML(f)}</button>`).join('')}</div>
+  const settings=host?`<section class="lobby-set lb2-card"><p class="label">Mode</p><div class="lm2-modes" role="radiogroup" aria-label="Mode de jeu">
+      ${lm.map(([k,t,d,f])=>`<button class="lm2 md-${k}${S.mode===k?' on':''}${univLocked(k)?' locked':''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${S.mode===k}">${S.mode===k?'<span class="lm2-ok">✓</span>':''}<b>${t}</b><small>${univLocked(k)?'🍺 Avec alcool':d}</small></button>`).join('')}</div>
       ${S.mode!=='party'?`<p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}`:''}
       <p class="label">Mise de chaque joueur</p>${stepperHTML('defbet',S.defBet,1,MAX_SIPS,sober()?(S.defBet>1?'points':'point'):(S.defBet>1?'gorgées':'gorgée'))}${S.mode==='classic'&&!S.sober?anonHTML():''}${bjRuleHTML()}</section>`
-    :`<section class="lobby-set"><p class="label">Réglages de l’hôte</p><p class="status">${S.mode==='party'?'PARTY · une règle par manche':`${MODE_NAME[S.mode]} · ${S.maxRounds} manche${S.maxRounds>1?'s':''}`} · ${S.defBet} gorgée${S.defBet>1?'s':''} par main · règles ${S.bjRule==='fr'?'françaises':'américaines'}</p></section>`;
-  return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer le salon':'Quitter'}</button><span class="t">Salon</span><span class="badge">${NET.seats.length}/6</span></div>
-  <section class="code-card"><p class="label">Code du salon</p><div class="code">${esc(NET.code)}</div>
-    ${host?`${window.BLKSOC?'<button class="primary" data-action="shareRoom" style="margin-bottom:8px">Partager le lien du salon</button>':''}<button class="small-btn" data-action="copyCode">Copier le code</button><p class="note">Tes potes ouvrent BLACKOUT, choisissent « En ligne », puis « Rejoindre » avec ce code.</p>`:''}</section>
-  <section><p class="label">Joueurs</p>${seatList()}</section>
-  ${window.BLKPUB&&NET.role==='host'?`<section class="pub-set"><div><b>🌍 Salon public</b><small>${S.pub?'Visible dans « Parties publiques » : n’importe qui peut rejoindre.':'Seuls ceux qui ont le code ou le lien peuvent rejoindre.'}</small></div><button class="opt${S.pub?' on':''}" data-action="pubToggle" aria-pressed="${!!S.pub}">${S.pub?'Public':'Privé'}</button></section>`:''}
+    :`<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><div class="lb2-chips"><span class="md-${S.mode}">${MODE_NAME[S.mode]||'PARTY'}</span><span>${S.mode==='party'?'1 règle par manche':`${S.maxRounds} manche${S.maxRounds>1?'s':''}`}</span><span>${S.defBet} ${sober()?(S.defBet>1?'points':'point'):(S.defBet>1?'gorgées':'gorgée')} par main</span><span>Règles ${S.bjRule==='fr'?'françaises':'américaines'}</span></div></section>`;
+  return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer':'Quitter'}</button><span class="t">Salon</span><span class="lb2-live"><i></i>En ligne</span></div>
+  <section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles" aria-label="Code ${esc(NET.code)}">${[...String(NET.code||'')].map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+    ${host?`<div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗ Partager le lien</button>':''}</div>`:''}</section>
+  <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${NET.seats.length}/6</span></div>${seatList()}
+  ${window.BLKPUB&&NET.role==='host'?`<button class="pub-sw${S.pub?' on':''}" data-action="pubToggle" aria-pressed="${!!S.pub}"><span><b>${S.pub?'🌍 Salon public':'🔒 Salon privé'}</b><small>${S.pub?'Visible dans les parties publiques':'Seulement avec le code ou le lien'}</small></span><i class="sw"><i></i></i></button>`:''}</section>
   ${lobbyInviteHTML()}
   ${settings}
   <div class="dock">${host?`<button class="primary" data-action="netStart" ${NET.seats.length<2?'disabled':''}>${NET.seats.length<2?'En attente de joueurs…':`Lancer · ${NET.seats.length} joueurs`}</button>`
-    :`<p class="wait">En attente que l’hôte lance la partie…</p>`}</div>`;
+    :`<p class="wait lb2-wait"><span class="dots"><i></i><i></i><i></i></span>En attente que l’hôte lance la partie</p>`}</div>`;
 }
 function renderNetWait(){
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">Annuler</button><span class="t">Salon ${esc(NET.code)}</span><span></span></div>
@@ -3135,14 +3218,12 @@ function renderNetWait(){
 }
 function onlinePanel(){
   return `${NET.err?`<p class="shop-msg">${esc(NET.err)}</p>`:''}
-  ${pubListHTML()}
-  <section class="hm-modes">
-    <button class="hm-mode party" data-action="sheet" data-v="host" ${NET.busy?'disabled':''}><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px"></span>
-      <span class="hm-txt"><span class="hm-tag hot">Hôte</span><h2>CRÉER UN SALON</h2><p>Tu obtiens un code à partager. La partie tourne sur ton téléphone.</p></span>${fanHTML([['A','♥'],['K','♠'],['Q','♦']])}</button>
-    <button class="hm-mode online" data-action="sheet" data-v="join" ${NET.busy?'disabled':''}><span class="hm-blob" style="width:140px;height:140px;right:-40px;bottom:-70px"></span>
-      <span class="hm-txt"><span class="hm-tag">Invité</span><h2>REJOINDRE</h2><p>Entre le code de 4 caractères donné par l’hôte.</p></span>${fanHTML([['back'],['back']])}</button>
+  <section class="on-acts">
+    <button class="on-act host" data-action="sheet" data-v="host" ${NET.busy?'disabled':''}><span class="on-ic">＋</span><b>Créer un salon</b><small>Tu reçois un code à partager</small></button>
+    <button class="on-act join" data-action="sheet" data-v="join" ${NET.busy?'disabled':''}><span class="on-ic">#</span><b>Rejoindre</b><small>Avec le code de l’hôte</small></button>
   </section>
-  <p class="note">Chaque joueur joue sur son propre téléphone, avec l’appli BLACKOUT. Jusqu’à 6 joueurs par salon.</p>`;
+  ${pubListHTML()}
+  <p class="on-note">Chacun joue sur son téléphone · jusqu’à 6 joueurs par salon</p>`;
 }
 /* ---------- Parties publiques (appli) : salons ouverts à tout le monde ---------- */
 S.pubList=[];let PUB_ON=false,PUB_KEY='';
@@ -3151,10 +3232,11 @@ function pubListHTML(){
   if(!window.BLKPUB)return '';pubWatch();
   const L=S.pubList.filter(r=>r.n<6&&!!r.sb===!!S.sober).sort((a,b)=>b.n-a.n);
   const tag=r=>`${MODE_NAME[r.mode]||'PARTY'}${r.sb?' · 🥤':''}`;
-  return `<section class="pub"><div class="pub-head"><p class="label" style="margin:0">🌍 Parties publiques</p><span class="pub-live"><i></i>${L.length} ouverte${L.length>1?'s':''}</span></div>
-    <button class="primary pub-quick" data-action="pubQuick" ${NET.busy?'disabled':''}>⚡ Partie rapide</button>
-    ${L.length?L.slice(0,8).map(r=>`<div class="soc-row"><span class="soc-av" style="background:${AV_COLS[Math.abs(r.c|0)%6]}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><div><b>Salon de ${esc(r.name||'Joueur')}</b><small>${tag(r)} · ${r.n}/6 joueurs</small></div><button class="small-btn pk" data-action="pubJoin" data-v="${esc(r.code)}" ${NET.busy?'disabled':''}>Rejoindre</button></div>`).join('')
-      :`<p class="note" style="margin:0">Aucune partie publique pour l’instant. Appuie sur « Partie rapide » pour en ouvrir une : d’autres joueurs pourront te rejoindre.</p>`}</section>`;
+  const tot=L.reduce((a,r)=>a+(r.n|0),0);
+  return `<button class="on-quick" data-action="pubQuick" ${NET.busy?'disabled':''}><span class="oq-bolt">⚡</span><span class="oq-t"><b>Partie rapide</b><small>${L.length?`Rejoins une partie ouverte`:`Ouvre une partie publique`}</small></span><span class="oq-live"><i></i>${tot} en ligne</span></button>
+    <section class="pub2"><div class="pub2-head"><span>Parties publiques</span><span class="pub2-n">${L.length} ouverte${L.length>1?'s':''}</span></div>
+    ${L.length?`<ul class="pub2-list">${L.slice(0,8).map(r=>`<li><span class="hm-av" style="background:${AV_COLS[Math.abs(r.c|0)%6]}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><div class="pub2-who"><b>${esc(r.name||'Joueur')}</b><span class="pub2-meta"><em class="md-${r.mode||'party'}">${MODE_NAME[r.mode]||'PARTY'}</em>${r.sb?'🥤':''}<span class="seats-dots" aria-label="${r.n} sur 6">${Array.from({length:6},(_,k)=>`<i${k<r.n?' class="on"':''}></i>`).join('')}</span></span></div><button class="pub2-join" data-action="pubJoin" data-v="${esc(r.code)}" ${NET.busy?'disabled':''}>Rejoindre</button></li>`).join('')}</ul>`
+      :`<p class="pub2-empty">Aucune partie ouverte pour l’instant.<br>Lance une « Partie rapide » : d’autres joueurs pourront te rejoindre.</p>`}</section>`;
 }
 /* l'hôte annonce son salon tant qu'il est public, dans le salon d'attente et pas plein */
 function pubSync(){
