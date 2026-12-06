@@ -1194,6 +1194,22 @@ details.list li b{color:var(--gold)}
 .fp-av{width:96px;height:96px;font-size:38px}.fp-av.on::after{width:18px;height:18px;right:4px;bottom:4px}
 .fp-st{font-size:13px;color:var(--muted)}.fp-st.on{color:var(--win)}
 .fp-items{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+.dq-card{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;width:100%;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,rgba(242,184,75,.16),rgba(14,8,30,.65));border:1.5px solid rgba(242,184,75,.45);color:var(--ink);text-align:left;font:inherit;cursor:pointer;box-shadow:0 0 22px -12px var(--gold)}
+.dq-ic{font-size:26px}.dq-txt{display:grid;gap:3px}.dq-txt b{font-size:15px}.dq-txt small{display:flex;gap:5px;align-items:center;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.dq-txt small i{width:10px;height:10px;border-radius:50%;border:2px solid var(--gold);display:inline-block}.dq-txt small i.ok{background:var(--win);border-color:var(--win)}
+.dq-claim{padding:6px 10px;border-radius:999px;background:#ff3b30;color:#fff;font-size:11px;font-weight:800;white-space:nowrap;animation:dotPop .4s both}
+.dq-track{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-bottom:10px}
+.dq-day{display:grid;justify-items:center;gap:1px;padding:7px 2px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-size:10px;color:var(--muted)}
+.dq-day b{font-size:17px}.dq-day span{font-weight:800}
+.dq-day.past{opacity:.45}.dq-day.now{border-color:var(--gold);background:rgba(242,184,75,.14);color:var(--ink);box-shadow:0 0 14px -6px var(--gold)}
+.dq-list{display:grid;gap:8px}
+.dq-row,.dq-bonus{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.dq-row.ok{border-color:rgba(95,211,154,.6)}.dq-row.got{opacity:.6}
+.dq-qi{font-size:22px}.dq-row b{font-size:14px}.dq-row small{font-size:11px;color:var(--muted)}
+.dq-row .ach-bar{margin:5px 0 2px}.dq-row .ach-bar i{background:var(--m)}
+.dq-rw{font-weight:800;color:var(--gold);font-size:13px;white-space:nowrap}.dq-done{font-weight:800;color:var(--win);font-size:12px;white-space:nowrap}
+.dq-btn{width:auto!important;padding:9px 12px!important;font-size:13px!important;min-height:0!important}
+.dq-bonus{margin-top:8px;border-style:dashed}.dq-bonus.ok{border-color:var(--gold);border-style:solid}.dq-bonus.got{opacity:.6}.dq-bonus>span{font-size:22px}.dq-bonus b{font-size:14px}.dq-bonus small{display:block;font-size:12px;color:var(--muted)}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -2194,6 +2210,7 @@ S.newShown=new Set();
 const unseenItems=cat=>ITEMS.filter(i=>!i.def&&(!cat||i.cat===cat)&&owns(i)&&!seenL().includes(key(i)));
 const shopNews=()=>{const w=S.wallet;return {packs:PACKS.some(p=>!(w.packsSeen||[]).includes(p.id))||(S.profile.freePacks|0)>0,offers:w.offSeen!==dayNo()}};
 const tbBadge=k=>{if(k==='collection'){const n=unseenItems().length;return n?`<i class="tb-dot" aria-label="${n} nouveauté${n>1?'s':''}">${n>9?'9+':n}</i>`:''}
+  if(k==='setup'){const n=dailyReady();return n?`<i class="tb-dot" aria-label="${n} récompense${n>1?'s':''} à récupérer">${n}</i>`:''}
   if(k==='social'){const n=socBadge();return n?`<i class="tb-dot" aria-label="${n} nouveauté${n>1?'s':''}">${n>9?'9+':n}</i>`:''}
   if(k==='shop'){const sn=shopNews();return sn.packs||sn.offers?'<i class="tb-dot dot" aria-label="Nouveautés dans la boutique"></i>':''}return ''};
 function markSeenCat(cat){const L=unseenItems(cat);if(!L.length)return;for(const it of L){seenL().push(key(it));S.newShown.add(key(it))}saveWallet()}
@@ -2425,6 +2442,7 @@ function sheetHTML(){
   const payout=`<p class="note">Perdu : tu bois ta mise. Gagné : tu la distribues. Blackjack : tu distribues le double. Égalité : rien.</p>`;
   let title,body,cta='';const ns=netSheet();
   if(ns){title=ns.title;body=ns.body;cta=ns.cta}
+  else if(S.sheet==='daily'){title='Défis du jour';body=S.profile.daily&&S.profile.daily.day===dayNo()?dailyBodyHTML():'<p class="status">Chargement…</p>';cta=''}
   else if(S.sheet==='classic'){title='Classique';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
@@ -2458,6 +2476,7 @@ function renderSetup(){
     <div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${myLevel()}">${avatarHTML(42)}</button>${coinsHTML(S.wallet.coins)}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div></div>
   <header class="hm-logo"><h1 class="logo lg-card" aria-label="BLACKOUT"><b class="lw">BLACK</b><b class="lc"><i class="lb"></i><b class="lf"><em class="tl">21<br>♠</em>OUT<em class="br">21<br>♠</em></b></b></h1><p>Le blackjack des soirées entre potes</p></header>
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where==='local'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where==='local'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
+  ${dailyCardHTML()}
   ${S.where==='online'?onlinePanel():`<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
     <div class="hm-ptxt"><b>${n} joueur${n>1?'s':''}</b><small>${names.map(esc).join(', ')}</small></div>
     <button class="hm-edit" data-action="players">Modifier</button></section>
@@ -3208,6 +3227,61 @@ function lobbyInviteHTML(){
 }
 /* au lancement de l'appli, on charge le Social en fond (pastille des messages) */
 setTimeout(()=>{if(window.BLKSOC)socLoad()},2500);
+/* ---------- Défis du jour + cadeau de connexion ---------- */
+const QUESTS=[
+ {id:'win3',ic:'🏆',t:'Gagne 3 mains',v:P=>P.stats.wins,n:3,c:100},
+ {id:'win6',ic:'🏆',t:'Gagne 6 mains',v:P=>P.stats.wins,n:6,c:180},
+ {id:'bj1',ic:'🃏',t:'Fais un Blackjack',v:P=>P.stats.bj,n:1,c:150},
+ {id:'rnd10',ic:'🔁',t:'Joue 10 manches',v:P=>P.stats.rounds,n:10,c:100},
+ {id:'bo1',ic:'🖤',t:'Joue une partie BLACKOUT',v:P=>P.ach.c.bo,n:1,c:120},
+ {id:'party1',ic:'🎉',t:'Joue une partie PARTY',v:P=>P.ach.c.party,n:1,c:120},
+ {id:'online1',ic:'🌐',t:'Joue une partie en ligne',v:P=>P.ach.c.online,n:1,c:150},
+ {id:'give10',ic:'🎁',t:'Distribue 10 gorgées',v:P=>P.stats.given,n:10,c:100},
+ {id:'pack1',ic:'📦',t:'Ouvre un pack',v:P=>P.ach.c.packs,n:1,c:80},
+ {id:'dbl1',ic:'✌️',t:'Gagne une main doublée',v:P=>P.ach.c.dbl,n:1,c:150},
+ {id:'bust2',ic:'💥',t:'Tente ta chance : fais 2 busts',v:P=>P.stats.busts,n:2,c:80},
+];
+const STREAK=[{c:50},{c:75},{c:100},{c:150},{c:200},{c:300},{c:500,pack:true}];
+function dailyInit(){
+  const P=S.profile;if(!P||!P.ach)return;const d=dayNo();P.daily=P.daily||{};const D=P.daily;if(D.day===d)return;
+  /* nouvelle journée : série, 3 défis tirés au hasard (les mêmes toute la journée), compteurs de départ */
+  D.streak=D.day===d-1?(D.streak|0)+1:1;D.day=d;D.gift=false;D.claimed=[];D.bonus=false;
+  let x=(d*2654435761^(P.name||'').length*97)>>>0;const rnd=()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296};
+  const pool=QUESTS.slice(),pick=[];while(pick.length<3&&pool.length){const q=pool.splice(Math.floor(rnd()*pool.length),1)[0];if(q.id==='win6'&&pick.includes('win3')||q.id==='win3'&&pick.includes('win6'))continue;pick.push(q.id)}
+  D.quests=pick;D.base={};for(const id of pick){const q=QUESTS.find(z=>z.id===id);D.base[id]=q.v(P)|0}
+  saveProfile();
+}
+const questOf=id=>QUESTS.find(q=>q.id===id);
+const questProg=(P,id)=>{const q=questOf(id);return Math.min(q.n,Math.max(0,(q.v(P)|0)-(P.daily.base[id]|0)))};
+const dailyReady=()=>{const P=S.profile,D=P&&P.daily;if(!D||D.day!==dayNo())return 0;return (D.quests||[]).filter(id=>!D.claimed.includes(id)&&questProg(P,id)>=questOf(id).n).length+(!D.gift?1:0)};
+function dailyCardHTML(){
+  const P=S.profile,D=P&&P.daily;if(!D||D.day!==dayNo())return '';
+  const done=D.quests.filter(id=>questProg(P,id)>=questOf(id).n).length,rd=dailyReady();
+  return `<button class="dq-card" data-action="sheet" data-v="daily"><span class="dq-ic">🎯</span><span class="dq-txt"><b>Défis du jour · ${done}/3</b><small>${D.quests.map(id=>`<i class="${questProg(P,id)>=questOf(id).n?'ok':''}"></i>`).join('')} 🔥 Série de ${D.streak} jour${D.streak>1?'s':''}</small></span>${rd?`<span class="dq-claim">${rd} à récupérer</span>`:'<span class="ach-go">›</span>'}</button>`;
+}
+function dailyBodyHTML(){
+  const P=S.profile,D=P.daily;const day=((D.streak-1)%7);
+  const track=STREAK.map((r,i)=>`<div class="dq-day${i<day?' past':i===day?' now':''}"><small>J${i+1}</small><b>${r.pack?'🎁':'🪙'}</b><span>${r.pack?'Pack':fmt(r.c)}</span></div>`).join('');
+  const rows=D.quests.map(id=>{const q=questOf(id),pr=questProg(P,id),ok=pr>=q.n,got=D.claimed.includes(id);
+    return `<div class="dq-row${got?' got':ok?' ok':''}"><span class="dq-qi">${q.ic}</span><div><b>${q.t}</b><div class="ach-bar"><i style="width:${Math.round(pr/q.n*100)}%;--m:${ok?'#5fd39a':'#f2b84b'}"></i></div><small>${pr} / ${q.n}</small></div>
+      ${got?'<span class="dq-done">✓ Récupéré</span>':ok?`<button class="primary dq-btn" data-action="questClaim" data-v="${id}">+${q.c} 🪙</button>`:`<span class="dq-rw">+${q.c} 🪙</span>`}</div>`}).join('');
+  const allDone=D.quests.every(id=>D.claimed.includes(id));
+  return `<section><p class="label">Cadeau de connexion · 🔥 ${D.streak} jour${D.streak>1?'s':''} d’affilée</p><div class="dq-track">${track}</div>
+    ${D.gift?'<p class="note">Cadeau du jour récupéré. Reviens demain pour continuer ta série !</p>':`<button class="primary" data-action="dailyGift">Récupérer le cadeau du jour</button>`}</section>
+    <section><p class="label">Défis du jour</p><div class="dq-list">${rows}</div>
+    <div class="dq-bonus${D.bonus?' got':allDone?' ok':''}"><span>🎁</span><div><b>Bonus : les 3 défis</b><small>${D.bonus?'Pack Soirée récupéré ✓':'Un Pack Soirée offert quand les 3 sont récupérés'}</small></div>${allDone&&!D.bonus?'<button class="primary dq-btn" data-action="questBonus">Récupérer</button>':''}</div>
+    <p class="note">Les défis changent chaque jour à minuit. Si tu rates un jour, ta série repart à 1.</p></section>`;
+}
+function dailyAction(a,v){
+  const P=S.profile,D=P.daily;if(!D||D.day!==dayNo()){dailyInit();render();return}
+  if(a==='dailyGift'&&!D.gift){const r=STREAK[(D.streak-1)%7];D.gift=true;S.wallet.coins+=r.c;if(r.pack)P.freePacks=(P.freePacks|0)+1;hsay(`🔥 Jour ${D.streak} : +${fmt(r.c)} pièces${r.pack?' et un pack offert':''}`);try{SND.fx.win()}catch(e){}}
+  else if(a==='questClaim'&&D.quests.includes(v)&&!D.claimed.includes(v)&&questProg(P,v)>=questOf(v).n){D.claimed.push(v);S.wallet.coins+=questOf(v).c;hsay(`🎯 Défi réussi : +${questOf(v).c} pièces`);try{SND.fx.chip()}catch(e){}}
+  else if(a==='questBonus'&&!D.bonus&&D.quests.every(id=>D.claimed.includes(id))){D.bonus=true;P.freePacks=(P.freePacks|0)+1;hsay('🎁 Les 3 défis réussis : un Pack Soirée offert !');try{SND.fx.win()}catch(e){}}
+  saveProfile();saveWallet();render();
+}
+setTimeout(()=>{try{dailyInit();if(S.phase==='setup')render()}catch(e){}},1500);
+/* minuit passe pendant que l'appli est ouverte */
+setInterval(()=>{const D=S.profile&&S.profile.daily;if(D&&D.day!==dayNo()){dailyInit();if(S.phase==='setup')render()}},60000);
 function levelUpHTML(){
   const u=S.levelUp;if(!u)return '';
   return `<div class="open lvlup" role="dialog" aria-modal="true" aria-label="Niveau supérieur"><div class="open-box">
@@ -3576,6 +3650,7 @@ function handleAction(a,ds){
     case 'profEdit':case 'profSave':case 'profColor':case 'lvlOk':case 'photoRemove':profileAction(a,ds);break;
     case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
     case 'socProfile':case 'socBackProfile':case 'socFromProfileMenu':case 'socTab':case 'socRetry':case 'socShare':case 'socAccept':case 'socRemove':case 'socBlock':case 'socReport':case 'socChat':case 'socBack':case 'socMenu':case 'socReact':case 'socInvite':case 'socJoin':socAction(a,ds);break;
+    case 'dailyGift':case 'questClaim':case 'questBonus':dailyAction(a,v);break;
     case 'rankScope':S.rankScope=v;render();break;
     case 'shareRoom':shareRoom();break;
     case 'achOpen':S.phase='ach';S.achTab='Tous';render();scrollTo(0,0);break;
