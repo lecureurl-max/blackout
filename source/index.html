@@ -1219,6 +1219,12 @@ details.list li b{color:var(--gold)}
 .lb-pods em{font-style:normal;font-size:20px}.lb-pods small{font-size:10.5px;color:var(--muted);font-weight:700}
 .gcoin{display:inline-block;width:.95em;height:.95em;border-radius:50%;vertical-align:-.12em;background:radial-gradient(circle at 35% 35%,#ffe9a8,#f2b84b 50%,#9c6d18);box-shadow:0 0 0 1.5px #9c6d18,0 0 6px rgba(242,184,75,.5)}
 .gcoin.big{width:18px;height:18px;vertical-align:middle}
+.pub{display:grid;gap:8px}
+.pub-head{display:flex;justify-content:space-between;align-items:center}
+.pub-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--muted)}.pub-live i{width:8px;height:8px;border-radius:50%;background:var(--win);box-shadow:0 0 8px var(--win);animation:pulse 1.4s ease-in-out infinite alternate}
+.pub-quick{margin-bottom:2px}
+.pub-set{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.pub-set b{display:block;font-size:15px}.pub-set small{font-size:12px;color:var(--muted)}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -2093,6 +2099,7 @@ function render(){
    const nRv=document.querySelector('.rv');if(nRv&&oldRv&&rvTop)nRv.scrollTop=rvTop}
   S.rvShown=!!document.querySelector('.rv');
   applyBg();
+  try{pubSync()}catch(e){}
   netDecorate();
   checkGifts();
   syncLoops();
@@ -2564,7 +2571,7 @@ const errMsg=e=>ROOM_ERR[e&&e.code]||'Connexion impossible pour le moment. Rées
 function newCode(){const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';let c='';for(let i=0;i<4;i++)c+=A[Math.floor(Math.random()*A.length)];return c}
 const cleanName=s=>String(s||'').replace(/[\u0000-\u001f]/g,'').trim().slice(0,14);
 function currentActor(){if(S.phase==='play')return S.turn.p;if(S.phase==='steal'&&S.r&&S.steal)return S.r.thieves[S.steal.k];return -1}
-function netReset(){try{NET.room&&NET.room.leave()}catch(e){}clearInterval(NET.beat);clearInterval(NET.helloT);clearTimeout(NET.joinT);
+function netReset(){try{if(window.BLKPUB&&PUB_KEY){PUB_KEY='';window.BLKPUB.stop()}}catch(e){}try{NET.room&&NET.room.leave()}catch(e){}clearInterval(NET.beat);clearInterval(NET.helloT);clearTimeout(NET.joinT);
   Object.assign(NET,{lastSig:'',on:false,role:null,code:'',room:null,peer:null,hostPeer:null,mySeat:-1,seats:[],busy:false,lastRound:0})}
 async function joinRoom(code){
   const R=await roomApi();if(!R)throw {code:'not_granted'};
@@ -2750,6 +2757,7 @@ function renderLobby(){
   <section class="code-card"><p class="label">Code du salon</p><div class="code">${esc(NET.code)}</div>
     ${host?`${window.BLKSOC?'<button class="primary" data-action="shareRoom" style="margin-bottom:8px">Partager le lien du salon</button>':''}<button class="small-btn" data-action="copyCode">Copier le code</button><p class="note">Tes potes ouvrent BLACKOUT, choisissent « En ligne », puis « Rejoindre » avec ce code.</p>`:''}</section>
   <section><p class="label">Joueurs</p>${seatList()}</section>
+  ${window.BLKPUB&&NET.role==='host'?`<section class="pub-set"><div><b>🌍 Salon public</b><small>${S.pub?'Visible dans « Parties publiques » : n’importe qui peut rejoindre.':'Seuls ceux qui ont le code ou le lien peuvent rejoindre.'}</small></div><button class="opt${S.pub?' on':''}" data-action="pubToggle" aria-pressed="${!!S.pub}">${S.pub?'Public':'Privé'}</button></section>`:''}
   ${lobbyInviteHTML()}
   ${settings}
   <div class="dock">${host?`<button class="primary" data-action="netStart" ${NET.seats.length<2?'disabled':''}>${NET.seats.length<2?'En attente de joueurs…':`Lancer · ${NET.seats.length} joueurs`}</button>`
@@ -2761,6 +2769,7 @@ function renderNetWait(){
 }
 function onlinePanel(){
   return `${NET.err?`<p class="shop-msg">${esc(NET.err)}</p>`:''}
+  ${pubListHTML()}
   <section class="hm-modes">
     <button class="hm-mode party" data-action="sheet" data-v="host" ${NET.busy?'disabled':''}><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px"></span>
       <span class="hm-txt"><span class="hm-tag hot">Hôte</span><h2>CRÉER UN SALON</h2><p>Tu obtiens un code à partager. La partie tourne sur ton téléphone.</p></span>${fanHTML([['A','♥'],['K','♠'],['Q','♦']])}</button>
@@ -2768,6 +2777,33 @@ function onlinePanel(){
       <span class="hm-txt"><span class="hm-tag">Invité</span><h2>REJOINDRE</h2><p>Entre le code de 4 caractères donné par l’hôte.</p></span>${fanHTML([['back'],['back']])}</button>
   </section>
   <p class="note">Chaque joueur joue sur son propre téléphone, avec BLACKOUT ouvert dans claude.ai. Jusqu’à 6 joueurs par salon.</p>`;
+}
+/* ---------- Parties publiques (appli) : salons ouverts à tout le monde ---------- */
+S.pubList=[];let PUB_ON=false,PUB_KEY='';
+function pubWatch(){if(!window.BLKPUB||PUB_ON)return;PUB_ON=true;window.BLKPUB.watch(L=>{S.pubList=L;if(S.phase==='setup'&&S.where==='online')render()})}
+function pubListHTML(){
+  if(!window.BLKPUB)return '';pubWatch();
+  const L=S.pubList.filter(r=>r.n<6).sort((a,b)=>b.n-a.n);
+  const tag=r=>`${MODE_NAME[r.mode]||'PARTY'}${r.sb?' · 🥤':''}`;
+  return `<section class="pub"><div class="pub-head"><p class="label" style="margin:0">🌍 Parties publiques</p><span class="pub-live"><i></i>${L.length} ouverte${L.length>1?'s':''}</span></div>
+    <button class="primary pub-quick" data-action="pubQuick" ${NET.busy?'disabled':''}>⚡ Partie rapide</button>
+    ${L.length?L.slice(0,8).map(r=>`<div class="soc-row"><span class="soc-av" style="background:${AV_COLS[Math.abs(r.c|0)%6]}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><div><b>Salon de ${esc(r.name||'Joueur')}</b><small>${tag(r)} · ${r.n}/6 joueurs</small></div><button class="small-btn pk" data-action="pubJoin" data-v="${esc(r.code)}" ${NET.busy?'disabled':''}>Rejoindre</button></div>`).join('')
+      :`<p class="note" style="margin:0">Aucune partie publique pour l’instant. Appuie sur « Partie rapide » pour en ouvrir une : d’autres joueurs pourront te rejoindre.</p>`}</section>`;
+}
+/* l'hôte annonce son salon tant qu'il est public, dans le salon d'attente et pas plein */
+function pubSync(){
+  if(!window.BLKPUB)return;const on=NET.on&&NET.role==='host'&&S.pub&&S.phase==='lobby'&&NET.seats.length<6;
+  const key=on?JSON.stringify([NET.code,S.mode,NET.seats.length,S.sober?1:0,NET.seats[0]&&NET.seats[0].name]):'';
+  if(key===PUB_KEY)return;PUB_KEY=key;
+  if(on)window.BLKPUB.announce({code:NET.code,mode:S.mode,n:NET.seats.length,sb:S.sober?1:0,name:NET.seats[0].name,c:S.profile.color|0});else window.BLKPUB.stop();
+}
+async function pubAction(a,v){
+  if(a==='pubToggle'){S.pub=!S.pub;render();return}
+  if(NET.on||NET.busy)return;
+  if(a==='pubJoin'){netJoin(v,S.profile.name);return}
+  if(a==='pubQuick'){const L=S.pubList.filter(r=>r.n<6).sort((x,y)=>y.n-x.n);
+    if(L.length){netJoin(L[0].code,S.profile.name);return}
+    S.pub=true;await netCreate(cleanName(S.profile.name)||'Joueur');if(NET.on)hsay('Salon public ouvert : des joueurs vont pouvoir te rejoindre');}
 }
 function netSheet(){
   const def=cleanName(S.profile.name||S.names[0]||'');
@@ -3706,6 +3742,7 @@ function handleAction(a,ds){
     case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
     case 'socProfile':case 'socBackProfile':case 'socFromProfileMenu':case 'socTab':case 'socRetry':case 'socShare':case 'socAccept':case 'socRemove':case 'socBlock':case 'socReport':case 'socChat':case 'socBack':case 'socMenu':case 'socReact':case 'socInvite':case 'socJoin':socAction(a,ds);break;
     case 'dailyGift':case 'questClaim':case 'questBonus':dailyAction(a,v);break;
+    case 'pubToggle':case 'pubJoin':case 'pubQuick':pubAction(a,v);break;
     case 'rankScope':S.rankScope=v;render();break;
     case 'rankPeriod':S.rankPeriod=v;render();break;
     case 'shareRoom':shareRoom();break;

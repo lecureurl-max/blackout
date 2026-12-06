@@ -141,6 +141,19 @@
     unsubscribe(){if(this._sub){try{client().removeChannel(this._sub)}catch(e){}this._sub=null}}
   };
   window.BLKSOC=SOC;
+  /* parties publiques : un canal de présence où les hôtes annoncent leur salon */
+  const PUB={ch:null,ready:null,cbs:[],mine:null,
+    join(){if(this.ready)return this.ready;const c=client();const key=Math.random().toString(36).slice(2);
+      this.ch=c.channel('public-lobbies',{config:{presence:{key}}});
+      const emit=()=>{const st=this.ch.presenceState(),L=[];for(const k in st)for(const p of st[k])if(p&&/^[A-Z0-9]{4}$/.test(p.code||''))L.push({code:p.code,mode:p.mode,n:Math.max(1,Math.min(6,p.n|0)),sb:p.sb?1:0,name:String(p.name||'Joueur').slice(0,14),c:p.c|0});
+        const seen=new Set(),U=L.filter(r=>!seen.has(r.code)&&seen.add(r.code));this.cbs.forEach(f=>{try{f(U)}catch(e){}})};
+      this.ch.on('presence',{event:'sync'},emit);
+      this.ready=new Promise(res=>{this.ch.subscribe(st=>{if(st==='SUBSCRIBED'){res();/* il faut être présent soi-même pour recevoir la liste */this.ch.track(this.mine||{w:1}).catch(()=>{})}})});return this.ready},
+    async watch(cb){this.cbs.push(cb);await this.join()},
+    async announce(info){this.mine=info;await this.join();try{await this.ch.track(info)}catch(e){}},
+    async stop(){this.mine=null;if(!this.ch)return;try{await this.ch.track({w:1})}catch(e){}}
+  };
+  window.BLKPUB=PUB;
   /* classement de la semaine et récompenses du top 3 */
   window.BLKLB={
     async week(f,wk,lim){if(NO_WEEK)return [];await auth();const col='w'+f;const {data,error}=await client().from('scores').select('uid,name,lvl,color,photo,wk,'+col).eq('wk',wk).gt(col,0).order(col,{ascending:false}).limit(lim||100);
