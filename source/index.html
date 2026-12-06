@@ -2599,8 +2599,7 @@ function renderShop(){
     ${op.out.some(o=>o.completed)?`<p class="shop-ok">Collection complète : le jeu ${op.out.filter(o=>o.completed).map(o=>o.it.name).join(', ')} est débloqué !</p>`:''}
     <p class="total">Solde : ${coinsHTML(w.coins)}</p><button class="primary" data-action="closePack">Continuer</button></div></div>`:'';
   return `<div class="topbar"><button class="small-btn" data-action="shopBack">← Retour</button><span class="t">Boutique</span>${coinsHTML(w.coins)}</div>
-  <div class="stabs" role="tablist">${tabs}</div>
-  <button class="sh-col" data-action="tab" data-v="collection"><span class="ci-back" aria-hidden="true"></span><span><b>Ma collection</b><small>${collect} / ${ITEMS.length} objets</small></span><span class="sh-go">›</span></button>${S.shopMsg?`<p class="shop-msg">${esc(S.shopMsg)}</p>`:''}${body}
+  <div class="stabs" role="tablist">${tabs}</div>${S.shopMsg?`<p class="shop-msg">${esc(S.shopMsg)}</p>`:''}${body}
   <p class="note">Gagne des jetons en montant de niveau : chaque niveau rapporte des jetons, et un Pack Soirée est offert tous les 5 niveaux. Jetons virtuels, aucun argent réel.</p>${tabbar('shop')}${overlay}`;
 }
 function shopAction(a,v){
