@@ -1633,6 +1633,23 @@ details.list li b{color:var(--gold)}
 .lb2-wait .dots i{width:6px;height:6px;border-radius:50%;background:currentColor;animation:wDot 1.2s infinite}
 .lb2-wait .dots i:nth-child(2){animation-delay:.2s}.lb2-wait .dots i:nth-child(3){animation-delay:.4s}
 @keyframes wDot{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+
+.sg.inv{cursor:pointer;color:var(--ink);font:inherit;transition:border-color .15s,background .15s}
+.sg.inv .hm-av{background:rgba(255,79,154,.16);color:#ff8fc2;font-size:20px}
+.sg.inv small{color:#ff8fc2}
+.sg.inv:hover,.sg.inv:active{border-color:rgba(255,79,154,.6);background:rgba(255,79,154,.07)}
+.inv-sheet .hm-sheet-body{display:grid;gap:10px;align-content:start}
+.inv-sheet .label{margin:4px 0 0}
+.inv-list{list-style:none;margin:0;padding:0 12px;border-radius:16px;background:rgba(0,0,0,.25)}
+.inv-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+.inv-list li:first-child{border-top:0}
+.inv-list li>div{flex:1;min-width:0;display:grid}
+.inv-list b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inv-list small{font-size:11px;color:var(--muted)}
+.inv-ok{font-size:12px;font-weight:800;color:var(--win)}
+.inv-empty{margin:0;padding:12px;border-radius:14px;background:rgba(0,0,0,.25);font-size:13px;color:var(--muted);line-height:1.45}
+.inv-share{display:grid;justify-items:center;gap:10px;padding:14px;border-radius:16px;background:rgba(0,0,0,.25)}
+.code2-tiles.sm span{width:42px;height:50px;font-size:26px;border-radius:11px}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -3192,7 +3209,7 @@ function netDecorate(){
 function seatList(){
   return `<div class="seat-grid">${NET.seats.map((s,i)=>`<div class="sg${s.off?' off':''}${i===NET.mySeat?' me':''}">${i===0?'<span class="sg-crown" aria-label="Hôte">👑</span>':''}<span class="hm-av" style="background:${AV_COLS[i%6]};${photoCss(seatPhoto(i))}">${esc((s.name[0]||'?').toUpperCase())}</span>
     <b>${esc(s.name)}</b><small>${s.off?'Déconnecté':i===NET.mySeat?'Toi · niv. '+(s.lvl||1):'Niv. '+(s.lvl||1)}</small></div>`).join('')}
-    ${Array.from({length:Math.max(0,6-NET.seats.length)},()=>`<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>`).join('')}</div>`;
+    ${Array.from({length:Math.max(0,6-NET.seats.length)},()=>NET.role==='host'?`<button class="sg empty inv" data-action="seatInv" aria-label="Inviter un ami"><span class="hm-av">＋</span><small>Inviter</small></button>`:`<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>`).join('')}</div>`;
 }
 function renderLobby(){
   const host=NET.role==='host';
@@ -3207,10 +3224,20 @@ function renderLobby(){
     ${host?`<div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗ Partager le lien</button>':''}</div>`:''}</section>
   <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${NET.seats.length}/6</span></div>${seatList()}
   ${window.BLKPUB&&NET.role==='host'?`<button class="pub-sw${S.pub?' on':''}" data-action="pubToggle" aria-pressed="${!!S.pub}"><span><b>${S.pub?'🌍 Salon public':'🔒 Salon privé'}</b><small>${S.pub?'Visible dans les parties publiques':'Seulement avec le code ou le lien'}</small></span><i class="sw"><i></i></i></button>`:''}</section>
-  ${lobbyInviteHTML()}
   ${settings}
   <div class="dock">${host?`<button class="primary" data-action="netStart" ${NET.seats.length<2?'disabled':''}>${NET.seats.length<2?'En attente de joueurs…':`Lancer · ${NET.seats.length} joueurs`}</button>`
-    :`<p class="wait lb2-wait"><span class="dots"><i></i><i></i><i></i></span>En attente que l’hôte lance la partie</p>`}</div>`;
+    :`<p class="wait lb2-wait"><span class="dots"><i></i><i></i><i></i></span>En attente que l’hôte lance la partie</p>`}</div>${host&&S.invSheet?invSheetHTML():''}`;
+}
+/* fenêtre « Inviter » ouverte depuis une case libre du salon */
+function invSheetHTML(){
+  const M=window.BLKSOC&&S.soc&&S.soc.model,F=M?M.friends:[],sent=S.invSent||new Set();
+  const list=F.length?`<ul class="inv-list">${[...F].sort((a,b)=>(b.online?1:0)-(a.online?1:0)).map(p=>`<li>${socAv(p)}<div><b>${esc(p.name)}</b><small>${socSub(p)}</small></div>${sent.has(p.uid)?'<span class="inv-ok">✓ Invité</span>':`<button class="pub2-join" data-action="socInvite" data-v="${p.uid}">Inviter</button>`}</li>`).join('')}</ul>`
+    :`<p class="inv-empty">${window.BLKSOC?'Tu n’as pas encore d’amis. Ajoute-les dans l’onglet Social, ou envoie-leur le lien du salon.':'Envoie le code du salon à tes potes : ils choisissent « En ligne » puis « Rejoindre ».'}</p>`;
+  return `<div class="hm-sheet-bg anim" data-action="invClose"></div><div class="hm-sheet anim inv-sheet" role="dialog" aria-modal="true" aria-label="Inviter des amis">
+    <div class="hm-handle"></div><div class="hm-sheet-head"><h2>Inviter</h2><button class="small-btn" data-action="invClose">Fermer</button></div>
+    <div class="hm-sheet-body">${F.length?'<p class="label">Tes amis</p>':''}${list}${S.soc&&S.soc.msg&&F.length?`<p class="xf-msg${S.soc.ok?' ok':''}">${esc(S.soc.msg)}</p>`:''}
+      <p class="label">Ou partage le salon</p><div class="inv-share"><div class="code2-tiles sm">${[...String(NET.code||'')].map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+      <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier le code</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗ Partager le lien</button>':''}</div></div></div></div>`;
 }
 function renderNetWait(){
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">Annuler</button><span class="t">Salon ${esc(NET.code)}</span><span></span></div>
@@ -3745,6 +3772,7 @@ async function socAction(a,ds){
   if(a==='socSend'||a==='socReact'){const inp=document.getElementById('soc-msg');const body=a==='socReact'?v:(inp?.value||'').trim();if(!body||!T.chat)return;
     if(inp&&a==='socSend')inp.value='';T.busy=true;try{await window.BLKSOC.send(T.chat,body)}catch(e){T.msg=socErr(e)}T.busy=false;await socLoad();render();socScroll();if(a==='socSend')document.getElementById('soc-msg')?.focus();return}
   if(a==='socInvite'){if(!canInvite()){T.msg='Crée d’abord un salon en ligne, puis invite tes amis depuis le salon.';render();return}
+    (S.invSent=S.invSent||new Set()).add(v);
     return run(()=>window.BLKSOC.send(v,JSON.stringify({code:NET.code,mode:S.mode,n:NET.seats.length}),'invite'),'Invitation envoyée !')}
   if(a==='socJoin'){if(NET.on){T.msg='Tu es déjà dans un salon.';render();return}S.where='online';netJoin(v,S.profile.name);return}
 }
@@ -4265,6 +4293,8 @@ function handleAction(a,ds){
     case 'next':S.autoDeal=true;toBetting();
       if(!party()&&!coinMode()&&S.players.every(p=>p.bet>=MIN_BET)){S.autoDeal=false;deal()}break;
     case 'changeBets':S.autoDeal=false;toBetting();break;
+    case 'seatInv':S.invSheet=true;if(S.soc)S.soc.msg='';if(window.BLKSOC&&!(S.soc&&S.soc.model))socLoad();render();break;
+    case 'invClose':S.invSheet=false;render();break;
     case 'quit':if(S.confirmQuit){S.confirmQuit=false;clearInterval(S.timer);S.timerKey='';S.phase='setup';S.names=S.players.map(p=>p.name);render()}else{S.confirmQuit=true;render()}break;
   }
 }
