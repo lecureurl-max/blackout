@@ -1234,8 +1234,9 @@ details.list li b{color:var(--gold)}
 .univ-opt.sob{background:linear-gradient(150deg,rgba(79,216,255,.28),rgba(95,211,154,.16));border-color:rgba(79,216,255,.6)}
 .univ-opt:active{transform:scale(.97)}
 .univ-chip{justify-self:center;margin:-6px auto 0;display:block;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:800 12.5px var(--body);cursor:pointer}
-.hm-mode.locked{opacity:.42;position:relative;order:2}
-.hm-lock{position:absolute;top:12px;right:12px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(10,8,20,.85);color:#fff;font:800 11px var(--body)}
+.hm-mode.locked{position:relative;order:2;overflow:hidden}
+.hm-mode.locked .hm-veil{position:absolute;inset:0;border-radius:inherit;background:rgba(20,12,36,.8);z-index:2;pointer-events:none}
+.hm-alc{position:absolute;top:12px;right:12px;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(10,8,20,.85);color:#fff;font:800 11px var(--body)}
 .st-tabs{margin-bottom:10px}
 </style>
 
@@ -2526,13 +2527,13 @@ function renderSetup(){
     <button class="hm-edit" data-action="players">Modifier</button></section>
   <p class="label">Choisis ton mode</p>
   <section class="hm-modes">
-    <button class="hm-mode party${S.sober?' locked':''}" data-action="sheet" data-v="party">${S.sober?'<span class="hm-lock">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
+    <button class="hm-mode party${S.sober?' locked':''}" data-action="sheet" data-v="party">${S.sober?'<span class="hm-veil"></span><span class="hm-alc">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
       <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PARTY</h2><p>Une règle folle tirée à chaque manche. 26 règles à découvrir.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
       ${fanHTML([['A','♥'],['K','♠'],['Q','♦']])}</button>
     <button class="hm-mode classic" data-action="sheet" data-v="classic"><span class="hm-blob" style="width:140px;height:140px;right:-40px;bottom:-70px"></span>
       <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta"><span>1 à 6 joueurs</span><span>🥤 Sans alcool possible</span></span></span>
       ${fanHTML([['10','♣'],['A','♥']],'<em class="hm-chip"><i>BJ</i></em>')}</button>
-    <button class="hm-mode blackout${S.sober?' locked':''}" data-action="sheet" data-v="blackout">${S.sober?'<span class="hm-lock">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
+    <button class="hm-mode blackout${S.sober?' locked':''}" data-action="sheet" data-v="blackout">${S.sober?'<span class="hm-veil"></span><span class="hm-alc">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
       <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Nouveau</span><h2>BLACKOUT</h2><p>34 cartes à pouvoirs mélangées au paquet. Gare aux cartes maudites.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
       ${fanHTML([['J','♦'],['A','♠'],['back']])}</button>
   </section>`}
@@ -3324,19 +3325,33 @@ const QUESTS=[
  {id:'dbl1',ic:'✌️',t:'Gagne une main doublée',v:P=>P.ach.c.dbl,n:1,c:150},
  {id:'bust2',ic:'💥',t:'Tente ta chance : fais 2 busts',v:P=>stAll(P,'busts'),n:2,c:80},
 ];
+/* défis dédiés au sans alcool : ils ne comptent que les parties sans alcool */
+const QUESTS_S=[
+ {id:'spts5',ic:'⭐',t:'Marque 5 points sans alcool',v:P=>P.statsS.points,n:5,c:120},
+ {id:'spts15',ic:'🌟',t:'Marque 15 points sans alcool',v:P=>P.statsS.points,n:15,c:220},
+ {id:'swin3',ic:'🏆',t:'Gagne 3 mains sans alcool',v:P=>P.statsS.wins,n:3,c:100},
+ {id:'swin6',ic:'🏆',t:'Gagne 6 mains sans alcool',v:P=>P.statsS.wins,n:6,c:180},
+ {id:'sbj1',ic:'🃏',t:'Fais un Blackjack sans alcool',v:P=>P.statsS.bj,n:1,c:150},
+ {id:'sgame1',ic:'🥤',t:'Joue une partie sans alcool',v:P=>P.statsS.games,n:1,c:100},
+ {id:'sgame3',ic:'🥤',t:'Joue 3 parties sans alcool',v:P=>P.statsS.games,n:3,c:200},
+ {id:'srnd10',ic:'🔁',t:'Joue 10 manches sans alcool',v:P=>P.statsS.rounds,n:10,c:100},
+ {id:'sdbl1',ic:'✌️',t:'Gagne une main doublée',v:P=>P.ach.c.dbl,n:1,c:150},
+ {id:'sonline1',ic:'🌐',t:'Joue une partie en ligne',v:P=>P.ach.c.online,n:1,c:150},
+ {id:'spack1',ic:'📦',t:'Ouvre un pack',v:P=>P.ach.c.packs,n:1,c:80},
+];
 const STREAK=[{c:50},{c:75},{c:100},{c:150},{c:200},{c:300},{c:500,pack:true}];
 function dailyInit(){
-  const P=S.profile;if(!P||!P.ach)return;const d=dayNo();P.daily=P.daily||{};const D=P.daily;if(D.day===d)return;
-  /* nouvelle journée : série, 3 défis tirés au hasard (les mêmes toute la journée), compteurs de départ */
-  D.streak=D.day===d-1?(D.streak|0)+1:1;D.day=d;D.gift=false;D.claimed=[];D.bonus=false;
+  const P=S.profile;if(!P||!P.ach)return;const d=dayNo(),U=S.sober?'s':'a';P.daily=P.daily||{};const D=P.daily;if(D.day===d&&(D.univ||'a')===U)return;
+  /* nouvelle journée : série + cadeau ; nouveaux défis aussi quand on change avec / sans alcool */
+  if(D.day!==d){D.streak=D.day===d-1?(D.streak|0)+1:1;D.day=d;D.gift=false;D.claimed=[];D.bonus=false;D.bonusU=[]}D.univ=U;D.claimed=D.claimed||[];D.bonusU=D.bonusU||[];D.bonus=D.bonusU.includes(U);
   let x=(d*2654435761^(P.name||'').length*97)>>>0;const rnd=()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296};
-  const pool=QUESTS.filter(q=>!S.sober||!['bo1','party1','give10'].includes(q.id)),pick=[];while(pick.length<3&&pool.length){const q=pool.splice(Math.floor(rnd()*pool.length),1)[0];if(q.id==='win6'&&pick.includes('win3')||q.id==='win3'&&pick.includes('win6'))continue;pick.push(q.id)}
-  D.quests=pick;D.base={};for(const id of pick){const q=QUESTS.find(z=>z.id===id);D.base[id]=q.v(P)|0}
+  const pool=(S.sober?QUESTS_S:QUESTS).slice(),pick=[];while(pick.length<3&&pool.length){const q=pool.splice(Math.floor(rnd()*pool.length),1)[0];const twin={win6:'win3',win3:'win6',swin6:'swin3',swin3:'swin6',spts15:'spts5',spts5:'spts15',sgame3:'sgame1',sgame1:'sgame3'};if(twin[q.id]&&pick.includes(twin[q.id]))continue;pick.push(q.id)}
+  D.quests=pick;D.base={};for(const id of pick){const q=questOf(id);D.base[id]=q.v(P)|0}
   saveProfile();
 }
-const questOf=id=>QUESTS.find(q=>q.id===id);
+const questOf=id=>QUESTS.find(q=>q.id===id)||QUESTS_S.find(q=>q.id===id);
 const questProg=(P,id)=>{const q=questOf(id);return Math.min(q.n,Math.max(0,(q.v(P)|0)-(P.daily.base[id]|0)))};
-const dailyReady=()=>{const P=S.profile,D=P&&P.daily;if(!D||D.day!==dayNo())return 0;return (D.quests||[]).filter(id=>!D.claimed.includes(id)&&questProg(P,id)>=questOf(id).n).length+(!D.gift?1:0)};
+const dailyReady=()=>{const P=S.profile,D=P&&P.daily;if(!D||D.day!==dayNo())return 0;if((D.univ||'a')!==(S.sober?'s':'a'))dailyInit();return (D.quests||[]).filter(id=>!D.claimed.includes(id)&&questProg(P,id)>=questOf(id).n).length+(!D.gift?1:0)};
 function dailyCardHTML(){
   const P=S.profile,D=P&&P.daily;if(!D||D.day!==dayNo())return '';
   const done=D.quests.filter(id=>questProg(P,id)>=questOf(id).n).length,rd=dailyReady();
@@ -3359,7 +3374,7 @@ function dailyAction(a,v){
   const P=S.profile,D=P.daily;if(!D||D.day!==dayNo()){dailyInit();render();return}
   if(a==='dailyGift'&&!D.gift){const r=STREAK[(D.streak-1)%7];D.gift=true;S.wallet.coins+=r.c;if(r.pack)P.freePacks=(P.freePacks|0)+1;hsay(`🔥 Jour ${D.streak} : +${fmt(r.c)} pièces${r.pack?' et un pack offert':''}`);try{SND.fx.win()}catch(e){}}
   else if(a==='questClaim'&&D.quests.includes(v)&&!D.claimed.includes(v)&&questProg(P,v)>=questOf(v).n){D.claimed.push(v);S.wallet.coins+=questOf(v).c;hsay(`🎯 Défi réussi : +${questOf(v).c} pièces`);try{SND.fx.chip()}catch(e){}}
-  else if(a==='questBonus'&&!D.bonus&&D.quests.every(id=>D.claimed.includes(id))){D.bonus=true;P.freePacks=(P.freePacks|0)+1;hsay('🎁 Les 3 défis réussis : un Pack Soirée offert !');try{SND.fx.win()}catch(e){}}
+  else if(a==='questBonus'&&!D.bonus&&D.quests.every(id=>D.claimed.includes(id))){D.bonus=true;D.bonusU=D.bonusU||[];D.bonusU.push(S.sober?'s':'a');P.freePacks=(P.freePacks|0)+1;hsay('🎁 Les 3 défis réussis : un Pack Soirée offert !');try{SND.fx.win()}catch(e){}}
   saveProfile();saveWallet();render();
 }
 setTimeout(()=>{try{dailyInit();if(S.phase==='setup')render()}catch(e){}},1500);
@@ -3372,7 +3387,7 @@ function univHTML(){
     <button class="univ-opt sob" data-action="univSet" data-v="s"><span>🥤</span><b>Sans alcool</b><small>Le blackjack aux points, pour tout le monde : gagne des points, perds-en, grimpe au classement sans alcool.</small></button>
   </div></div>`;
 }
-function univSet(v){S.sober=v==='s';S.univ=v;S.univOpen=false;try{localStorage.setItem('blackout.univ',v);localStorage.setItem('blackout.sober',S.sober?'1':'0')}catch(e){}
+function univSet(v){S.sober=v==='s';S.univ=v;S.univOpen=false;try{localStorage.setItem('blackout.univ',v);localStorage.setItem('blackout.sober',S.sober?'1':'0')}catch(e){}try{dailyInit()}catch(e){}
   if(S.sober){S.rankTab='points';if(S.mode!=='classic')S.mode='classic'}else if(S.rankTab==='points')S.rankTab='drank';S.sheet=null;render()}
 const univLocked=m=>S.sober&&(m==='party'||m==='blackout');
 function levelUpHTML(){
