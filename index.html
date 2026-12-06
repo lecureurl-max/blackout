@@ -1484,6 +1484,72 @@ details.list li b{color:var(--gold)}
 .rk2-who b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rk2-who small{font-size:11px;color:var(--muted);font-weight:600}
 .rk2-v{font-family:var(--display);font-size:16px;flex:none}
+
+/* ===== Profil : nouveau design ===== */
+.pf-hero{position:relative;margin:0 0 12px;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,rgba(40,27,68,.95),rgba(20,13,38,.97));border:1.5px solid rgba(255,255,255,.1)}
+.pf-cover{position:relative;height:112px;overflow:hidden}
+.pf-cover>.bgx{position:absolute;inset:0}
+.pf-fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(28,18,50,.96))}
+.pf-id{position:relative;display:grid;justify-items:center;gap:4px;margin-top:-58px;padding:0 14px 14px;text-align:center}
+.pf-id .pav{filter:drop-shadow(0 10px 20px rgba(0,0,0,.5))}
+.pf-name{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-family:var(--display);font-weight:400;font-size:24px}
+.pf-pen{width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:var(--muted);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.pf-title{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.pf-custom{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:10px;padding:6px 8px;border-radius:99px;background:rgba(0,0,0,.28)}
+.pf-cam{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:99px;border:0;background:rgba(255,255,255,.08);color:var(--ink);font:800 12px Manrope,sans-serif;cursor:pointer}
+.pf-sep{width:1px;height:18px;background:rgba(255,255,255,.15)}
+.pf-custom .pcolors{gap:6px;margin:0}
+.pf-custom .pcol{width:22px;height:22px}
+.pf-card{display:grid;gap:10px;padding:14px;border-radius:20px;margin-bottom:12px;background:linear-gradient(180deg,rgba(40,27,68,.94),rgba(20,13,38,.95));border:1.5px solid rgba(255,255,255,.09)}
+.pf-card .label{margin:0}
+.pf-lvl-top{display:flex;align-items:baseline;gap:8px}
+.pf-k{font-size:12px;font-weight:800;color:var(--muted)}
+.pf-big{font-family:var(--display);font-size:34px;line-height:1;color:var(--ink)}
+.pf-xp{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted)}
+.pf-lvl .xpbar{height:10px}
+.pf-next{margin:0;font-size:12.5px;color:var(--muted)}
+.pf-next b{color:var(--ink)}
+.pf-rw{display:inline-flex;vertical-align:middle;transform:scale(.85);transform-origin:left center}
+.pf-xprules{margin:-4px 0 0;font-size:11px;color:var(--muted);opacity:.8}
+.pf-road{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:2px -14px 0;padding:2px 14px 4px}
+.pf-road::-webkit-scrollbar{display:none}
+.pf-step{flex:none;display:grid;justify-items:center;align-content:center;gap:2px;min-width:72px;padding:8px 6px;border-radius:14px;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.08);font-size:11px;font-weight:800;color:var(--muted)}
+.pf-step b{font-size:13px}
+.pf-step small{font-size:10px;color:var(--pink)}
+.pf-step.big{border-color:rgba(255,79,154,.45);background:rgba(255,79,154,.1)}
+.pf-head{display:flex;align-items:center;justify-content:space-between}
+.pf-sw{display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(0,0,0,.3)}
+.pf-sw button{padding:5px 11px;color:var(--ink);font:800 12px Manrope,sans-serif;border:0;border-radius:99px;background:none;font-size:15px;cursor:pointer;filter:grayscale(.9);opacity:.6}
+.pf-sw button.on{background:rgba(255,255,255,.14);filter:none;opacity:1}
+.pf-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pf-keys div{display:grid;justify-items:center;gap:2px;padding:12px 4px;border-radius:16px;background:rgba(0,0,0,.25)}
+.pf-keys b{font-family:var(--display);font-weight:400;font-size:24px;line-height:1}
+.pf-keys b small{font-size:13px;color:var(--muted)}
+.pf-keys div:nth-child(2) b{color:var(--gold)}
+.pf-keys span{font-size:11px;font-weight:700;color:var(--muted)}
+.pf-lines{list-style:none;margin:0;padding:0}
+.pf-lines li{display:flex;justify-content:space-between;padding:9px 2px;border-bottom:1px solid rgba(255,255,255,.06);font-size:13.5px}
+.pf-lines li:last-child{border-bottom:0}
+.pf-lines span{color:var(--muted);font-weight:600}
+.pf-cap{display:none}
+.pf-titles{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:4px 14px 2px}
+.pf-titles::-webkit-scrollbar{display:none}
+.pf-t{position:relative;flex:none;display:grid;justify-items:center;gap:3px;width:88px;text-align:center;color:var(--muted)}
+.pf-t::before{content:'';position:absolute;top:8px;left:0;right:0;height:2px;background:rgba(255,255,255,.12)}
+.pf-t:first-child::before{left:50%}.pf-t:last-child::before{right:50%}
+.pf-t.on::before{background:var(--gold)}
+.pf-t i{position:relative;width:18px;height:18px;border-radius:50%;background:#2a2140;border:2px solid rgba(255,255,255,.2)}
+.pf-t.on i{background:var(--gold);border-color:#ffe3a3;box-shadow:0 0 10px rgba(242,184,75,.6)}
+.pf-t.cur i{width:22px;height:22px;margin-top:-2px;box-shadow:0 0 0 4px rgba(242,184,75,.25),0 0 14px var(--gold)}
+.pf-t b{font-size:11.5px;line-height:1.2;padding:0 4px}
+.pf-t.on b{color:var(--ink)}
+.pf-t.cur b{color:var(--gold)}
+.pf-t small{font-size:10px;font-weight:700}
+.ach-sum{margin-bottom:12px}
+.pf-card~.xfer{padding:14px;border-radius:20px;margin-bottom:12px;background:linear-gradient(180deg,rgba(40,27,68,.94),rgba(20,13,38,.95));border:1.5px solid rgba(255,255,255,.09)}
+.pf-card~.xfer .label{margin-top:0}
+.pf-card~.xfer .ghost{border-style:solid;border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:var(--ink);font-size:14px;padding:11px 8px}
+.pf-step b .coins,.pf-step b>span{font-size:13px}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -3273,28 +3339,45 @@ function loadPhoto(file){
 }
 function xpBar(){const L=levelOf(S.profile.xp);return L.lvl>=MAX_LVL?`<div class="xpbar"><i style="width:100%"></i></div>`:`<div class="xpbar"><i style="width:${L.into/L.need*100}%"></i></div>`}
 function renderProfile(){
-  const P=S.profile,L=levelOf(P.xp),st=P.stats,rate=st.hands?Math.round(st.wins/st.hands*100):0;
-  const road=[];for(let l=L.lvl+1;l<=Math.min(MAX_LVL,L.lvl+5);l++)road.push(l);
-  const stat=(v,l)=>`<div class="pstat"><b class="num">${fmt(v)}</b><span>${l}</span></div>`;
+  const P=S.profile,L=levelOf(P.xp),st=P.stats,max=L.lvl>=MAX_LVL;
+  const road=[];for(let l=L.lvl+1;l<=Math.min(MAX_LVL,L.lvl+6);l++)road.push(l);
+  const nx=max?null:rewardOf(L.lvl+1);
+  const sb=(S.statTab||(S.sober?'s':'a'))==='s',x=sb?P.statsS:st,rt=x.hands?Math.round(x.wins/x.hands*100):0;
+  const line=(l,v)=>`<li><span>${l}</span><b class="num">${v}</b></li>`;
+  const tIdx=TITLES.filter(([l])=>L.lvl>=l).length-1;
+  setTimeout(()=>{const t=document.querySelector('.pf-titles'),c=t&&t.querySelector('.pf-t.cur');if(c)t.scrollLeft=c.offsetLeft-t.clientWidth/2+c.offsetWidth/2},0);
   return `<div class="topbar"><span class="t">Profil</span>${coinsHTML(S.wallet.coins)}</div>
-  <section class="phero">${avatarHTML(96,'big')}
-    ${S.editName?`<div class="pname-edit"><input class="txt" id="prof-name" maxlength="14" value="${esc(P.name)}" aria-label="Ton pseudo"><button class="small-btn" data-action="profSave">OK</button></div>`
-      :`<h2 class="pname">${esc(P.name)}</h2><button class="small-btn" data-action="profEdit">Modifier le pseudo</button>`}
-    <span class="ptitle">${titleOf(L.lvl)}</span>
-    <div class="plevel"><span>Niveau <b class="num">${L.lvl}</b></span><span class="num">${L.lvl>=MAX_LVL?'Niveau maximum':`${fmt(L.into)} / ${fmt(L.need)} XP`}</span></div>${xpBar()}
-    <div class="photo-row"><label class="small-btn photo-btn">${photoOK()?'Changer la photo':'Ajouter une photo'}<input type="file" id="prof-photo" accept="image/*" class="vh"></label>
-      ${photoOK()?'<button class="small-btn" data-action="photoRemove">Retirer la photo</button>':''}</div>
-    <div class="pcolors" role="group" aria-label="Couleur de l’avatar">${AV_COLS.map((c,i)=>`<button class="pcol${P.color===i?' on':''}" style="background:${c}" data-action="profColor" data-v="${i}" aria-label="Couleur ${i+1}" aria-pressed="${P.color===i}"></button>`).join('')}</div>
+  <section class="pf-hero">
+    <div class="pf-cover" aria-hidden="true">${bgMarkup(S.wallet.eq.bg,true)}<span class="pf-fade"></span></div>
+    <div class="pf-id">${avatarHTML(92,'big')}
+      ${S.editName?`<div class="pname-edit"><input class="txt" id="prof-name" maxlength="14" value="${esc(P.name)}" aria-label="Ton pseudo"><button class="small-btn" data-action="profSave">OK</button></div>`
+        :`<h2 class="pf-name">${esc(P.name)}<button class="pf-pen" data-action="profEdit" aria-label="Modifier le pseudo">✎</button></h2>`}
+      <span class="pf-title">${titleOf(L.lvl)}</span>
+      <div class="pf-custom">
+        <label class="pf-cam" title="${photoOK()?'Changer la photo':'Ajouter une photo'}">📷<span>${photoOK()?'Changer':'Photo'}</span><input type="file" id="prof-photo" accept="image/*" class="vh"></label>
+        ${photoOK()?'<button class="pf-cam" data-action="photoRemove">✕<span>Retirer</span></button>':''}
+        <span class="pf-sep"></span>
+        <div class="pcolors" role="group" aria-label="Couleur de l’avatar">${AV_COLS.map((c,i)=>`<button class="pcol${P.color===i?' on':''}" style="background:${c}" data-action="profColor" data-v="${i}" aria-label="Couleur ${i+1}" aria-pressed="${P.color===i}"></button>`).join('')}</div>
+      </div>
+    </div>
   </section>
-  <section><p class="label">Gagner de l’XP</p><div class="xp-rules"><span><b>+${XP_ROUND}</b> par manche jouée</span><span><b>+${XP_WIN}</b> par main gagnée</span><span><b>+${XP_BJ}</b> par Blackjack</span></div></section>
-  <section><p class="label">Prochains paliers</p><div class="road">${road.map(l=>{const r=rewardOf(l);return `<div class="step ${tierOf(l)}"><span class="step-l">Niv. ${l}</span><span class="step-r">${coinsHTML(r.coins)}${r.pack?'<span class="rw">Pack Soirée offert</span>':''}${r.title?`<span class="rw t">Titre « ${r.title} »</span>`:''}</span></div>`}).join('')}</div></section>
+  <section class="pf-card pf-lvl">
+    <div class="pf-lvl-top"><span class="pf-k">Niveau</span><b class="pf-big num">${L.lvl}</b><span class="pf-xp num">${max?'Niveau maximum':`${fmt(L.into)} / ${fmt(L.need)} XP`}</span></div>
+    ${xpBar()}
+    ${max?'':`<p class="pf-next">Encore <b class="num">${fmt(L.need-L.into)} XP</b> pour le niveau ${L.lvl+1} · <span class="pf-rw">${coinsHTML(nx.coins)}</span>${nx.pack?' + Pack Soirée':''}</p>`}
+    <p class="pf-xprules">+${XP_ROUND} XP par manche · +${XP_WIN} par main gagnée · +${XP_BJ} par Blackjack</p>
+    ${road.length?`<div class="pf-road">${road.map(l=>{const r=rewardOf(l);return `<div class="pf-step ${tierOf(l)}${r.pack||r.title?' big':''}"><span class="num">Niv. ${l}</span><b>${coinsHTML(r.coins)}</b>${r.pack?'<small>🎁 Pack</small>':''}${r.title?'<small>👑 Titre</small>':''}</div>`}).join('')}</div>`:''}
+  </section>
   ${achSummaryHTML()}
-  ${(()=>{const sb=(S.statTab||(S.sober?'s':'a'))==='s',x=sb?P.statsS:st,rt=x.hands?Math.round(x.wins/x.hands*100):0;
-    return `<section><p class="label">Statistiques</p><div class="seg st-tabs" role="tablist"><button class="${sb?'':'on'}" data-action="statTab" data-v="a">🍺 Avec alcool</button><button class="${sb?'on':''}" data-action="statTab" data-v="s">🥤 Sans alcool</button></div>
-    <div class="pstats">${stat(x.games,'parties')}${stat(x.rounds,'manches')}${stat(x.wins,'mains gagnées')}${stat(x.losses,'mains perdues')}${stat(rt+' %','de victoires')}${stat(x.bj,'blackjacks')}${stat(x.busts,'busts')}${sb?stat(x.points,'pièces gagnées'):stat(x.drank,'gorgées bues')+stat(x.given,'gorgées distribuées')}</div></section>`})()}
-  <section><p class="label">Titres</p><div class="titles">${TITLES.map(([l,t])=>`<span class="ttl${L.lvl>=l?' on':''}">${t}<small>Niv. ${l}</small></span>`).join('')}</div></section>
+  <section class="pf-card">
+    <div class="pf-head"><p class="label">Statistiques</p><div class="pf-sw" role="tablist"><button class="${sb?'':'on'}" data-action="statTab" data-v="a">🍺 Avec</button><button class="${sb?'on':''}" data-action="statTab" data-v="s">🥤 Sans</button></div></div>
+    <div class="pf-keys"><div><b class="num">${fmt(x.games)}</b><span>parties</span></div><div><b class="num">${rt}<small>%</small></b><span>victoires</span></div><div><b class="num">${fmt(x.bj)}</b><span>blackjacks</span></div></div>
+    <ul class="pf-lines">${line('Manches jouées',fmt(x.rounds))}${line('Mains gagnées',fmt(x.wins))}${line('Mains perdues',fmt(x.losses))}${line('Busts',fmt(x.busts))}${sb?line('Pièces gagnées',fmt(x.points)):line('Gorgées bues',fmt(x.drank))+line('Gorgées distribuées',fmt(x.given))}</ul>
+    <p class="pf-cap">${sb?'🥤 Sans alcool':'🍺 Avec alcool'}</p>
+  </section>
+  <section class="pf-card"><p class="label">Titres</p>
+    <div class="pf-titles">${TITLES.map(([l,t],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${t}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
   ${accountHTML()}${xferHTML()}
-  <p class="note">Ton profil est enregistré sur ce téléphone. En partie locale, tu es toujours le joueur 1 avec ce pseudo. En ligne, tu gagnes l’XP de ta place.</p>
   ${tabbar('profile')}`;
 }
 /* ---------- Compte e-mail (appli) : retrouver sa progression sur n'importe quel téléphone ---------- */
