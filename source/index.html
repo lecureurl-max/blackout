@@ -1217,6 +1217,8 @@ details.list li b{color:var(--gold)}
 .lb-pods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .lb-pods span{display:grid;justify-items:center;padding:7px 4px;border-radius:12px;background:rgba(10,8,20,.5);font-weight:800;font-size:13px;white-space:nowrap}
 .lb-pods em{font-style:normal;font-size:20px}.lb-pods small{font-size:10.5px;color:var(--muted);font-weight:700}
+.gcoin{display:inline-block;width:.95em;height:.95em;border-radius:50%;vertical-align:-.12em;background:radial-gradient(circle at 35% 35%,#ffe9a8,#f2b84b 50%,#9c6d18);box-shadow:0 0 0 1.5px #9c6d18,0 0 6px rgba(242,184,75,.5)}
+.gcoin.big{width:18px;height:18px;vertical-align:middle}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -3286,10 +3288,10 @@ function dailyCardHTML(){
 }
 function dailyBodyHTML(){
   const P=S.profile,D=P.daily;const day=((D.streak-1)%7);
-  const track=STREAK.map((r,i)=>`<div class="dq-day${i<day?' past':i===day?' now':''}"><small>J${i+1}</small><b>${r.pack?'🎁':'🪙'}</b><span>${r.pack?'Pack':fmt(r.c)}</span></div>`).join('');
+  const track=STREAK.map((r,i)=>`<div class="dq-day${i<day?' past':i===day?' now':''}"><small>J${i+1}</small><b>${r.pack?'🎁':'<i class="gcoin big" aria-hidden="true"></i>'}</b><span>${r.pack?'Pack':fmt(r.c)}</span></div>`).join('');
   const rows=D.quests.map(id=>{const q=questOf(id),pr=questProg(P,id),ok=pr>=q.n,got=D.claimed.includes(id);
     return `<div class="dq-row${got?' got':ok?' ok':''}"><span class="dq-qi">${q.ic}</span><div><b>${q.t}</b><div class="ach-bar"><i style="width:${Math.round(pr/q.n*100)}%;--m:${ok?'#5fd39a':'#f2b84b'}"></i></div><small>${pr} / ${q.n}</small></div>
-      ${got?'<span class="dq-done">✓ Récupéré</span>':ok?`<button class="primary dq-btn" data-action="questClaim" data-v="${id}">+${q.c} 🪙</button>`:`<span class="dq-rw">+${q.c} 🪙</span>`}</div>`}).join('');
+      ${got?'<span class="dq-done">✓ Récupéré</span>':ok?`<button class="primary dq-btn" data-action="questClaim" data-v="${id}">+${q.c} <i class="gcoin" aria-hidden="true"></i></button>`:`<span class="dq-rw">+${q.c} <i class="gcoin" aria-hidden="true"></i></span>`}</div>`}).join('');
   const allDone=D.quests.every(id=>D.claimed.includes(id));
   return `<section><p class="label">Cadeau de connexion · 🔥 ${D.streak} jour${D.streak>1?'s':''} d’affilée</p><div class="dq-track">${track}</div>
     ${D.gift?'<p class="note">Cadeau du jour récupéré. Reviens demain pour continuer ta série !</p>':`<button class="primary" data-action="dailyGift">Récupérer le cadeau du jour</button>`}</section>
@@ -3396,7 +3398,7 @@ function subscribeRanks(){
 const LB_REW=[{c:15000,packs:3},{c:8000,packs:2},{c:4000,packs:1}];
 const LB_NAME={given:'Les plus généreux',points:'Sans alcool'};
 function weekLeft(){const ms=(curWk()+1)*7*864e5-3*864e5-Date.now(),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);return d>0?`${d} j ${h} h`:`${h} h`}
-function rewardBannerHTML(f){return `<div class="lb-rew"><b>🏆 Récompenses du top 3 de la semaine</b><div class="lb-pods">${LB_REW.map((r,i)=>`<span><em>${['🥇','🥈','🥉'][i]}</em>${fmt(r.c)} 🪙<small>+ ${r.packs} pack${r.packs>1?'s':''}</small></span>`).join('')}</div><small>Remise à zéro lundi · encore ${weekLeft()}</small></div>`}
+function rewardBannerHTML(f){return `<div class="lb-rew"><b>🏆 Récompenses du top 3 de la semaine</b><div class="lb-pods">${LB_REW.map((r,i)=>`<span><em>${['🥇','🥈','🥉'][i]}</em>${fmt(r.c)} <i class="gcoin" aria-hidden="true"></i><small>+ ${r.packs} pack${r.packs>1?'s':''}</small></span>`).join('')}</div><small>Remise à zéro lundi · encore ${weekLeft()}</small></div>`}
 async function loadWeek(f){if(!window.BLKLB||CLOUD.wbusy)return;CLOUD.wbusy=true;try{CLOUD.wlists[f]=await window.BLKLB.week(f,curWk(),100)}catch(e){CLOUD.wlists[f]=[]}CLOUD.wbusy=false;
   if(S.phase==='rank'||(S.phase==='social'&&S.soc.tab==='rank'))render();
   clearTimeout(CLOUD.wT);CLOUD.wT=setTimeout(()=>{CLOUD.wlists.given=null;CLOUD.wlists.points=null},30000)}
