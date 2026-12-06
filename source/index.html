@@ -1238,6 +1238,7 @@ details.list li b{color:var(--gold)}
 .hm-mode.locked .hm-veil{position:absolute;inset:0;border-radius:inherit;background:rgba(20,12,36,.8);z-index:2;pointer-events:none}
 .hm-alc{position:absolute;top:12px;right:12px;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(10,8,20,.85);color:#fff;font:800 11px var(--body)}
 .st-tabs{margin-bottom:10px}
+.hm-players.solo .hm-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background-size:cover;background-position:center;flex:none}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -1252,7 +1253,11 @@ const $app=document.getElementById('app');
 const fmt=n=>n.toLocaleString('fr-FR');
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const party=()=>true; /* les deux modes se jouent en gorgées */
+/* sans alcool en local : on mise ses vraies pièces, seul, en choisissant sa mise à chaque manche */
+const coinMode=()=>S.mode==='classic'&&!!S.sober&&!NET.on;
+const party=()=>!coinMode(); /* sinon on joue en gorgées (ou en points en ligne sans alcool) */
+const COIN_MAX=5000;
+function syncCoins(){if(coinMode()&&S.players[0]){S.wallet.coins=Math.max(0,S.players[0].chips|0);saveWallet()}}
 const rules=()=>S.mode==='party'; /* règles spéciales : PARTY uniquement */
 const has=id=>rules()&&S.r&&S.r.id===id;
 const N=i=>esc(S.players[i].name);
@@ -1334,9 +1339,9 @@ function startGame(){
   ((S.sober&&S.mode==='classic')?S.profile.statsS:S.profile.stats).games++;saveProfile();
   if(!NET.on)S.names[0]=S.profile.name;
   setTimeout(()=>achGameStart(NET.on?NET.seats.length:S.names.filter(n=>n.trim()).length),0);
-  const names=S.names.map(n=>n.trim()).filter(Boolean);
+  const names=coinMode()?[S.profile.name||'Joueur 1']:S.names.map(n=>n.trim()).filter(Boolean);
   if(!names.length)names.push('Joueur 1');
-  S.bpending=[];S.bpId=0;S.bpSel={};S.players=names.map(name=>({name,shields:[],curse:0,chips:START_CHIPS,bet:party()?S.defBet:25,lastBet:party()?S.defBet:25,hands:[],sips:0,given:0,log:[],stats:{rounds:0,wins:0,bj:0,busts:0}}));
+  S.bpending=[];S.bpId=0;S.bpSel={};S.players=names.map(name=>({name,shields:[],curse:0,chips:coinMode()?S.wallet.coins:START_CHIPS,bet:party()?S.defBet:Math.min(50,S.wallet.coins),lastBet:party()?S.defBet:Math.min(50,S.wallet.coins),hands:[],sips:0,given:0,log:[],stats:{rounds:0,wins:0,bj:0,busts:0}}));
   S.inverted=false;S.partyTotal=RULES.filter(r=>r.min<=S.players.length).length*2;S.shoe=newShoe();S.round=0;S.confirmQuit=false;S.king=-1;S.custom=[];S.lastRule=0;S.ruleUses={};
   toBetting();
 }
@@ -1355,10 +1360,11 @@ function pickRule(){
 function toBetting(){
   S.round++;S.phase='bet';S.peekSeat=null;S.distDraft={};S.bpending=[];S.bpSel={};S.resolved=false;for(const p of S.players){p.miracle=false;p.shields=[]}S.dealer={cards:[],hidden:true,extra:null};S.toast='';S.duel=-1;S.r=null;
   for(const p of S.players){p.hands=[];p.log=[];p.recv=0;p.dist=null;p.distDone=false;S.distOpen={};p.firstAct=null;p.bonus=null;p.jokerUsed=false;p.hasJoker=false;p.init=null;
-    if(party())p.bet=p.lastBet;else{p.bet=Math.min(p.lastBet,p.chips);if(p.bet<MIN_BET)p.bet=0}}
+    if(party())p.bet=p.lastBet;else{p.chips=coinMode()?S.wallet.coins:p.chips;p.bet=Math.min(p.lastBet,p.chips,COIN_MAX);if(p.bet<MIN_BET)p.bet=0}}
   if(rules())pickRule();
   if(S.shoe.length<DECKS*52*.25)S.shoe=newShoe();
-  if(!rules()&&S.autoDeal){S.autoDeal=false;deal();return}
+  if(!rules()&&S.autoDeal&&party()){S.autoDeal=false;deal();return}
+  S.autoDeal=false;
   render();
 }
 function choicesDone(){
@@ -1370,7 +1376,7 @@ function choicesDone(){
 }
 function deal(){
   S.order=S.players.map((_,i)=>i);if(rules()&&S.inverted)S.order.reverse();
-  S.players.forEach((p,i)=>{p.lastBet=p.bet;if(!party())p.chips-=p.bet;p.hands=[{cards:[],bet:has(9)?p.bet*2:p.bet,done:false,don:has(9)}];p.stats.rounds++;p.hasJoker=has(17)&&S.r.jokers.includes(i)});
+  S.players.forEach((p,i)=>{p.lastBet=p.bet;if(!party())p.chips-=p.bet;syncCoins();p.hands=[{cards:[],bet:has(9)?p.bet*2:p.bet,done:false,don:has(9)}];p.stats.rounds++;p.hasJoker=has(17)&&S.r.jokers.includes(i)});
   let common=null,seq=0;
   for(let k=0;k<2;k++){
     for(const i of S.order){let c;if(has(5)&&k===1){common=common||draw();c={r:common.r,s:common.s,fresh:true}}else c=drawFor(S.players[i],true);c.seq=seq++;S.players[i].hands[0].cards.push(c)}
@@ -1448,9 +1454,9 @@ function act(kind){
     if(has(7)&&!h.done)h.done=true;
     if(h.bust&&jokerReady(p,h)){h.bust=false;h.done=false;h.jokerPrompt=true}
   }else if(kind==='stand'){h.lastHit=false;h.done=true}
-  else if(kind==='double'&&canDouble(p,h)){if(!party())p.chips-=h.bet;h.bet*=2;h.doubled=true;h.cards.push(drawFor(p));finishIfDone(h);h.done=true;h.lastHit=false}
+  else if(kind==='double'&&canDouble(p,h)){if(!party()){p.chips-=h.bet;syncCoins()}h.bet*=2;h.doubled=true;h.cards.push(drawFor(p));finishIfDone(h);h.done=true;h.lastHit=false}
   else if(kind==='split'&&canSplit(p,h)){
-    if(!party())p.chips-=h.bet;const [a,b]=h.cards;const aces=a.r==='A';
+    if(!party()){p.chips-=h.bet;syncCoins()}const [a,b]=h.cards;const aces=a.r==='A';
     const h1={cards:[a,drawFor(p)],bet:h.bet,split:true,done:false},h2={cards:[b,drawFor(p)],bet:h.bet,split:true,done:false};
     p.hands.splice(S.turn.h,1,h1,h2);for(const x of [h1,h2]){if(aces)x.done=true;else finishIfDone(x)}
   }
@@ -1505,7 +1511,8 @@ function resolve(){
   });
   if(rules())ruleEffects();
   if(S.mode==='blackout')blackoutEffects();
-  S.players.forEach((p,i)=>{p.drinkRound=sum(i,'drink');p.giveRound=sum(i,'give');p.sips+=p.drinkRound;p.given+=p.giveRound;p.ptsRound=sum(i,'pts');p.points=(p.points|0)+p.ptsRound});
+  S.players.forEach((p,i)=>{p.drinkRound=sum(i,'drink');p.giveRound=sum(i,'give');p.sips+=p.drinkRound;p.given+=p.giveRound;p.ptsRound=coinMode()?(p.delta|0):sum(i,'pts');p.points=(p.points|0)+p.ptsRound});
+  syncCoins();
   const bjs=S.players.reduce((a,p)=>a+p.hands.filter(h=>h.result==='bj').length,0);
   grantXP(S.players[profileIndex()]);
   S.resolved=true;
@@ -1703,14 +1710,14 @@ function renderBet(){
   const ok=party()?choicesDone():S.players.every(p=>p.bet>=MIN_BET);
   const rows=S.players.map((p,i)=>party()
    ?`<div class="bet"><div class="bet-head"><b>${N(i)}${crown(i)}</b><div class="stepper"><button data-action="sbet" data-idx="${i}" data-v="-1" ${p.bet<=1?'disabled':''} aria-label="Moins">−</button><span class="bet-amt num">${p.bet}</span><button data-action="sbet" data-idx="${i}" data-v="1" ${p.bet>=MAX_SIPS?'disabled':''} aria-label="Plus">+</button></div></div><span class="note num">${gs(p.bet)} en jeu · ${p.sips} bues, ${p.given} distribuées depuis le début</span></div>`
-   :`<div class="bet"><div class="bet-head"><b>${N(i)}</b><span class="num">${fmt(p.chips)} jetons</span></div>
+   :`<div class="bet"><div class="bet-head"><b>${N(i)}</b><span class="coins">${fmt(p.chips)}</span></div>
    <div class="bet-head"><span class="label" style="margin:0">Mise</span><span class="bet-amt num">${fmt(p.bet)}</span></div>
-   ${p.chips<MIN_BET?`<button class="ghost" data-action="refill" data-idx="${i}">Plus de jetons : recharger 500</button>`:
-   `<div class="chips">${[10,25,50,100].map(v=>`<button class="chip c${v}" data-action="chip" data-idx="${i}" data-v="${v}" ${p.bet+v>p.chips?'disabled':''}>${v}</button>`).join('')}
-   <button class="small-btn" data-action="clear" data-idx="${i}">Effacer</button><button class="small-btn" data-action="allin" data-idx="${i}">Tapis</button></div>`}</div>`).join('');
-  return `${rules()&&S.ruleReveal?revealHTML():''}${topbar()}${rules()?ruleCard():''}${customHTML()}<section class="bets"><p class="label">${party()?'Mises en gorgées (réglées par l’hôte)':'Placez vos mises'}</p>${rows}</section>
+   ${p.chips<MIN_BET?(coinMode()?`<p class="note">Il te faut au moins ${MIN_BET} pièces pour miser. Gagne-en avec les défis du jour et les niveaux.</p><button class="ghost" data-action="end">Terminer la partie</button>`:`<button class="ghost" data-action="refill" data-idx="${i}">Plus de jetons : recharger 500</button>`):
+   `<div class="chips">${(coinMode()?[10,50,100,500,1000]:[10,25,50,100]).map(v=>`<button class="chip c${v}" data-action="chip" data-idx="${i}" data-v="${v}" ${p.bet+v>Math.min(p.chips,coinMode()?COIN_MAX:p.chips)?'disabled':''}>${v>=1000?v/1000+'k':v}</button>`).join('')}
+   <button class="small-btn" data-action="clear" data-idx="${i}">Effacer</button><button class="small-btn" data-action="allin" data-idx="${i}">${coinMode()?'Max':'Tapis'}</button></div>`}</div>`).join('');
+  return `${rules()&&S.ruleReveal?revealHTML():''}${topbar()}${rules()?ruleCard():''}${customHTML()}<section class="bets"><p class="label">${party()?'Mises en gorgées (réglées par l’hôte)':coinMode()?`Ta mise en pièces · manche ${S.round}/${S.maxRounds}`:'Placez vos mises'}</p>${rows}${coinMode()?`<p class="note">Gagné : ×2 · Blackjack : ×2,5 · Égalité : remboursé · Perdu : mise perdue. Mise maximale ${fmt(COIN_MAX)} pièces.</p>`:''}</section>
   <button class="primary" data-action="deal" ${ok?'':'disabled'}>Distribuer</button>
-  ${ok?'':`<p class="note">${party()?'Faites les choix de la règle avant de distribuer.':`Chaque joueur doit miser au moins ${MIN_BET} jetons.`}</p>`}`;
+  ${ok?'':`<p class="note">${party()?'Faites les choix de la règle avant de distribuer.':`Mise au moins ${MIN_BET} ${coinMode()?'pièces':'jetons'}.`}</p>`}`;
 }
 function playFocus(){
   const pi=S.turn.p,p=S.players[pi],h=curHand(),forced=forcedAction(p);
@@ -1740,7 +1747,7 @@ function playFocus(){
   if(S.handPause&&S.handPause.p===pi)return {main:`<h2>Ton tour, <em>${N(pi)}</em>${crown(pi)}</h2>${hands}${pauseBannerHTML(pi)}`,dock:pauseDockHTML(!NET.on||NET.mySeat===pi||NET.role==='host')};
   return {main:`<h2>Ton tour, <em>${N(pi)}</em>${crown(pi)}</h2>${hands}${powersHTML(p)}${offer}
    ${S.toast?`<p class="toast">${esc(S.toast)}</p>`:''}
-   ${!party()?`<p class="note num">Reste ${fmt(p.chips)} jetons</p>`:''}${p.hasJoker&&!p.jokerUsed?`<p class="note">Tu as un Joker pour cette manche.</p>`:''}`,
+   ${!party()?`<p class="note num">Reste ${fmt(p.chips)} ${coinMode()?'pièces':'jetons'}</p>`:''}${p.hasJoker&&!p.jokerUsed?`<p class="note">Tu as un Joker pour cette manche.</p>`:''}`,
    dock:`${!h.done?`<div class="countdown" id="cd-box"><span id="countdown">${Math.ceil(turnMs()/1000)}</span><div class="cd-track"><i id="cd-bar"></i></div><small>pour décider</small></div>`:''}${controls}`};
 }
 function stealFocus(){
@@ -1913,7 +1920,7 @@ function resultFocus(){
     ${S.players.map((p,i)=>NET.on&&NET.mySeat>=0&&i!==NET.mySeat?'':`<div class="res"><b>${N(i)}${crown(i)}</b>
       ${party()?`<span></span>`:`<span class="delta num ${p.delta>0?'pos':p.delta<0?'neg':'zero'}">${p.delta>0?'+':''}${fmt(p.delta)}</span>`}
       <div class="tags">${p.hands.map(h=>`<span class="pill p-${h.result}">${LABEL[h.result]} · ${handValue(h.cards).total}</span>`).join('')}</div>
-      ${party()?'':`<span class="num" style="text-align:right;color:var(--muted);font-size:13px">${fmt(p.chips)} jetons</span>`}
+      ${party()?'':`<span class="num" style="text-align:right;color:var(--muted);font-size:13px">${fmt(p.chips)} ${coinMode()?'pièces':'jetons'}</span>`}
       ${sober()?`<div class="ledger">${p.ptsRound?`<span class="${p.ptsRound>0?'give':'drink'}">${pts(p.ptsRound)}</span>`:'<span class="note">Rien cette manche</span>'}</div>${p.log.length?`<ul class="why">${p.log.map(e=>`<li>${e.t==='pts'?`${pts(e.n)} · ${esc(e.why)}`:esc(e.why)}</li>`).join('')}</ul>`:''}`:party()?`<div class="ledger">${p.drinkRound?`<span class="drink">Bois ${p.drinkRound}</span>`:''}${p.giveRound?`<span class="give">Distribue ${p.giveRound}</span>`:''}${!p.drinkRound&&!p.giveRound?'<span class="note">Rien cette manche</span>':''}</div>
         ${p.log.length?`<ul class="why">${p.log.map(e=>`<li>${e.t==='info'?esc(e.why):`${e.t==='drink'?(e.n>0?'Boit':'Annule'):'Distribue'} ${Math.abs(e.n)} · ${esc(e.why)}`}</li>`).join('')}</ul>`:''}`:''}
       <span class="sub num">${p.stats.wins} victoire${p.stats.wins>1?'s':''} · ${p.stats.bj} blackjack${p.stats.bj>1?'s':''} · ${p.stats.busts} bust${p.stats.busts>1?'s':''}${sober()?` · score ${p.points|0}`:party()?` · ${p.sips} bues · ${p.given} distribuées`:''}</span></div>`).join('')}
@@ -2005,7 +2012,7 @@ function renderTable(){
     seats=S.order;
     main=S.dealerFlash?`<h2>${S.dealerFlash==='bj'?'Blackjack du croupier':'Le croupier fait 21'}</h2><p class="status">Les résultats arrivent…</p>`:`<h2>Le croupier joue…</h2><p class="status">Il tire jusqu’à 17 au minimum.${has(25)?' Sa carte chance sera révélée à la fin.':''}</p>`;
   }else{
-    main=resultFocus();dock=S.round>=(rules()?S.partyTotal:S.maxRounds)?`<button class="primary" data-action="end">Voir le bilan de la partie</button>`:`<button class="primary" data-action="next">Manche suivante</button>${party()?'':'<button class="small-btn" data-action="changeBets">Changer les mises</button>'}`;
+    main=resultFocus();dock=S.round>=(rules()?S.partyTotal:S.maxRounds)?`<button class="primary" data-action="end">Voir le bilan de la partie</button>`:`<button class="primary" data-action="next">Manche suivante</button>${party()||coinMode()?'':'<button class="small-btn" data-action="changeBets">Changer les mises</button>'}`;
   }
   const who=S.phase==='steal'?S.r.thieves[S.steal.k]:S.turn.p;
   return `${topbar()}${ruleStrip()}
@@ -2404,12 +2411,12 @@ function renderEnd(){
     return `<div class="award"><span class="label" style="margin:0">${label}</span><b>${w.map(p=>N(p.i)).join(', ')}</b><span class="num">${top} ${top>1?unit[1]:unit[0]}</span></div>`};
   if(sober()){const rk=[...P].sort((a,b)=>(b.points|0)-(a.points|0)||b.stats.wins-a.stats.wins);
     return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${S.round} manches</span><span></span></div>
-    <section class="end-hero"><h2>🏆 ${N(rk[0].i)} gagne !</h2><p class="status">${S.round} manches jouées en Classique sans alcool, avec ${rk[0].points|0} points.</p></section>
+    <section class="end-hero">${coinMode()?`<h2>${(rk[0].points|0)>=0?'💰 +':'💸 '}${fmt(rk[0].points|0)} pièces</h2><p class="status">${S.round} manche${S.round>1?'s':''} jouée${S.round>1?'s':''} en Classique sans alcool. Solde : ${fmt(S.wallet.coins)} pièces.</p>`:`<h2>🏆 ${N(rk[0].i)} gagne !</h2><p class="status">${S.round} manches jouées en Classique sans alcool, avec ${rk[0].points|0} points.</p>`}</section>
     <section class="awards">${best(p=>p.points|0,'Meilleur score',['point','points'])}${best(p=>p.stats.wins,'Le plus chanceux',['victoire','victoires'])}${best(p=>p.stats.bj,'Roi du Blackjack',['blackjack','blackjacks'])}</section>
-    <section class="focus"><p class="label" style="margin:0">Classement (le plus de points en tête)</p>
-    <div class="scroll-x"><table class="end-table"><thead><tr><th>#</th><th>Joueur</th><th>Points</th><th>Vict.</th><th>BJ</th><th>Busts</th></tr></thead>
+    <section class="focus"><p class="label" style="margin:0">${coinMode()?`Ton bilan`:`Classement (le plus de points en tête)`}</p>
+    <div class="scroll-x"><table class="end-table"><thead><tr><th>#</th><th>Joueur</th><th>${coinMode()?`Pièces`:`Points`}</th><th>Vict.</th><th>BJ</th><th>Busts</th></tr></thead>
     <tbody>${rk.map((p,k)=>`<tr><td>${k+1}</td><td>${N(p.i)}</td><td>${p.points|0}</td><td>${p.stats.wins}</td><td>${p.stats.bj}</td><td>${p.stats.busts}</td></tr>`).join('')}</tbody></table></div></section>
-    <div class="dock"><button class="primary" data-action="replay">Rejouer avec les mêmes joueurs</button><button class="small-btn" data-action="menu">Retour au menu</button></div>`}
+    <div class="dock"><button class="primary" data-action="replay">${coinMode()?`Rejouer`:`Rejouer avec les mêmes joueurs`}</button><button class="small-btn" data-action="menu">Retour au menu</button></div>`}
   const rank=[...P].sort((a,b)=>a.sips-b.sips||b.given-a.given);
   return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${S.round} manches</span><span></span></div>
   <section class="end-hero"><h2>Bilan de la soirée</h2><p class="status">${S.round} manches jouées en mode ${MODE_NAME[S.mode]}.${rules()?' Les règles sont toutes sorties 2 fois.':''}</p></section>
@@ -2490,8 +2497,8 @@ function sheetHTML(){
   else if(S.sheet==='classic'){title='Classique';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
-      <p class="note">${S.sober?'🥤 Version sans alcool : on joue aux points.':'🍺 Version avec alcool : on joue aux gorgées.'} Change dans les Paramètres.</p><section><p class="label">Mise de chaque joueur</p>${sips}</section>${S.sober?'':anonHTML()}${bjRuleHTML()}${S.sober?'<p class="note">Gagné : +ta mise. Blackjack : +le double. Perdu : −ta mise. Égalité : rien.</p>':payout}`;
-    cta=`<button class="primary" data-action="start">Lancer · ${cleanNames().length} joueur${cleanNames().length>1?'s':''}</button>`;}
+      ${S.sober?`<p class="note">🥤 Sans alcool : tu joues seul avec tes vraies pièces (${fmt(S.wallet.coins)}). Tu choisis ta mise à chaque manche, avant la distribution.</p>`:`<p class="note">🍺 Version avec alcool : on joue aux gorgées. Change dans les Paramètres.</p><section><p class="label">Mise de chaque joueur</p>${sips}</section>`}${S.sober?'':anonHTML()}${bjRuleHTML()}${S.sober?'<p class="note">Gagné : ×2. Blackjack : ×2,5. Égalité : remboursé. Perdu : tu perds ta mise.</p>':payout}`;
+    cta=`<button class="primary" data-action="start" ${S.sober&&S.wallet.coins<MIN_BET?'disabled':''}>${S.sober?'Jouer en solo':`Lancer · ${cleanNames().length} joueur${cleanNames().length>1?'s':''}`}</button>`;}
   else if(S.sheet==='blackout'){title='BLACKOUT';
     body=`<section><p class="label">Nombre de manches</p>${stepperHTML('rounds',S.maxRounds,1,50,S.maxRounds>1?'manches':'manche')}
       <div class="opts" style="margin-top:10px">${[5,10,15,20].map(n=>`<button class="opt${S.maxRounds===n?' on':''}" data-action="roundsSet" data-v="${n}">${n}</button>`).join('')}</div></section>
@@ -2522,16 +2529,16 @@ function renderSetup(){
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where==='local'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where==='local'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${S.sober?'🥤 Sans alcool':'🍺 Avec alcool'} · changer</button>
   ${dailyCardHTML()}
-  ${S.where==='online'?onlinePanel():`<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
+  ${S.where==='online'?onlinePanel():`${S.sober?`<section class="hm-players solo" aria-label="Solo"><span class="hm-av" style="${photoOK()?photoStyle():`background:${AV_COLS[S.profile.color%6]}`}">${photoOK()?'':esc((S.profile.name[0]||'?').toUpperCase())}</span><div class="hm-ptxt"><b>Solo · ${esc(S.profile.name)}</b><small>Tu joues avec tes pièces : ${fmt(S.wallet.coins)}</small></div></section>`:`<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
     <div class="hm-ptxt"><b>${n} joueur${n>1?'s':''}</b><small>${names.map(esc).join(', ')}</small></div>
-    <button class="hm-edit" data-action="players">Modifier</button></section>
+    <button class="hm-edit" data-action="players">Modifier</button></section>`}
   <p class="label">Choisis ton mode</p>
   <section class="hm-modes">
     <button class="hm-mode party${S.sober?' locked':''}" data-action="sheet" data-v="party">${S.sober?'<span class="hm-veil"></span><span class="hm-alc">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
       <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PARTY</h2><p>Une règle folle tirée à chaque manche. 26 règles à découvrir.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
       ${fanHTML([['A','♥'],['K','♠'],['Q','♦']])}</button>
     <button class="hm-mode classic" data-action="sheet" data-v="classic"><span class="hm-blob" style="width:140px;height:140px;right:-40px;bottom:-70px"></span>
-      <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta"><span>1 à 6 joueurs</span><span>🥤 Sans alcool possible</span></span></span>
+      <span class="hm-txt"><span class="hm-tag">Pour commencer</span><h2>CLASSIQUE</h2><p>Le vrai blackjack, nombre de manches au choix.</p><span class="hm-meta">${S.sober?'<span>Solo</span><span>🪙 Tes pièces en jeu</span>':'<span>1 à 6 joueurs</span><span>🥤 Sans alcool possible</span>'}</span></span>
       ${fanHTML([['10','♣'],['A','♥']],'<em class="hm-chip"><i>BJ</i></em>')}</button>
     <button class="hm-mode blackout${S.sober?' locked':''}" data-action="sheet" data-v="blackout">${S.sober?'<span class="hm-veil"></span><span class="hm-alc">🍺 Avec alcool uniquement</span>':''}<span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
       <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Nouveau</span><h2>BLACKOUT</h2><p>34 cartes à pouvoirs mélangées au paquet. Gare aux cartes maudites.</p><span class="hm-meta"><span>2 à 6 joueurs</span><span>Gorgées</span></span></span>
@@ -2873,8 +2880,8 @@ function grantXP(pl){
   for(const h of pl.hands){st.hands++;if(h.result==='bj'){st.bj++;st.wins++;xp+=XP_BJ}else if(h.result==='win'){st.wins++;xp+=XP_WIN}else if(h.result==='bust'){st.busts++;st.losses++}else if(h.result==='lose')st.losses++}
   st.rounds++;if(!sober()){st.drank+=pl.drinkRound||0;st.given+=pl.giveRound||0}
   /* sans alcool : les points gagnés ET perdus comptent au classement */
-  if(sober())st.points=(st.points|0)+(pl.ptsRound|0);
-  weekRoll(P);P.week.given+=pl.giveRound||0;if(sober())P.week.points+=pl.ptsRound|0;
+  if(coinMode())st.points=(st.points|0)+(pl.ptsRound|0);
+  weekRoll(P);P.week.given+=pl.giveRound||0;if(coinMode())P.week.points+=pl.ptsRound|0;
   const before=myLevel();P.xp+=xp;const after=myLevel();S.xpGain=xp;
   if(after>before){let coins=0,packs=0;const titles=[];
     for(let l=before+1;l<=after;l++){const r=rewardOf(l);coins+=r.coins;if(r.pack)packs++;if(r.title)titles.push(r.title)}
@@ -3006,7 +3013,7 @@ function renderProfile(){
   ${achSummaryHTML()}
   ${(()=>{const sb=(S.statTab||(S.sober?'s':'a'))==='s',x=sb?P.statsS:st,rt=x.hands?Math.round(x.wins/x.hands*100):0;
     return `<section><p class="label">Statistiques</p><div class="seg st-tabs" role="tablist"><button class="${sb?'':'on'}" data-action="statTab" data-v="a">🍺 Avec alcool</button><button class="${sb?'on':''}" data-action="statTab" data-v="s">🥤 Sans alcool</button></div>
-    <div class="pstats">${stat(x.games,'parties')}${stat(x.rounds,'manches')}${stat(x.wins,'mains gagnées')}${stat(x.losses,'mains perdues')}${stat(rt+' %','de victoires')}${stat(x.bj,'blackjacks')}${stat(x.busts,'busts')}${sb?stat(x.points,'points'):stat(x.drank,'gorgées bues')+stat(x.given,'gorgées distribuées')}</div></section>`})()}
+    <div class="pstats">${stat(x.games,'parties')}${stat(x.rounds,'manches')}${stat(x.wins,'mains gagnées')}${stat(x.losses,'mains perdues')}${stat(rt+' %','de victoires')}${stat(x.bj,'blackjacks')}${stat(x.busts,'busts')}${sb?stat(x.points,'pièces gagnées'):stat(x.drank,'gorgées bues')+stat(x.given,'gorgées distribuées')}</div></section>`})()}
   <section><p class="label">Titres</p><div class="titles">${TITLES.map(([l,t])=>`<span class="ttl${L.lvl>=l?' on':''}">${t}<small>Niv. ${l}</small></span>`).join('')}</div></section>
   ${accountHTML()}${xferHTML()}
   <p class="note">Ton profil est enregistré sur ce téléphone. En partie locale, tu es toujours le joueur 1 avec ce pseudo. En ligne, tu gagnes l’XP de ta place.</p>
@@ -3240,7 +3247,7 @@ function friendsRankHTML(f){
   const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:f==='given'?p.card.gv:p.card.p)|0:0}))].sort((a,b)=>b.v-a.v);
   const tabs=`<div class="seg seg3 rk-tabs" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">🍺 Assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">🎁 Généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points">🥤 Sans alcool</button></div>`;
   return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':f==='given'?'Qui a distribué le plus parmi tes amis.':'Les meilleurs scores sans alcool parmi tes amis.'}</p>${tabs}
-    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${f==='points'?(Math.abs(r.v)>1?'points':'point'):(r.v>1?'gorgées':'gorgée')}</small></span></li>`).join('')}</ol>`
+    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${f==='points'?(Math.abs(r.v)>1?'pièces':'pièce'):(r.v>1?'gorgées':'gorgée')}</small></span></li>`).join('')}</ol>`
       :`<section class="focus soc-empty"><h2>Pas encore d’amis</h2><p class="status">Ajoute des amis dans l’onglet Amis pour vous comparer.</p></section>`}`;
 }
 function socProfileHTML(){
@@ -3327,8 +3334,8 @@ const QUESTS=[
 ];
 /* défis dédiés au sans alcool : ils ne comptent que les parties sans alcool */
 const QUESTS_S=[
- {id:'spts5',ic:'⭐',t:'Marque 5 points sans alcool',v:P=>P.statsS.points,n:5,c:120},
- {id:'spts15',ic:'🌟',t:'Marque 15 points sans alcool',v:P=>P.statsS.points,n:15,c:220},
+ {id:'spts5',ic:'⭐',t:'Gagne 200 pièces au blackjack',v:P=>P.statsS.points,n:200,c:120},
+ {id:'spts15',ic:'🌟',t:'Gagne 1 000 pièces au blackjack',v:P=>P.statsS.points,n:1000,c:250},
  {id:'swin3',ic:'🏆',t:'Gagne 3 mains sans alcool',v:P=>P.statsS.wins,n:3,c:100},
  {id:'swin6',ic:'🏆',t:'Gagne 6 mains sans alcool',v:P=>P.statsS.wins,n:6,c:180},
  {id:'sbj1',ic:'🃏',t:'Fais un Blackjack sans alcool',v:P=>P.statsS.bj,n:1,c:150},
@@ -3496,7 +3503,7 @@ setTimeout(()=>{lbClaim()},6000);setInterval(()=>{lbClaim()},30*60000);
 function rankRow(r,i,f){
   const me=r.id===CLOUD.uid,n=String(r.name||'Joueur').slice(0,14),c=AV_COLS[Math.abs(r.color|0)%6],v=Math.max(0,r[f]|0),l=Math.max(1,Math.min(MAX_LVL,r.lvl|0));
   const av=me&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${c};${photoCss(r.photo)}">${esc((n[0]||'?').toUpperCase())}</span>`;
-  return `<li class="rk${i<3?' top t'+(i+1):''}${me?' me':''}"><span class="rk-n num">${i+1}</span>${av}<span class="rk-who"><b>${esc(n)}</b><small>Niv. ${l}${me?' · toi':''}</small></span><span class="rk-v num">${fmt(v)}<small>${f==='points'?(v>1?'points':'point'):(v>1?'gorgées':'gorgée')}</small></span></li>`;
+  return `<li class="rk${i<3?' top t'+(i+1):''}${me?' me':''}"><span class="rk-n num">${i+1}</span>${av}<span class="rk-who"><b>${esc(n)}</b><small>Niv. ${l}${me?' · toi':''}</small></span><span class="rk-v num">${fmt(v)}<small>${f==='points'?(v>1?'pièces':'pièce'):(v>1?'gorgées':'gorgée')}</small></span></li>`;
 }
 function renderRank(embedded){
   if(CLOUD.ready&&!CLOUD.subscribed)setTimeout(subscribeRanks,0);
@@ -3518,12 +3525,12 @@ function renderRank(embedded){
     const myVal=weekly?(f==='given'?W.given:W.points):f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.statsS.points;
     body=!loaded&&!list.length?`<p class="status">${CLOUD.slow?'Le classement ne répond pas pour le moment. Réessaie plus tard.':'Chargement du classement…'}</p>`
       :!list.length?`<section class="focus"><h2>Personne n’est encore classé</h2><p class="status">Joue une manche pour apparaître dans le classement.</p></section>`
-      :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':f==='given'?'gorgées distribuées':'points'} : pas encore dans le top 100.</p>`:''}`;
+      :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':f==='given'?'gorgées distribuées':'pièces gagnées'} : pas encore dans le top 100.</p>`:''}`;
     if(weekly)body=rewardBannerHTML(f)+body;
     if(CLOUD.slow&&list.length)body=`<p class="note">Le classement peut ne pas être à jour.</p>`+body;
   }
   if(scope==='friends')return scopeSeg+friendsRankHTML(f);
-  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':f==='given'?(weekly?'Les joueurs qui ont distribué le plus de gorgées cette semaine.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'):(weekly?'Les meilleurs scores sans alcool de la semaine : une main perdue enlève des points.':'Les meilleurs scores en Classique sans alcool : une main perdue enlève des points.')}</p>
+  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':f==='given'?(weekly?'Les joueurs qui ont distribué le plus de gorgées cette semaine.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'):(weekly?'Les plus grosses gains au blackjack sans alcool cette semaine : les pièces perdues sont déduites.':'Les plus gros gains au blackjack sans alcool : les pièces perdues sont déduites.')}</p>
   ${tabs}${period}${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}
   <p class="note">Tous les joueurs de BLACKOUT sont classés avec leur pseudo et leur niveau. Ton score se met à jour à chaque fin de manche.</p>`;
   if(embedded)return inner;
@@ -3761,9 +3768,9 @@ function handleAction(a,ds){
     case 'defbet':S.defBet=Math.min(MAX_SIPS,Math.max(1,S.defBet+ +v));render();break;
     case 'start':S.sheet=null;S.autoDeal=true;startGame();break;
     case 'sbet':p.bet=Math.min(MAX_SIPS,Math.max(1,p.bet+ +v));render();break;
-    case 'chip':p.bet=Math.min(p.chips,p.bet+ +v);render();break;
+    case 'chip':p.bet=Math.min(p.chips,coinMode()?COIN_MAX:p.chips,p.bet+ +v);render();break;
     case 'clear':p.bet=0;render();break;
-    case 'allin':p.bet=p.chips;render();break;
+    case 'allin':p.bet=coinMode()?Math.min(p.chips,COIN_MAX):p.chips;render();break;
     case 'refill':p.chips+=500;p.bet=Math.min(25,p.chips);render();break;
     case 'choose':S.r.ch[ds.key]=/^\d+$/.test(v)?+v:v;render();break;
     case 'deal':if(choicesDone())deal();break;
@@ -3801,7 +3808,7 @@ function handleAction(a,ds){
     case 'shop':case 'shopTab':case 'freePack':case 'buyPack':case 'packQty':case 'colOpen':case 'closePack':case 'equip':case 'buyItem':case 'shopBack':shopAction(a,v);break;
     case 'sheet':case 'closeSheet':case 'colTab':case 'snd':case 'sndv':case 'rulesBO':case 'rulesTab':case 'rulesParty':case 'rulesOpen':case 'players':case 'playersDone':case 'soon':case 'shopGo':case 'tab':homeAction(a,v);break;
     case 'next':S.autoDeal=true;toBetting();
-      if(!party()&&S.players.every(p=>p.bet>=MIN_BET)){S.autoDeal=false;deal()}break;
+      if(!party()&&!coinMode()&&S.players.every(p=>p.bet>=MIN_BET)){S.autoDeal=false;deal()}break;
     case 'changeBets':S.autoDeal=false;toBetting();break;
     case 'quit':if(S.confirmQuit){S.confirmQuit=false;clearInterval(S.timer);S.timerKey='';S.phase='setup';S.names=S.players.map(p=>p.name);render()}else{S.confirmQuit=true;render()}break;
   }
