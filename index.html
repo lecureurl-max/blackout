@@ -1223,6 +1223,12 @@ details.list li b{color:var(--gold)}
 .dq-rw{font-weight:800;color:var(--gold);font-size:13px;white-space:nowrap}.dq-done{font-weight:800;color:var(--win);font-size:12px;white-space:nowrap}
 .dq-btn{width:auto!important;padding:9px 12px!important;font-size:13px!important;min-height:0!important}
 .dq-bonus{margin-top:8px;border-style:dashed}.dq-bonus.ok{border-color:var(--gold);border-style:solid}.dq-bonus.got{opacity:.6}.dq-bonus>span{font-size:22px}.dq-bonus b{font-size:14px}.dq-bonus small{display:block;font-size:12px;color:var(--muted)}
+.rk-period{margin-top:-4px}
+.lb-rew{display:grid;gap:8px;padding:12px;border-radius:16px;background:linear-gradient(135deg,rgba(242,184,75,.2),rgba(14,8,30,.7));border:1.5px solid rgba(242,184,75,.55);margin-bottom:10px}
+.lb-rew b{font-size:14px}.lb-rew>small{font-size:11px;color:var(--muted)}
+.lb-pods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.lb-pods span{display:grid;justify-items:center;padding:7px 4px;border-radius:12px;background:rgba(10,8,20,.5);font-weight:800;font-size:13px;white-space:nowrap}
+.lb-pods em{font-style:normal;font-size:20px}.lb-pods small{font-size:10.5px;color:var(--muted);font-weight:700}
 </style>
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
@@ -2809,7 +2815,7 @@ function levelOf(xp){let l=1,rest=xp;while(l<MAX_LVL&&rest>=needFor(l)){rest-=ne
 function rewardOf(l){return {coins:50+10*l,pack:l%5===0,title:TITLES.find(t=>t[0]===l)?.[1]||null}}
 function loadProfile(){
   let p=null;try{p=JSON.parse(localStorage.getItem(PROFILE_KEY))}catch(e){}
-  const base={name:'Joueur 1',color:0,photo:'',xp:0,xpV2:true,freePacks:0,stats:{games:0,rounds:0,hands:0,wins:0,losses:0,bj:0,busts:0,drank:0,given:0}};
+  const base={name:'Joueur 1',color:0,photo:'',xp:0,xpV2:true,freePacks:0,stats:{games:0,rounds:0,hands:0,wins:0,losses:0,bj:0,busts:0,drank:0,given:0,points:0}};
   if(!p||typeof p.xp!=='number')return {...base,ach:{t:{},sp:{},c:{dbl:0,online:0,party:0,bo:0,packs:0,rules:[]}}};
   /* conversion unique de l'XP vers la nouvelle échelle : le niveau reste le même */
   if(!p.xpV2){p.xp=Math.floor(p.xp/4);p.xpV2=true;try{localStorage.setItem(PROFILE_KEY,JSON.stringify(p))}catch(e){}}
@@ -2828,6 +2834,9 @@ function grantXP(pl){
   if(!pl)return;const P=S.profile,st=P.stats;let xp=XP_ROUND;
   for(const h of pl.hands){st.hands++;if(h.result==='bj'){st.bj++;st.wins++;xp+=XP_BJ}else if(h.result==='win'){st.wins++;xp+=XP_WIN}else if(h.result==='bust'){st.busts++;st.losses++}else if(h.result==='lose')st.losses++}
   st.rounds++;st.drank+=pl.drinkRound||0;st.given+=pl.giveRound||0;
+  /* sans alcool : les points gagnés ET perdus comptent au classement */
+  if(sober())st.points=(st.points|0)+(pl.ptsRound|0);
+  weekRoll(P);P.week.given+=pl.giveRound||0;if(sober())P.week.points+=pl.ptsRound|0;
   const before=myLevel();P.xp+=xp;const after=myLevel();S.xpGain=xp;
   if(after>before){let coins=0,packs=0;const titles=[];
     for(let l=before+1;l<=after;l++){const r=rewardOf(l);coins+=r.coins;if(r.pack)packs++;if(r.title)titles.push(r.title)}
@@ -3147,7 +3156,7 @@ async function socLoad(){
 /* résumé public envoyé à ses amis : stats, médailles, objets */
 function socCard(){const P=S.profile,st=P.stats,w=S.wallet;
   const best=ITEMS.filter(i=>!i.def&&!i.excl&&owns(i)).sort((a,b)=>'lerc'.indexOf(a.rar)-'lerc'.indexOf(b.rar)).slice(0,6).map(key);
-  return {g:st.games|0,r:st.rounds|0,w:st.wins|0,bj:st.bj|0,d:st.drank|0,gv:st.given|0,m:P.ach?medalCount(P):0,mt:medalTotal(),c:ITEMS.filter(i=>!i.def&&owns(i)).length,ct:ITEMS.filter(i=>!i.def).length,best,eq:{back:w.eq.back,felt:w.eq.felt,face:w.eq.face,bg:w.eq.bg||'base'}}}
+  return {g:st.games|0,r:st.rounds|0,w:st.wins|0,bj:st.bj|0,d:st.drank|0,gv:st.given|0,p:st.points|0,m:P.ach?medalCount(P):0,mt:medalTotal(),c:ITEMS.filter(i=>!i.def&&owns(i)).length,ct:ITEMS.filter(i=>!i.def).length,best,eq:{back:w.eq.back,felt:w.eq.felt,face:w.eq.face,bg:w.eq.bg||'base'}}}
 function socStatus(){return ['play','dealt','result','steal','end'].includes(S.phase)&&S.mode?`En partie ${MODE_NAME[S.mode]||''}`:S.phase==='lobby'?'Dans un salon':''}
 function socLive(kind,row){
   if(kind==='msg'&&row&&!(S.phase==='social'&&S.soc.chat===row.sender)){const f=S.soc.model&&S.soc.model.friends.find(x=>x.uid===row.sender);
@@ -3186,11 +3195,11 @@ function renderSocial(){
   return `<div class="topbar"><span class="t">Social</span>${coinsHTML(S.wallet.coins)}</div>${seg}<section class="soc">${body}</section>${tabbar('social')}`;
 }
 function friendsRankHTML(f){
-  const M=S.soc.model,me={uid:'me',name:S.profile.name,color:S.profile.color,lvl:myLevel(),photo:THUMB,v:f==='drank'?S.profile.stats.drank:S.profile.stats.given,me:true};
-  const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:p.card.gv)|0:0}))].sort((a,b)=>b.v-a.v);
-  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">Les plus généreux</button></div>`;
-  return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':'Qui a distribué le plus parmi tes amis.'}</p>${tabs}
-    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${r.v>1?'gorgées':'gorgée'}</small></span></li>`).join('')}</ol>`
+  const M=S.soc.model,me={uid:'me',name:S.profile.name,color:S.profile.color,lvl:myLevel(),photo:THUMB,v:f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.stats.points|0,me:true};
+  const L=[me,...M.friends.map(p=>({...p,v:p.card?(f==='drank'?p.card.d:f==='given'?p.card.gv:p.card.p)|0:0}))].sort((a,b)=>b.v-a.v);
+  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given">Les plus généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points">🥤 Sans alcool</button></div>`;
+  return `<p class="status">${f==='drank'?'Qui a bu le plus parmi tes amis.':f==='given'?'Qui a distribué le plus parmi tes amis.':'Les meilleurs scores sans alcool parmi tes amis.'}</p>${tabs}
+    ${M.friends.length?`<ol class="rank-list">${L.map((r,i)=>`<li class="rk${i<3?' top t'+(i+1):''}${r.me?' me':''}"${r.me?'':` data-action="socProfile" data-v="${r.uid}" style="cursor:pointer"`}><span class="rk-n num">${i+1}</span><span class="hm-av" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${r.me&&photoOK()?photoStyle():photoCss(r.photo)}">${esc(((r.name||'?')[0]||'?').toUpperCase())}</span><span class="rk-who"><b>${esc(String(r.name||'Joueur').slice(0,14))}</b><small>Niv. ${Math.max(1,r.lvl|0)}${r.me?' · toi':''}</small></span><span class="rk-v num">${fmt(r.v)}<small>${f==='points'?(Math.abs(r.v)>1?'points':'point'):(r.v>1?'gorgées':'gorgée')}</small></span></li>`).join('')}</ol>`
       :`<section class="focus soc-empty"><h2>Pas encore d’amis</h2><p class="status">Ajoute des amis dans l’onglet Amis pour vous comparer.</p></section>`}`;
 }
 function socProfileHTML(){
@@ -3360,7 +3369,7 @@ async function cloudRestore(){
     if(!d||(+d.savedAt||0)<localSavedAt())cloudSave();
   }catch(e){CLOUD.saveReady=true}
 }
-const CLOUD={db:null,uid:null,ready:false,unavailable:false,lists:{drank:[],given:[]},loaded:{drank:false,given:false},subscribed:false,slow:false,writeErr:'',lastSent:'',chain:Promise.resolve()};
+const CLOUD={db:null,uid:null,ready:false,unavailable:false,lists:{drank:[],given:[],points:[]},loaded:{drank:false,given:false,points:false},wlists:{given:null,points:null},subscribed:false,slow:false,writeErr:'',lastSent:'',chain:Promise.resolve()};
 S.rankTab='drank';
 (async()=>{
   try{
@@ -3379,9 +3388,13 @@ S.rankTab='drank';
   }catch(e){CLOUD.unavailable=true}
   if(S.phase==='rank'||(S.phase==='social'&&S.soc&&S.soc.tab==='rank'))render();
 })();
-function scoreBody(){const P=S.profile;return {name:cleanName(P.name)||'Joueur',lvl:myLevel(),color:P.color%6,drank:P.stats.drank|0,given:P.stats.given|0,photo:THUMB||''}}
+const curWk=()=>Math.floor((dayNo()+3)/7);
+function weekRoll(P){const w=curWk();P.week=P.week||{wk:w,given:0,points:0,pwk:0,pgiven:0,ppoints:0};
+  if(P.week.wk!==w){P.week={wk:w,given:0,points:0,pwk:P.week.wk,pgiven:P.week.given|0,ppoints:P.week.points|0}}return P.week}
+function scoreBody(){const P=S.profile,W=weekRoll(P);return {name:cleanName(P.name)||'Joueur',lvl:myLevel(),color:P.color%6,drank:P.stats.drank|0,given:P.stats.given|0,points:P.stats.points|0,
+  wk:W.wk,wgiven:W.given|0,wpoints:W.points|0,pwk:W.pwk|0,pwgiven:W.pgiven|0,pwpoints:W.ppoints|0,photo:THUMB||''}}
 function pushScore(){
-  if(!CLOUD.ready)return;const st=S.profile.stats;if(!(st.rounds>0||st.drank>0||st.given>0))return;
+  if(!CLOUD.ready)return;const st=S.profile.stats;if(!(st.rounds>0||st.drank>0||st.given>0||st.points))return;
   const body=scoreBody(),key=JSON.stringify(body);if(key===CLOUD.lastSent)return;CLOUD.lastSent=key;
   CLOUD.chain=CLOUD.chain.then(()=>CLOUD.db.doc('scores/'+CLOUD.uid).set({...body,updatedAt:Date.now()}))
     .then(()=>{if(CLOUD.writeErr){CLOUD.writeErr='';if(S.phase==='rank')render()}})
@@ -3390,7 +3403,7 @@ function pushScore(){
 function subscribeRanks(){
   if(!CLOUD.ready||CLOUD.subscribed)return;CLOUD.subscribed=true;
   const timer=setTimeout(()=>{CLOUD.slow=true;if(S.phase==='rank')render()},10000);
-  for(const f of ['drank','given']){
+  for(const f of ['drank','given','points']){
     CLOUD.db.collection('scores').orderBy(f,'desc').limit(100).onSnapshot(snap=>{
       CLOUD.lists[f]=snap.docs.map(d=>({id:d.id,...d.data()}));
       if(!snap.metadata.fromCache){CLOUD.loaded[f]=true;clearTimeout(timer);CLOUD.slow=false}
@@ -3398,32 +3411,55 @@ function subscribeRanks(){
     },()=>{CLOUD.loaded[f]=true;clearTimeout(timer);if(S.phase==='rank')render()});
   }
 }
+const LB_REW=[{c:15000,packs:3},{c:8000,packs:2},{c:4000,packs:1}];
+const LB_NAME={given:'Les plus généreux',points:'Sans alcool'};
+function weekLeft(){const ms=(curWk()+1)*7*864e5-3*864e5-Date.now(),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);return d>0?`${d} j ${h} h`:`${h} h`}
+function rewardBannerHTML(f){return `<div class="lb-rew"><b>🏆 Récompenses du top 3 de la semaine</b><div class="lb-pods">${LB_REW.map((r,i)=>`<span><em>${['🥇','🥈','🥉'][i]}</em>${fmt(r.c)} 🪙<small>+ ${r.packs} pack${r.packs>1?'s':''}</small></span>`).join('')}</div><small>Remise à zéro lundi · encore ${weekLeft()}</small></div>`}
+async function loadWeek(f){if(!window.BLKLB||CLOUD.wbusy)return;CLOUD.wbusy=true;try{CLOUD.wlists[f]=await window.BLKLB.week(f,curWk(),100)}catch(e){CLOUD.wlists[f]=[]}CLOUD.wbusy=false;
+  if(S.phase==='rank'||(S.phase==='social'&&S.soc.tab==='rank'))render();
+  clearTimeout(CLOUD.wT);CLOUD.wT=setTimeout(()=>{CLOUD.wlists.given=null;CLOUD.wlists.points=null},30000)}
+/* chaque semaine : le top 3 de la semaine passée reçoit sa récompense à la prochaine ouverture */
+async function lbClaim(){
+  if(!window.BLKLB||!CLOUD.ready||!CLOUD.uid)return;const P=S.profile;P.lbClaim=P.lbClaim||{};const L=curWk()-1;
+  for(const f of ['given','points']){if((P.lbClaim[f]|0)>=L)continue;
+    try{const top=await window.BLKLB.prevTop(f,L);P.lbClaim[f]=L;const k=top.findIndex(r=>r.uid===CLOUD.uid);
+      if(k>=0){const r=LB_REW[k];S.wallet.coins+=r.c;P.freePacks=(P.freePacks|0)+r.packs;saveWallet();
+        S.achQueue.push({ic:['🥇','🥈','🥉'][k],tier:2,lbl:`Classement de la semaine · ${LB_NAME[f]}`,name:`${k+1}${k?'e':'er'} de la semaine !`,txt:`+${fmt(r.c)} pièces et ${r.packs} pack${r.packs>1?'s':''} offert${r.packs>1?'s':''}`});showAch()}
+      saveProfile()}catch(e){}}
+}
+setTimeout(()=>{lbClaim()},6000);setInterval(()=>{lbClaim()},30*60000);
 function rankRow(r,i,f){
   const me=r.id===CLOUD.uid,n=String(r.name||'Joueur').slice(0,14),c=AV_COLS[Math.abs(r.color|0)%6],v=Math.max(0,r[f]|0),l=Math.max(1,Math.min(MAX_LVL,r.lvl|0));
   const av=me&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${c};${photoCss(r.photo)}">${esc((n[0]||'?').toUpperCase())}</span>`;
-  return `<li class="rk${i<3?' top t'+(i+1):''}${me?' me':''}"><span class="rk-n num">${i+1}</span>${av}<span class="rk-who"><b>${esc(n)}</b><small>Niv. ${l}${me?' · toi':''}</small></span><span class="rk-v num">${fmt(v)}<small>${v>1?'gorgées':'gorgée'}</small></span></li>`;
+  return `<li class="rk${i<3?' top t'+(i+1):''}${me?' me':''}"><span class="rk-n num">${i+1}</span>${av}<span class="rk-who"><b>${esc(n)}</b><small>Niv. ${l}${me?' · toi':''}</small></span><span class="rk-v num">${fmt(v)}<small>${f==='points'?(v>1?'points':'point'):(v>1?'gorgées':'gorgée')}</small></span></li>`;
 }
 function renderRank(embedded){
   if(CLOUD.ready&&!CLOUD.subscribed)setTimeout(subscribeRanks,0);
-  const f=S.rankTab==='given'?'given':'drank';
+  const f=['given','points'].includes(S.rankTab)?S.rankTab:'drank';
+  const weekly=!!window.BLKLB&&f!=='drank'&&S.rankPeriod!=='all';
+  if(weekly&&!CLOUD.wlists[f]&&CLOUD.ready)loadWeek(f);
   const scope=window.BLKSOC&&embedded&&S.soc.model&&S.rankScope==='friends'?'friends':'world';
   const scopeSeg=window.BLKSOC&&embedded&&S.soc.model?`<div class="seg rk-scope" role="tablist"><button class="${scope==='world'?'on':''}" data-action="rankScope" data-v="world">🌍 Mondial</button><button class="${scope==='friends'?'on':''}" data-action="rankScope" data-v="friends">👥 Entre amis</button></div>`:'';
-  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button></div>`;
+  const tabs=`<div class="seg" role="tablist"><button class="${f==='drank'?'on':''}" data-action="rankTab" data-v="drank" role="tab" aria-selected="${f==='drank'}">Les plus assoiffés</button><button class="${f==='given'?'on':''}" data-action="rankTab" data-v="given" role="tab" aria-selected="${f==='given'}">Les plus généreux</button><button class="${f==='points'?'on':''}" data-action="rankTab" data-v="points" role="tab" aria-selected="${f==='points'}">🥤 Sans alcool</button></div>`;
+  const period=window.BLKLB&&f!=='drank'?`<div class="seg rk-period" role="tablist"><button class="${weekly?'on':''}" data-action="rankPeriod" data-v="week">🏆 Cette semaine</button><button class="${weekly?'':'on'}" data-action="rankPeriod" data-v="all">Depuis toujours</button></div>`:'';
   let body;
   if(CLOUD.unavailable)body=`<section class="focus"><h2>Classement indisponible</h2><p class="status">Le classement a besoin d’une connexion internet. Réessaie quand tu es connecté.</p></section>`;
   else if(!CLOUD.ready)body=`<p class="status">Connexion au classement…</p>`;
   else{
-    const list=CLOUD.lists[f].filter(r=>(r[f]|0)>0);
+    const W=weekRoll(S.profile),key2=weekly?'w'+f:f;
+    const src=weekly?(CLOUD.wlists[f]||[]):CLOUD.lists[f],loaded=weekly?!!CLOUD.wlists[f]:CLOUD.loaded[f];
+    const list=src.filter(r=>(r[key2]|0)>0).map(r=>weekly?{...r,[f]:r[key2]}:r);
     const mine=list.findIndex(r=>r.id===CLOUD.uid);
-    const myVal=f==='drank'?S.profile.stats.drank:S.profile.stats.given;
-    body=!CLOUD.loaded[f]&&!list.length?`<p class="status">${CLOUD.slow?'Le classement ne répond pas pour le moment. Réessaie plus tard.':'Chargement du classement…'}</p>`
+    const myVal=weekly?(f==='given'?W.given:W.points):f==='drank'?S.profile.stats.drank:f==='given'?S.profile.stats.given:S.profile.stats.points;
+    body=!loaded&&!list.length?`<p class="status">${CLOUD.slow?'Le classement ne répond pas pour le moment. Réessaie plus tard.':'Chargement du classement…'}</p>`
       :!list.length?`<section class="focus"><h2>Personne n’est encore classé</h2><p class="status">Joue une manche pour apparaître dans le classement.</p></section>`
-      :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':'gorgées distribuées'} : pas encore dans le top 100.</p>`:''}`;
+      :`<ol class="rank-list">${list.map((r,i)=>rankRow(r,i,f)).join('')}</ol>${mine<0&&myVal>0?`<p class="note">Tu as ${fmt(myVal)} ${f==='drank'?'gorgées bues':f==='given'?'gorgées distribuées':'points'} : pas encore dans le top 100.</p>`:''}`;
+    if(weekly)body=rewardBannerHTML(f)+body;
     if(CLOUD.slow&&list.length)body=`<p class="note">Le classement peut ne pas être à jour.</p>`+body;
   }
   if(scope==='friends')return scopeSeg+friendsRankHTML(f);
-  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'}</p>
-  ${tabs}${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}
+  const inner=scopeSeg+`<p class="status">${f==='drank'?'Les joueurs qui ont bu le plus de gorgées depuis leurs débuts.':f==='given'?(weekly?'Les joueurs qui ont distribué le plus de gorgées cette semaine.':'Les joueurs qui ont distribué le plus de gorgées depuis leurs débuts.'):(weekly?'Les meilleurs scores sans alcool de la semaine : une main perdue enlève des points.':'Les meilleurs scores en Classique sans alcool : une main perdue enlève des points.')}</p>
+  ${tabs}${period}${CLOUD.writeErr?`<p class="shop-msg">${esc(CLOUD.writeErr)}</p>`:''}${body}
   <p class="note">Tous les joueurs de BLACKOUT sont classés avec leur pseudo et leur niveau. Ton score se met à jour à chaque fin de manche.</p>`;
   if(embedded)return inner;
   return `<div class="topbar"><span class="t">Classement</span><span class="badge">Mondial</span></div>${inner}
@@ -3681,12 +3717,13 @@ function handleAction(a,ds){
     case 'distAdj':distAdjust(ds);break;
     case 'distOk':if(applyDist(+ds.g,(S.distDraft||{})[+ds.g]))render();break;
     case 'bjRule':S.bjRule=v==='fr'?'fr':'us';try{localStorage.setItem('blackout.bjrule',S.bjRule)}catch(e){}render();break;
-    case 'rankTab':S.rankTab=v==='given'?'given':'drank';render();break;
+    case 'rankTab':S.rankTab=['given','points'].includes(v)?v:'drank';render();break;
     case 'profEdit':case 'profSave':case 'profColor':case 'lvlOk':case 'photoRemove':profileAction(a,ds);break;
     case 'xferOut':case 'xferIn':case 'xferClose':case 'xferCopy':case 'xferCheck':case 'xferApply':xferAction(a);break;
     case 'socProfile':case 'socBackProfile':case 'socFromProfileMenu':case 'socTab':case 'socRetry':case 'socShare':case 'socAccept':case 'socRemove':case 'socBlock':case 'socReport':case 'socChat':case 'socBack':case 'socMenu':case 'socReact':case 'socInvite':case 'socJoin':socAction(a,ds);break;
     case 'dailyGift':case 'questClaim':case 'questBonus':dailyAction(a,v);break;
     case 'rankScope':S.rankScope=v;render();break;
+    case 'rankPeriod':S.rankPeriod=v;render();break;
     case 'shareRoom':shareRoom();break;
     case 'achOpen':S.phase='ach';S.achTab='Tous';render();scrollTo(0,0);break;
     case 'achBack':S.phase='profile';render();break;

@@ -13,7 +13,8 @@
 
   const user={id:async()=>(await auth()).id,isOwner:async()=>false};
 
-  const SCORE_F=['name','lvl','color','drank','given','photo'];
+  const SCORE_F=['name','lvl','color','drank','given','photo','points','wk','wgiven','wpoints','pwk','pwgiven','pwpoints'];
+  const WEEK_F=['points','wk','wgiven','wpoints','pwk','pwgiven','pwpoints'];let NO_WEEK=false;const noWeekCol=e=>/points|wk|wgiven|wpoints|pwk|pwgiven|pwpoints/i.test(String(e&&e.message||''));
   const PH_RE=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;let NO_PHOTO=false;
   const noPhotoCol=e=>/photo/i.test(String(e&&e.message||''));let NO_CARD=false;const noCardCol=e=>/card/i.test(String(e&&e.message||''));
   const db={
@@ -22,8 +23,10 @@
       if(p[0]==='scores')return{
         async set(o){const u=await auth();const row={uid:u.id,updated_at:new Date().toISOString()};for(const k of SCORE_F)if(o[k]!=null)row[k]=o[k];
           if(!(typeof row.photo==='string'&&row.photo.length<16000&&PH_RE.test(row.photo))||NO_PHOTO)row.photo=null;
+          for(const k of WEEK_F){if(NO_WEEK)delete row[k];else row[k]=Math.round(+row[k]||0)}
           row.name=String(row.name||'Joueur').slice(0,20);row.lvl=Math.max(1,Math.min(200,row.lvl|0));row.color=Math.abs(row.color|0)%6;row.drank=Math.max(0,row.drank|0);row.given=Math.max(0,row.given|0);
-          let {error}=await client().from('scores').upsert(row);if(error&&noPhotoCol(error)){NO_PHOTO=true;delete row.photo;({error}=await client().from('scores').upsert(row))}if(error)fail(error);RANKS.refresh()},
+          let {error}=await client().from('scores').upsert(row);if(error&&noPhotoCol(error)){NO_PHOTO=true;delete row.photo;({error}=await client().from('scores').upsert(row))}
+          if(error&&noWeekCol(error)){NO_WEEK=true;for(const k of WEEK_F)delete row[k];({error}=await client().from('scores').upsert(row))}if(error)fail(error);RANKS.refresh()},
         async get(){const {data,error}=await client().from('scores').select('*').eq('uid',p[1]).maybeSingle();if(error)fail(error);return{exists:!!data,data:()=>data}}};
       if(p[0]==='data'&&p[1]==='users'&&p[3]==='save')return{
         async set(o){const u=await auth();const {error}=await client().from('saves').upsert({uid:u.id,data:o,saved_at:Math.floor(+o.savedAt||Date.now()),updated_at:new Date().toISOString()});if(error)fail(error)},
@@ -40,8 +43,9 @@
   /* classement : rechargé à l'ouverture, toutes les 20 s quand l'appli est visible, et après chaque score envoyé */
   const RANKS={subs:[],t:0,
     watch(name,order,lim,cb,err){const s={name,order,lim,cb,err,on:true};this.subs.push(s);this.load(s);if(!this.t)this.t=setInterval(()=>{if(!document.hidden)this.refresh()},20000);return()=>{s.on=false}},
-    async load(s){try{await auth();let {data,error}=await client().from(s.name).select(NO_PHOTO?'uid,name,lvl,color,drank,given':'uid,name,lvl,color,drank,given,photo').order(s.order,{ascending:false}).limit(s.lim);
-        if(error&&noPhotoCol(error)){NO_PHOTO=true;({data,error}=await client().from(s.name).select('uid,name,lvl,color,drank,given').order(s.order,{ascending:false}).limit(s.lim))}if(error)throw error;
+    async load(s){try{await auth();if(s.order==='points'&&NO_WEEK){if(s.on)s.cb({docs:[],metadata:{fromCache:false}});return}
+        const cols=()=>'uid,name,lvl,color,drank,given'+(NO_PHOTO?'':',photo')+(NO_WEEK?'':',points');let {data,error}=await client().from(s.name).select(cols()).order(s.order,{ascending:false}).limit(s.lim);
+        for(let k=0;k<2&&error;k++){if(noPhotoCol(error))NO_PHOTO=true;else if(noWeekCol(error))NO_WEEK=true;else break;if(s.order==='points'&&NO_WEEK){if(s.on)s.cb({docs:[],metadata:{fromCache:false}});return}({data,error}=await client().from(s.name).select(cols()).order(s.order,{ascending:false}).limit(s.lim))}if(error)throw error;
         if(s.on)s.cb({docs:(data||[]).map(r=>({id:r.uid,data:()=>r})),metadata:{fromCache:false}})}catch(e){if(s.on&&s.err)s.err(e)}},
     refresh(){for(const s of this.subs)if(s.on)this.load(s)}};
 
@@ -137,6 +141,13 @@
     unsubscribe(){if(this._sub){try{client().removeChannel(this._sub)}catch(e){}this._sub=null}}
   };
   window.BLKSOC=SOC;
+  /* classement de la semaine et récompenses du top 3 */
+  window.BLKLB={
+    async week(f,wk,lim){if(NO_WEEK)return [];await auth();const col='w'+f;const {data,error}=await client().from('scores').select('uid,name,lvl,color,photo,wk,'+col).eq('wk',wk).gt(col,0).order(col,{ascending:false}).limit(lim||100);
+      if(error){if(noWeekCol(error)){NO_WEEK=true;return []}throw error}return (data||[]).map(r=>({...r,id:r.uid}))},
+    async prevTop(f,L){if(NO_WEEK)return [];await auth();const {data,error}=await client().from('scores').select('uid,wk,w'+f+',pwk,pw'+f).or(`wk.eq.${L},pwk.eq.${L}`).limit(1000);if(error)throw error;
+      return (data||[]).map(r=>({uid:r.uid,v:r.wk===L?(r['w'+f]|0):(r['pw'+f]|0)})).filter(r=>r.v>0).sort((a,b)=>b.v-a.v).slice(0,3)}
+  };
   /* la partie « Mon compte » n'apparaît que si Supabase crée les comptes sans e-mail de confirmation */
   fetch(URL+'/auth/v1/settings',{headers:{apikey:KEY}}).then(r=>r.json()).then(d=>{if(d&&d.mailer_autoconfirm)window.BLKACC=ACC}).catch(()=>{});
   window.claude={use:async n=>{if(!client())return null;return n==='room'?room:n==='db'?db:n==='user'?user:null}};
