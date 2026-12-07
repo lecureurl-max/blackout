@@ -1,0 +1,1082 @@
+1	Plejer {0}
+2	Lingwa
+3	Plejer 1
+4	Plejer 2
+5	Plejer 3
+6	{0} {0|one:punt|two:punti|few:punti|other:punt}
+7	{0} {0|one:sorsa|two:sorsi|few:sorsi|other:sorsa}
+8	{0}{1} {1|one:punt|two:punti|few:punti|other:punt}
+9	Nilagħbu għall-punti: tirbaħ +il-mħatra tiegħek, Blackjack +id-doppju, titlef −il-mħatra tiegħek. L-aħjar punteġġ jirbaħ.
+10	Nilagħbu għas-sorsi: jekk titlef tixrob il-mħatra tiegħek, jekk tirbaħ taqsamha.
+11	Verżjoni tal-logħba
+12	🍺 Bl-alkoħol
+13	🥤 Mingħajr alkoħol
+14	Ipprojbit tħares
+15	L-ewwel karta tiegħek hija moħbija minnek. Il-oħrajn jarawha. Ilgħab mingħajr ma tafha.
+16	Il-qlib
+17	L-ordni tal-logħba jinqaleb sakemm din ir-regola terġa' toħroġ u terġa' tqiegħdu f'postu.
+18	L-ordni maqlub minn issa
+19	L-ordni lura għan-normal
+20	Karta bonus
+21	Plejer jieħu karta bonus personali. Jista' jaċċettaha jew jirrifjutaha.
+22	Karta bonus għal {0}
+23	Id-dealer jiddeċiedi
+24	Id-dealer jagħżel Karta jew Ieqaf minflok plejer magħżul b'mod każwali. Taħt is-17 jieħu karta.
+25	Plejer ikkonċernat: {0}
+26	Karta komuni
+27	Il-plejers kollha jieħdu l-istess it-tieni karta.
+28	Il-bdil
+29	Żewġ plejers jibdlu l-idejn mingħajr ma jafu x'fihom.
+30	Bdil: {0}
+31	Karta waħda biss
+32	Kull plejer jista' jieħu karta żejda waħda biss.
+33	Il-mira
+34	Jekk plejer ieħor jegħleb lid-dealer, il-mira tixrob 5 sorsi.
+35	Mira: {0}
+36	Doppju jew xejn
+37	Kull plejer irid jirdoppja l-mħatra tiegħu. Jitlef: jixrob doppju. Jirbaħ: jaqsam doppju.
+38	Mera
+39	Kull plejer irid jirrepeti l-ewwel mossa tal-plejer ta' qablu: Karta jew Ieqaf.
+40	L-isfida
+41	Il-plejer magħżul irid jegħleb lid-dealer. Jekk ma jirnexxilux: 10 sorsi.
+42	Sfidat: {0}
+43	Id-duell
+44	Żewġ plejers jiffaċċjaw lil xulxin. Ir-rebbieħ jivvinta regola li tibqa' sal-aħħar tal-logħba. Min jinsieha: 3 sorsi.
+45	Duell: {0} kontra {1}
+46	Is-sultan / is-sultana tal-mejda
+47	L-aħjar plejer tar-rawnd isir sultan jew sultana: immuni mis-sorsi mqassma, iżda mhux mill-pieni. Ir-renju jibqa' sakemm din ir-regola terġa' toħroġ.
+48	Sultan/Sultana attwali: {0}
+49	Is-serqa
+50	Il-ħallelin jagħżlu vittma, iħarsu lejn waħda mill-karti tagħha u jibdluha ma' waħda tagħhom.
+51	Ħallelin
+52	Ħalliel
+53	Is-sorpriża
+54	Jinħareġ numru sigriet bejn 5 u 21. Is-somma eżatta tal-ewwel żewġ karti tiegħek: 8 sorsi biex taqsam. B'punt wieħed differenza: 3.
+55	Il-ġar
+56	Tirbaħ: il-ġar tax-xellug (il-plejer li jmiss) jixrob 3 sorsi. Titlef: tixrob sorsa waħda. Draw: xejn.
+57	Il-joker
+58	Żewġ plejers jieħdu Joker: darba fir-rawnd jistgħu jħassru karta li ħadu.
+59	Jokers: {0}
+60	Il-patt
+61	Żewġ plejers jingħaqdu. Jekk it-tnejn jegħlbu lid-dealer: kull wieħed jaqsam 4 sorsi.
+62	Patt: {0}
+63	Il-kaċċatur
+64	Il-kaċċatur jagħżel mira. Il-kaċċatur jirbaħ: il-mira tixrob 3 sorsi. Il-kaċċatur jitlef: hu jixrob 3 sorsi.
+65	Kaċċatur: {0}
+66	L-aħħar tama
+67	Il-plejer magħżul jirbaħ: is-sorsi kollha mixruba fir-rawnd jitħassru. Jitlef: jirdoppjaw.
+68	L-aħħar tama: {0}
+69	Ir-rivinċita
+70	Kull plejer jagħżel avversarju. Ir-riżultati jitqabblu: min jitlef jixrob 3 sorsi.
+71	Il-plejer moħbi
+72	Il-karti tal-plejer moħbi huma inviżibbli għall-oħrajn. Imħatru fuq ir-rebħa jew it-telfa tiegħu. Mħatra tajba: 2 biex taqsam. Ħażina: 2 biex tixrob.
+73	Plejer moħbi: {0}
+74	L-għadd lura
+75	5 sekondi biex tagħżel Karta jew Ieqaf. Spiċċa l-ħin: Ieqaf awtomatiku.
+76	Ir-rivali
+77	L-aħjar punteġġ mingħajr ma taqbeż il-21. Min jitlef jixrob 4 sorsi. Draw: xejn.
+78	Rivali: {0}
+79	Ix-xorti tad-dealer
+80	Id-dealer jieħu karta moħbija żejda, li tinkixef fl-aħħar tar-rawnd u tiżdied mat-total tiegħu.
+81	Il-ġar ta' quddiem
+82	Plejer jagħżel avversarju. L-ewwel żewġ karti biss jgħoddu. Min jitlef jixrob 3 sorsi.
+83	Jagħżel avversarju: {0}
+84	{0} u {1} bidlu l-idejn.
+85	Id-dealer għandu Blackjack.
+86	{0}: din l-id hija mitlufa
+87	Id perfetta!
+88	Eżatt 21!
+89	L-id spiċċat
+90	Kompli
+91	qabel il-plejer li jmiss
+92	Doppju jew xejn: il-mħatra telgħet għal {0}.
+93	Joker użat: l-aħħar karta tħassret.
+94	Karta
+95	Ieqaf
+96	Id-dealer iddeċieda: {0} ({1}).
+97	(id {0})
+98	Id mirbuħa
+99	Id mitlufa
+100	Blackjack: mħatra rdoppjata{0}
+101	Id mirbuħa{0}
+102	Id mitlufa{0}
+103	Qbiżt{0}
+104	Sfida falluta
+105	Sorpriża: total eżatt ({0})
+106	Sorpriża: punt wieħed differenza ({0})
+107	Ġar ta' {0}
+108	Il-ġar: id mitlufa
+109	Patt irnexxa
+110	Ikkaċċjat minn {0}
+111	Il-kaċċatur żbalja
+112	Rivinċita mitlufa
+113	Mħatra tajba fuq il-plejer moħbi
+114	Mħatra ħażina fuq il-plejer moħbi
+115	Rivali megħlub
+116	Ġar ta' quddiem
+117	L-aħħar tama: sorsi mħassra
+118	L-aħħar tama: sorsi rdoppjati
+119	Spiċċa l-ħin: deċiżjoni awtomatika.
+120	Karta moħbija
+121	Karta BLACKOUT, tiswa 3
+122	, karta speċjali {0}
+123	{0} · Qbiżt
+124	Rbaħt
+125	Tlift
+126	Draw
+127	Klassiku
+128	SULTAN/SULTANA
+129	Itfi l-mużika
+130	Ixgħel il-mużika
+131	Toħroġ?
+132	Rawnd {0}/{1}
+133	Għażla magħmula: {0}
+134	Qed nistennew l-għażla…
+135	Int il-kaċċatur, agħżel il-mira tiegħek:
+136	{0}, agħżel il-mira tiegħek:
+137	{0} qed jagħżel il-mira.
+138	Agħżel l-avversarju tiegħek:
+139	{0}, agħżel l-avversarju tiegħek:
+140	{0} qed jagħżel l-avversarju.
+141	L-avversarju tiegħek:
+142	L-avversarju ta' {0}:
+143	Qed tħatri li {0}:
+144	{0} qed iħatri li {1}:
+145	{0} qed jagħmel l-imħatra.
+146	Jirbaħ
+147	Jitlef
+148	· it-2 u l-aħħar darba
+149	Fhimt
+150	Agħmlu l-għażliet tagħkom
+151	Regola ġdida · rawnd {0}{1}
+152	Regola {0} · magħżula b'xorti
+153	Ordni maqlub
+154	Inqas
+155	Aktar
+156	{0} fil-logħba · {1} mixruba, {2} maqsuma mill-bidu
+157	Għandek bżonn mill-inqas {0} muniti biex tħatri. Aqlagħhom bl-isfidi tal-jum u bil-livelli.
+158	Temm il-logħba
+159	Spiċċaw il-fiches: imla 500
+160	Kollox
+161	Ħassar
+162	Mħatra
+163	Imħatri f'sorsi (jiddeċiedihom l-ospitant)
+164	Il-mħatra tiegħek f'muniti · rawnd {0}/{1}
+165	Agħmlu l-imħatri
+166	Rebħ: ×2 · Blackjack: ×2,5 · Draw: rimborż · Telf: mħatra mitlufa. Mħatra massima {0} muniti.
+167	Agħmlu l-għażliet tar-regola qabel taqsmu.
+168	muniti
+169	Ħatri mill-inqas {0} {1}.
+170	Aqsam
+171	Id {0}
+172	Mħatra {0}
+173	Qbiżt! Il-Joker tiegħek jista' jħassar din il-karta.
+174	Uża l-Joker
+175	Aċċetta
+176	Ħudha
+177	Irrifjuta
+178	Id-dealer jiddeċiedi għalik
+179	Doppju jew xejn: il-mħatra tiegħek tirdoppja awtomatikament ({0}).
+180	Joker: ħassar l-aħħar karta
+181	Mera: trid {0}, bħall-plejer ta' qablek.
+182	Karta żejda waħda biss hija permessa.
+183	Irdoppja
+184	Aqsam
+185	{0} (qbiżt)
+186	Il-karta bonus tiegħek
+187	Biha, l-id tiegħek tagħmel
+188	. Ħudha jew irrifjutaha.
+189	Imissek int,
+190	Fadal {0} {1}
+191	Għandek Joker f'dan ir-rawnd.
+192	biex tiddeċiedi
+193	Is-serqa:
+194	L-id tiegħek
+195	Agħżel il-vittma tiegħek:
+196	Mess karta biex tarah.
+197	Mess waħda mill-karti tiegħek biex tibdilha ma' din.
+198	L-id ta' {0}
+199	is-{0} tiegħu
+200	is-sorsa tiegħu
+201	qasam {0} bil-moħbi
+202	{0} qed jaqsam {1} bil-moħbi
+203	Agħti t-telefon lil {0}. Il-oħrajn ma jħarsux!
+204	Aqsam bil-moħbi
+205	qasam: {0}
+206	qed jaqsam is-{0} tiegħu…
+207	: ħadd ma jista' jieħu sorsi.
+208	Fadal {0}
+209	Kollox maqsum
+210	Sorsa inqas għal {0}
+211	Sorsa aktar għal {0}
+212	{0} qed jaqsam {1}
+213	Ikkonferma l-qsim
+214	{0} huwa sultan/sultana: ma jistax jieħu sorsi maqsuma.
+215	{0} protett mis-Sultana tiegħu: ma jistax jieħu sorsi maqsuma.
+216	Aqsam is-sorsi li rbaħt
+217	Sorsi riċevuti bil-moħbi
+218	Ħadd ma jaf min tah is-sorsi: kulħadd jara biss kemm ħa.
+219	Kulħadd jara min jagħtih is-sorsi.
+220	Qsim tas-sorsi
+221	Viżibbli
+222	Sigriet
+223	Mingħand {0}
+224	Sfida
+225	Jekk tirbaħ, plejer magħżul jixrob 10 sorsi.
+226	Velenu
+227	Tkun xi tkun ir-riżultat, plejer magħżul jixrob 3 sorsi.
+228	Vampir
+229	Jekk tirbaħ, plejer magħżul jixrob ukoll il-mħatra tiegħek.
+230	Imbuskata
+231	Jekk tirbaħ, kull plejer li tilef ir-rawnd jixrob 3 sorsi żejda.
+232	Sultana ♠
+233	Tħassar il-mħatra mitlufa tiegħek u piena ta' 10 sorsi jew aktar f'dan ir-rawnd.
+234	Sultana ♥
+235	Tneħħi 5 sorsi fl-aħħar tar-rawnd.
+236	Sultana ♦
+237	Tħassar il-mħatra mitlufa tiegħek u tibgħat l-ewwel piena ta' dan ir-rawnd lura lil min bagħatha.
+238	Sultana ♣
+239	Tħassar il-mħatra mitlufa tiegħek u l-ewwel piena ta' dan ir-rawnd, imbagħad tagħti 5 sorsi lil plejer.
+240	Re ♠
+241	Jekk titlef: +10 sorsi.
+242	Re ♥
+243	Jirdoppja s-sorsi li trid tixrob f'dan ir-rawnd.
+244	Re ♦
+245	Jekk titlef, plejer magħżul jixrob 5 sorsi.
+246	Re ♣
+247	Jekk titlef: tixrob 10 sorsi u plejer magħżul jixrob 5.
+248	Jekk tagħmel Blackjack u tirbaħ, żewġ plejers magħżula jixorbu 10 sorsi kull wieħed.
+249	Miraklu
+250	Jekk tirbaħ, ma tixrob l-ebda sorsa f'dan ir-rawnd.
+251	Re tat-tabella
+252	Jekk tirbaħ, plejer magħżul jixrob 10 sorsi fit-telfa li jmiss tiegħu.
+253	Kaos
+254	Jekk tirbaħ, il-plejers l-oħra kollha jixorbu 5 sorsi.
+255	Karta misħuta, tiswa 3. Jekk titlef: 20 sorsa.
+256	Fanti · attakk
+257	Sultana · difiża
+258	Re · piena
+259	Assi · leġġendarju
+260	Karta misħuta
+261	Misħut: +{0} fit-telfa li jmiss
+262	{0}: imħassar mill-Assi ♥ (Miraklu)
+263	{0}: mibgħut lura mis-Sultana ♦ tiegħek
+264	{0} (mibgħut lura mis-Sultana ♦ ta' {1})
+265	{0}: imħassar mis-Sultana ♦ tiegħek
+266	{0}: imħassar mis-Sultana ♣ tiegħek
+267	Kontrattakk tas-Sultana ♣
+268	{0}: imħassar mis-Sultana ♠ tiegħek
+269	{0}: jipproteġi mill-piena li jmiss f'dan ir-rawnd
+270	Is-saħta tal-Assi ♦
+271	Re ♠: telfa
+272	Karta BLACKOUT: telfa
+273	Re ♣: telfa
+274	Ir-Re ♣ ta' {0}
+275	Ir-Re ♦ ta' {0}
+276	L-isfida tal-Fanti ♦ ta' {0}
+277	Il-velenu tal-Fanti ♠ ta' {0}
+278	Il-vampir tal-Fanti ♥ ta' {0}
+279	L-imbuskata tal-Fanti ♣ ta' {0}
+280	Il-kaos tal-Assi ♣ ta' {0}
+281	Il-Blackjack tal-Assi ♠ ta' {0}
+282	Ir-Re tat-tabella ta' {0}
+283	{0}: il-mħatra mitlufa tiegħek tħassret
+284	Assi ♥ Miraklu: l-ebda sorsa f'dan ir-rawnd
+285	Sultana ♥: 5 sorsi mneħħija
+286	Re ♥: sorsi rdoppjati
+287	Misħut mill-Assi ♦ ta' {0}: +10 fit-telfa li jmiss
+288	Saħta ta' 10
+289	× {0} plejers
+290	qed jagħżel il-mira ({0})…
+291	Plejers: {0}
+292	{0}: agħżel {1}.
+293	Ikkonferma
+294	Poteri x'tuża
+295	Numru sigriet:
+296	isir sultan/sultana: immuni mis-sorsi maqsuma sakemm terġa' toħroġ ir-regola 13.
+297	{0} jirbaħ id-duell u jivvinta regola għall-bqija tal-logħba.
+298	Eż.: ipprojbit tgħid «karta»
+299	Żid
+300	Duell draw: l-ebda regola ġdida.
+301	għal-livell tiegħek
+302	{0} huwa sultan/sultana: immuni mis-sorsi maqsuma. Il-pieni japplikaw.
+303	Id-dealer
+304	qabeż
+305	Riżultati
+306	Xejn f'dan ir-rawnd
+307	Ixrob {0}
+308	Aqsam {0}
+309	Jixrob
+310	Iħassar
+311	Jaqsam
+312	· punteġġ {0}
+313	· mixruba: {0} · maqsuma: {1}
+314	Rebħiet: {0} · blackjack: {2} · qbiżt: {4}{6}
+315	Lest
+316	Id-dealer għandu Blackjack!
+317	Id-dealer għamel 21!
+318	Id-dealer jieħu karta waħda biss fil-bidu u jieħu t-tieni wara l-plejers. Irdoppja biss fuq 9, 10 jew 11. Jekk id-dealer jagħmel Blackjack, l-imħatri rdoppjati jintilfu kollha.
+319	Id-dealer jieħu 2 karti, waħda moħbija. Jekk għandu Blackjack mill-ewwel, juriha minnufih u r-rawnd jispiċċa. Irdoppja fuq kwalunkwe 2 karti.
+320	Regoli tal-blackjack
+321	Amerikani
+322	Franċiżi
+323	Qsim
+324	Il-karti huma fuq il-mejda. Araw il-qsim, imbagħad ibdew ir-rawnd.
+325	Ilgħab ir-rawnd
+326	Blackjack tad-dealer
+327	Id-dealer għamel 21
+328	Id-dealer qed jilgħab…
+329	Ir-riżultati ġejjin…
+330	Jieħu karti sa mill-inqas 17.
+331	Agħlaq
+332	Agħti t-telefon lil
+333	Jien, qed nilgħab
+334	Plejers
+335	Dealer
+336	Il-karta tax-xorti tiegħu tinkixef fl-aħħar.
+337	Jieħu karti sa mill-inqas 17.{0}
+338	Ara s-sommarju tal-logħba
+339	Biddel l-imħatri
+340	Ir-rawnd li jmiss
+341	+ karta tax-xorti
+342	Plejers mal-mejda
+343	Imissek tisraq.
+344	Xi ħadd
+345	{0} tak {1} {1|one:sorsa|two:sorsi|few:sorsi|other:sorsa}
+346	Qsim sigriet
+347	Sorsi maqsuma
+348	Komuni
+349	Epiku
+350	Leġġendarju
+351	Daharijiet tal-karti
+352	Kollezzjonijiet tal-karti
+353	Sfond tal-app
+354	Neon roża
+355	Laguna
+356	Nofsillejl stellat
+357	Kwadri
+358	Dehbi
+359	Neon
+360	Olografiku
+361	Lava
+362	Sebħ
+363	Ossidjana
+364	Djamant
+365	Aħdar tal-każinò
+366	Blu tal-lejl
+367	Bordò
+368	Vjola neon
+369	Leopard
+370	Galassja
+371	Blu rjali
+372	Ramel
+373	Rubin
+374	Lavanja
+375	Karbonju
+376	Irħam
+377	Mewġ
+378	Ċirkwit neon
+379	Avorju
+380	Lejl
+381	Nagħniegħ
+382	Ħawħa
+383	Lavanda
+384	Sema
+385	Grand cru
+386	Festa
+387	Neon Club
+388	Casino Royal
+389	Awrora boreali
+390	Festa tar-raħal
+391	Lejl tropikali
+392	Iperspazju
+393	Logħob tan-nar
+394	Abbissi
+395	Ħanfus tad-dawl
+396	Ċirasa fil-fjur
+397	Qlub neon
+398	Trofew
+399	Pakkett Festa
+400	Pakkett VIP Karti
+401	5 karti tal-kollezzjoni, b'aktar ċans ta' Epiku u Leġġendarju.
+402	Pakkett VIP Oġġetti
+403	5 daharijiet tal-karti jew twapet, b'aktar ċans ta' Epiku u Leġġendarju.
+404	Pakkett Kollezzjoni
+405	5 karti tal-kollezzjoni waħda waħda, mill-54 ta' kull mazz.
+406	Pakkett Sfondi
+407	1 sfond animat għall-app, li jibdel id-dehra tal-logħba kollha.
+408	qalb
+409	fjuri
+410	Assi
+411	Fanti
+412	Sultana
+413	Re
+414	Joker {0}
+415	{0} ta' {1}
+416	Ġdid: {0}
+417	Premjijiet x'tiġbor: {0}
+418	Ġdid fil-ħanut
+419	dawn il-pakketti ({0})
+420	Għandek nieqsa {0} muniti għal {1}. Ilgħab xi rawnds biex taqlagħhom.
+421	{0} minn {1}
+422	Mazzi tal-karti
+423	Sfondi
+424	L-istil tiegħek
+425	tal-kollezzjoni
+426	{0} / {1} oġġetti
+427	Mazz jinfetaħ meta jkollok l-54 karta tiegħu kollha (52 + 2 jokers). Karti miġbura:
+428	Ġdid
+429	Mgħammar
+430	Għammar
+431	B'50 midalja tal-kisbiet
+432	Fil-Pakkett Sfondi
+433	Fil-pakketti biss
+434	Pakketti jew offerta tal-jum
+435	Kollezzjoni
+436	Iftaħ pakketti
+437	Għad fadal
+438	karti x'issib
+439	Aħbi l-karti
+440	Ara l-karti ({0})
+441	Mazz bażiku, dejjem disponibbli
+442	(mill-inqas {0} plejers)
+443	F'kull rawnd PARTY, tinħareġ waħda minn dawn ir-regoli. Tiżdied mar-regoli tal-blackjack klassiku.
+444	Regoli
+445	Pakketti: {0}
+446	Offerti tal-jum
+447	Fadal {0} siegħa {1}
+448	🎁 Iftaħ b'xejn ({0})
+449	{0} b'xejn
+450	Iftaħ{0}
+451	Numru ta' pakketti
+452	sfond animat
+453	{0} % Leġġendarju
+454	Biex tlesti l-mazzi tiegħek
+455	Daharijiet, twapet jew karti
+456	★ Pakkett magħżul
+457	Ċansijiet għal kull oġġett
+458	Festa / Kollezzjoni
+459	Doppju f'muniti
+460	Id-dettalji kollha
+461	Fil-Pakkett Festa, kull oġġett għandu ċans 1 minn 2 li jkun karta tal-kollezzjoni. VIP Karti jagħti karti biss, VIP Oġġetti jagħti daharijiet tal-karti u twapet biss. Il-Pakkett Sfondi jagħti sfondi tal-app biss (Rari 50 %, Epiku 40 %, Leġġendarju 10 %). Il-mazz tal-karta jinħareġ mill-kollezzjonijiet tal-istess rarità: {0}. Karta doppja: minn +{1} sa +{2} muniti. Oġġett li diġà għandek jinbidel f'muniti. Kollox huwa kożmetiku biss: l-ebda vantaġġ fil-logħba.
+462	Diġà tiegħek
+463	Daharijiet
+464	Offerti ġodda fi {0} siegħa {1}
+465	4 oġġetti għall-bejgħ dirett, jinbidlu kuljum. Il-Leġġendarji jinsabu biss fil-pakketti.
+466	Għad fadal {0} karti biex tiftaħ dan il-mazz
+467	Ara l-karti
+468	Kull mazz jinfetaħ meta jkollok l-54 karta tiegħu kollha: 52 karta u 2 jokers. Il-karti tiksibhom waħda waħda fil-pakketti.
+469	Ixtri · {0}
+470	Mazz komplut!
+471	Doppju · +{0}
+472	Ġdida · {0}/{1}
+473	Mazz {0}
+474	Doppju · +{0} muniti
+475	Ġdid!
+476	Kollezzjoni kompluta: il-mazz {0} infetaħ!
+477	Qed jinfetaħ il-pakkett
+478	Bilanċ: {0}
+479	← Lura
+480	Ħanut
+481	Aqla' l-muniti billi titla' livell: kull livell jagħti muniti, u kull 5 livelli tieħu Pakkett Festa b'rigal. Muniti virtwali, l-ebda flus veri.
+482	Għandek nieqsa {0} muniti għal «{1}».
+483	{0}{1} muniti
+484	Rawnds milgħuba fil-Klassiku mingħajr alkoħol: {0}. Bilanċ: {3} muniti.
+485	🏆 {0} jirbaħ!
+486	Rawnds milgħuba fil-Klassiku mingħajr alkoħol: {0}, punti: {1}.
+487	L-aħjar punteġġ
+488	L-iktar xortih
+489	Ir-Re tal-Blackjack
+490	Is-sommarju tiegħek
+491	Klassifika (l-aktar punti fuq)
+492	Muniti
+493	Punti
+494	Erġa' ilgħab
+495	Erġa' ilgħab bl-istess plejers
+496	Tmiem il-logħba
+497	Rawnds: {0}
+498	Plejer
+499	Rebħiet
+500	Lura għall-menu
+501	Ir-regoli kollha ħarġu darbtejn.
+502	L-iktar bil-għatx
+503	sorsa mixruba
+504	sorsi mixruba
+505	L-iktar ġeneruż
+506	sorsa maqsuma
+507	sorsi maqsuma
+508	Ċampjin tal-qbiż
+509	Sommarju tal-lejla
+510	Rawnds milgħuba fil-mod {1}: {0}.{2}
+511	Klassifika (l-inqas sorsi mixruba fuq)
+512	Mixruba
+513	Maqsuma
+514	Ilgħab
+515	Klassifika
+516	Profil
+517	Navigazzjoni
+518	L-għan
+519	Li tagħmel id eqreb lejn il-21 minn dik tad-dealer, mingħajr ma taqbeż il-21. Kull plejer jilgħab kontra d-dealer, mhux kontra l-plejers l-oħra.
+520	Il-valur tal-karti
+521	Minn 2 sa 10
+522	: il-valur tagħhom.
+523	Fanti, Sultana, Re
+524	: 11, jew 1 jekk bil-11 taqbeż il-21. Id murija bħala «7/17» għadha tista' tiswa waħda jew l-oħra.
+525	Kif jgħaddi rawnd
+526	Kull plejer iħatri sorsi.
+527	Kulħadd jieħu 2 karti miftuħa. Bir-regoli Amerikani, id-dealer jieħu 2, waħda moħbija. Bir-regoli Franċiżi, jieħu waħda biss u jieħu t-tieni wara l-plejers.
+528	Kull plejer jilgħab meta jmissu. Għandu 20 sekonda biex jiddeċiedi, inkella jieqaf awtomatikament.
+529	Id-dealer jaqleb il-karta moħbija u jieħu karti sakemm ikollu mill-inqas 17. Fuq 17 jew aktar, jieqaf.
+530	Kull id titqabbel ma' dik tad-dealer.
+531	Il-mossi
+532	: ħu karta oħra. Tista' tieħu kemm trid.
+533	: żomm l-id tiegħek u temm id-dawra.
+534	: b'2 karti biss (bir-regoli Franċiżi, fuq total ta' 9, 10 jew 11). Il-mħatra tirdoppja, tieħu karta waħda biss u d-dawra tispiċċa.
+535	: b'2 karti tal-istess valur. Isiru 2 idejn, kull waħda bil-mħatra tal-bidu. Qsim wieħed biss kull rawnd. Żewġ assi maqsuma jieħdu karta kull wieħed, imbagħad jieqfu.
+536	Ir-riżultati
+537	: assi u karta ta' 10 bħala l-ewwel 2 karti. Jegħleb kollox ħlief Blackjack tad-dealer. Wara qsim, 21 mhuwiex Blackjack.
+538	: taqbeż il-21. L-id tintilef minnufih, anke jekk id-dealer jaqbeż wara.
+539	: eqreb lejn il-21 mid-dealer, jew id-dealer jaqbeż il-21.
+540	: id-dealer huwa eqreb lejn il-21.
+541	: l-istess total tad-dealer.
+542	Regoli Amerikani: jekk il-karta miftuħa tad-dealer hija assi jew tiswa 10 u għandu Blackjack, juriha minnufih u r-rawnd jispiċċa.
+543	Regoli Franċiżi: biss fl-aħħar issir taf jekk id-dealer għandux Blackjack. Jekk għandu, l-imħatri rdoppjati jew maqsuma jintilfu kollha.
+544	Amerikani jew Franċiżi
+545	: karta moħbija tad-dealer, kontroll tal-Blackjack, irdoppjar fuq kwalunkwe 2 karti.
+546	: karta waħda biss lid-dealer fil-bidu, irdoppjar biss fuq total ta' 9, 10 jew 11.
+547	L-ospitant jagħżel meta jibda l-logħba.
+548	Is-sorsi
+549	Tlift jew qbiżt
+550	Tixrob il-mħatra tiegħek
+551	Taqsam il-mħatra tiegħek
+552	Taqsam id-doppju
+553	Xejn
+554	Id irdoppjata
+555	Kollox jgħodd doppju
+556	Mħatra minn 1 sa {0} sorsi, jiddeċidiha l-ospitant. Il-karti ġejjin minn żarbun b'{1} mazzi ta' 52 karta, imħallat mill-ġdid meta jibqa' inqas minn kwart.
+557	BLACKOUT (3 uniku)
+558	(poter temporanju)
+559	Fanti · attakk
+560	Sultani · difiża (validi fir-rawnd li jkollok)
+561	Rejiet · piena
+562	Assi · leġġendarji
+563	sorsi għal kull id
+564	sorsa għal kull id
+565	Titlef: tixrob il-mħatra tiegħek. Tirbaħ: taqsamha. Blackjack: taqsam id-doppju. Draw: xejn.
+566	Sfidi tal-jum
+567	Qed jillowdja…
+568	🥤 Mingħajr alkoħol: tilgħab waħdek bil-muniti veri tiegħek ({0}). Tagħżel il-mħatra kull rawnd, qabel il-qsim.
+569	🍺 Verżjoni bl-alkoħol: nilagħbu għas-sorsi. Ibdel fis-Settings.
+570	Il-mħatra ta' kull plejer
+571	Rebħ: ×2. Blackjack: ×2,5. Draw: rimborż. Telf: titlef il-mħatra.
+572	Numru ta' rawnds
+573	Ilgħab waħdek
+574	Ibda · plejers: {0}
+575	Mazz ta' 210 karta: 4 mazzi, fosthom 32 karta speċjali (2 kopji ta' kull Fanti, Sultana, Re u Assi) u 2 karti misħuta BLACKOUT, jiġifieri 34 karta speċjali. Il-karti speċjali joħorġu biss fl-ewwel 2 karti ta' kull plejer. Il-poteri japplikaw fl-aħħar tar-rawnd.
+576	Ara s-17-il karta speċjali (×2)
+577	Regola speċjali magħżula b'xorti kull rawnd, minn 26. Ir-rawnds ikomplu bla limitu.
+578	Ara s-26 regola
+579	Blackjack klassiku
+580	Settings
+581	Mħatra prestabbilita (jiddeċidiha l-ospitant)
+582	Mħatra massima: {0} sorsi. 20 sekonda biex tiddeċiedi kull dawra.
+583	Waħdek · {0}
+584	Qed tilgħab bil-muniti tiegħek: {0}
+585	Plejers: {0}
+586	Biddel
+587	🍺 Bl-alkoħol biss
+588	🪙 Il-muniti tiegħek fil-logħba
+589	Minn 1 sa 6 plejers
+590	🥤 Anke mingħajr alkoħol
+591	Agħżel il-mod
+592	L-aktar milgħub
+593	Regola miġnuna kull rawnd. 26 regola x'tiskopri.
+594	Minn 2 sa 6 plejers
+595	Sorsi
+596	Biex tibda
+597	KLASSIKU
+598	Il-blackjack veru, bin-numru ta' rawnds li trid.
+599	34 karta b'poteri mħallta fil-mazz. Oqgħod attent mill-karti misħuta.
+600	Il-profil tiegħek, livell {0}
+601	Il-blackjack għal-lejliet mal-ħbieb
+602	Fejn tilgħab
+603	Fuq dan it-telefon
+604	Online
+605	{0} · ibdel
+606	Muniti virtwali, l-ebda flus veri. L-abbuż mill-alkoħol jagħmel ħsara lis-saħħa, ixrob bil-moderazzjoni.
+607	Int
+608	Isem il-plejer {0}
+609	Neħħi lil {0}
+611	+ Żid plejer
+612	Int il-plejer 1, bl-isem tal-profil tiegħek. Żid sa 5 ħbieb: l-ordni tal-lista hija l-ordni tal-logħba madwar il-mejda.
+613	PARTY tintlagħab bl-alkoħol. Ibdel fis-Settings biex tilgħabha.
+614	BLACKOUT tintlagħab bl-alkoħol. Ibdel fis-Settings biex tilgħabha.
+615	L-aċċess tiegħek ma jħallikx tilgħab online. Itlob lis-sid ta' BLACKOUT aċċess ta' kollaboratur.
+616	Il-logħob online mhuwiex disponibbli hawn għal dan il-kont.
+617	Hemm wisq kmamar miftuħa f'din il-paġna. Erġa' pprova ftit wara.
+618	Ma tistax tikkonnettja bħalissa. Erġa' pprova ftit wara.
+619	Ospitant
+620	Il-kodiċi tal-kamra għandu 4 karattri.
+621	Daħħal ismek biex tingħaqad.
+622	L-ospitant għalaq il-kamra.
+623	L-ebda kamra ma nstabet bil-kodiċi {0}. Iċċekkja l-kodiċi u li l-ospitant għandu BLACKOUT miftuħ.
+624	{0} qed jisraq karta…
+625	Imiss lil {0}, fuq it-telefon tiegħu.
+626	Qed nistennew lill-ospitant…
+627	Oħroġ
+628	Online · {0}
+629	Skonnettjat
+630	Int · liv. {0}
+631	Liv. {0}
+632	Stieden ħabib
+633	Stieden
+634	Ħieles
+635	Regola miġnuna kull rawnd
+636	Il-blackjack veru
+637	34 karta b'poteri
+638	sorsi
+639	sorsa
+640	Mod
+641	Mod tal-logħba
+642	Regola waħda kull rawnd
+643	Rawnds: {0}
+644	Franċiżi
+645	Amerikani
+646	Settings tal-ospitant
+647	{0} {1} għal kull id
+648	Regoli {0}
+649	↗ Aqsam il-link
+650	⧉ Ikkopja
+651	🌍 Kamra pubblika
+652	🔒 Kamra privata
+653	Tidher fost il-logħbiet pubbliċi
+654	Bil-kodiċi jew bil-link biss
+655	Qed nistennew il-plejers…
+656	Ibda · plejers: {0}
+657	Qed nistennew li l-ospitant jibda l-logħba
+658	Kamra
+659	Kodiċi tal-kamra
+660	Kodiċi {0}
+661	✓ Mistieden
+662	Għad m'għandekx ħbieb. Żidhom fit-tab Social, jew ibgħatilhom il-link tal-kamra.
+663	Ibgħat il-kodiċi tal-kamra lil ħbiebek: jagħżlu «Online» u mbagħad «Ingħaqad».
+664	Ħbiebek
+665	Stieden ħbieb
+666	Jew aqsam il-kamra
+667	⧉ Ikkopja l-kodiċi
+668	Ikkanċella
+669	Kamra {0}
+670	Qed jikkonnettja…
+671	Qed infittxu l-kamra {0}. Żomm din il-paġna miftuħa.
+672	Oħloq kamra
+673	Tieħu kodiċi biex taqsmu
+674	Ingħaqad
+675	Bil-kodiċi tal-ospitant
+676	Kulħadd jilgħab fuq it-telefon tiegħu · sa 6 plejers f'kull kamra
+677	Ingħaqad f'logħba miftuħa
+678	Iftaħ logħba pubblika
+679	{0} minn 6
+680	L-ebda logħba miftuħa bħalissa.
+681	Ibda «Logħba mgħaġġla»: plejers oħra jkunu jistgħu jingħaqdu miegħek.
+682	Logħba mgħaġġla
+683	Online: {0}
+684	Logħbiet pubbliċi
+685	Miftuħa: {0}
+686	Kamra pubblika miftuħa: plejers oħra jistgħu jingħaqdu miegħek
+687	Ismek
+688	Il-mod u l-mħatra tagħżilhom fil-kamra.
+689	Qed tinħoloq…
+690	Oħloq il-kamra
+691	Ingħaqad f'kamra
+692	Il-logħob online mhuwiex disponibbli hawn. Iftaħ BLACKOUT fuq claude.ai, illoggjat fil-kont tiegħek.
+693	Dan il-mod jintlagħab bl-alkoħol. Ibdel fis-Settings.
+694	Kodiċi kkupjat
+695	Kodiċi: {0}
+696	Ġdid
+697	Klijent regolari
+698	Festaruol
+699	Animatur
+700	Pilastru tal-festa
+701	Sultan/Sultana tal-mejda
+702	Kaptan tal-21
+703	Leġġenda BLACKOUT
+704	Logħba
+705	Logħbiet milgħuba
+706	Rawnds milgħuba
+707	Rebbieħ
+708	Idejn mirbuħa
+709	Blackjack!
+710	Regħib wisq
+711	Idejn irdoppjati mirbuħa
+712	Bil-għatx
+713	Sorsi mixruba
+714	Ġeneruż
+715	Festaruol online
+716	Logħbiet online
+717	Sultan tal-festa
+718	Logħbiet PARTY milgħuba
+719	Logħbiet BLACKOUT milgħuba
+720	Fetaħ il-pakketti
+721	Pakketti miftuħa
+722	Kollettur
+723	Daharijiet, twapet u sfondi li għandek
+724	Mazzi kompluti
+725	Mazzi tal-karti kompluti
+726	Dekoratur
+727	Sfondi tal-app li għandek
+728	Livell
+729	Livell tal-kont
+730	Miraklu żgħir
+731	Irbaħ id b'5 karti jew aktar
+732	Superstiti
+733	Irbaħ rawnd BLACKOUT bil-karta misħuta f'idek
+734	Blackjack doppju
+735	Agħmel 21 b'2 karti fuq iż-żewġ idejn wara qsim
+736	Dawra madwar id-dinja
+737	Ara s-26 regola PARTY kollha
+738	Intoċċabbli
+739	Ilgħab 10 rawnds wara xulxin mingħajr ma titlef id
+740	Grupp ta' ħbieb
+741	Ilgħab logħba online b'6 plejers
+742	Fidda
+743	Deheb
+744	Platinu
+745	{0} {1} · +{2} muniti{3}
+746	Sfond Trofew miftuħ
+747	{0} midalji: l-isfond esklużiv qiegħed fil-kollezzjoni tiegħek
+748	Kisbiet
+749	Kisbiet miftuħa: {0}!
+750	Il-logħbiet qodma tiegħek jgħoddu · +{0} muniti
+751	{0} · +2,000 munita + pakkett b'rigal
+752	Kisba speċjali
+753	Kisba miftuħa · {0}
+754	Agħżel stampa (ritratt, screenshot…).
+755	Ritratt tal-profil aġġornat
+756	Dan ir-ritratt ma jistax jiġi ssejvjat fuq dan it-telefon.
+757	Din l-istampa ma setgħetx tinqara. Ipprova ritratt ieħor.
+758	Il-laqam tiegħek
+759	Ibdel il-laqam
+760	Ibdel ir-ritratt
+761	Żid ritratt
+762	Ibdel
+763	Ritratt
+764	Neħħi
+765	Kulur {0}
+766	L-ogħla livell
+767	+ Pakkett Festa
+768	għal-livell {0} ·
+769	🎁 Pakkett
+770	👑 Titlu
+771	Idejn mitlufa
+772	Muniti mirbuħa
+773	Kulur tal-avatar
+774	+{0} XP kull rawnd · +{1} kull id mirbuħa · +{2} kull Blackjack
+775	Statistika
+776	🍺 Bi
+777	🥤 Mingħajr
+778	logħbiet
+779	rebħiet
+780	blackjacks
+781	Titli
+782	Se toħroġ mill-kont. Il-progress tiegħek jibqa' ssejvjat fil-kont: issibu meta terġa' tidħol. Dan it-telefon jerġa' jibda bi profil ġdid.
+783	Oħroġ mill-kont
+784	Dħalt bħala
+785	Il-progress tiegħek huwa ssejvjat fil-kont. Idħol bl-istess email fuq telefon ieħor biex issibu.
+786	Il-profil, il-muniti u l-kollezzjoni attwali tiegħek se jintrabtu ma' dan il-kont.
+787	Il-progress issejvjat f'dan il-kont se jieħu post dak ta' dan it-telefon.
+788	Stenna…
+789	Oħloq il-kont tiegħi
+790	Idħol
+791	int@email.mt
+792	Email
+793	Password (mill-inqas 6 karattri)
+794	Password
+795	Għalissa, il-progress tiegħek huwa marbut ma' dan it-telefon. Oħloq kont bl-email tiegħek biex issibu fuq kwalunkwe telefon.
+796	Oħloq kont
+797	Diġà għandi kont
+798	Il-kont tiegħi
+799	Email jew password ħżiena.
+800	Diġà jeżisti kont b'din l-email: agħżel «Diġà għandi kont».
+801	Password qasira wisq: mill-inqas 6 karattri.
+802	Indirizz tal-email mhux validu.
+803	Is-server jitlob konferma bl-email: «Confirm email» trid tintefa f'Supabase.
+804	Wisq tentattivi: erġa' pprova fi ftit minuti.
+805	Ma tistax tikkonnettja bħalissa. Iċċekkja l-konnessjoni tal-internet.
+806	Ħriġt. Dan it-telefon jerġa' jibda bi profil ġdid.
+807	Kont maħluq! Il-progress tiegħek issa huwa marbut ma' {0}.
+808	Dħalt! Merħba lura, {0}.
+809	Kodiċi mhux komplut: il-bidu tal-kodiċi huwa bil-ħsara.
+810	Kodiċi mhux komplut: fl-aħħar huma nieqsa {0} karattri. Erġa' kkopja l-kodiċi kollu.
+811	Dan il-kodiċi ma fihx kont BLACKOUT.
+812	Il-kodiċi saritlu ħsara waqt l-ikkupjar. Erġa' kkopjah kollu.
+813	Kodiċi qadim mhux komplut. Fuq l-apparat l-ieħor, erġa' iftaħ il-logħba u erġa' agħmel «Ibgħat il-kont tiegħi» biex tieħu kodiċi ġdid, iqsar.
+814	Dan mhuwiex kodiċi BLACKOUT. Irid jibda b'«BLK2:».
+815	Biex issib il-profil, il-muniti u l-kollezzjoni tiegħek fuq telefon ieħor, jew bejn l-app u claude.ai.
+816	Ibgħat il-kont tiegħi
+817	Irkupra kont
+818	Qed jinħoloq il-kodiċi…
+819	1. Ikkopja dan il-kodiċi. 2. Fuq l-apparat l-ieħor, mur fil-Profil, «Irkupra kont», u waħħlu. Ir-ritratt tal-profil ma jiġix trasferit.
+820	Il-kodiċi tal-kont tiegħek
+821	Ikkopja l-kodiċi
+822	Kont misjub: {0}
+823	Livell {0} · {1} muniti
+824	Se jieħu post il-profil ta' dan it-telefon ({0}).
+825	Ibdel
+826	Irkupra
+827	Waħħal hawn il-kodiċi kkupjat mill-apparat l-ieħor tiegħek (Profil, «Ibgħat il-kont tiegħi»).
+828	Kodiċi biex twaħħal
+829	Ittrasferixxi l-kont tiegħi
+830	Il-kodiċi ma jistax jinħoloq fuq dan l-apparat.
+831	Kodiċi kkupjat. Waħħlu fuq l-apparat l-ieħor tiegħek.
+832	L-ikkupjar awtomatiku ma jaħdimx hawn: agħfas fit-tul fuq il-kodiċi, «Agħżel kollox», imbagħad «Ikkopja».
+833	Kont irkuprat! Merħba lura, {0}.
+834	Sfond Trofew miftuħ 🏆
+835	Sfond esklużiv «Trofew» b'{0} midalji
+836	Midalji: {0} minn {2}
+837	Kollha
+838	Speċjali
+839	Biex jinfetħu
+840	Lest ✓
+841	+{0} muniti{1}
+842	Miftuħ ✓
+843	{0} / {1} regoli li rajt
+844	Mhux s'issa
+845	Speċjali
+846	+2,000 munita + pakkett
+847	← Profil
+848	Kodiċi ta' ħabib jidher hekk: ABCD-1234.
+849	L-ebda plejer b'dan il-kodiċi.
+850	Dan il-kodiċi tiegħek stess 😄
+851	Diġà ħbieb.
+852	Talba diġà mibgħuta, qed tistenna tweġiba.
+853	Dan il-plejer ma jistax jiżdied.
+854	Bil-mod! Stenna ftit qabel tibgħat aktar messaġġi.
+855	Is-Social għadu mhux attivat fuq is-server.
+856	Ma tistax tikkonnettja bħalissa.
+857	F'logħba {0}
+858	F'kamra
+859	🎲 {0} qed jistiednek tilgħab
+860	Ilbieraħ
+861	fil-{0}
+862	fil-{0}
+863	Deher {0}
+864	Offline
+865	Ħbieb
+866	Messaġġi
+867	Oħloq il-kont tiegħek
+868	Biex iżżid ħbieb u titkellem, għandek bżonn kont bl-email tiegħek: ħbiebek isibuk fuq kwalunkwe telefon.
+869	Oħloq il-kont tiegħi (Profil)
+870	Is-Social mhux disponibbli
+871	Erġa' pprova
+872	Liv. {0} · irid iżżidek
+873	Talbiet riċevuti · {0}
+874	{0} · Liv. {1}
+875	Ikteb lil {0}
+876	Għad m'għandekx ħbieb: aqsam il-kodiċi tiegħek jew ikteb dak ta' ħabib.
+877	Talba mibgħuta
+878	Pendenti · {0}
+879	Imblukkat
+880	Neħħi l-imblokk
+881	Imblukkati · {0}
+882	Il-kodiċi tal-ħabib tiegħek
+883	Aqsam
+884	Kodiċi ta' ħabib (eż. ABCD-1234)
+885	Kodiċi tal-ħabib
+886	Ħbieb · {0}
+887	Int:
+888	🎲 Stedina · kamra {0}
+889	L-ebda messaġġ
+890	Iftaħ il-lista tal-ħbieb u mess 💬 biex tikteb lil ħabib.
+891	🍺 Bil-għatx
+892	🎁 Ġenerużi
+893	Min xorob l-aktar fost ħbiebek
+894	Min qasam l-aktar fost ħbiebek
+895	L-aqwa rebħiet mingħajr alkoħol bejn il-ħbieb
+896	Għad m'hemmx ħbieb
+897	Żid ħbieb fit-tab Ħbieb biex tqabblu lilkom infuskom.
+898	🎲 Stieden
+899	⋯ Għażliet
+900	idejn mirbuħa
+901	L-istil tiegħu
+902	L-isbaħ oġġetti tiegħu
+903	Kollezzjoni: {0} minn {1} oġġetti
+904	{0} irid jerġa' jiftaħ l-app biex il-profil sħiħ jidher hawn.
+905	← Ħbieb
+906	Livell {0} · {1}
+907	💬 Ikteb
+908	Stidint
+909	{0} qed jistiednek
+910	· {0}/6 plejers
+911	Ingħaqad fil-kamra {0}
+912	🎲 Stedina biex tilgħab
+913	{0} f'kamra {1}{2}
+914	· Moqri
+915	🎲 Stieden fil-kamra tiegħi
+916	Neħħi mill-ħbieb
+917	Imblokka
+918	Irrapporta
+919	Issa ħbieb: għid bonġu 👋
+920	Ibgħat {0}
+921	Lura
+922	Għażliet
+923	Ikteb messaġġ…
+924	Messaġġ
+925	Ibgħat
+926	Żidni fuq BLACKOUT 🃏 Il-kodiċi tal-ħabib tiegħi: {0} https://lecureurl-max.github.io/blackout/
+927	Kodiċi kkupjat: waħħlu f'messaġġ lil ħabibek.
+928	Il-kodiċi tiegħek: {0}
+929	Issa int ħabib ma' {0}!
+930	Talba mibgħuta lil {0}.
+931	Ħabib ġdid miżjud!
+932	Erġa' mess «Neħħi mill-ħbieb» biex tikkonferma.
+933	Erġa' mess «Imblokka» biex tikkonferma: ma jkunx jista' jiktiblek aktar.
+934	Plejer imblukkat.
+935	Irrappurtat mill-konversazzjoni
+936	Grazzi, il-plejer ġie rrappurtat.
+937	L-ewwel oħloq kamra online, imbagħad stieden lil ħbiebek mill-kamra.
+938	Stedina mibgħuta!
+939	Diġà qiegħed f'kamra.
+940	Ingħaqad fil-logħba BLACKOUT tiegħi 🃏 (kamra {0}): {1}
+941	Link ikkupjat: waħħlu f'messaġġ
+942	Kodiċi tal-kamra: {0}
+943	Irbaħ 3 idejn
+944	Irbaħ 6 idejn
+945	Agħmel Blackjack
+946	Ilgħab 10 rawnds
+947	Ilgħab logħba BLACKOUT
+948	Ilgħab logħba PARTY
+949	Ilgħab logħba online
+950	Aqsam 10 sorsi
+951	Iftaħ pakkett
+952	Irbaħ id irdoppjata
+953	Ipprova xortik: aqbeż il-21 darbtejn
+954	Irbaħ 200 munita fil-blackjack
+955	Irbaħ 1,000 munita fil-blackjack
+956	Irbaħ 3 idejn mingħajr alkoħol
+957	Irbaħ 6 idejn mingħajr alkoħol
+958	Agħmel Blackjack mingħajr alkoħol
+959	Ilgħab logħba mingħajr alkoħol
+960	Ilgħab 3 logħbiet mingħajr alkoħol
+961	Ilgħab 10 rawnds mingħajr alkoħol
+962	X'tiġbor: {0}
+963	Sfidi tal-jum · {0}/3
+964	{0} 🔥 Sensiela ta' {1} jum
+965	✓ Miġbur
+966	Ir-rigal tal-jum inġabar. Erġa' ejja għada biex tkompli s-sensiela!
+967	Iġbor ir-rigal tal-jum
+968	Pakkett Festa miġbur ✓
+969	Pakkett Festa b'rigal meta tiġbor it-3
+970	Rigal tad-dħul · 🔥 {0} jum wara xulxin
+971	Bonus: it-3 sfidi
+972	L-isfidi jinbidlu kuljum f'nofsillejl. Jekk taqbeż jum, is-sensiela terġa' tibda minn 1.
+973	🔥 Jum {0}: +{1} muniti{2}
+974	🎯 Sfida rnexxiet: +{0} muniti
+975	🎁 It-3 sfidi rnexxew: Pakkett Festa b'rigal!
+976	Kif trid tilgħab?
+977	Kif tilgħab?
+978	Tista' tibdel meta trid fis-Settings.
+979	Bl-alkoħol
+980	Il-logħba tal-festi: tixrob u taqsam is-sorsi. PARTY, BLACKOUT u Klassiku. Għall-adulti biss, ixrob bil-moderazzjoni.
+981	Mingħajr alkoħol
+982	Blackjack għall-punti, għal kulħadd: irbaħ punti, itlef xi wħud, itla' fil-klassifika mingħajr alkoħol.
+983	+{0} livelli matul il-logħba
+984	Titlu ġdid: {0}
+985	Pakketti Festa b'rigal: {0}
+986	Pakkett Festa b'rigal
+987	Livell ġdid
+988	Tmiem il-logħba · livell ġdid
+989	Livell {0}
+990	Super
+991	Profil irkuprat mill-kont tiegħek
+992	+100,000,000 munita u l-kollezzjonijiet kollha miftuħa
+993	+100,000 munita miżjuda
+994	Il-punteġġ tiegħek mhux qed jintbagħat: l-aċċess tiegħek għal BLACKOUT huwa biss biex taqra. Itlob lis-sid aċċess ta' kollaboratur.
+995	Il-klassifika hija mimlija bħalissa.
+996	Il-punteġġ tiegħek ma setax jintbagħat. Jintbagħat fir-rawnd li jmiss.
+997	L-aktar ġenerużi
+998	{0} j {1} s
+999	+ pakketti: {0}
+1000	🏆 Premjijiet għall-ewwel 3 tal-ġimgħa
+1001	Reset nhar it-Tnejn · fadal {0}
+1002	Klassifika tal-ġimgħa · {0}
+1003	Numru {0} tal-ġimgħa!
+1004	+{0} muniti u pakketti b'rigal: {1}
+1005	munita
+1006	Bil-għatx
+1007	Post wieħed biss mill-podju
+1008	{0} {1} mill-podju
+1009	Il-pożizzjoni tiegħek
+1010	Għadek mhux ikklassifikat
+1011	Trid tidħol fl-ewwel 100
+1012	· int
+1013	Liv. {0}{1}
+1014	🌍 Id-dinja
+1015	👥 Bejn ħbieb
+1016	Ġimgħa
+1017	Dejjem
+1018	Il-klassifika mhix disponibbli
+1019	Il-klassifika online mhix disponibbli hawn. Iftaħ BLACKOUT fuq claude.ai, illoggjat fil-kont tiegħek.
+1020	Qed nikkonnettjaw mal-klassifika…
+1021	Il-klassifika mhix qed twieġeb bħalissa. Erġa' pprova aktar tard.
+1022	Qed titgħabba l-klassifika…
+1023	Għad ħadd mhu kklassifikat
+1024	Ilgħab rawnd biex tidher fil-klassifika.
+1025	Il-klassifika tista' ma tkunx aġġornata.
+1026	Sorsi mixruba mill-bidu
+1027	Muniti mirbuħa fil-blackjack, wara li jitnaqqsu t-telfiet
+1028	· tispiċċa fi {0}
+1029	Ara l-id ta' {0}
+1030	jilgħab
+1031	Ordni tal-logħba maqlub (regola 02)
+1032	Regoli vvintati: {0}
+1033	Regola {0}
+1034	KARTA
+1035	Imiss lil {0}…
+1036	L-id tiegħek spiċċat.
+1037	Imiss: {0}
+1038	Kulħadd lagħab
+1039	Ir-rawnd spiċċa
+1040	ID-DEALER JIEĦU SA 17
+1041	Il-plejers l-oħra
+1042	Mixgħula
+1043	Mitfija
+1044	Volum tal-mużika
+1045	Mixgħula
+1046	Mitfija
+1047	Ħoss
+1048	Mużika fl-isfond
+1049	Effetti tal-ħoss
+1050	Ittestja l-ħoss
+1051	M'hemmx ħoss? Għolli l-volum tat-telefon. Fuq iPhone, itfi wkoll il-modalità siekta (is-swiċċ fil-ġenb).
+1052	Ma tistax tikkonnettja. Iċċekkja l-konnessjoni tal-internet u erġa' pprova.
+1053	Biex issib il-profil, il-muniti u l-kollezzjoni tiegħek fuq telefon ieħor.
+1054	Il-klassifika teħtieġ konnessjoni tal-internet. Erġa' pprova meta tkun konness.
+1055	ħadd ma seta' jieħu
+1056	plejer
+1057	3 oġġetti każwali.
+1058	dan il-pakkett
+1059	punti għal kull id
+1060	punt għal kull id
+1061	+ pakkett b'rigal
+1062	u pakkett b'rigal
+1063	muniti
+1064	tieħu karta
+1065	tieqaf
+1066	sfondi
+1067	sfond
+1068	karti
+1069	oġġetti
+1070	rawnds
+1071	rawnd
+1072	punti
+1073	punt
+1074	ritratt
+1075	ilbieraħ
+1076	Regoli vvintati (min jinsa = 3 sorsi)
+1077	Blackjack normali, iżda 34 karta għandhom poter: 2 kopji ta' kull waħda mis-17-il karta speċjali. Il-poter huwa tal-plejer li jkollu l-karta f'idu fl-aħħar tar-rawnd. Il-karti speċjali tad-dealer m'għandhom l-ebda effett. Piena = sorsi li ġejjin minn poter. Il-karti speċjali joħorġu biss fl-ewwel 2 karti tal-plejers, qatt meta tieħu karta u qatt għand id-dealer. Ma tistax ikollok Sultana (difiża) u Fanti (attakk) fl-istess id.
+1078	{0}, karta speċjali {1}
+1079	VIP Karti
+1080	VIP Oġġetti
+1081	Karti
+1082	Oġġetti
+1083	{0} u {1}

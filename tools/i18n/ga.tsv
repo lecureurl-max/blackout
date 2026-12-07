@@ -1,0 +1,1082 @@
+1	Imreoir {0}
+2	Teanga
+3	Imreoir 1
+4	Imreoir 2
+5	Imreoir 3
+6	{0} {0|one:pointe|two:phointe|few:phointe|many:bpointe|other:pointe}
+7	{0} {0|one:bolgam|two:bholgam|few:bholgam|many:mbolgam|other:bolgam}
+8	{0}{1} {1|one:pointe|two:phointe|few:phointe|many:bpointe|other:pointe}
+9	Imrímid ar phointí: bua +do gheall, Blackjack +a dhúbailt, cailliúint −do gheall. Is é an scór is fearr a bhuann.
+10	Imrímid ar bholgaim: má chailleann tú ólann tú do gheall, má bhuann tú roinneann tú é.
+11	Leagan an chluiche
+12	🍺 Le halcól
+13	🥤 Gan alcól
+14	Ná bí ag féachaint
+15	Tá do chéad chárta folaithe ort. Feiceann na daoine eile é. Imir gan fios a bheith agat air.
+16	An casadh
+17	Tá ord an chluiche droim ar ais go dtí go dtagann an riail seo ar ais.
+18	Ord droim ar ais as seo amach
+19	An t-ord ceart arís
+20	Cárta bónais
+21	Faigheann imreoir cárta bónais pearsanta. Is féidir leis glacadh leis nó é a dhiúltú.
+22	Cárta bónais do {0}
+23	Socraíonn an déileálaí
+24	Roghnaíonn an déileálaí Cárta nó Fan d'imreoir randamach. Faoi 17 tógann sé cárta.
+25	Imreoir: {0}
+26	Cárta coiteann
+27	Faigheann gach imreoir an dara cárta céanna.
+28	An malartú
+29	Malartaíonn beirt imreoirí a lámha gan fios a bheith acu cad atá iontu.
+30	Malartú: {0}
+31	Cárta amháin
+32	Ní féidir le haon imreoir ach cárta breise amháin a thógáil.
+33	An sprioc
+34	Má bhuann imreoir eile ar an déileálaí, ólann an sprioc 5 bholgam.
+35	Sprioc: {0}
+36	Dúbailt nó dada
+37	Caithfidh gach imreoir a gheall a dhúbailt. Cailliúint: ól faoi dhó. Bua: roinn faoi dhó.
+38	Scáthán
+39	Caithfidh gach imreoir an chéad bheart ag an imreoir roimhe a dhéanamh: Cárta nó Fan.
+40	An dúshlán
+41	Caithfidh an t-imreoir a tarraingíodh an déileálaí a bhualadh. Mura n-éiríonn leis: 10 mbolgam.
+42	Dúshlán do: {0}
+43	An comhrac
+44	Téann beirt imreoirí in iomaíocht. Ceapann an buaiteoir riail go deireadh an chluiche. An té a dhéanann dearmad uirthi: 3 bholgam.
+45	Comhrac: {0} i gcoinne {1}
+46	Rí / banríon an bhoird
+47	Is é imreoir is fearr an bhabhta an rí nó an bhanríon: saor ó bholgaim roinnte, ach ní ó phionóis. Maireann an réimeas go dtí go dtagann an riail seo ar ais.
+48	Rí/Banríon anois: {0}
+49	An goid
+50	Roghnaíonn na gadaithe íospartach, féachann siad ar cheann dá chártaí agus malartaíonn siad é ar cheann dá gcuid féin.
+51	Gadaithe
+52	Gadaí
+53	An t-iontas
+54	Tarraingítear uimhir rúnda idir 5 agus 21. Iomlán cruinn do chéad dhá chárta: 8 mbolgam le roinnt. Pointe amháin uaidh: 3.
+55	An comharsa
+56	Má bhuann tú: ólann do chomharsa ar chlé (an chéad imreoir eile) 3 bholgam. Má chailleann tú: ólann tú bolgam amháin. Comhscór: dada.
+57	An fear grinn
+58	Faigheann beirt imreoirí Joker: uair amháin sa bhabhta is féidir leo cárta tarraingthe a chealú.
+59	Jokers: {0}
+60	An comhaontú
+61	Téann beirt imreoirí le chéile. Má bhuann an bheirt ar an déileálaí: 4 bholgam le roinnt ag gach duine.
+62	Comhaontú: {0}
+63	An sealgaire
+64	Roghnaíonn an sealgaire sprioc. Bua don sealgaire: ólann an sprioc 3 bholgam. Cailliúint: ólann an sealgaire 3 bholgam.
+65	Sealgaire: {0}
+66	An dóchas deireanach
+67	Buann an t-imreoir roghnaithe: cealaítear gach bolgam a óladh sa bhabhta. Cailleann sé: dúbailtear iad.
+68	Dóchas deireanach: {0}
+69	An díoltas
+70	Roghnaíonn gach imreoir céile comhraic. Cuirtear na torthaí i gcomparáid: ólann an cailliúnaí 3 bholgam.
+71	An t-imreoir folaithe
+72	Tá cártaí an imreora fholaithe dofheicthe do chách eile. Cuir geall ar a bhua nó a chailliúint. Ceart: 2 le roinnt. Mícheart: 2 le hól.
+73	Imreoir folaithe: {0}
+74	An comhaireamh síos
+75	5 soicind chun Cárta nó Fan a roghnú. Am istigh: Fan go huathoibríoch.
+76	An t-iomaitheoir
+77	An scór is fearr gan dul thar 21. Ólann an cailliúnaí 4 bholgam. Comhscór: dada.
+78	Iomaitheoirí: {0}
+79	Ádh an déileálaí
+80	Faigheann an déileálaí cárta folaithe breise, a nochtar ag deireadh an bhabhta agus a chuirtear lena iomlán.
+81	An comharsa trasna
+82	Roghnaíonn imreoir céile comhraic. Ní chomhairtear ach an chéad dá chárta. Ólann an cailliúnaí 3 bholgam.
+83	Ag roghnú céile comhraic: {0}
+84	Mhalartaigh {0} agus {1} a lámha.
+85	Tá Blackjack ag an déileálaí.
+86	{0}: tá an lámh seo caillte
+87	Lámh fhoirfe!
+88	21 díreach!
+89	Lámh críochnaithe
+90	Ar aghaidh
+91	roimh an gcéad imreoir eile
+92	Dúbailt nó dada: geall ardaithe go {0}.
+93	Joker úsáidte: tá an cárta deireanach cealaithe.
+94	Cárta
+95	Fan
+96	Shocraigh an déileálaí: {0} ({1}).
+97	(lámh {0})
+98	Lámh buaite
+99	Lámh caillte
+100	Blackjack: geall dúbailte{0}
+101	Lámh buaite{0}
+102	Lámh caillte{0}
+103	Thar 21{0}
+104	Dúshlán teipthe
+105	Iontas: iomlán cruinn ({0})
+106	Iontas: pointe amháin uaidh ({0})
+107	Comharsa {0}
+108	An comharsa: lámh caillte
+109	Comhaontú ar éirigh leis
+110	Seilgthe ag {0}
+111	Theip ar an sealgaire
+112	Díoltas caillte
+113	Geall ceart ar an imreoir folaithe
+114	Geall mícheart ar an imreoir folaithe
+115	Iomaitheoir buailte
+116	Comharsa trasna
+117	Dóchas deireanach: bolgaim cealaithe
+118	Dóchas deireanach: bolgaim dúbailte
+119	Am istigh: cinneadh uathoibríoch.
+120	Cárta folaithe
+121	Cárta BLACKOUT, fiú 3
+122	, cárta speisialta {0}
+123	{0} · Thar 21
+124	Buaite
+125	Caillte
+126	Comhscór
+127	Clasaiceach
+128	RÍ/BANRÍON
+129	Múch an ceol
+130	Cas an ceol air
+131	Scoir?
+132	Babhta {0}/{1}
+133	Rogha déanta: {0}
+134	Ag fanacht leis an rogha…
+135	Is tusa an sealgaire, roghnaigh do sprioc:
+136	{0}, roghnaigh do sprioc:
+137	Tá {0} ag roghnú sprice.
+138	Roghnaigh do chéile comhraic:
+139	{0}, roghnaigh do chéile comhraic:
+140	Tá {0} ag roghnú céile comhraic.
+141	Do chéile comhraic:
+142	Céile comhraic {0}:
+143	Cuireann tú geall go {0}:
+144	Cuireann {0} geall go {1}:
+145	Tá {0} ag cur gill.
+146	Buafaidh
+147	Caillfidh
+148	· 2ú agus an uair dheireanach
+149	Tuigim
+150	Déanaigí bhur roghanna
+151	Riail nua · babhta {0}{1}
+152	Riail {0} · tarraingthe
+153	Ord droim ar ais
+154	Níos lú
+155	Níos mó
+156	{0} sa chluiche · {1} ólta, {2} roinnte ón tús
+157	Teastaíonn {0} bonn ar a laghad uait chun geall a chur. Tuill iad le dúshláin an lae agus leibhéil.
+158	Críochnaigh an cluiche
+159	Gan sceallóga: athlíon 500
+160	Gach rud
+161	Glan
+162	Geall
+163	Gill i mbolgaim (socraíonn an t-óstach)
+164	Do gheall i mboinn · babhta {0}/{1}
+165	Cuirigí bhur ngill
+166	Bua: ×2 · Blackjack: ×2,5 · Comhscór: aisíoctha · Cailliúint: geall caillte. Uasgheall {0} bonn.
+167	Déanaigí roghanna na rialach roimh an déileáil.
+168	bonn
+169	Cuir geall {0} {1} ar a laghad.
+170	Déileáil
+171	Lámh {0}
+172	Geall {0}
+173	Thar 21! Is féidir le do Joker an cárta seo a chealú.
+174	Úsáid an Joker
+175	Glac leis
+176	Tóg é
+177	Diúltaigh
+178	Socraíonn an déileálaí duit
+179	Dúbailt nó dada: dúbailtear do gheall go huathoibríoch ({0}).
+180	Joker: cealaigh an cárta deireanach
+181	Scáthán: caithfidh tú {0}, mar a rinne an t-imreoir roimhe.
+182	Ní cheadaítear ach cárta breise amháin.
+183	Dúbail
+184	Scoilt
+185	{0} (thar 21)
+186	Do chárta bónais
+187	Leis, bheadh i do lámh
+188	. Tóg é nó diúltaigh é.
+189	Do sheal,
+190	Fágtha: {0} {1}
+191	Tá Joker agat sa bhabhta seo.
+192	chun cinneadh a dhéanamh
+193	An goid:
+194	Do lámh
+195	Roghnaigh d'íospartach:
+196	Tapáil cárta chun féachaint air.
+197	Tapáil ceann de do chártaí chun é a mhalartú ar an gceann seo.
+198	Lámh {0}
+199	a {0} féin
+200	a bholgam féin
+201	roinn {0} faoi rún
+202	Roinneann {0} {1} faoi rún
+203	Tabhair an fón do {0}. Ná féachadh na daoine eile!
+204	Roinn faoi rún
+205	roinn: {0}
+206	ag roinnt a {0}…
+207	: ní féidir le duine ar bith bolgaim a fháil.
+208	Fágtha: {0}
+209	Gach rud roinnte
+210	Bolgam amháin níos lú do {0}
+211	Bolgam amháin níos mó do {0}
+212	Roinneann {0} {1}
+213	Deimhnigh an roinnt
+214	Is rí/banríon é {0}: ní féidir leis bolgaim roinnte a fháil.
+215	Tá {0} faoi chosaint a Banríona: ní féidir leis bolgaim roinnte a fháil.
+216	Roinn na bolgaim a bhuaigh tú
+217	Bolgaim faighte faoi rún
+218	Níl a fhios ag aon duine cé a thug na bolgaim dó: ní fheiceann gach duine ach cé mhéad a fuair sé.
+219	Feiceann gach duine cé a thugann bolgaim dó.
+220	Roinnt bolgam
+221	Infheicthe
+222	Rúnda
+223	Ó {0}
+224	Dúshlán
+225	Má bhuann tú, ólann imreoir roghnaithe 10 mbolgam.
+226	Nimh
+227	Cibé toradh, ólann imreoir roghnaithe 3 bholgam.
+228	Vaimpír
+229	Má bhuann tú, ólann imreoir roghnaithe do gheall freisin.
+230	Luíochán
+231	Má bhuann tú, ólann gach imreoir a chaill an babhta 3 bholgam breise.
+232	Banríon ♠
+233	Cealaíonn sí do gheall caillte agus pionós 10 mbolgam nó níos mó sa bhabhta seo.
+234	Banríon ♥
+235	Baineann sí 5 bholgam ag deireadh an bhabhta.
+236	Banríon ♦
+237	Cealaíonn sí do gheall caillte agus cuireann sí an chéad phionós sa bhabhta seo ar ais chuig an seoltóir.
+238	Banríon ♣
+239	Cealaíonn sí do gheall caillte agus an chéad phionós sa bhabhta seo, ansin tugann tú 5 bholgam d'imreoir.
+240	Rí ♠
+241	Má chailleann tú: +10 mbolgam.
+242	Rí ♥
+243	Dúbailtear na bolgaim a chaithfidh tú a ól sa bhabhta seo.
+244	Rí ♦
+245	Má chailleann tú, ólann imreoir roghnaithe 5 bholgam.
+246	Rí ♣
+247	Má chailleann tú: ólann tú 10 mbolgam agus imreoir roghnaithe 5.
+248	Má fhaigheann tú Blackjack agus má bhuann tú, ólann beirt imreoirí roghnaithe 10 mbolgam an duine.
+249	Míorúilt
+250	Má bhuann tú, ní ólann tú bolgam ar bith sa bhabhta seo.
+251	Rí an chláir
+252	Má bhuann tú, ólfaidh imreoir roghnaithe 10 mbolgam ag a chéad chailliúint eile.
+253	Anord
+254	Má bhuann tú, ólann gach imreoir eile 5 bholgam.
+255	Cárta mallaithe, fiú 3. Má chailleann tú: 20 bolgam.
+256	Cuireata · ionsaí
+257	Banríon · cosaint
+258	Rí · pionós
+259	Aon · finscéalach
+260	Cárta mallaithe
+261	Mallaithe: +{0} ag do chéad chailliúint eile
+262	{0}: cealaithe ag an Aon ♥ (Míorúilt)
+263	{0}: curtha ar ais ag do Bhanríon ♦
+264	{0} (curtha ar ais ag Banríon ♦ {1})
+265	{0}: cealaithe ag do Bhanríon ♦
+266	{0}: cealaithe ag do Bhanríon ♣
+267	Frithionsaí na Banríona ♣
+268	{0}: cealaithe ag do Bhanríon ♠
+269	{0}: cosnaíonn sé ar an gcéad phionós eile sa bhabhta seo
+270	Mallacht an Aoin ♦
+271	Rí ♠: cailliúint
+272	Cárta BLACKOUT: cailliúint
+273	Rí ♣: cailliúint
+274	Rí ♣ {0}
+275	Rí ♦ {0}
+276	Dúshlán Chuireata ♦ {0}
+277	Nimh Chuireata ♠ {0}
+278	Vaimpír Chuireata ♥ {0}
+279	Luíochán Chuireata ♣ {0}
+280	Anord Aoin ♣ {0}
+281	Blackjack Aoin ♠ {0}
+282	Rí an chláir {0}
+283	{0}: tá do gheall caillte cealaithe
+284	Aon ♥ Míorúilt: bolgam ar bith sa bhabhta seo
+285	Banríon ♥: 5 bholgam bainte
+286	Rí ♥: bolgaim dúbailte
+287	Mallaithe ag Aon ♦ {0}: +10 ag do chéad chailliúint eile
+288	Mallacht 10
+289	× {0} imreoir
+290	ag roghnú sprice ({0})…
+291	Imreoirí: {0}
+292	{0}: roghnaigh {1}.
+293	Deimhnigh
+294	Cumhachtaí le húsáid
+295	Uimhir rúnda:
+296	ina rí/banríon: saor ó bholgaim roinnte go dtí go dtagann riail 13 ar ais.
+297	Buann {0} an comhrac agus ceapann sé riail don chuid eile den chluiche.
+298	M.sh.: ná habair «cárta»
+299	Cuir leis
+300	Comhrac cothrom: níl riail nua ann.
+301	do do leibhéal
+302	Is rí/banríon é {0}: saor ó bholgaim roinnte. Bíonn na pionóis i bhfeidhm.
+303	An déileálaí
+304	— thar 21
+305	Torthaí
+306	Dada sa bhabhta seo
+307	Ól {0}
+308	Roinn {0}
+309	Ólann
+310	Cealaíonn
+311	Roinneann
+312	· scór {0}
+313	· ólta: {0} · roinnte: {1}
+314	Bua: {0} · blackjack: {2} · thar 21: {4}{6}
+315	Críochnaithe
+316	Tá Blackjack ag an déileálaí!
+317	Tá 21 ag an déileálaí!
+318	Ní fhaigheann an déileálaí ach cárta amháin ag an tús agus tógann sé an dara ceann i ndiaidh na n-imreoirí. Dúbailt ar 9, 10 nó 11 amháin. Má tá Blackjack ag an déileálaí, cailltear na gill dhúbailte ar fad.
+319	Faigheann an déileálaí 2 chárta, ceann acu folaithe. Má tá Blackjack aige láithreach, taispeánann sé é agus críochnaíonn an babhta. Dúbailt ar aon 2 chárta.
+320	Rialacha blackjack
+321	Meiriceánach
+322	Francach
+323	Déileáil
+324	Tá na cártaí ar an mbord. Féachaigí ar an déileáil, ansin tosaígí an babhta.
+325	Imir an babhta
+326	Blackjack an déileálaí
+327	Tá 21 ag an déileálaí
+328	Tá an déileálaí ag imirt…
+329	Tá na torthaí ag teacht…
+330	Tógann sé cártaí go dtí 17 ar a laghad.
+331	Dún
+332	Tabhair an fón do
+333	Mise atá ann, táim ag imirt
+334	Imreoirí
+335	Déileálaí
+336	Nochtfar a chárta ádh ag an deireadh.
+337	Tógann sé cártaí go dtí 17 ar a laghad.{0}
+338	Féach ar achoimre an chluiche
+339	Athraigh na gill
+340	An chéad bhabhta eile
+341	+ cárta ádh
+342	Imreoirí ag an mbord
+343	Do sheal le goid.
+344	Duine éigin
+345	Thug {0} {1} {1|one:bolgam|two:bholgam|few:bholgam|many:mbolgam|other:bolgam} duit
+346	Roinnt rúnda
+347	Bolgaim roinnte
+348	Coitianta
+349	Eipiciúil
+350	Finscéalach
+351	Cúl na gcártaí
+352	Bailiúcháin cártaí
+353	Cúlra na haipe
+354	Neon bándearg
+355	Murlach
+356	Meán oíche réaltach
+357	Clár ficheall
+358	Órga
+359	Neon
+360	Holagrafach
+361	Laibhe
+362	Breacadh an lae
+363	Obsaidian
+364	Diamant
+365	Glas ceasaíneo
+366	Gorm na hoíche
+367	Fíondearg
+368	Corcra neon
+369	Liopard
+370	Réaltra
+371	Gorm ríoga
+372	Gaineamh
+373	Rúibí
+374	Sclátá
+375	Carbón
+376	Marmar
+377	Tonnta
+378	Ciorcad neon
+379	Eabhar
+380	Oíche
+381	Mismín
+382	Péitseog
+383	Labhandar
+384	Spéir
+385	Grand cru
+386	Cóisir
+387	Neon Club
+388	Casino Royal
+389	Na Saighneáin
+390	Rince crosbhóthair
+391	Oíche thrópaiceach
+392	Hipearspás
+393	Tinte ealaíne
+394	An Duibheagán
+395	Lampróga
+396	Bláth silíní
+397	Croíthe neon
+398	Corn
+399	Pacáiste Cóisire
+400	Pacáiste VIP Cártaí
+401	5 chárta bailiúcháin, le seans níos fearr ar Eipiciúil agus Finscéalach.
+402	Pacáiste VIP Míreanna
+403	5 chúl cártaí nó éadach boird, le seans níos fearr ar Eipiciúil agus Finscéalach.
+404	Pacáiste Bailiúcháin
+405	5 chárta bailiúcháin aonair, as na 54 i ngach paca.
+406	Pacáiste Cúlraí
+407	1 chúlra beoite don aip, a athraíonn cuma an chluiche ar fad.
+408	hart
+409	triuf
+410	Aon
+411	Cuireata
+412	Banríon
+413	Rí
+414	Joker {0}
+415	{0} {1}
+416	Nuacht: {0}
+417	Duaiseanna le bailiú: {0}
+418	Nua sa siopa
+419	na pacáistí seo ({0})
+420	Tá {0} bonn in easnamh ort do {1}. Imir babhtaí chun iad a thuilleamh.
+421	{0} as {1}
+422	Pacaí cártaí
+423	Cúlraí
+424	Do stíl
+425	den bhailiúchán
+426	{0} / {1} mír
+427	Díghlasáiltear paca nuair atá na 54 cárta ar fad agat (52 + 2 joker). Cártaí bailithe:
+428	Nua
+429	In úsáid
+430	Úsáid
+431	Le 50 bonn éachta
+432	Sa Phacáiste Cúlraí
+433	I bpacáistí amháin
+434	Pacáistí nó tairiscint an lae
+435	Bailiúchán
+436	Oscail pacáistí
+437	Fós
+438	cárta le haimsiú
+439	Folaigh na cártaí
+440	Féach ar na cártaí ({0})
+441	Paca bunúsach, ar fáil i gcónaí
+442	({0} imreoir ar a laghad)
+443	I ngach babhta PARTY, tarraingítear ceann de na rialacha seo. Cuirtear le rialacha an blackjack clasaicigh í.
+444	Rialacha
+445	Pacáistí: {0}
+446	Tairiscintí an lae
+447	Fós {0} u {1}
+448	🎁 Oscail saor in aisce ({0})
+449	{0} saor in aisce
+450	Oscail{0}
+451	Líon na bpacáistí
+452	cúlra beoite
+453	{0} % Finscéalach
+454	Chun do phacaí a chríochnú
+455	Cúil, éadaí boird nó cártaí
+456	★ Pacáiste mór le rá
+457	Seansanna in aghaidh míre
+458	Cóisir / Bailiúchán
+459	Dúblach go boinn
+460	Gach mionsonra
+461	Sa Phacáiste Cóisire, tá seans 1 as 2 go mbeidh gach mír ina cárta bailiúcháin. Ní thugann VIP Cártaí ach cártaí, ní thugann VIP Míreanna ach cúil chártaí agus éadaí boird. Ní thugann an Pacáiste Cúlraí ach cúlraí don aip (Annamh 50 %, Eipiciúil 40 %, Finscéalach 10 %). Tarraingítear paca an chárta as bailiúcháin den ghannchuid chéanna: {0}. Cárta dúblach: +{1} go +{2} bonn. Athraítear mír atá agat cheana go boinn. Is cúrsaí cuma amháin é: gan aon bhuntáiste sa chluiche.
+462	Agat cheana
+463	Cúil
+464	Tairiscintí nua i gceann {0} u {1}
+465	4 mhír ar díol go díreach, a athraíonn gach lá. Ní bhíonn Finscéalaigh ach i bpacáistí.
+466	Fós {0} cárta chun an paca seo a dhíghlasáil
+467	Féach ar na cártaí
+468	Díghlasáiltear gach paca nuair atá na 54 cárta ar fad agat: 52 chárta agus 2 joker. Faightear na cártaí ceann ar cheann sna pacáistí.
+469	Ceannaigh · {0}
+470	Paca iomlán!
+471	Dúblach · +{0}
+472	Nua · {0}/{1}
+473	Paca {0}
+474	Dúblach · +{0} bonn
+475	Nua!
+476	Bailiúchán iomlán: tá an paca {0} díghlasáilte!
+477	Ag oscailt an phacáiste
+478	Iarmhéid: {0}
+479	← Siar
+480	Siopa
+481	Tuill boinn trí leibhéil a ardú: tugann gach leibhéal boinn, agus gach 5 leibhéal faigheann tú Pacáiste Cóisire mar bhronntanas. Boinn fhíorúla, gan fíorairgead.
+482	Tá {0} bonn in easnamh ort do «{1}».
+483	{0}{1} bonn
+484	Babhtaí imeartha sa Chlasaiceach gan alcól: {0}. Iarmhéid: {3} bonn.
+485	🏆 Buann {0}!
+486	Babhtaí imeartha sa Chlasaiceach gan alcól: {0}, pointí: {1}.
+487	An scór is fearr
+488	An duine is ámharaí
+489	Rí an Blackjack
+490	D'achoimre
+491	Rangú (an méid is mó pointí ar barr)
+492	Boinn
+493	Pointí
+494	Imir arís
+495	Imir arís leis na himreoirí céanna
+496	Deireadh an chluiche
+497	Babhtaí: {0}
+498	Imreoir
+499	Bua
+500	Ar ais go dtí an roghchlár
+501	Tá gach riail tagtha faoi dhó.
+502	An duine is tartmhaire
+503	bolgam ólta
+504	bolgaim ólta
+505	An duine is flaithiúla
+506	bolgam roinnte
+507	bolgaim roinnte
+508	Curadh thar 21
+509	Achoimre na hoíche
+510	Babhtaí imeartha sa mhód {1}: {0}.{2}
+511	Rangú (an líon is lú bolgam ar barr)
+512	Ólta
+513	Roinnte
+514	Imir
+515	Clár scóir
+516	Próifíl
+517	Nascleanúint
+518	An aidhm
+519	Lámh a fháil níos gaire do 21 ná lámh an déileálaí, gan dul thar 21. Imríonn gach imreoir in aghaidh an déileálaí, ní in aghaidh na n-imreoirí eile.
+520	Luach na gcártaí
+521	2 go 10
+522	: a luach féin.
+523	Cuireata, Banríon, Rí
+524	: 11, nó 1 má théann tú thar 21 le 11. Is féidir le lámh a thaispeántar mar «7/17» ceachtar acu a bheith fós.
+525	Conas a théann babhta
+526	Cuireann gach imreoir bolgaim i ngeall.
+527	Faigheann gach duine 2 chárta oscailte. Le rialacha Meiriceánacha, faigheann an déileálaí 2, ceann acu folaithe. Le rialacha Francacha, ní fhaigheann sé ach ceann amháin agus tógann sé an dara ceann i ndiaidh na n-imreoirí.
+528	Imríonn gach imreoir ina sheal. Tá 20 soicind aige le cinneadh, nó fanann sé go huathoibríoch.
+529	Iompaíonn an déileálaí a chárta folaithe agus tógann sé cártaí go dtí go bhfuil 17 ar a laghad aige. Ag 17 nó níos mó, stopann sé.
+530	Cuirtear gach lámh i gcomparáid le lámh an déileálaí.
+531	Na bearta
+532	: tóg cárta eile. Is féidir leat a oiread agus is mian leat a thógáil.
+533	: coinnigh do lámh agus críochnaigh do sheal.
+534	: le 2 chárta amháin (le rialacha Francacha, ar iomlán 9, 10 nó 11). Dúbailtear an geall, faigheann tú cárta amháin agus críochnaíonn do sheal.
+535	: le 2 chárta den luach céanna. Déantar 2 lámh díobh, gach ceann leis an ngeall tosaigh. Scoilt amháin in aghaidh an bhabhta. Faigheann dhá aon scoilte cárta an ceann, ansin stopann siad.
+536	Na torthaí
+537	: aon agus cárta fiú 10 mar an chéad 2 chárta. Buaileann sé gach rud ach Blackjack an déileálaí. Tar éis scoilte, ní Blackjack é 21.
+538	: dul thar 21. Cailltear an lámh láithreach, fiú má théann an déileálaí thairis ina dhiaidh.
+539	: níos gaire do 21 ná an déileálaí, nó téann an déileálaí thar 21.
+540	: tá an déileálaí níos gaire do 21.
+541	: an t-iomlán céanna leis an déileálaí.
+542	Rialacha Meiriceánacha: má tá cárta oscailte an déileálaí ina aon nó fiú 10 agus má tá Blackjack aige, taispeánann sé é láithreach agus críochnaíonn an babhta.
+543	Rialacha Francacha: ní bhíonn a fhios go dtí an deireadh an bhfuil Blackjack ag an déileálaí. Má tá, cailltear na gill dhúbailte nó scoilte ar fad.
+544	Meiriceánach nó Francach
+545	: cárta folaithe an déileálaí, seiceáil Blackjack, dúbailt ar aon 2 chárta.
+546	: cárta amháin don déileálaí ag an tús, dúbailt ar iomlán 9, 10 nó 11 amháin.
+547	Roghnaíonn an t-óstach agus an cluiche á thosú.
+548	Na bolgaim
+549	Caillte nó thar 21
+550	Ólann tú do gheall
+551	Roinneann tú do gheall
+552	Roinneann tú faoi dhó
+553	Dada
+554	Lámh dhúbailte
+555	Comhairtear gach rud faoi dhó
+556	Geall idir 1 agus {0} bolgam, socraithe ag an óstach. Tagann na cártaí as bróg le {1} phaca de 52 chárta, a shuaitear arís nuair is lú ná ceathrú atá fágtha.
+557	BLACKOUT (3 uathúil)
+558	(cumhacht shealadach)
+559	Cuireataí · ionsaí
+560	Banríonacha · cosaint (bailí sa bhabhta ina bhfuil siad agat)
+561	Ríthe · pionós
+562	Aonta · finscéalach
+563	bolgam in aghaidh láimhe
+564	bolgam in aghaidh láimhe
+565	Cailliúint: ólann tú do gheall. Bua: roinneann tú é. Blackjack: roinneann tú faoi dhó. Comhscór: dada.
+566	Dúshláin an lae
+567	Ag lódáil…
+568	🥤 Gan alcól: imríonn tú leat féin le do bhoinn féin ({0}). Roghnaíonn tú do gheall gach babhta, roimh an déileáil.
+569	🍺 Leagan le halcól: imrímid ar bholgaim. Athraigh sna Socruithe.
+570	Geall gach imreora
+571	Bua: ×2. Blackjack: ×2,5. Comhscór: aisíoctha. Cailliúint: cailleann tú do gheall.
+572	Líon na mbabhtaí
+573	Imir i d'aonar
+574	Tosaigh · imreoirí: {0}
+575	Paca 210 cárta: 4 phaca, lena n-áirítear 32 chárta speisialta (2 chóip de gach Cuireata, Banríon, Rí agus Aon) agus 2 chárta mallaithe BLACKOUT, 34 chárta speisialta san iomlán. Ní thagann cártaí speisialta ach i measc an chéad 2 chárta ag gach imreoir. Feidhmíonn na cumhachtaí ag deireadh an bhabhta.
+576	Féach ar na 17 gcárta speisialta (×2)
+577	Riail speisialta randamach gach babhta, as 26. Leanann na babhtaí ar aghaidh gan teorainn.
+578	Féach ar na 26 riail
+579	Blackjack clasaiceach
+580	Socruithe
+581	Geall réamhshocraithe (socraíonn an t-óstach)
+582	Uasgheall: {0} bolgam. 20 soicind le cinneadh gach seal.
+583	Aonar · {0}
+584	Imríonn tú le do bhoinn: {0}
+585	Imreoirí: {0}
+586	Athraigh
+587	🍺 Le halcól amháin
+588	🪙 Do bhoinn sa chluiche
+589	1 go 6 imreoir
+590	🥤 Gan alcól freisin
+591	Roghnaigh do mhód
+592	Is mó a imrítear
+593	Riail ar mire gach babhta. 26 riail le fáil amach.
+594	2 go 6 imreoir
+595	Bolgaim
+596	Le tosú
+597	CLASAICEACH
+598	An fíor-blackjack, líon na mbabhtaí de do rogha.
+599	34 chárta cumhachta measctha sa phaca. Seachain na cártaí mallaithe.
+600	Do phróifíl, leibhéal {0}
+601	An blackjack d'oícheanta le cairde
+602	Cá n-imreoidh tú
+603	Ar an bhfón seo
+604	Ar líne
+605	{0} · athraigh
+606	Boinn fhíorúla, gan fíorairgead. Déanann an iomarca alcóil dochar don tsláinte, ól go measartha.
+607	Tusa
+608	Ainm imreora {0}
+609	Bain {0}
+611	+ Cuir imreoir leis
+612	Is tusa imreoir 1, le hainm do phróifíle. Cuir suas le 5 chara leis: is é ord an liosta ord an imeartha timpeall an bhoird.
+613	Imrítear PARTY le halcól. Athraigh sna Socruithe chun é a imirt.
+614	Imrítear BLACKOUT le halcól. Athraigh sna Socruithe chun é a imirt.
+615	Ní cheadaíonn do rochtain imirt ar líne. Iarr rochtain rannpháirtí ar úinéir BLACKOUT.
+616	Níl an cluiche ar líne ar fáil anseo don chuntas seo.
+617	An iomarca seomraí oscailte ar an leathanach seo. Bain triail eile as i gceann nóiméid.
+618	Ní féidir ceangal faoi láthair. Bain triail eile as i gceann nóiméid.
+619	Óstach
+620	Tá 4 charachtar sa chód seomra.
+621	Cuir isteach do chéad ainm chun páirt a ghlacadh.
+622	Dhún an t-óstach an seomra.
+623	Níor aimsíodh seomra leis an gcód {0}. Seiceáil an cód agus go bhfuil BLACKOUT oscailte ag an óstach.
+624	Tá {0} ag goid cárta…
+625	Seal {0}, ar a fhón féin.
+626	Ag fanacht leis an óstach…
+627	Scoir
+628	Ar líne · {0}
+629	Dícheangailte
+630	Tusa · leibh. {0}
+631	Leibh. {0}
+632	Tabhair cuireadh do chara
+633	Tabhair cuireadh
+634	Saor
+635	Riail ar mire gach babhta
+636	An fíor-blackjack
+637	34 chárta cumhachta
+638	bolgaim
+639	bolgam
+640	Mód
+641	Mód cluiche
+642	1 riail in aghaidh an bhabhta
+643	Babhtaí: {0}
+644	Francacha
+645	Meiriceánacha
+646	Socruithe an óstaigh
+647	{0} {1} in aghaidh láimhe
+648	Rialacha {0}
+649	↗ Roinn an nasc
+650	⧉ Cóipeáil
+651	🌍 Seomra poiblí
+652	🔒 Seomra príobháideach
+653	Le feiceáil i measc na gcluichí poiblí
+654	Leis an gcód nó an nasc amháin
+655	Ag fanacht le himreoirí…
+656	Tosaigh · imreoirí: {0}
+657	Ag fanacht go dtosóidh an t-óstach an cluiche
+658	Seomra
+659	Cód an tseomra
+660	Cód {0}
+661	✓ Cuireadh tugtha
+662	Níl cairde agat fós. Cuir leis iad sa chluaisín Social, nó seol nasc an tseomra chucu.
+663	Seol cód an tseomra chuig do chairde: roghnaíonn siad «Ar líne» agus ansin «Glac páirt».
+664	Do chairde
+665	Tabhair cuireadh do chairde
+666	Nó roinn an seomra
+667	⧉ Cóipeáil an cód
+668	Cealaigh
+669	Seomra {0}
+670	Ag ceangal…
+671	Ag cuardach seomra {0}. Coinnigh an leathanach seo oscailte.
+672	Cruthaigh seomra
+673	Faigheann tú cód le roinnt
+674	Glac páirt
+675	Le cód an óstaigh
+676	Imríonn gach duine ar a fhón féin · suas le 6 imreoir sa seomra
+677	Glac páirt i gcluiche oscailte
+678	Oscail cluiche poiblí
+679	{0} as 6
+680	Níl aon chluiche oscailte faoi láthair.
+681	Tosaigh «Cluiche tapa»: beidh imreoirí eile in ann páirt a ghlacadh.
+682	Cluiche tapa
+683	Ar líne: {0}
+684	Cluichí poiblí
+685	Oscailte: {0}
+686	Seomra poiblí oscailte: beidh imreoirí eile in ann páirt a ghlacadh
+687	Do chéad ainm
+688	Roghnóidh tú an mód agus an geall sa seomra.
+689	Á chruthú…
+690	Cruthaigh an seomra
+691	Glac páirt i seomra
+692	Níl an cluiche ar líne ar fáil anseo. Oscail BLACKOUT ar claude.ai, logáilte isteach i do chuntas.
+693	Imrítear an mód seo le halcól. Athraigh sna Socruithe.
+694	Cód cóipeáilte
+695	Cód: {0}
+696	Núíosach
+697	Gnáthchustaiméir
+698	Cóisireoir
+699	Fear an spraoi
+700	Colún na cóisire
+701	Rí/Banríon an bhoird
+702	Máistir 21
+703	Finscéal BLACKOUT
+704	Cluiche
+705	Cluichí imeartha
+706	Babhtaí imeartha
+707	Buaiteoir
+708	Lámha buaite
+709	Blackjack!
+710	Ró-shantach
+711	Lámha dúbailte buaite
+712	Tartmhar
+713	Bolgaim ólta
+714	Flaithiúil
+715	Cóisireoir ar líne
+716	Cluichí ar líne
+717	Rí na cóisire
+718	Cluichí PARTY imeartha
+719	Cluichí BLACKOUT imeartha
+720	Osclóir pacáistí
+721	Pacáistí oscailte
+722	Bailitheoir
+723	Cúil, éadaí boird agus cúlraí agat
+724	Pacaí iomlána
+725	Pacaí cártaí iomlána
+726	Maisitheoir
+727	Cúlraí aipe agat
+728	Leibhéal
+729	Leibhéal an chuntais
+730	Míorúilt bheag
+731	Buaigh lámh le 5 chárta nó níos mó
+732	Marthanóir
+733	Buaigh babhta BLACKOUT leis an gcárta mallaithe i do lámh
+734	Blackjack dúbailte
+735	Faigh 21 le 2 chárta ar an dá lámh tar éis scoilte
+736	Timpeall an domhain
+737	Feic na 26 riail PARTY ar fad
+738	Do-bhainte
+739	Imir 10 mbabhta as a chéile gan lámh a chailleadh
+740	Buíon chairde
+741	Imir cluiche ar líne le 6 imreoir
+742	Airgead
+743	Ór
+744	Platanam
+745	{0} {1} · +{2} bonn{3}
+746	Cúlra Corn díghlasáilte
+747	Boinn: {0}. Tá an cúlra eisiach i do bhailiúchán
+748	Éachtaí
+749	Éachtaí díghlasáilte: {0}!
+750	Áirítear do sheanchluichí · +{0} bonn
+751	{0} · +2,000 bonn + 1 phacáiste mar bhronntanas
+752	Éacht speisialta
+753	Éacht díghlasáilte · {0}
+754	Roghnaigh íomhá (grianghraf, gabháil scáileáin…).
+755	Grianghraf próifíle nuashonraithe
+756	Ní féidir an grianghraf seo a shábháil ar an bhfón seo.
+757	Níorbh fhéidir an íomhá seo a léamh. Bain triail as grianghraf eile.
+758	D'ainm cleite
+759	Athraigh an t-ainm cleite
+760	Athraigh an grianghraf
+761	Cuir grianghraf leis
+762	Athraigh
+763	Grianghraf
+764	Bain
+765	Dath {0}
+766	Uasleibhéal
+767	+ Pacáiste Cóisire
+768	go leibhéal {0} ·
+769	🎁 Pacáiste
+770	👑 Teideal
+771	Lámha caillte
+772	Boinn buaite
+773	Dath an abhatáir
+774	+{0} XP in aghaidh an bhabhta · +{1} in aghaidh láimhe buaite · +{2} in aghaidh Blackjack
+775	Staitisticí
+776	🍺 Le
+777	🥤 Gan
+778	cluichí
+779	buanna
+780	blackjack
+781	Teidil
+782	Tá tú ar tí logáil amach. Fanann do dhul chun cinn sábháilte i do chuntas: gheobhaidh tú ar ais é nuair a logálann tú isteach arís. Tosóidh an fón seo le próifíl nua.
+783	Logáil amach
+784	Logáilte isteach le
+785	Tá do dhul chun cinn sábháilte i do chuntas. Logáil isteach leis an ríomhphost céanna ar fhón eile chun é a fháil.
+786	Nascfar do phróifíl, do bhoinn agus do bhailiúchán reatha leis an gcuntas seo.
+787	Cuirfidh an dul chun cinn sa chuntas seo in áit an dul chun cinn ar an bhfón seo.
+788	Fan nóiméad…
+789	Cruthaigh mo chuntas
+790	Logáil isteach
+791	tusa@email.ie
+792	Ríomhphost
+793	Pasfhocal (6 charachtar ar a laghad)
+794	Pasfhocal
+795	Faoi láthair, tá do dhul chun cinn ceangailte leis an bhfón seo. Cruthaigh cuntas le do ríomhphost chun é a fháil ar aon fhón.
+796	Cruthaigh cuntas
+797	Tá cuntas agam cheana
+798	Mo chuntas
+799	Ríomhphost nó pasfhocal mícheart.
+800	Tá cuntas ann cheana leis an ríomhphost seo: roghnaigh «Tá cuntas agam cheana».
+801	Pasfhocal ró-ghearr: 6 charachtar ar a laghad.
+802	Seoladh ríomhphoist neamhbhailí.
+803	Iarrann an freastalaí deimhniú ríomhphoist: caithfear «Confirm email» a mhúchadh in Supabase.
+804	An iomarca iarrachtaí: bain triail eile as i gceann cúpla nóiméad.
+805	Ní féidir ceangal faoi láthair. Seiceáil do cheangal idirlín.
+806	Logáilte amach. Tosaíonn an fón seo le próifíl nua.
+807	Cuntas cruthaithe! Tá do dhul chun cinn nasctha anois le {0}.
+808	Logáilte isteach! Fáilte ar ais, {0}.
+809	Cód neamhiomlán: tá tús an chóid damáistithe.
+810	Cód neamhiomlán: tá {0} charachtar in easnamh ag an deireadh. Cóipeáil an cód ar fad arís.
+811	Níl cuntas BLACKOUT sa chód seo.
+812	Damáistíodh an cód agus é á chóipeáil. Cóipeáil ina iomláine arís é.
+813	Seanchód neamhiomlán. Ar an ngléas eile, oscail an cluiche arís agus déan «Seol mo chuntas» arís chun cód nua, níos giorra, a fháil.
+814	Ní cód BLACKOUT é seo. Caithfidh sé tosú le «BLK2:».
+815	Chun do phróifíl, do bhoinn agus do bhailiúchán a fháil ar fhón eile, nó idir an aip agus claude.ai.
+816	Seol mo chuntas
+817	Aisghabh cuntas
+818	Ag cruthú an chóid…
+819	1. Cóipeáil an cód seo. 2. Ar an ngléas eile, téigh go Próifíl, «Aisghabh cuntas», agus greamaigh é. Ní aistrítear an grianghraf próifíle.
+820	Cód do chuntais
+821	Cóipeáil an cód
+822	Cuntas aimsithe: {0}
+823	Leibhéal {0} · {1} bonn
+824	Cuirfidh sé in áit na próifíle ar an bhfón seo ({0}).
+825	Cuir ina áit
+826	Aisghabh
+827	Greamaigh anseo an cód a chóipeáil tú ar do ghléas eile (Próifíl, «Seol mo chuntas»).
+828	Cód le greamú
+829	Aistrigh mo chuntas
+830	Ní féidir an cód a chruthú ar an ngléas seo.
+831	Cód cóipeáilte. Greamaigh é ar do ghléas eile.
+832	Ní oibríonn cóipeáil uathoibríoch anseo: brúigh go fada ar an gcód, «Roghnaigh gach rud», ansin «Cóipeáil».
+833	Cuntas aisghafa! Fáilte ar ais, {0}.
+834	Cúlra Corn díghlasáilte 🏆
+835	Cúlra eisiach «Corn» ag {0} bonn
+836	Boinn: {0} as {2}
+837	Gach ceann
+838	Speisialta
+839	Le díghlasáil
+840	Déanta ✓
+841	+{0} bonn{1}
+842	Díghlasáilte ✓
+843	{0} / {1} riail feicthe
+844	Ní fós
+845	Speisialta
+846	+2,000 bonn + pacáiste
+847	← Próifíl
+848	Tá cód carad cosúil le ABCD-1234.
+849	Níl imreoir ar bith leis an gcód seo.
+850	Is é do chód féin é 😄
+851	Is cairde sibh cheana.
+852	Iarratas seolta cheana, ag fanacht le freagra.
+853	Ní féidir an t-imreoir seo a chur leis.
+854	Go réidh! Fan tamall sula seolann tú tuilleadh teachtaireachtaí.
+855	Níl Social casta air ar an bhfreastalaí fós.
+856	Ní féidir ceangal faoi láthair.
+857	I gcluiche {0}
+858	I seomra
+859	🎲 Tugann {0} cuireadh duit imirt
+860	Inné
+861	ag {0}
+862	ar {0}
+863	Feicthe {0}
+864	As líne
+865	Cairde
+866	Teachtaireachtaí
+867	Cruthaigh do chuntas
+868	Chun cairde a chur leis agus comhrá a dhéanamh, teastaíonn cuntas le do ríomhphost: aimsíonn do chairde thú ar aon fhón.
+869	Cruthaigh mo chuntas (Próifíl)
+870	Níl Social ar fáil
+871	Bain triail eile as
+872	Leibh. {0} · ag iarraidh tú a chur leis
+873	Iarratais faighte · {0}
+874	{0} · Leibh. {1}
+875	Scríobh chuig {0}
+876	Níl cairde agat fós: roinn do chód nó clóscríobh cód carad.
+877	Iarratas seolta
+878	Ar feitheamh · {0}
+879	Bactha
+880	Díbhac
+881	Bactha · {0}
+882	Do chód carad
+883	Roinn
+884	Cód carad (m.sh. ABCD-1234)
+885	Cód carad
+886	Cairde · {0}
+887	Tusa:
+888	🎲 Cuireadh · seomra {0}
+889	Gan teachtaireachtaí
+890	Oscail liosta na gcairde agus tapáil 💬 chun scríobh chuig cara.
+891	🍺 Tartmhar
+892	🎁 Flaithiúil
+893	Cé is mó a d'ól i measc do chairde
+894	Cé is mó a roinn i measc do chairde
+895	Na buanna is fearr gan alcól i measc cairde
+896	Gan cairde fós
+897	Cuir cairde leis sa chluaisín Cairde chun sibh féin a chur i gcomparáid.
+898	🎲 Tabhair cuireadh
+899	⋯ Roghanna
+900	lámha buaite
+901	A stíl
+902	A mhíreanna is áille
+903	Bailiúchán: {0} mír as {1}
+904	Caithfidh {0} an aip a oscailt arís chun an phróifíl iomlán a thaispeáint anseo.
+905	← Cairde
+906	Leibhéal {0} · {1}
+907	💬 Scríobh
+908	Thug tú cuireadh
+909	Tugann {0} cuireadh duit
+910	· {0}/6 imreoir
+911	Glac páirt i seomra {0}
+912	🎲 Cuireadh imirt
+913	{0} i seomra {1}{2}
+914	· Léite
+915	🎲 Tabhair cuireadh chuig mo sheomra
+916	Bain ó chairde
+917	Bac
+918	Tuairiscigh
+919	Is cairde sibh: abair haigh 👋
+920	Seol {0}
+921	Siar
+922	Roghanna
+923	Scríobh teachtaireacht…
+924	Teachtaireacht
+925	Seol
+926	Cuir leat mé ar BLACKOUT 🃏 Mo chód carad: {0} https://lecureurl-max.github.io/blackout/
+927	Cód cóipeáilte: greamaigh i dteachtaireacht chuig do chara é.
+928	Do chód: {0}
+929	Is cairde tú féin agus {0} anois!
+930	Iarratas seolta chuig {0}.
+931	Cara nua curtha leis!
+932	Tapáil «Bain ó chairde» arís chun a dheimhniú.
+933	Tapáil «Bac» arís chun a dheimhniú: ní bheidh sé in ann scríobh chugat níos mó.
+934	Imreoir bactha.
+935	Tuairiscithe ón gcomhrá
+936	Go raibh maith agat, tuairiscíodh an t-imreoir.
+937	Cruthaigh seomra ar líne ar dtús, ansin tabhair cuireadh do do chairde ón seomra.
+938	Cuireadh seolta!
+939	Tá tú i seomra cheana.
+940	Bí liom i mo chluiche BLACKOUT 🃏 (seomra {0}): {1}
+941	Nasc cóipeáilte: greamaigh i dteachtaireacht é
+942	Cód an tseomra: {0}
+943	Buaigh 3 lámh
+944	Buaigh 6 lámh
+945	Faigh Blackjack
+946	Imir 10 mbabhta
+947	Imir cluiche BLACKOUT
+948	Imir cluiche PARTY
+949	Imir cluiche ar líne
+950	Roinn 10 mbolgam
+951	Oscail pacáiste
+952	Buaigh lámh dhúbailte
+953	Bain triail as an ádh: téigh thar 21 faoi dhó
+954	Buaigh 200 bonn ag blackjack
+955	Buaigh 1,000 bonn ag blackjack
+956	Buaigh 3 lámh gan alcól
+957	Buaigh 6 lámh gan alcól
+958	Faigh Blackjack gan alcól
+959	Imir cluiche gan alcól
+960	Imir 3 chluiche gan alcól
+961	Imir 10 mbabhta gan alcól
+962	Le bailiú: {0}
+963	Dúshláin an lae · {0}/3
+964	{0} 🔥 Sraith: {1} lá
+965	✓ Bailithe
+966	Bronntanas an lae bailithe. Fill amárach chun do shraith a choinneáil!
+967	Bailigh bronntanas an lae
+968	Pacáiste Cóisire bailithe ✓
+969	Pacáiste Cóisire mar bhronntanas nuair a bhailítear an 3
+970	Bronntanas logála isteach · 🔥 {0} lá as a chéile
+971	Bónas: na 3 dhúshlán
+972	Athraíonn na dúshláin gach lá ag meán oíche. Má chailleann tú lá, tosaíonn do shraith arís ag 1.
+973	🔥 Lá {0}: +{1} bonn{2}
+974	🎯 Dúshlán déanta: +{0} bonn
+975	🎁 Na 3 dhúshlán déanta: Pacáiste Cóisire mar bhronntanas!
+976	Conas is mian leat imirt?
+977	Conas a imríonn tú?
+978	Is féidir leat é a athrú am ar bith sna Socruithe.
+979	Le halcól
+980	Cluiche na cóisire: óltar agus roinntear bolgaim. PARTY, BLACKOUT agus Clasaiceach. Do dhaoine fásta amháin, ól go measartha.
+981	Gan alcól
+982	Blackjack ar phointí, do chách: buaigh pointí, caill iad, dreap an clár scóir gan alcól.
+983	+{0} leibhéal le linn an chluiche
+984	Teideal nua: {0}
+985	Pacáistí Cóisire mar bhronntanas: {0}
+986	Pacáiste Cóisire mar bhronntanas
+987	Leibhéal nua
+988	Deireadh an chluiche · leibhéal nua
+989	Leibhéal {0}
+990	Thar barr
+991	Próifíl aisghafa ó do chuntas
+992	+100,000,000 bonn agus gach bailiúchán díghlasáilte
+993	+100,000 bonn curtha leis
+994	Ní sheoltar do scór: is léamh amháin atá i do rochtain ar BLACKOUT. Iarr rochtain rannpháirtí ar an úinéir.
+995	Tá an clár scóir lán faoi láthair.
+996	Níorbh fhéidir do scór a sheoladh. Seolfar é sa chéad bhabhta eile.
+997	Na daoine is flaithiúla
+998	{0} l {1} u
+999	+ pacáistí: {0}
+1000	🏆 Duaiseanna don 3 is fearr an tseachtain
+1001	Athshocrú Dé Luain · fós {0}
+1002	Clár scóir na seachtaine · {0}
+1003	Uimhir {0} na seachtaine!
+1004	+{0} bonn agus pacáistí mar bhronntanas: {1}
+1005	bonn
+1006	Tartmhar
+1007	Áit amháin eile go dtí an podium
+1008	{0} {1} go dtí an podium
+1009	D'áit
+1010	Gan rangú fós
+1011	Caithfidh tú an 100 is fearr a bhaint amach
+1012	· tusa
+1013	Leibh. {0}{1}
+1014	🌍 An domhan
+1015	👥 Idir cairde
+1016	Seachtain
+1017	I gcónaí
+1018	Níl an clár scóir ar fáil
+1019	Níl an clár scóir ar líne ar fáil anseo. Oscail BLACKOUT ar claude.ai, logáilte isteach i do chuntas.
+1020	Ag ceangal leis an gclár scóir…
+1021	Níl an clár scóir ag freagairt faoi láthair. Bain triail eile as níos déanaí.
+1022	Ag lódáil an chláir scóir…
+1023	Níl aon duine rangaithe fós
+1024	Imir babhta chun teacht ar an gclár scóir.
+1025	B'fhéidir nach bhfuil an clár scóir cothrom le dáta.
+1026	Bolgaim ólta ón tús
+1027	Boinn buaite ag blackjack, lúide caillteanais
+1028	· críochnaíonn i gceann {0}
+1029	Féach ar lámh {0}
+1030	ag imirt
+1031	Ord imeartha droim ar ais (riail 02)
+1032	Rialacha ceaptha: {0}
+1033	Riail {0}
+1034	CÁRTA
+1035	Seal {0}…
+1036	Tá do lámh críochnaithe.
+1037	Le himirt: {0}
+1038	Tá gach duine tar éis imirt
+1039	Babhta críochnaithe
+1040	TÓGANN AN DÉILEÁLAÍ GO DTÍ 17
+1041	Na himreoirí eile
+1042	Air
+1043	As
+1044	Airde an cheoil
+1045	Air
+1046	As
+1047	Fuaim
+1048	Ceol cúlra
+1049	Maisíochtaí fuaime
+1050	Tástáil an fhuaim
+1051	Gan fuaim? Ardaigh airde an fhóin. Ar iPhone, múch an mód ciúin freisin (an lasc ar an taobh).
+1052	Ní féidir ceangal. Seiceáil do cheangal idirlín agus bain triail eile as.
+1053	Chun do phróifíl, do bhoinn agus do bhailiúchán a fháil ar fhón eile.
+1054	Teastaíonn ceangal idirlín ón gclár scóir. Bain triail eile as nuair a bheidh tú ceangailte.
+1055	ní fhéadfadh aon duine a fháil
+1056	imreoir
+1057	3 mhír randamacha.
+1058	an pacáiste seo
+1059	pointí in aghaidh láimhe
+1060	pointe in aghaidh láimhe
+1061	+ 1 phacáiste mar bhronntanas
+1062	agus pacáiste mar bhronntanas
+1063	bonn
+1064	cárta a thógáil
+1065	fanacht
+1066	cúlraí
+1067	cúlra
+1068	cártaí
+1069	míreanna
+1070	babhtaí
+1071	babhta
+1072	pointí
+1073	pointe
+1074	grianghraf
+1075	inné
+1076	Rialacha ceaptha (dearmad = 3 bholgam)
+1077	Gnáth-blackjack, ach tá cumhacht ag 34 chárta: 2 chóip de gach ceann de na 17 gcárta speisialta. Is leis an imreoir a bhfuil an cárta ina lámh ag deireadh an bhabhta an chumhacht. Níl éifeacht ag cártaí speisialta an déileálaí. Pionós = bolgaim a thagann ó chumhacht. Ní thagann cártaí speisialta ach i measc an chéad 2 chárta ag na himreoirí, riamh agus cártaí á dtógáil ná ag an déileálaí. Ní féidir Banríon (cosaint) agus Cuireata (ionsaí) a bheith sa lámh chéanna.
+1078	{0}, cárta speisialta {1}
+1079	VIP Cártaí
+1080	VIP Míreanna
+1081	Cártaí
+1082	Míreanna
+1083	{0} agus {1}

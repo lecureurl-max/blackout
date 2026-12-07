@@ -1,0 +1,1082 @@
+1	Mängija {0}
+2	Keel
+3	Mängija 1
+4	Mängija 2
+5	Mängija 3
+6	{0} {0|one:punkt|other:punkti}
+7	{0} {0|one:lonks|other:lonksu}
+8	{0}{1} {1|one:punkt|other:punkti}
+9	Mängime punktidele: võit +sinu panus, Blackjack +topelt, kaotus −sinu panus. Parim tulemus võidab.
+10	Mängime lonksudele: kaotad – jood oma panuse, võidad – jagad selle laiali.
+11	Mängu versioon
+12	🍺 Alkoholiga
+13	🥤 Alkoholita
+14	Piilumine keelatud
+15	Sinu esimene kaart on sinu eest peidus. Teised näevad seda. Mängi seda teadmata.
+16	Ümberpööramine
+17	Mängujärjekord on ümber pööratud, kuni see reegel tagasi tuleb ja selle taastab.
+18	Järjekord on nüüdsest ümber pööratud
+19	Järjekord on jälle tavaline
+20	Boonuskaart
+21	Üks mängija saab isikliku boonuskaardi. Ta võib selle vastu võtta või keelduda.
+22	Boonuskaart: {0}
+23	Diiler otsustab
+24	Diiler valib juhusliku mängija eest Võta või Jää. Alla 17 võtab ta kaardi.
+25	Mängija: {0}
+26	Ühine kaart
+27	Kõik mängijad saavad sama teise kaardi.
+28	Vahetus
+29	Kaks mängijat vahetavad käed, teadmata, mis neis on.
+30	Vahetus: {0}
+31	Ainult üks kaart
+32	Iga mängija võib võtta ainult ühe lisakaardi.
+33	Märklaud
+34	Kui mõni teine mängija võidab diilerit, joob märklaud 5 lonksu.
+35	Märklaud: {0}
+36	Topelt või mitte midagi
+37	Iga mängija peab oma panuse kahekordistama. Kaotus: joob topelt. Võit: jagab topelt.
+38	Peegel
+39	Iga mängija peab kordama eelmise mängija esimest käiku: Võta või Jää.
+40	Väljakutse
+41	Loositud mängija peab diilerit võitma. Kui ei õnnestu: 10 lonksu.
+42	Väljakutsutu: {0}
+43	Duell
+44	Kaks mängijat lähevad vastamisi. Võitja mõtleb välja reegli, mis kehtib mängu lõpuni. Kes selle unustab: 3 lonksu.
+45	Duell: {0} vs {1}
+46	Laua kuningas / kuninganna
+47	Vooru parim mängija saab kuningaks või kuningannaks: puutumatu jagatud lonksudele, aga mitte karistustele. Valitsusaeg kestab, kuni see reegel tagasi tuleb.
+48	Praegune kuningas/kuninganna: {0}
+49	Vargus
+50	Vargad valivad ohvri, vaatavad ühte tema kaarti ja vahetavad selle enda omaga.
+51	Vargad
+52	Varas
+53	Üllatus
+54	Loositakse salajane arv 5 ja 21 vahel. Sinu kahe esimese kaardi täpne summa: 8 lonksu jagada. Ühe punkti kaugusel: 3.
+55	Naaber
+56	Võidad: su vasakpoolne naaber (järgmine mängija) joob 3 lonksu. Kaotad: jood 1 lonksu. Viik: mitte midagi.
+57	Jokker
+58	Kaks mängijat saavad Jokkeri: kord vooru jooksul saavad nad tühistada võetud kaardi.
+59	Jokkerid: {0}
+60	Pakt
+61	Kaks mängijat ühinevad. Kui mõlemad võidavad diilerit: kumbki jagab 4 lonksu.
+62	Pakt: {0}
+63	Kütt
+64	Kütt valib märklaua. Kütt võidab: märklaud joob 3 lonksu. Kütt kaotab: ta ise joob 3 lonksu.
+65	Kütt: {0}
+66	Viimane lootus
+67	Valitud mängija võidab: kõik vooru jooksul joodud lonksud tühistatakse. Kaotab: need kahekordistatakse.
+68	Viimane lootus: {0}
+69	Revanš
+70	Iga mängija valib vastase. Tulemusi võrreldakse: kaotaja joob 3 lonksu.
+71	Peidetud mängija
+72	Peidetud mängija kaardid on teistele nähtamatud. Panustage tema võidule või kaotusele. Õige: 2 jagada. Vale: 2 juua.
+73	Peidetud mängija: {0}
+74	Loendus
+75	5 sekundit, et valida Võta või Jää. Aeg läbi: automaatselt Jää.
+76	Rivaal
+77	Parim tulemus ilma 21 ületamata. Kaotaja joob 4 lonksu. Viik: mitte midagi.
+78	Rivaalid: {0}
+79	Diileri õnn
+80	Diiler saab lisaks peidetud kaardi, mis avatakse vooru lõpus ja liidetakse tema summale.
+81	Vastasnaaber
+82	Mängija valib vastase. Loevad ainult kaks esimest kaarti. Kaotaja joob 3 lonksu.
+83	Valib vastase: {0}
+84	{0} ja {1} vahetasid käed.
+85	Diileril on Blackjack.
+86	{0}: see käsi on kaotatud
+87	Täiuslik käsi!
+88	Täpselt 21!
+89	Käsi lõppenud
+90	Jätka
+91	enne järgmist mängijat
+92	Topelt või mitte midagi: panus tõstetud {0}.
+93	Jokker kasutatud: viimane kaart on tühistatud.
+94	Võta
+95	Jää
+96	Diiler otsustas: {0} ({1}).
+97	(käsi {0})
+98	Võidetud käsi
+99	Kaotatud käsi
+100	Blackjack: panus kahekordistatud{0}
+101	Võidetud käsi{0}
+102	Kaotatud käsi{0}
+103	Üle{0}
+104	Väljakutse ebaõnnestus
+105	Üllatus: täpne summa ({0})
+106	Üllatus: ühe punkti kaugusel ({0})
+107	Naaber: {0}
+108	Naaber: kaotatud käsi
+109	Pakt õnnestus
+110	Küttis: {0}
+111	Kütt lasi mööda
+112	Revanš kaotatud
+113	Õige panus peidetud mängijale
+114	Vale panus peidetud mängijale
+115	Rivaal alistatud
+116	Vastasnaaber
+117	Viimane lootus: lonksud tühistatud
+118	Viimane lootus: lonksud kahekordistatud
+119	Aeg läbi: automaatne otsus.
+120	Peidetud kaart
+121	BLACKOUT-kaart, väärtus 3
+122	, erikaart {0}
+123	{0} · Üle
+124	Võit
+125	Kaotus
+126	Viik
+127	Klassikaline
+128	KUNINGAS/KUNINGANNA
+129	Lülita muusika välja
+130	Lülita muusika sisse
+131	Lahkuda?
+132	Voor {0}/{1}
+133	Valitud: {0}
+134	Ootame valikut…
+135	Sina oled kütt, vali märklaud:
+136	{0}, vali märklaud:
+137	{0} valib märklaua.
+138	Vali vastane:
+139	{0}, vali vastane:
+140	{0} valib vastase.
+141	Sinu vastane:
+142	{0} mängib vastu:
+143	Panustad, et {0}:
+144	{0} panustab, et {1}:
+145	{0} panustab.
+146	Võidab
+147	Kaotab
+148	· 2. ja viimane kord
+149	Selge
+150	Tehke oma valikud
+151	Uus reegel · voor {0}{1}
+152	Reegel {0} · loositud
+153	Ümberpööratud järjekord
+154	Vähem
+155	Rohkem
+156	{0} mängus · {1} joodud, {2} jagatud algusest
+157	Panustamiseks on vaja vähemalt {0} münti. Teeni neid päeva väljakutsete ja tasemetega.
+158	Lõpeta mäng
+159	Žetoonid otsas: lae juurde 500
+160	Kõik
+161	Tühjenda
+162	Panus
+163	Panused lonksudes (määrab võõrustaja)
+164	Sinu panus müntides · voor {0}/{1}
+165	Tehke panused
+166	Võit: ×2 · Blackjack: ×2,5 · Viik: tagasi · Kaotus: panus kaotatud. Maksimaalne panus {0} münti.
+167	Tehke reegli valikud enne jagamist.
+168	münti
+169	Panusta vähemalt {0} {1}.
+170	Jaga
+171	Käsi {0}
+172	Panus {0}
+173	Üle! Sinu Jokker saab selle kaardi tühistada.
+174	Kasuta Jokkerit
+175	Võta vastu
+176	Võta
+177	Keeldu
+178	Diiler otsustab sinu eest
+179	Topelt või mitte midagi: sinu panus kahekordistatakse automaatselt ({0}).
+180	Jokker: tühista viimane kaart
+181	Peegel: sa pead {0}, nagu eelmine mängija.
+182	Lubatud on ainult üks lisakaart.
+183	Kahekordista
+184	Poolita
+185	{0} (üle)
+186	Sinu boonuskaart
+187	Sellega oleks su käes
+188	. Võta see või keeldu.
+189	Sinu kord,
+190	Jäänud {0} {1}
+191	Sul on selles voorus Jokker.
+192	otsustamiseks
+193	Vargus:
+194	Sinu käsi
+195	Vali ohver:
+196	Puuduta kaarti, et seda näha.
+197	Puuduta üht oma kaarti, et see selle vastu vahetada.
+198	Käsi: {0}
+199	oma {0}
+200	oma lonksu
+201	jagas salaja {0}
+202	{0} jagab salaja {1}
+203	Anna telefon: {0}. Teised ei vaata!
+204	Jaga salaja
+205	jagas: {0}
+206	jagab oma {0}…
+207	: keegi ei saa lonkse saada.
+208	Jäänud {0}
+209	Kõik jagatud
+210	Üks lonks vähem: {0}
+211	Üks lonks rohkem: {0}
+212	{0} jagab {1}
+213	Kinnita jagamine
+214	{0} on kuningas/kuninganna: ei saa jagatud lonkse.
+215	{0} kaitseb Emand: ei saa jagatud lonkse.
+216	Jaga võidetud lonksud
+217	Salaja saadud lonksud
+218	Keegi ei tea, kes talle lonksud andis: igaüks näeb ainult, mitu ta sai.
+219	Igaüks näeb, kes talle lonkse annab.
+220	Lonksude jagamine
+221	Nähtav
+222	Salajane
+223	Saatja: {0}
+224	Väljakutse
+225	Kui võidad, joob valitud mängija 10 lonksu.
+226	Mürk
+227	Mis ka ei juhtuks, valitud mängija joob 3 lonksu.
+228	Vampiir
+229	Kui võidad, joob valitud mängija lisaks sinu panuse.
+230	Varitsus
+231	Kui võidad, joob iga vooru kaotanud mängija 3 lonksu rohkem.
+232	Emand ♠
+233	Tühistab sinu kaotatud panuse ja selle vooru 10 või enama lonksu karistuse.
+234	Emand ♥
+235	Võtab vooru lõpus maha 5 lonksu.
+236	Emand ♦
+237	Tühistab sinu kaotatud panuse ja saadab selle vooru esimese karistuse saatjale tagasi.
+238	Emand ♣
+239	Tühistab sinu kaotatud panuse ja selle vooru esimese karistuse, siis annad mängijale 5 lonksu.
+240	Kuningas ♠
+241	Kaotuse korral: +10 lonksu.
+242	Kuningas ♥
+243	Kahekordistab lonksud, mis pead selles voorus jooma.
+244	Kuningas ♦
+245	Kaotuse korral joob valitud mängija 5 lonksu.
+246	Kuningas ♣
+247	Kaotuse korral: jood 10 lonksu ja valitud mängija 5.
+248	Kui saad Blackjacki ja võidad, joovad kaks valitud mängijat kumbki 10 lonksu.
+249	Ime
+250	Kui võidad, ei joo sa selles voorus ühtegi lonksu.
+251	Tabeli kuningas
+252	Kui võidad, joob valitud mängija oma järgmisel kaotusel 10 lonksu.
+253	Kaos
+254	Kui võidad, joovad kõik teised mängijad 5 lonksu.
+255	Neetud kaart, väärtus 3. Kui kaotad: 20 lonksu.
+256	Soldat · rünnak
+257	Emand · kaitse
+258	Kuningas · karistus
+259	Äss · legendaarne
+260	Neetud kaart
+261	Neetud: +{0} järgmisel kaotusel
+262	{0}: tühistas Äss ♥ (Ime)
+263	{0}: saatis tagasi sinu Emand ♦
+264	{0} (saatis tagasi Emand ♦: {1})
+265	{0}: tühistas sinu Emand ♦
+266	{0}: tühistas sinu Emand ♣
+267	Emand ♣ vasturünnak
+268	{0}: tühistas sinu Emand ♠
+269	{0}: kaitseb selle vooru järgmise karistuse eest
+270	Äss ♦ needus
+271	Kuningas ♠: kaotus
+272	BLACKOUT-kaart: kaotus
+273	Kuningas ♣: kaotus
+274	Kuningas ♣ ({0})
+275	Kuningas ♦ ({0})
+276	Soldat ♦ väljakutse ({0})
+277	Soldat ♠ mürk ({0})
+278	Soldat ♥ vampiir ({0})
+279	Soldat ♣ varitsus ({0})
+280	Äss ♣ kaos ({0})
+281	Äss ♠ Blackjack ({0})
+282	Tabeli kuningas ({0})
+283	{0}: sinu kaotatud panus on tühistatud
+284	Äss ♥ Ime: selles voorus mitte ühtegi lonksu
+285	Emand ♥: 5 lonksu maha võetud
+286	Kuningas ♥: lonksud kahekordistatud
+287	Neetud Äss ♦ poolt ({0}): +10 järgmisel kaotusel
+288	10 needus
+289	× {0} mängijat
+290	valib märklaua ({0})…
+291	{0} mängijat
+292	{0}: vali {1}.
+293	Kinnita
+294	Kasutatavad võimed
+295	Salajane arv:
+296	saab kuningaks/kuningannaks: puutumatu jagatud lonksudele, kuni reegel 13 tagasi tuleb.
+297	{0} võidab duelli ja mõtleb välja reegli ülejäänud mänguks.
+298	Nt: keelatud öelda „kaart“
+299	Lisa
+300	Duell viigis: uut reeglit ei tule.
+301	sinu tasemele
+302	{0} on kuningas/kuninganna: puutumatu jagatud lonksudele. Karistused kehtivad.
+303	Diiler
+304	läheb üle
+305	Tulemused
+306	Selles voorus mitte midagi
+307	Joo {0}
+308	Jaga {0}
+309	Joob
+310	Tühistab
+311	Jagab
+312	· tulemus {0}
+313	· joodud {0} · jagatud {1}
+314	Võidud: {0} · blackjackid: {2} · üle: {4}{6}
+315	Valmis
+316	Diileril on Blackjack!
+317	Diileril on 21!
+318	Diiler saab alguses ainult ühe kaardi ja võtab teise pärast mängijaid. Kahekordistada saab ainult 9, 10 või 11 korral. Kui diileril on Blackjack, kaotatakse kahekordistatud panused täielikult.
+319	Diiler saab 2 kaarti, ühe peidetult. Kui tal on kohe Blackjack, näitab ta seda ja voor lõpeb. Kahekordistada saab mis tahes 2 kaardiga.
+320	Blackjacki reeglid
+321	Ameerika
+322	Prantsuse
+323	Jagamine
+324	Kaardid on laual. Vaadake jagamist ja alustage vooru.
+325	Mängi voor
+326	Diileri Blackjack
+327	Diileril on 21
+328	Diiler mängib…
+329	Tulemused tulevad…
+330	Võtab vähemalt 17-ni.
+331	Sulge
+332	Anna telefon:
+333	See olen mina, mängin
+334	Mängijad
+335	Diiler
+336	Tema õnnekaart avatakse lõpus.
+337	Võtab vähemalt 17-ni.{0}
+338	Vaata mängu kokkuvõtet
+339	Muuda panuseid
+340	Järgmine voor
+341	+ õnnekaart
+342	Mängijad laua taga
+343	Sinu kord varastada.
+344	Keegi
+345	{0} andis sulle {1} {1|one:lonksu|other:lonksu}
+346	Salajane jagamine
+347	Jagatud lonksud
+348	Tavaline
+349	Eepiline
+350	Legendaarne
+351	Kaartide tagaküljed
+352	Kaardikogud
+353	Rakenduse taust
+354	Roosa neoon
+355	Laguun
+356	Tähistaevane südaöö
+357	Male
+358	Kuldne
+359	Neoon
+360	Holograafiline
+361	Laava
+362	Koit
+363	Obsidiaan
+364	Teemant
+365	Kasiinoroheline
+366	Öösinine
+367	Bordoo
+368	Neoonlilla
+369	Leopard
+370	Galaktika
+371	Kuninglik sinine
+372	Liiv
+373	Rubiin
+374	Kiltkivi
+375	Süsinik
+376	Marmor
+377	Lained
+378	Neoonahel
+379	Elevandiluu
+380	Öö
+381	Münt
+382	Virsik
+383	Lavendel
+384	Taevas
+385	Grand cru
+386	Pidu
+387	Neon Club
+388	Casino Royal
+389	Virmalised
+390	Simman
+391	Troopiline öö
+392	Hüperruum
+393	Ilutulestik
+394	Sügavikud
+395	Jaaniussid
+396	Õitsvad kirsid
+397	Neoonsüdamed
+398	Trofee
+399	Peopakk
+400	VIP-kaartide pakk
+401	5 kogumiskaarti, suurema võimalusega Eepilisele ja Legendaarsele.
+402	VIP-esemete pakk
+403	5 kaarditagakülge või lauariiet, suurema võimalusega Eepilisele ja Legendaarsele.
+404	Kogu pakk
+405	5 üksikut kogumiskaarti iga kaardipaki 54 kaardi seast.
+406	Taustade pakk
+407	1 animeeritud rakenduse taust, mis muudab kogu mängu välimust.
+408	ärtu
+409	risti
+410	Äss
+411	Soldat
+412	Emand
+413	Kuningas
+414	Jokker {0}
+415	{1} {0}
+416	Uudised: {0}
+417	Kättesaamata auhinnad: {0}
+418	Uut poes
+419	need pakid ({0})
+420	Sul on puudu {0} münti: {1}. Mängi voore, et neid teenida.
+421	{0}/{1}
+422	Kaardipakid
+423	Taustad
+424	Sinu stiil
+425	kogust
+426	{0} / {1} eset
+427	Kaardipakk avaneb, kui sul on kõik selle 54 kaarti (52 + 2 jokkerit). Kogutud kaardid:
+428	Uus
+429	Kasutusel
+430	Kasuta
+431	50 saavutusmedaliga
+432	Taustade pakis
+433	Ainult pakkides
+434	Pakid või päeva pakkumine
+435	Kogu
+436	Ava pakke
+437	Veel
+438	{0|one:kaart|other:kaarti} leida
+439	Peida kaardid
+440	Vaata kaarte ({0})
+441	Põhipakk, alati saadaval
+442	(vähemalt {0} mängijat)
+443	Igas PARTY voorus loositakse üks neist reeglitest. See lisandub klassikalise blackjacki reeglitele.
+444	Reeglid
+445	Pakid: {0}
+446	Päeva pakkumised
+447	Veel {0} t {1}
+448	🎁 Ava tasuta ({0})
+449	{0} tasuta
+450	Ava{0}
+451	Pakkide arv
+452	animeeritud taust
+453	{0} % Legendaarne
+454	Kaardipakkide lõpetamiseks
+455	Tagaküljed, lauariided või kaardid
+456	★ Esiletõstetud pakk
+457	Võimalused eseme kohta
+458	Pidu / Kogu
+459	Duplikaat müntideks
+460	Kõik üksikasjad
+461	Peopakis on igal esemel 1 võimalus 2-st olla kogumiskaart. VIP-kaardid annab ainult kaarte, VIP-esemed ainult kaarditagakülgi ja lauariideid. Taustade pakk annab ainult rakenduse taustu (Haruldane 50 %, Eepiline 40 %, Legendaarne 10 %). Kaardi pakk loositakse sama haruldusega kogude seast: {0}. Topeltkaart: +{1} kuni +{2} münti. Juba olemasolev ese muudetakse müntideks. Kõik on ainult kosmeetiline: mängus see eelist ei anna.
+462	Juba sinu
+463	Tagaküljed
+464	Uued pakkumised {0} t {1} pärast
+465	4 eset otsemüügis, vahetuvad iga päev. Legendaarseid saab ainult pakkidest.
+466	Veel {0} {0|one:kaart|other:kaarti} pakki avamiseks
+467	Vaata kaarte
+468	Iga kaardipakk avaneb, kui sul on kõik selle 54 kaarti: 52 kaarti ja 2 jokkerit. Kaardid saad ükshaaval pakkidest.
+469	Osta · {0}
+470	Pakk on täis!
+471	Duplikaat · +{0}
+472	Uus · {0}/{1}
+473	Pakk {0}
+474	Duplikaat · +{0} münti
+475	Uus!
+476	Kogu on täis: pakk {0} on avatud!
+477	Paki avamine
+478	Saldo: {0}
+479	← Tagasi
+480	Pood
+481	Teeni münte taset tõstes: iga tase annab münte ja iga 5 taseme järel saad kingiks Peopaki. Virtuaalsed mündid, mitte päris raha.
+482	Sul on puudu {0} münti: „{1}“.
+483	{0}{1} münti
+484	Mängitud voore alkoholita Klassikalises: {0}. Saldo: {3} münti.
+485	🏆 {0} võidab!
+486	Mängitud voore alkoholita Klassikalises: {0}, punkte: {1}.
+487	Parim tulemus
+488	Suurim õnneseen
+489	Blackjacki kuningas
+490	Sinu kokkuvõte
+491	Edetabel (kõige rohkem punkte üleval)
+492	Mündid
+493	Punktid
+494	Mängi uuesti
+495	Mängi uuesti samade mängijatega
+496	Mängu lõpp
+497	Voorud: {0}
+498	Mängija
+499	Võidud
+500	Tagasi menüüsse
+501	Kõik reeglid on tulnud 2 korda.
+502	Kõige janusem
+503	joodud lonks
+504	joodud lonksu
+505	Kõige heldem
+506	jagatud lonks
+507	jagatud lonksu
+508	Ületamise meister
+509	Õhtu kokkuvõte
+510	Mängitud voore režiimis {1}: {0}.{2}
+511	Edetabel (kõige vähem joodud lonkse üleval)
+512	Joodud
+513	Jagatud
+514	Mängi
+515	Edetabel
+516	Profiil
+517	Navigeerimine
+518	Eesmärk
+519	Saada käsi, mis on 21-le lähemal kui diileri oma, ilma 21 ületamata. Iga mängija mängib diileri vastu, mitte teiste mängijate vastu.
+520	Kaartide väärtus
+521	2 kuni 10
+522	: nende väärtus.
+523	Soldat, Emand, Kuningas
+524	: 11 või 1, kui 11 viiks üle 21. Käsi, mis näitab „7/17“, võib veel olla väärt üht või teist.
+525	Vooru käik
+526	Iga mängija panustab lonkse.
+527	Igaüks saab 2 avatud kaarti. Ameerika reeglite järgi saab diiler 2, ühe peidetult. Prantsuse reeglite järgi ainult ühe ja võtab teise pärast mängijaid.
+528	Iga mängija mängib oma korral. Tal on otsustamiseks 20 sekundit, muidu jääb ta automaatselt.
+529	Diiler pöörab peidetud kaardi ja võtab, kuni tal on vähemalt 17. 17 või rohkema juures ta peatub.
+530	Iga kätt võrreldakse diileri käega.
+531	Käigud
+532	: võta veel üks kaart. Võid võtta nii mitu korda, kui tahad.
+533	: hoia oma kätt ja lõpeta käik.
+534	: ainult 2 kaardiga (prantsuse reeglite järgi summa 9, 10 või 11 korral). Panus kahekordistub, saad täpselt ühe kaardi ja käik lõpeb.
+535	: 2 sama väärtusega kaardiga. Neist saab 2 kätt, kumbki algse panusega. Ainult üks poolitamine vooru kohta. Kaks poolitatud ässa saavad kumbki ühe kaardi ja jäävad.
+536	Tulemused
+537	: äss ja 10 väärt kaart esimese 2 kaardina. Võidab kõike peale diileri Blackjacki. Pärast poolitamist pole 21 Blackjack.
+538	: 21 ületamine. Käsi kaotab kohe, isegi kui diiler hiljem samuti ületab.
+539	: 21-le lähemal kui diiler, või diiler ületab 21.
+540	: diiler on 21-le lähemal.
+541	: sama summa kui diileril.
+542	Ameerika reeglid: kui diileri avatud kaart on äss või 10 väärt ja tal on Blackjack, näitab ta seda kohe ja voor lõpeb.
+543	Prantsuse reeglid: alles lõpus selgub, kas diileril on Blackjack. Kui on, kaotatakse kahekordistatud või poolitatud panused täielikult.
+544	Ameerika või prantsuse
+545	: diileri peidetud kaart, Blackjacki kontroll, kahekordistamine mis tahes 2 kaardiga.
+546	: diilerile alguses ainult üks kaart, kahekordistamine ainult summa 9, 10 või 11 korral.
+547	Võõrustaja valib mängu alustamisel.
+548	Lonksud
+549	Kaotus või üle
+550	Jood oma panuse
+551	Jagad oma panuse
+552	Jagad topelt
+553	Mitte midagi
+554	Kahekordistatud käsi
+555	Kõik loeb topelt
+556	Panus 1 kuni {0} lonksu, määrab võõrustaja. Kaardid tulevad kingast, kus on {1} 52-kaardilist pakki, ja see segatakse uuesti, kui alles on vähem kui veerand.
+557	BLACKOUT (ainulaadne 3)
+558	(ajutine võime)
+559	Soldatid · rünnak
+560	Emandad · kaitse (kehtivad voorus, kus need sul on)
+561	Kuningad · karistus
+562	Ässad · legendaarsed
+563	lonksu käe kohta
+564	lonks käe kohta
+565	Kaotus: jood oma panuse. Võit: jagad selle. Blackjack: jagad topelt. Viik: mitte midagi.
+566	Päeva väljakutsed
+567	Laadimine…
+568	🥤 Alkoholita: mängid üksi oma päris müntidega ({0}). Valid panuse igas voorus enne jagamist.
+569	🍺 Alkoholiga versioon: mängime lonksudele. Muuda Seadetes.
+570	Iga mängija panus
+571	Võit: ×2. Blackjack: ×2,5. Viik: tagasi. Kaotus: kaotad panuse.
+572	Voorude arv
+573	Mängi üksi
+574	Alusta · {0} {0|one:mängija|other:mängijat}
+575	210-kaardiline pakk: 4 pakki, sealhulgas 32 erikaarti (igast Soldatist, Emandast, Kuningast ja Ässast 2 eksemplari) ja 2 neetud BLACKOUT-kaarti, kokku 34 erikaarti. Erikaardid satuvad ainult iga mängija esimese 2 kaardi hulka. Võimed toimivad vooru lõpus.
+576	Vaata 17 erikaarti (×2)
+577	Igas voorus loositakse erireegel 26 seast. Voorud jätkuvad piiranguteta.
+578	Vaata 26 reeglit
+579	Klassikaline blackjack
+580	Seaded
+581	Vaikepanus (määrab võõrustaja)
+582	Maksimaalne panus: {0} lonksu. Igal käigul 20 sekundit otsustamiseks.
+583	Üksi · {0}
+584	Mängid oma müntidega: {0}
+585	{0} {0|one:mängija|other:mängijat}
+586	Muuda
+587	🍺 Ainult alkoholiga
+588	🪙 Sinu mündid mängus
+589	1 kuni 6 mängijat
+590	🥤 Ka alkoholita
+591	Vali režiim
+592	Kõige mängitum
+593	Igas voorus hull reegel. 26 reeglit avastada.
+594	2 kuni 6 mängijat
+595	Lonksud
+596	Alustuseks
+597	KLASSIKALINE
+598	Päris blackjack, voorude arv omal valikul.
+599	34 võimekaarti pakki segatud. Hoidu neetud kaartidest.
+600	Sinu profiil, tase {0}
+601	Blackjack sõpradega pidudeks
+602	Kus mängida
+603	Selles telefonis
+604	Võrgus
+605	{0} · muuda
+606	Virtuaalsed mündid, mitte päris raha. Liigne alkoholi tarvitamine kahjustab tervist, joo mõõdukalt.
+607	Sina
+608	Mängija {0} nimi
+609	Eemalda: {0}
+611	+ Lisa mängija
+612	Sina oled mängija 1 oma profiilinimega. Lisa kuni 5 sõpra: nimekirja järjekord on mängujärjekord laua ümber.
+613	PARTY-t mängitakse alkoholiga. Muuda Seadetes, et seda mängida.
+614	BLACKOUT-i mängitakse alkoholiga. Muuda Seadetes, et seda mängida.
+615	Sinu ligipääs ei luba võrgus mängida. Palu BLACKOUT-i omanikult kaastöötaja ligipääsu.
+616	Võrgumäng pole siin selle konto jaoks saadaval.
+617	Sellel lehel on liiga palju tube avatud. Proovi hetke pärast uuesti.
+618	Praegu ei saa ühendust. Proovi hetke pärast uuesti.
+619	Võõrustaja
+620	Toa koodis on 4 märki.
+621	Liitumiseks sisesta oma eesnimi.
+622	Võõrustaja sulges toa.
+623	Koodiga {0} tuba ei leitud. Kontrolli koodi ja kas võõrustajal on BLACKOUT avatud.
+624	{0} varastab kaarti…
+625	Kord: {0}, oma telefonis.
+626	Ootame võõrustajat…
+627	Lahku
+628	Võrgus · {0}
+629	Ühendus katkes
+630	Sina · tase {0}
+631	Tase {0}
+632	Kutsu sõber
+633	Kutsu
+634	Vaba
+635	Iga voor hull reegel
+636	Päris blackjack
+637	34 võimekaarti
+638	lonksud
+639	lonks
+640	Režiim
+641	Mängurežiim
+642	1 reegel vooru kohta
+643	Voorud: {0}
+644	prantsuse
+645	ameerika
+646	Võõrustaja seaded
+647	{0} {1} käe kohta
+648	Reeglid: {0}
+649	↗ Jaga linki
+650	⧉ Kopeeri
+651	🌍 Avalik tuba
+652	🔒 Privaatne tuba
+653	Nähtav avalike mängude seas
+654	Ainult koodi või lingiga
+655	Ootame mängijaid…
+656	Alusta · mängijaid: {0}
+657	Ootame, et võõrustaja mängu alustaks
+658	Tuba
+659	Toa kood
+660	Kood {0}
+661	✓ Kutsutud
+662	Sul pole veel sõpru. Lisa nad vahekaardil Social või saada neile toa link.
+663	Saada toa kood sõpradele: nad valivad „Võrgus“, siis „Liitu“.
+664	Sinu sõbrad
+665	Kutsu sõpru
+666	Või jaga tuba
+667	⧉ Kopeeri kood
+668	Tühista
+669	Tuba {0}
+670	Ühendamine…
+671	Otsime tuba {0}. Hoia see leht avatuna.
+672	Loo tuba
+673	Saad jagamiseks koodi
+674	Liitu
+675	Võõrustaja koodiga
+676	Igaüks mängib oma telefonis · kuni 6 mängijat toas
+677	Liitu avatud mänguga
+678	Ava avalik mäng
+679	{0}/6
+680	Praegu pole avatud mänge.
+681	Alusta „Kiirmängu“: teised mängijad saavad liituda.
+682	Kiirmäng
+683	Võrgus: {0}
+684	Avalikud mängud
+685	Avatud: {0}
+686	Avalik tuba avatud: teised mängijad saavad liituda
+687	Sinu eesnimi
+688	Režiimi ja panuse valid toas.
+689	Loomine…
+690	Loo tuba
+691	Liitu toaga
+692	Võrgumäng pole siin saadaval. Ava BLACKOUT claude.ai-s, oma kontole sisse logituna.
+693	Seda režiimi mängitakse alkoholiga. Muuda Seadetes.
+694	Kood kopeeritud
+695	Kood: {0}
+696	Rebane
+697	Püsikunde
+698	Peoloom
+699	Meeleolulooja
+700	Peo tugisammas
+701	Laua kuningas/kuninganna
+702	21 meister
+703	BLACKOUT-i legend
+704	Mäng
+705	Mängitud mängud
+706	Mängitud voorud
+707	Võitja
+708	Võidetud käed
+709	Blackjack!
+710	Liiga ahne
+711	Võidetud kahekordistatud käed
+712	Janune
+713	Joodud lonksud
+714	Helde
+715	Võrgu peoloom
+716	Võrgumängud
+717	Peo kuningas
+718	Mängitud PARTY mängud
+719	Mängitud BLACKOUT mängud
+720	Pakiavaja
+721	Avatud pakid
+722	Koguja
+723	Omatud tagaküljed, lauariided ja taustad
+724	Täis pakid
+725	Täis kaardipakid
+726	Sisekujundaja
+727	Omatud rakenduse taustad
+728	Tase
+729	Konto tase
+730	Väike ime
+731	Võida käsi 5 või enama kaardiga
+732	Ellujääja
+733	Võida BLACKOUT-voor, neetud kaart käes
+734	Topelt-Blackjack
+735	Saa 21 kahe kaardiga mõlemas käes pärast poolitamist
+736	Ümber maailma
+737	Näe kõiki 26 PARTY reeglit
+738	Puutumatu
+739	Mängi 10 vooru järjest ühtegi kätt kaotamata
+740	Sõpruskond
+741	Mängi võrgumängu 6 mängijaga
+742	Hõbe
+743	Kuld
+744	Plaatina
+745	{0} {1} · +{2} münti{3}
+746	Taust Trofee avatud
+747	Medaleid: {0}. Eksklusiivne taust on sinu kogus
+748	Saavutused
+749	Avatud saavutusi: {0}!
+750	Sinu vanad mängud loevad · +{0} münti
+751	{0} · +2000 münti + 1 kingipakk
+752	Erisaavutus
+753	Saavutus avatud · {0}
+754	Vali pilt (foto, ekraanipilt…).
+755	Profiilipilt uuendatud
+756	Seda fotot ei saa sellesse telefoni salvestada.
+757	Pilti ei õnnestunud lugeda. Proovi teist fotot.
+758	Sinu hüüdnimi
+759	Muuda hüüdnime
+760	Muuda fotot
+761	Lisa foto
+762	Muuda
+763	Foto
+764	Eemalda
+765	Värv {0}
+766	Maksimaalne tase
+767	+ Peopakk
+768	tasemeni {0} ·
+769	🎁 Pakk
+770	👑 Tiitel
+771	Kaotatud käed
+772	Võidetud mündid
+773	Avatari värv
+774	+{0} XP vooru eest · +{1} võidetud käe eest · +{2} Blackjacki eest
+775	Statistika
+776	🍺 Alkoholiga
+777	🥤 Alkoholita
+778	mängu
+779	võitu
+780	blackjacki
+781	Tiitlid
+782	Oled välja logimas. Sinu edenemine jääb kontole salvestatuks: saad selle tagasi, kui uuesti sisse logid. See telefon alustab uue profiiliga.
+783	Logi välja
+784	Sisse logitud kui
+785	Sinu edenemine on kontole salvestatud. Logi teises telefonis sisse sama e-postiga, et see leida.
+786	Sinu praegune profiil, mündid ja kogu seotakse selle kontoga.
+787	Sellele kontole salvestatud edenemine asendab selle telefoni oma.
+788	Oota…
+789	Loo minu konto
+790	Logi sisse
+791	sina@email.ee
+792	E-post
+793	Parool (vähemalt 6 märki)
+794	Parool
+795	Praegu on sinu edenemine seotud selle telefoniga. Loo konto oma e-postiga, et leida see igast telefonist.
+796	Loo konto
+797	Mul on juba konto
+798	Minu konto
+799	Vale e-post või parool.
+800	Selle e-postiga konto on juba olemas: vali „Mul on juba konto“.
+801	Liiga lühike parool: vähemalt 6 märki.
+802	Vigane e-posti aadress.
+803	Server nõuab e-posti kinnitust: Supabase'is tuleb „Confirm email“ välja lülitada.
+804	Liiga palju katseid: proovi mõne minuti pärast uuesti.
+805	Praegu ei saa ühendust. Kontrolli internetiühendust.
+806	Välja logitud. See telefon alustab uue profiiliga.
+807	Konto loodud! Sinu edenemine on nüüd seotud: {0}.
+808	Sisse logitud! Tere tulemast tagasi, {0}.
+809	Puudulik kood: koodi algus on kahjustatud.
+810	Puudulik kood: lõpust on puudu {0} {0|one:märk|other:märki}. Kopeeri kogu kood uuesti.
+811	See kood ei sisalda BLACKOUT-i kontot.
+812	Kood kahjustus kopeerimisel. Kopeeri see uuesti tervikuna.
+813	Vana puudulik kood. Ava teises seadmes mäng uuesti ja tee uuesti „Saada minu konto“, et saada uus, lühem kood.
+814	See pole BLACKOUT-i kood. See peab algama „BLK2:“.
+815	Et leida oma profiil, mündid ja kogu teises telefonis või rakenduse ja claude.ai vahel.
+816	Saada minu konto
+817	Taasta konto
+818	Koodi loomine…
+819	1. Kopeeri see kood. 2. Mine teises seadmes Profiili, „Taasta konto“, ja kleebi see. Profiilipilti üle ei kanta.
+820	Sinu konto kood
+821	Kopeeri kood
+822	Konto leitud: {0}
+823	Tase {0} · {1} münti
+824	See asendab selle telefoni profiili ({0}).
+825	Asenda
+826	Taasta
+827	Kleebi siia teisest seadmest kopeeritud kood (Profiil, „Saada minu konto“).
+828	Kleebitav kood
+829	Kanna minu konto üle
+830	Selles seadmes ei saa koodi luua.
+831	Kood kopeeritud. Kleebi see teises seadmes.
+832	Automaatne kopeerimine siin ei tööta: hoia koodi all, „Vali kõik“, siis „Kopeeri“.
+833	Konto taastatud! Tere tulemast tagasi, {0}.
+834	Taust Trofee avatud 🏆
+835	Eksklusiivne taust „Trofee“ {0} medali eest
+836	Medalid: {0}/{2}
+837	Kõik
+838	Eri
+839	Avamata
+840	Valmis ✓
+841	+{0} münti{1}
+842	Avatud ✓
+843	{0} / {1} reeglit nähtud
+844	Veel mitte
+845	Eri
+846	+2000 münti + pakk
+847	← Profiil
+848	Sõbrakood näeb välja selline: ABCD-1234.
+849	Selle koodiga mängijat pole.
+850	See on sinu enda kood 😄
+851	Te olete juba sõbrad.
+852	Taotlus on juba saadetud, ootab vastust.
+853	Seda mängijat ei saa lisada.
+854	Rahulikult! Oota natuke, enne kui saadad uusi sõnumeid.
+855	Social pole serveris veel sisse lülitatud.
+856	Praegu ei saa ühendust.
+857	Mängus {0}
+858	Toas
+859	🎲 {0} kutsub sind mängima
+860	Eile
+861	kell {0}
+862	{0}
+863	Nähtud {0}
+864	Võrguühenduseta
+865	Sõbrad
+866	Sõnumid
+867	Loo konto
+868	Sõprade lisamiseks ja vestlemiseks on vaja kontot sinu e-postiga: sõbrad leiavad sind igast telefonist.
+869	Loo minu konto (Profiil)
+870	Social pole saadaval
+871	Proovi uuesti
+872	Tase {0} · tahab sind lisada
+873	Saadud taotlused · {0}
+874	{0} · Tase {1}
+875	Kirjuta: {0}
+876	Sul pole veel sõpru: jaga oma koodi või sisesta sõbra kood.
+877	Taotlus saadetud
+878	Ootel · {0}
+879	Blokeeritud
+880	Tühista blokeering
+881	Blokeeritud · {0}
+882	Sinu sõbrakood
+883	Jaga
+884	Sõbra kood (nt ABCD-1234)
+885	Sõbrakood
+886	Sõbrad · {0}
+887	Sina:
+888	🎲 Kutse · tuba {0}
+889	Sõnumeid pole
+890	Ava sõprade nimekiri ja puuduta 💬, et sõbrale kirjutada.
+891	🍺 Janused
+892	🎁 Heldid
+893	Kes sinu sõpradest on kõige rohkem joonud
+894	Kes sinu sõpradest on kõige rohkem jaganud
+895	Parimad alkoholita võidud sõprade seas
+896	Veel pole sõpru
+897	Lisa sõpru vahekaardil Sõbrad, et end võrrelda.
+898	🎲 Kutsu
+899	⋯ Valikud
+900	võidetud kätt
+901	Tema stiil
+902	Tema ilusaimad esemed
+903	Kogu: {0}/{1} eset
+904	{0} peab rakenduse uuesti avama, et siin kogu profiili näha oleks.
+905	← Sõbrad
+906	Tase {0} · {1}
+907	💬 Kirjuta
+908	Sa kutsusid
+909	{0} kutsub sind
+910	· {0}/6 mängijat
+911	Liitu toaga {0}
+912	🎲 Kutse mängima
+913	{0} toas {1}{2}
+914	· Loetud
+915	🎲 Kutsu minu tuppa
+916	Eemalda sõpradest
+917	Blokeeri
+918	Teata
+919	Te olete sõbrad: ütle tere 👋
+920	Saada {0}
+921	Tagasi
+922	Valikud
+923	Kirjuta sõnum…
+924	Sõnum
+925	Saada
+926	Lisa mind BLACKOUT-is 🃏 Minu sõbrakood: {0} https://lecureurl-max.github.io/blackout/
+927	Kood kopeeritud: kleebi see sõbrale sõnumisse.
+928	Sinu kood: {0}
+929	Oled nüüd sõber: {0}!
+930	Taotlus saadetud: {0}.
+931	Uus sõber lisatud!
+932	Kinnitamiseks puuduta uuesti „Eemalda sõpradest“.
+933	Kinnitamiseks puuduta uuesti „Blokeeri“: ta ei saa sulle enam kirjutada.
+934	Mängija blokeeritud.
+935	Teatatud vestlusest
+936	Aitäh, mängijast on teatatud.
+937	Loo kõigepealt võrgutuba ja kutsu siis sõbrad sealt.
+938	Kutse saadetud!
+939	Oled juba toas.
+940	Tule minu BLACKOUT-i mängu 🃏 (tuba {0}): {1}
+941	Link kopeeritud: kleebi see sõnumisse
+942	Toa kood: {0}
+943	Võida 3 kätt
+944	Võida 6 kätt
+945	Saa Blackjack
+946	Mängi 10 vooru
+947	Mängi BLACKOUT-mäng
+948	Mängi PARTY-mäng
+949	Mängi võrgumäng
+950	Jaga 10 lonksu
+951	Ava pakk
+952	Võida kahekordistatud käsi
+953	Pane õnn proovile: ületa 21 kaks korda
+954	Võida blackjackis 200 münti
+955	Võida blackjackis 1000 münti
+956	Võida 3 kätt alkoholita
+957	Võida 6 kätt alkoholita
+958	Saa Blackjack alkoholita
+959	Mängi alkoholita mäng
+960	Mängi 3 alkoholita mängu
+961	Mängi 10 vooru alkoholita
+962	Kättesaadav: {0}
+963	Päeva väljakutsed · {0}/3
+964	{0} 🔥 Seeria: {1} p
+965	✓ Kätte saadud
+966	Päeva kingitus kätte saadud. Tule homme tagasi, et seeriat jätkata!
+967	Võta päeva kingitus
+968	Peopakk kätte saadud ✓
+969	Peopakk kingiks, kui kõik 3 on kätte saadud
+970	Sisselogimise kingitus · 🔥 {0} p järjest
+971	Boonus: kõik 3 väljakutset
+972	Väljakutsed vahetuvad iga päev keskööl. Kui jätad päeva vahele, algab seeria uuesti 1-st.
+973	🔥 Päev {0}: +{1} münti{2}
+974	🎯 Väljakutse tehtud: +{0} münti
+975	🎁 Kõik 3 väljakutset tehtud: Peopakk kingiks!
+976	Kuidas sa mängida tahad?
+977	Kuidas sa mängid?
+978	Saad seda igal ajal Seadetes muuta.
+979	Alkoholiga
+980	Pidumäng: juuakse ja jagatakse lonkse. PARTY, BLACKOUT ja Klassikaline. Ainult täiskasvanutele, joo mõõdukalt.
+981	Alkoholita
+982	Punktiblackjack kõigile: võida punkte, kaota neid, roni alkoholita edetabelis üles.
+983	+{0} taset mängu ajal
+984	Uus tiitel: {0}
+985	Peopakke kingiks: {0}
+986	Peopakk kingiks
+987	Uus tase
+988	Mängu lõpp · uus tase
+989	Tase {0}
+990	Super
+991	Profiil taastatud sinu kontolt
+992	+100 000 000 münti ja kõik kogud avatud
+993	Lisatud +100 000 münti
+994	Sinu tulemust ei saadeta: sinu ligipääs BLACKOUT-ile on ainult lugemiseks. Palu omanikult kaastöötaja ligipääsu.
+995	Edetabel on praegu täis.
+996	Sinu tulemust ei õnnestunud saata. See saadetakse järgmises voorus.
+997	Kõige heldemad
+998	{0} p {1} t
+999	+ pakid: {0}
+1000	🏆 Nädala top 3 auhinnad
+1001	Nullimine esmaspäeval · veel {0}
+1002	Nädala edetabel · {0}
+1003	Nädala {0}. koht!
+1004	+{0} münti ja kingipakid: {1}
+1005	münt
+1006	Janused
+1007	Ainult üks koht poodiumini
+1008	{0} {1} poodiumini
+1009	Sinu koht
+1010	Veel edetabelis pole
+1011	Pead pääsema top 100 sekka
+1012	· sina
+1013	Tase {0}{1}
+1014	🌍 Maailm
+1015	👥 Sõprade seas
+1016	Nädal
+1017	Kogu aeg
+1018	Edetabel pole saadaval
+1019	Võrguedetabel pole siin saadaval. Ava BLACKOUT claude.ai-s, oma kontole sisse logituna.
+1020	Ühendamine edetabeliga…
+1021	Edetabel ei vasta praegu. Proovi hiljem.
+1022	Edetabeli laadimine…
+1023	Edetabelis pole veel kedagi
+1024	Mängi voor, et edetabelisse jõuda.
+1025	Edetabel ei pruugi olla ajakohane.
+1026	Joodud lonksud algusest
+1027	Blackjackis võidetud mündid, kaotused maha arvatud
+1028	· lõpeb {0} pärast
+1029	Vaata kätt: {0}
+1030	mängib
+1031	Ümberpööratud mängujärjekord (reegel 02)
+1032	Väljamõeldud reeglid: {0}
+1033	Reegel {0}
+1034	VÕTA
+1035	Kord: {0}…
+1036	Sinu käsi on lõppenud.
+1037	Mängib: {0}
+1038	Kõik on mänginud
+1039	Voor lõppenud
+1040	DIILER VÕTAB 17-NI
+1041	Teised mängijad
+1042	Sees
+1043	Väljas
+1044	Muusika helitugevus
+1045	Sees
+1046	Väljas
+1047	Heli
+1048	Taustamuusika
+1049	Heliefektid
+1050	Testi heli
+1051	Heli pole? Keera telefon valjemaks. iPhone'is lülita välja ka hääletu režiim (lüliti küljel).
+1052	Ühendust ei saa. Kontrolli internetiühendust ja proovi uuesti.
+1053	Et leida oma profiil, mündid ja kogu teises telefonis.
+1054	Edetabel vajab internetiühendust. Proovi uuesti, kui oled võrgus.
+1055	keegi ei saanud
+1056	mängija
+1057	3 juhuslikku eset.
+1058	see pakk
+1059	punkti käe kohta
+1060	punkt käe kohta
+1061	+ 1 kingipakk
+1062	ja kingipakk
+1063	münti
+1064	võtma kaardi
+1065	jääma
+1066	taustad
+1067	taust
+1068	kaarti
+1069	eset
+1070	vooru
+1071	voor
+1072	punkti
+1073	punkt
+1074	foto
+1075	eile
+1076	Väljamõeldud reeglid (unustamine = 3 lonksu)
+1077	Tavaline blackjack, aga 34 kaardil on võime: 17 erikaardist igaühest 2 eksemplari. Võime kuulub mängijale, kelle käes kaart vooru lõpus on. Diileri erikaartidel pole mõju. Karistus = võimest tulevad lonksud. Erikaardid satuvad ainult mängijate esimese 2 kaardi hulka, mitte kunagi võttes ega diilerile. Samas käes ei saa olla Emandat (kaitse) ja Soldatit (rünnak).
+1078	{0}, erikaart {1}
+1079	VIP-kaardid
+1080	VIP-esemed
+1081	Kaardid
+1082	Esemed
+1083	{0} ja {1}
