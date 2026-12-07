@@ -2750,6 +2750,8 @@ function render(){
   /* écran de règle déjà ouvert : on garde son fond animé et sa position de défilement
      (sinon chaque choix, ex. « La revanche », relance la fête et remonte l'écran) */
   const oldFx=document.getElementById('rv-fx'),oldRv=document.querySelector('.rv'),rvTop=oldRv?oldRv.scrollTop:0;
+  /* fenêtre du bas déjà ouverte (Paramètres…) : on garde sa position de défilement */
+  const oldSh=document.querySelector('.hm-sheet .hm-sheet-body'),shKey=oldSh&&oldSh.closest('.hm-sheet').getAttribute('aria-label'),shTop=oldSh?oldSh.scrollTop:0;
   if(S.phase!=='collection'&&S.newShown&&S.newShown.size)S.newShown.clear();
   $app.innerHTML=S.phase==='setup'?renderSetup():S.phase==='shop'?renderShop():S.phase==='players'?renderPlayers():S.phase==='lobby'?renderLobby():S.phase==='profile'?renderProfile():S.phase==='social'?renderSocial():S.phase==='ach'?renderAch():S.phase==='rank'?renderRank():S.phase==='collection'?renderCollection():S.phase==='rules'?renderRulesPage():S.phase==='netwait'?renderNetWait():S.phase==='end'?renderEnd():S.phase==='bet'?renderBet():renderTable();
   /* les passages de niveau s'affichent une fois la partie finie (bilan, menu, salon) */
@@ -2757,6 +2759,7 @@ function render(){
   if(S.phase==='setup'&&(!S.univ||S.univOpen))$app.insertAdjacentHTML('beforeend',univHTML());
   {const nFx=document.getElementById('rv-fx');if(nFx&&oldFx&&oldFx.dataset.on&&nFx!==oldFx)nFx.replaceWith(oldFx);
    const nRv=document.querySelector('.rv');if(nRv&&oldRv&&rvTop)nRv.scrollTop=rvTop}
+  if(oldSh&&shTop){const n=document.querySelector('.hm-sheet .hm-sheet-body');if(n&&n.closest('.hm-sheet').getAttribute('aria-label')===shKey)n.scrollTop=shTop}
   S.rvShown=!!document.querySelector('.rv');
   applyBg();
   try{pubSync()}catch(e){}
