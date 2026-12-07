@@ -1100,3 +1100,24 @@
 1106	Alkohol pole soovitatav rasedatele ega ravimeid tarvitavatele inimestele.
 1107	Olen teadlik alkoholi riskidest ja mängin vastutustundlikult.
 1108	Sain aru
+1112	Võta veel üks kaart. Võid võtta nii mitu korda, kui tahad.
+1113	Hoia oma kätt ja lõpeta käik.
+1115	Ainult 2 kaardiga (prantsuse reeglite järgi summa 9, 10 või 11 korral). Panus kahekordistub, saad täpselt ühe kaardi ja käik lõpeb.
+1116	2 sama väärtusega kaardiga. Neist saab 2 kätt, kumbki algse panusega. Ainult üks poolitamine vooru kohta. Kaks poolitatud ässa saavad kumbki ühe kaardi ja jäävad.
+1117	Äss ja 10 väärt kaart esimese 2 kaardina. Võidab kõike peale diileri Blackjacki. Pärast poolitamist pole 21 Blackjack.
+1118	21 ületamine. Käsi kaotab kohe, isegi kui diiler hiljem samuti ületab.
+1119	21-le lähemal kui diiler, või diiler ületab 21.
+1120	Diiler on 21-le lähemal.
+1121	Sama summa kui diileril.
+1124	11 või 1, kui 11 viiks üle 21. Käsi, mis näitab „7/17“, võib veel olla väärt üht või teist.
+1125	Diileri peidetud kaart, Blackjacki kontroll, kahekordistamine mis tahes 2 kaardiga.
+1126	Diilerile alguses ainult üks kaart, kahekordistamine ainult summa 9, 10 või 11 korral.
+1129	Emandad · kaitse
+1130	Kehtivad voorus, kus need sul on
+1131	Ajutine võime
+1109	Puhas blackjack
+1110	26 üllatusreeglit
+1111	34 võimekaarti
+1122	Iga mängija valib oma panuse.
+1127	Võidud
+1128	vähemalt {0} mängijat

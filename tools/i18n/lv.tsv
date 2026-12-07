@@ -1100,3 +1100,24 @@
 1106	Alkohols nav ieteicams grūtniecēm un cilvēkiem, kas lieto zāles.
 1107	Es apzinos alkohola riskus un spēlēšu atbildīgi.
 1108	Sapratu
+1112	Paņem vēl vienu kārti. Vari ņemt, cik reizes vēlies.
+1113	Patur savu roku un beidz gājienu.
+1115	Tikai ar 2 kārtīm (pēc franču noteikumiem pie summas 9, 10 vai 11). Likme dubultojas, tu saņem tieši vienu kārti, un gājiens beidzas.
+1116	Ar 2 vienādas vērtības kārtīm. Tās kļūst par 2 rokām, katra ar sākuma likmi. Tikai viena sadalīšana raundā. Divi sadalīti dūži saņem pa vienai kārtij un apstājas.
+1117	Dūzis un 10 vērta kārts pirmajās 2 kārtīs. Uzvar visu, izņemot dīlera Blackjack. Pēc sadalīšanas 21 nav Blackjack.
+1118	Pārsniegt 21. Roka zaudē uzreiz, pat ja dīleris pēc tam arī pārsniedz.
+1119	Tuvāk 21 nekā dīlerim, vai dīleris pārsniedz 21.
+1120	Dīleris ir tuvāk 21.
+1121	Tāda pati summa kā dīlerim.
+1124	11 vai 1, ja ar 11 pārsniegtu 21. Roka, kas rādīta kā “7/17”, vēl var būt vērta vienu vai otru.
+1125	Dīlera slēptā kārts, Blackjack pārbaude, dubultošana ar jebkurām 2 kārtīm.
+1126	Sākumā tikai viena kārts dīlerim, dubultošana tikai pie summas 9, 10 vai 11.
+1129	Dāmas · aizsardzība
+1130	Derīgas raundā, kurā tās tev ir
+1131	Īslaicīga spēja
+1109	Tīrs blekdžeks
+1110	26 pārsteiguma noteikumi
+1111	34 kārtis ar spēku
+1122	Katrs spēlētājs izvēlas savu likmi.
+1127	Laimesti
+1128	min. {0} spēlētāji

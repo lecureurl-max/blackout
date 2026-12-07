@@ -1100,3 +1100,24 @@
 1106	Alkohol se nedoporučuje těhotným ženám a lidem užívajícím léky.
 1107	Jsem si vědom rizik alkoholu a budu hrát zodpovědně.
 1108	Rozumím
+1112	Vzít další kartu. Táhnout můžeš, kolikrát chceš.
+1113	Nechat si ruku a ukončit tah.
+1115	Jen se 2 kartami (podle francouzských pravidel při součtu 9, 10 nebo 11). Sázka se zdvojí, dostaneš přesně jednu kartu a tah končí.
+1116	Se 2 kartami stejné hodnoty. Stanou se z nich 2 ruce, každá s počáteční sázkou. Jen jedno rozdělení za kolo. Dvě rozdělená esa dostanou každé jednu kartu a pak stojí.
+1117	Eso a karta za 10 jako první 2 karty. Porazí všechno kromě Blackjacku krupiéra. Po rozdělení není 21 Blackjack.
+1118	Překročení 21. Ruka hned prohrává, i když krupiér pak taky přetáhne.
+1119	Blíž k 21 než krupiér, nebo krupiér překročí 21.
+1120	Krupiér je blíž k 21.
+1121	Stejný součet jako krupiér.
+1124	11, nebo 1, pokud by 11 přesáhlo 21. Ruka zobrazená jako „7/17“ může ještě platit tak i tak.
+1125	Skrytá karta krupiéra, kontrola Blackjacku, zdvojení na libovolné 2 karty.
+1126	Jen jedna karta pro krupiéra na začátku, zdvojení jen při součtu 9, 10 nebo 11.
+1129	Dámy · obrana
+1130	Platí v kole, kdy je máš
+1131	Dočasná síla
+1109	Čistý blackjack
+1110	26 překvapivých pravidel
+1111	34 karet se schopností
+1122	Každý hráč si zvolí sázku.
+1127	Výhry
+1128	min. {0} hráči

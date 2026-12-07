@@ -1100,3 +1100,24 @@
 1106	Alkohol ist für Schwangere und Menschen unter Medikamenten nicht empfohlen.
 1107	Ich kenne die Risiken von Alkohol und spiele verantwortungsvoll.
 1108	Verstanden
+1112	Eine Karte mehr nehmen. Du kannst so oft ziehen, wie du willst.
+1113	Deine Hand behalten und deinen Zug beenden.
+1115	Nur mit 2 Karten (nach französischen Regeln bei einer Summe von 9, 10 oder 11). Der Einsatz verdoppelt sich, du bekommst genau eine Karte und der Zug endet.
+1116	Mit 2 Karten gleichen Werts. Sie werden zu 2 Händen, jede mit dem Starteinsatz. Nur einmal Teilen pro Runde. Zwei geteilte Asse bekommen je eine Karte und stoppen dann.
+1117	Ein Ass und eine 10er-Karte als erste 2 Karten. Schlägt alles außer einem Blackjack des Dealers. Nach dem Teilen ist 21 kein Blackjack.
+1118	Über 21 kommen. Die Hand ist sofort verloren, auch wenn der Dealer danach überkauft.
+1119	Näher an 21 als der Dealer, oder der Dealer kommt über 21.
+1120	Der Dealer ist näher an 21.
+1121	Gleiche Summe wie der Dealer.
+1124	11, oder 1, wenn 11 über 21 führen würde. Eine Hand mit „7/17“ kann noch beides wert sein.
+1125	Verdeckte Karte des Dealers, Blackjack-Prüfung, Verdoppeln bei beliebigen 2 Karten.
+1126	Anfangs nur eine Karte für den Dealer, Verdoppeln nur bei einer Summe von 9, 10 oder 11.
+1129	Damen · Verteidigung
+1130	Gültig in der Runde, in der du sie hast
+1131	Vorübergehende Kraft
+1109	Reines Blackjack
+1110	26 Überraschungsregeln
+1111	34 Karten mit Kraft
+1122	Jeder Spieler wählt seinen Einsatz.
+1127	Gewinne
+1128	mind. {0} Spieler

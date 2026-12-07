@@ -1100,3 +1100,24 @@
 1106	Alkoholia ei suositella raskaana oleville eikä lääkitystä käyttäville.
 1107	Tiedän alkoholin riskit ja pelaan vastuullisesti.
 1108	Selvä
+1112	Ota yksi kortti lisää. Voit nostaa niin monta kertaa kuin haluat.
+1113	Pidä kätesi ja lopeta vuorosi.
+1115	Vain 2 kortilla (ranskalaisissa säännöissä summalla 9, 10 tai 11). Panos tuplaantuu, saat tasan yhden kortin ja vuorosi päättyy.
+1116	2 samanarvoisella kortilla. Niistä tulee 2 kättä, kumpikin aloituspanoksella. Vain yksi jako kierrosta kohden. Kaksi jaettua ässää saa kumpikin yhden kortin ja jää.
+1117	Ässä ja 10:n arvoinen kortti kahtena ensimmäisenä korttina. Voittaa kaiken paitsi jakajan Blackjackin. Jaon jälkeen 21 ei ole Blackjack.
+1118	Yli 21:n. Käsi häviää heti, vaikka jakaja menisi myöhemmin yli.
+1119	Lähempänä 21:tä kuin jakaja, tai jakaja menee yli 21:n.
+1120	Jakaja on lähempänä 21:tä.
+1121	Sama summa kuin jakajalla.
+1124	11, tai 1, jos 11 veisi yli 21:n. Käsi, jossa näkyy ”7/17”, voi yhä olla kumpaa tahansa.
+1125	Jakajan piilokortti, Blackjack-tarkistus, tuplaus millä tahansa 2 kortilla.
+1126	Jakajalle vain yksi kortti alussa, tuplaus vain summalla 9, 10 tai 11.
+1129	Rouvat · puolustus
+1130	Voimassa kierroksella, jolla ne ovat sinulla
+1131	Väliaikainen voima
+1109	Puhdasta blackjackia
+1110	26 yllätyssääntöä
+1111	34 voimakorttia
+1122	Jokainen pelaaja valitsee panoksensa.
+1127	Voitot
+1128	väh. {0} pelaajaa

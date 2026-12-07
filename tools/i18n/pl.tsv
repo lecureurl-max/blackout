@@ -1100,3 +1100,24 @@
 1106	Alkohol nie jest zalecany kobietom w ciąży i osobom przyjmującym leki.
 1107	Znam ryzyko związane z alkoholem i będę grać odpowiedzialnie.
 1108	Rozumiem
+1112	Weź jeszcze jedną kartę. Możesz dobierać, ile chcesz.
+1113	Zostań przy swojej ręce i zakończ turę.
+1115	Tylko przy 2 kartach (według zasad francuskich przy sumie 9, 10 lub 11). Stawka się podwaja, dostajesz dokładnie jedną kartę i tura się kończy.
+1116	Przy 2 kartach tej samej wartości. Stają się 2 rękami, każda ze stawką początkową. Tylko jeden podział na rundę. Dwa rozdzielone asy dostają po jednej karcie i stają.
+1117	As i karta warta 10 w 2 pierwszych kartach. Bije wszystko poza Blackjackiem krupiera. Po podziale 21 nie jest Blackjackiem.
+1118	Przekroczenie 21. Ręka przegrywa od razu, nawet jeśli krupier potem też przekroczy.
+1119	Bliżej 21 niż krupier albo krupier przekracza 21.
+1120	Krupier jest bliżej 21.
+1121	Taka sama suma jak u krupiera.
+1124	11 albo 1, jeśli 11 dałoby ponad 21. Ręka pokazana jako „7/17” może być warta jedno albo drugie.
+1125	Zakryta karta krupiera, sprawdzanie Blackjacka, podwajanie przy dowolnych 2 kartach.
+1126	Tylko jedna karta dla krupiera na początku, podwajanie tylko przy sumie 9, 10 lub 11.
+1129	Damy · obrona
+1130	Działają w rundzie, w której je masz
+1131	Chwilowa moc
+1109	Czysty blackjack
+1110	26 zasad-niespodzianek
+1111	34 karty z mocą
+1122	Każdy gracz wybiera swoją stawkę.
+1127	Wygrane
+1128	min. {0} graczy

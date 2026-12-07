@@ -1100,3 +1100,24 @@
 1106	Alcohol is not advised for pregnant women or people on medication.
 1107	I understand the risks of alcohol and will play responsibly.
 1108	Got it
+1112	Take one more card. You can hit as many times as you like.
+1113	Keep your hand and end your turn.
+1115	With 2 cards only (with French rules, on a total of 9, 10 or 11). The bet doubles, you get one single card and your turn ends.
+1116	With 2 cards of the same value. They become 2 hands, each with the starting bet. Only one split per round. Two split Aces get one card each, then stop.
+1117	An Ace and a 10-value card as your first 2 cards. It beats everything except a dealer Blackjack. After a split, 21 is not a Blackjack.
+1118	Going over 21. The hand is lost straight away, even if the dealer busts afterwards.
+1119	Closer to 21 than the dealer, or the dealer goes over 21.
+1120	The dealer is closer to 21.
+1121	Same total as the dealer.
+1124	11, or 1 if 11 would take you over 21. A hand shown as "7/17" can still be worth either.
+1125	Dealer's hidden card, Blackjack check, double on any 2 cards.
+1126	Only one card for the dealer at the start, double only on a total of 9, 10 or 11.
+1129	Queens · defence
+1130	Valid during the round you hold them
+1131	Temporary power
+1109	Pure blackjack
+1110	26 surprise rules
+1111	34 power cards
+1122	Each player picks their bet.
+1127	Winnings
+1128	{0} players min.

@@ -1100,3 +1100,24 @@
 1106	Alkohol ni priporočljiv za nosečnice in osebe, ki jemljejo zdravila.
 1107	Zavedam se tveganj alkohola in bom igral odgovorno.
 1108	Razumem
+1112	Vzemi še eno karto. Vlečeš lahko, kolikorkrat želiš.
+1113	Obdrži roko in končaj potezo.
+1115	Samo z 2 kartama (po francoskih pravilih pri seštevku 9, 10 ali 11). Stava se podvoji, dobiš točno eno karto in poteza se konča.
+1116	Z 2 kartama enake vrednosti. Postaneta 2 roki, vsaka z začetno stavo. Samo ena razdelitev na krog. Dva razdeljena asa dobita vsak po eno karto in obstaneta.
+1117	As in karta za 10 kot prvi 2 karti. Premaga vse razen delilčevega Blackjacka. Po razdelitvi 21 ni Blackjack.
+1118	Preseganje 21. Roka je takoj izgubljena, tudi če delilec potem prav tako preseže.
+1119	Bližje 21 kot delilec, ali delilec preseže 21.
+1120	Delilec je bližje 21.
+1121	Enak seštevek kot delilec.
+1124	11, ali 1, če bi z 11 presegel 21. Roka, prikazana kot »7/17«, je lahko še vedno vredna eno ali drugo.
+1125	Delilčeva skrita karta, preverjanje Blackjacka, podvajanje na kateri koli 2 karti.
+1126	Samo ena karta delilcu na začetku, podvajanje samo pri seštevku 9, 10 ali 11.
+1129	Dame · obramba
+1130	Veljajo v krogu, ko jih imaš
+1131	Začasna moč
+1109	Čisti blackjack
+1110	26 pravil presenečenja
+1111	34 kart z močjo
+1122	Vsak igralec izbere svojo stavo.
+1127	Dobitki
+1128	najmanj {0} igralci
