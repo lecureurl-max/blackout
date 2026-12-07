@@ -1,0 +1,1082 @@
+1	Spelare {0}
+2	Språk
+3	Spelare 1
+4	Spelare 2
+5	Spelare 3
+6	{0} {0|one:poäng|other:poäng}
+7	{0} {0|one:klunk|other:klunkar}
+8	{0}{1} poäng
+9	Vi spelar om poäng: vinst +din insats, Blackjack +dubbelt, förlust −din insats. Bästa poängen vinner partiet.
+10	Vi spelar om klunkar: förlorar du dricker du din insats, vinner du delar du ut den.
+11	Spelversion
+12	🍺 Med alkohol
+13	🥤 Utan alkohol
+14	Ingen tjuvkikning
+15	Ditt första kort är dolt för dig. De andra kan se det. Spela utan att veta vad det är.
+16	Vändningen
+17	Spelordningen är omvänd tills den här regeln kommer tillbaka och vänder den rätt igen.
+18	Omvänd ordning från och med nu
+19	Ordningen är tillbaka som vanligt
+20	Bonuskort
+21	En spelare får ett personligt bonuskort. Hen kan ta emot det eller tacka nej.
+22	Bonuskort till {0}
+23	Dealern bestämmer
+24	Dealern väljer Ta kort eller Stanna åt en slumpvis vald spelare. Under 17 tar hen kort.
+25	Berörd spelare: {0}
+26	Gemensamt kort
+27	Alla spelare får samma andra kort.
+28	Bytet
+29	Två spelare byter händer utan att veta vad de innehåller.
+30	Byte: {0}
+31	Bara ett kort
+32	Varje spelare får bara ta ett extra kort.
+33	Måltavlan
+34	Om en annan spelare slår dealern dricker måltavlan 5 klunkar.
+35	Måltavla: {0}
+36	Dubbelt eller inget
+37	Alla spelare måste dubbla sin insats. Förlust: drick dubbelt. Vinst: dela ut dubbelt.
+38	Spegel
+39	Varje spelare måste göra samma första drag som föregående spelare: Ta kort eller Stanna.
+40	Utmaningen
+41	Den lottade spelaren måste slå dealern. Misslyckas hen: 10 klunkar.
+42	Utmanad: {0}
+43	Duellen
+44	Två spelare möts. Vinnaren hittar på en regel som gäller till partiets slut. Glömmer man den: 3 klunkar.
+45	Duell: {0} mot {1}
+46	Kungen / drottningen vid bordet
+47	Rundans bästa spelare blir kung eller drottning: immun mot utdelade klunkar, men inte mot straff. Styret varar tills den här regeln kommer tillbaka.
+48	Nuvarande kung/drottning: {0}
+49	Stölden
+50	Tjuvarna väljer ett offer, tittar på ett av offrets kort och byter det mot ett av sina egna.
+51	Tjuvar
+52	Tjuv
+53	Överraskningen
+54	Ett hemligt tal mellan 5 och 21 lottas. Exakt summa på dina två första kort: 8 klunkar att dela ut. En poäng ifrån: 3.
+55	Grannen
+56	Du vinner: din vänstra granne (nästa spelare) dricker 3 klunkar. Du förlorar: du dricker 1 klunk. Oavgjort: inget.
+57	Jokern
+58	Två spelare får en Joker: en gång under rundan kan de stryka ett draget kort.
+59	Jokrar: {0}
+60	Pakten
+61	Två spelare slår sig ihop. Om båda slår dealern: 4 klunkar var att dela ut.
+62	Pakt: {0}
+63	Jägaren
+64	Jägaren väljer en måltavla. Jägaren vinner: måltavlan dricker 3 klunkar. Jägaren förlorar: jägaren dricker 3 klunkar.
+65	Jägare: {0}
+66	Sista hoppet
+67	Den utsedda spelaren vinner: alla klunkar som druckits under rundan stryks. Hen förlorar: de dubblas.
+68	Sista hoppet: {0}
+69	Revanschen
+70	Varje spelare väljer en motståndare. Resultaten jämförs: förloraren dricker 3 klunkar.
+71	Den dolda spelaren
+72	Den dolda spelarens kort syns inte för de andra. Satsa på att hen vinner eller förlorar. Rätt: 2 att dela ut. Fel: 2 att dricka.
+73	Dold spelare: {0}
+74	Nedräkningen
+75	5 sekunder att välja Ta kort eller Stanna. Tiden är ute: automatiskt Stanna.
+76	Rivalen
+77	Bästa summan utan att gå över 21. Förloraren dricker 4 klunkar. Oavgjort: inget.
+78	Rivaler: {0}
+79	Dealerns tur
+80	Dealern får ett extra dolt kort, som visas i slutet av rundan och läggs till hens summa.
+81	Grannen mittemot
+82	En spelare väljer en motståndare. Bara de två första korten räknas. Förloraren dricker 3 klunkar.
+83	Väljer en motståndare: {0}
+84	{0} och {1} har bytt händer.
+85	Dealern har Blackjack.
+86	{0}: den här handen är förlorad
+87	Perfekt hand!
+88	Exakt 21!
+89	Handen är klar
+90	Fortsätt
+91	före nästa spelare
+92	Dubbelt eller inget: insatsen höjd till {0}.
+93	Jokern använd: det sista kortet är struket.
+94	Ta kort
+95	Stanna
+96	Dealern har bestämt: {0} ({1}).
+97	(hand {0})
+98	Vunnen hand
+99	Förlorad hand
+100	Blackjack: dubblad insats{0}
+101	Vunnen hand{0}
+102	Förlorad hand{0}
+103	Tjock{0}
+104	Utmaningen misslyckades
+105	Överraskning: exakt summa ({0})
+106	Överraskning: en poäng ifrån ({0})
+107	Granne till {0}
+108	Grannen: förlorad hand
+109	Pakten lyckades
+110	Jagad av {0}
+111	Jägaren missade
+112	Förlorad revansch
+113	Rätt satsning på den dolda spelaren
+114	Fel satsning på den dolda spelaren
+115	Rivalen slagen
+116	Granne mittemot
+117	Sista hoppet: klunkar strukna
+118	Sista hoppet: klunkar dubblade
+119	Tiden är ute: automatiskt val.
+120	Dolt kort
+121	BLACKOUT-kort, värt 3
+122	, specialkort {0}
+123	{0} · Tjock
+124	Vinst
+125	Förlust
+126	Oavgjort
+127	Klassiskt
+128	KUNG/DROTTNING
+129	Stäng av musiken
+130	Slå på musiken
+131	Avsluta?
+132	Runda {0}/{1}
+133	Valt: {0}
+134	Väntar på valet…
+135	Du är jägaren, välj din måltavla:
+136	{0}, välj din måltavla:
+137	{0} väljer måltavla.
+138	Välj din motståndare:
+139	{0}, välj din motståndare:
+140	{0} väljer motståndare.
+141	Du möter:
+142	{0} möter:
+143	Du satsar på att {0}:
+144	{0} satsar på att {1}:
+145	{0} satsar.
+146	Vinner
+147	Förlorar
+148	· 2:a och sista gången
+149	Uppfattat
+150	Gör era val
+151	Ny regel · runda {0}{1}
+152	Regel {0} · lottad
+153	Omvänd ordning
+154	Mindre
+155	Mer
+156	{0} i spel · {1} druckna, {2} utdelade sedan start
+157	Du behöver minst {0} mynt för att satsa. Tjäna fler med dagens utmaningar och nivåerna.
+158	Avsluta partiet
+159	Slut på marker: fyll på 500
+160	All-in
+161	Rensa
+162	Insats
+163	Insatser i klunkar (bestäms av värden)
+164	Din insats i mynt · runda {0}/{1}
+165	Placera era insatser
+166	Vinst: ×2 · Blackjack: ×2,5 · Oavgjort: tillbaka · Förlust: insatsen förlorad. Maxinsats {0} mynt.
+167	Gör regelns val innan ni delar ut.
+168	mynt
+169	Satsa minst {0} {1}.
+170	Dela ut
+171	Hand {0}
+172	Insats {0}
+173	Tjock! Din Joker kan stryka det här kortet.
+174	Använd Jokern
+175	Ta emot
+176	Ta
+177	Tacka nej
+178	Dealern bestämmer åt dig
+179	Dubbelt eller inget: din insats dubblas automatiskt ({0}).
+180	Joker: stryk sista kortet
+181	Spegel: du måste {0}, precis som föregående spelare.
+182	Bara ett extra kort är tillåtet.
+183	Dubbla
+184	Dela
+185	{0} (tjock)
+186	Ditt bonuskort
+187	Med det skulle din hand bli
+188	. Ta det eller tacka nej.
+189	Din tur,
+190	{0} {1} kvar
+191	Du har en Joker den här rundan.
+192	att bestämma dig
+193	Stölden:
+194	Din hand
+195	Välj ditt offer:
+196	Tryck på ett kort för att titta på det.
+197	Tryck på ett av dina kort för att byta det mot det här.
+198	{0}s hand
+199	sina {0}
+200	sin klunk
+201	delade i hemlighet ut {0}
+202	{0} delar i hemlighet ut {1}
+203	Ge mobilen till {0}. De andra tittar inte!
+204	Dela ut i hemlighet
+205	delade ut: {0}
+206	delar ut sina {0}…
+207	: ingen kan få klunkar.
+208	{0} kvar
+209	Allt är utdelat
+210	En klunk mindre till {0}
+211	En klunk mer till {0}
+212	{0} delar ut {1}
+213	Bekräfta utdelningen
+214	{0} är kung/drottning: kan inte få utdelade klunkar.
+215	{0} skyddas av sin Dam: kan inte få utdelade klunkar.
+216	Dela ut klunkarna du vann
+217	Klunkar fått i hemlighet
+218	Ingen vet vem som gav en klunkarna: alla ser bara hur många de fått.
+219	Alla ser vem som ger dem klunkar.
+220	Utdelning av klunkar
+221	Synlig
+222	Hemlig
+223	Från {0}
+224	Utmaning
+225	Om du vinner dricker en vald spelare 10 klunkar.
+226	Gift
+227	Hur det än går dricker en vald spelare 3 klunkar.
+228	Vampyr
+229	Om du vinner dricker en vald spelare dessutom din insats.
+230	Bakhåll
+231	Om du vinner dricker varje spelare som förlorade rundan 3 klunkar extra.
+232	Dam ♠
+233	Stryker din förlorade insats och ett straff på 10 klunkar eller mer från den här rundan.
+234	Dam ♥
+235	Drar av 5 klunkar i slutet av rundan.
+236	Dam ♦
+237	Stryker din förlorade insats och skickar rundans första straff tillbaka till avsändaren.
+238	Dam ♣
+239	Stryker din förlorade insats och rundans första straff, sedan ger du 5 klunkar till en spelare.
+240	Kung ♠
+241	Vid förlust: +10 klunkar.
+242	Kung ♥
+243	Dubblar klunkarna du måste dricka den här rundan.
+244	Kung ♦
+245	Vid förlust dricker en vald spelare 5 klunkar.
+246	Kung ♣
+247	Vid förlust: du dricker 10 klunkar och en vald spelare 5.
+248	Om du får Blackjack och vinner dricker två valda spelare 10 klunkar var.
+249	Mirakel
+250	Om du vinner dricker du inga klunkar den här rundan.
+251	Tavlans kung
+252	Om du vinner dricker en vald spelare 10 klunkar vid sin nästa förlust.
+253	Kaos
+254	Om du vinner dricker alla andra spelare 5 klunkar.
+255	Förbannat kort, värt 3. Om du förlorar: 20 klunkar.
+256	Knekt · attack
+257	Dam · försvar
+258	Kung · straff
+259	Ess · legendariskt
+260	Förbannat kort
+261	Förbannad: +{0} vid din nästa förlust
+262	{0}: struket av Ess ♥ (Mirakel)
+263	{0}: skickat tillbaka av din Dam ♦
+264	{0} (skickat tillbaka av {1}s Dam ♦)
+265	{0}: struket av din Dam ♦
+266	{0}: struket av din Dam ♣
+267	Dam ♣ slår tillbaka
+268	{0}: struket av din Dam ♠
+269	{0}: skyddar mot rundans nästa straff
+270	Ess ♦ förbannelse
+271	Kung ♠: förlust
+272	BLACKOUT-kort: förlust
+273	Kung ♣: förlust
+274	{0}s Kung ♣
+275	{0}s Kung ♦
+276	{0}s Knekt ♦-utmaning
+277	{0}s Knekt ♠-gift
+278	{0}s Knekt ♥-vampyr
+279	{0}s Knekt ♣-bakhåll
+280	{0}s Ess ♣-kaos
+281	{0}s Ess ♠-Blackjack
+282	{0}s Tavlans kung
+283	{0}: din förlorade insats är struken
+284	Ess ♥ Mirakel: inga klunkar den här rundan
+285	Dam ♥: 5 klunkar avdragna
+286	Kung ♥: klunkar dubblade
+287	Förbannad av {0}s Ess ♦: +10 vid din nästa förlust
+288	Förbannelse på 10
+289	× {0} spelare
+290	väljer måltavla ({0})…
+291	{0} spelare
+292	{0}: välj {1}.
+293	Bekräfta
+294	Krafter att använda
+295	Hemligt tal:
+296	blir kung/drottning: immun mot utdelade klunkar tills regel 13 kommer tillbaka.
+297	{0} vinner duellen och hittar på en regel för resten av partiet.
+298	T.ex.: förbjudet att säga ”kort”
+299	Lägg till
+300	Oavgjord duell: ingen ny regel.
+301	till din nivå
+302	{0} är kung/drottning: immun mot utdelade klunkar. Straff gäller ändå.
+303	Dealern
+304	blir tjock
+305	Resultat
+306	Inget den här rundan
+307	Drick {0}
+308	Dela ut {0}
+309	Dricker
+310	Stryker
+311	Delar ut
+312	· poäng {0}
+313	· {0} druckna · {1} utdelade
+314	{0} {0|one:vinst|other:vinster} · {2} blackjack · {4} tjock{6}
+315	Klart
+316	Dealern har Blackjack!
+317	Dealern får 21!
+318	Dealern får bara ett kort i början och drar det 2:a efter spelarna. Dubbla bara på 9, 10 eller 11. Får dealern Blackjack förloras dubblade insatser helt.
+319	Dealern får 2 kort, ett dolt. Har hen Blackjack direkt visas den genast och rundan är slut. Dubbla på valfria 2 kort.
+320	Blackjackregler
+321	Amerikanska
+322	Franska
+323	Utdelning
+324	Korten ligger på bordet. Kolla given och starta sedan rundan.
+325	Spela rundan
+326	Dealerns Blackjack
+327	Dealern får 21
+328	Dealern spelar…
+329	Resultaten kommer…
+330	Hen drar till minst 17.
+331	Stäng
+332	Ge mobilen till
+333	Det är jag, jag spelar
+334	Spelare
+335	Dealer
+336	Hens turkort visas i slutet.
+337	Hen drar till minst 17.{0}
+338	Se partiets sammanfattning
+339	Ändra insatser
+340	Nästa runda
+341	+ turkort
+342	Spelare vid bordet
+343	Din tur att stjäla.
+344	Någon
+345	{0} gav dig {1} {1|one:klunk|other:klunkar}
+346	Hemlig utdelning
+347	Utdelade klunkar
+348	Vanlig
+349	Episk
+350	Legendarisk
+351	Kortbaksidor
+352	Kortsamlingar
+353	Appbakgrund
+354	Rosa neon
+355	Lagun
+356	Stjärnklar midnatt
+357	Schackrutor
+358	Guld
+359	Neon
+360	Holografisk
+361	Lava
+362	Gryning
+363	Obsidian
+364	Diamant
+365	Casinogrön
+366	Nattblå
+367	Vinröd
+368	Neonlila
+369	Leopard
+370	Galax
+371	Kungsblå
+372	Sand
+373	Rubin
+374	Skiffer
+375	Kolfiber
+376	Marmor
+377	Vågor
+378	Neonkrets
+379	Elfenben
+380	Natt
+381	Mint
+382	Persika
+383	Lavendel
+384	Himmel
+385	Grand cru
+386	Fest
+387	Neon Club
+388	Casino Royal
+389	Norrsken
+390	Dansbana
+391	Tropisk natt
+392	Hyperrymd
+393	Fyrverkerier
+394	Avgrund
+395	Eldflugor
+396	Körsbärsblom
+397	Neonhjärtan
+398	Trofé
+399	Festpaket
+400	VIP-kortpaket
+401	5 samlarkort, med större chans till Episk och Legendarisk.
+402	VIP-föremålspaket
+403	5 kortbaksidor eller filtar, med större chans till Episk och Legendarisk.
+404	Samlingspaket
+405	5 enskilda samlarkort, bland de 54 i varje kortlek.
+406	Bakgrundspaket
+407	1 animerad appbakgrund som byter utseende på hela spelet.
+408	hjärter
+409	klöver
+410	Ess
+411	Knekt
+412	Dam
+413	Kung
+414	Joker {0}
+415	{1} {0}
+416	{0} {0|one:nyhet|other:nyheter}
+417	{0} {0|one:belöning|other:belöningar} att hämta
+418	Nytt i butiken
+419	de här {0} paketen
+420	Du saknar {0} mynt för {1}. Spela rundor för att tjäna fler.
+421	{0} av {1}
+422	Kortlekar
+423	Bakgrunder
+424	Din stil
+425	av samlingen
+426	{0} / {1} föremål
+427	En kortlek låses upp när du har alla 54 kort (52 + 2 jokrar). Insamlade kort:
+428	Ny
+429	Används
+430	Använd
+431	Med 50 prestationsmedaljer
+432	I Bakgrundspaketet
+433	Bara i paket
+434	Paket eller dagens erbjudande
+435	Samling
+436	Öppna paket
+437	Ännu
+438	{0|one:kort|other:kort} att hitta
+439	Dölj korten
+440	Se de {0} korten
+441	Grundlek, alltid tillgänglig
+442	(minst {0} spelare)
+443	Varje PARTY-runda lottas en av de här reglerna. Den läggs till de klassiska blackjackreglerna.
+444	Regler
+445	{0} paket
+446	Dagens erbjudanden
+447	{0} h {1} kvar
+448	🎁 Öppna {0} gratis
+449	{0} gratis
+450	Öppna{0}
+451	Antal paket
+452	animerad bakgrund
+453	{0} % Legendarisk
+454	För att fylla dina kortlekar
+455	Baksidor, filtar eller kort
+456	★ Utvalt paket
+457	Chans per föremål
+458	Fest / Samling
+459	Dubblett till mynt
+460	Alla detaljer
+461	I Festpaketet har varje föremål 1 chans på 2 att vara ett samlarkort. VIP-kort ger bara kort, VIP-föremål bara kortbaksidor och filtar. Bakgrundspaketet ger bara appbakgrunder (Sällsynt 50 %, Episk 40 %, Legendarisk 10 %). Kortets lek lottas bland samlingarna med samma sällsynthet: {0}. Dubblettkort: +{1} till +{2} mynt. Ett föremål du redan har blir mynt. Allt är bara utseende: ingen fördel i spelet.
+462	Redan ditt
+463	Baksidor
+464	Nya erbjudanden om {0} h {1}
+465	4 föremål till direktförsäljning, nya varje dag. Legendariska finns bara i paket.
+466	{0} {0|one:kort|other:kort} kvar för att låsa upp leken
+467	Se korten
+468	Varje kortlek låses upp när du har alla 54 kort: 52 kort och 2 jokrar. Korten får du ett och ett i paket.
+469	Köp · {0}
+470	Leken är komplett!
+471	Dubblett · +{0}
+472	Nytt · {0}/{1}
+473	Leken {0}
+474	Dubblett · +{0} mynt
+475	Nytt!
+476	Samlingen är komplett: leken {0} är upplåst!
+477	Öppnar paketet
+478	Saldo: {0}
+479	← Tillbaka
+480	Butik
+481	Tjäna mynt genom att gå upp i nivå: varje nivå ger mynt, och var 5:e nivå får du ett Festpaket i present. Virtuella mynt, inga riktiga pengar.
+482	Du saknar {0} mynt för ”{1}”.
+483	{0}{1} mynt
+484	{0} {0|one:runda|other:rundor} spelade i Klassiskt utan alkohol. Saldo: {3} mynt.
+485	🏆 {0} vinner!
+486	{0} rundor spelade i Klassiskt utan alkohol, med {1} poäng.
+487	Bästa poäng
+488	Störst tur
+489	Blackjackkungen
+490	Din sammanfattning
+491	Ranking (flest poäng först)
+492	Mynt
+493	Poäng
+494	Spela igen
+495	Spela igen med samma spelare
+496	Partiet är slut
+497	{0} rundor
+498	Spelare
+499	Vinster
+500	Tillbaka till menyn
+501	Alla regler har kommit 2 gånger.
+502	Törstigast
+503	klunk drucken
+504	klunkar druckna
+505	Generösast
+506	klunk utdelad
+507	klunkar utdelade
+508	Tjockmästaren
+509	Kvällens sammanfattning
+510	{0} rundor spelade i läget {1}.{2}
+511	Ranking (minst druckna klunkar först)
+512	Druckna
+513	Utdelade
+514	Spela
+515	Topplista
+516	Profil
+517	Navigering
+518	Målet
+519	Få en hand närmare 21 än dealerns, utan att gå över 21. Varje spelare spelar mot dealern, inte mot de andra spelarna.
+520	Kortens värde
+521	2 till 10
+522	: sitt värde.
+523	Knekt, Dam, Kung
+524	: 11, eller 1 om 11 skulle ta dig över 21. En hand som visas som ”7/17” kan fortfarande vara värd det ena eller det andra.
+525	Så går en runda till
+526	Varje spelare satsar klunkar.
+527	Alla får 2 öppna kort. Med amerikanska regler får dealern 2, varav ett dolt. Med franska regler får hen bara ett och drar det 2:a efter spelarna.
+528	Varje spelare spelar i tur och ordning. Hen har 20 sekunder att bestämma sig, annars stannar hen automatiskt.
+529	Dealern vänder sitt dolda kort och drar tills hen har minst 17. På 17 eller mer slutar hen.
+530	Varje hand jämförs med dealerns.
+531	Dragen
+532	: ta ett kort till. Du får dra hur många gånger du vill.
+533	: behåll din hand och avsluta din tur.
+534	: bara med 2 kort (med franska regler på summan 9, 10 eller 11). Insatsen dubblas, du får exakt ett kort och turen är slut.
+535	: med 2 kort av samma värde. De blir 2 händer, var och en med startinsatsen. Bara en delning per runda. Två delade ess får ett kort var och stannar sedan.
+536	Resultaten
+537	: ett ess och ett kort värt 10 som de 2 första korten. Slår allt utom dealerns Blackjack. Efter en delning är 21 inte Blackjack.
+538	: gå över 21. Handen förloras direkt, även om dealern också blir tjock efteråt.
+539	: närmare 21 än dealern, eller så går dealern över 21.
+540	: dealern är närmare 21.
+541	: samma summa som dealern.
+542	Amerikanska regler: om dealerns öppna kort är ett ess eller värt 10 och hen har Blackjack, visas den direkt och rundan är slut.
+543	Franska regler: först i slutet vet man om dealern har Blackjack. Har hen det förloras dubblade eller delade insatser helt.
+544	Amerikanska eller franska
+545	: dealerns dolda kort, Blackjackkontroll, dubbla på valfria 2 kort.
+546	: bara ett kort till dealern i början, dubbla bara på summan 9, 10 eller 11.
+547	Värden väljer när partiet startas.
+548	Klunkarna
+549	Förlust eller tjock
+550	Du dricker din insats
+551	Du delar ut din insats
+552	Du delar ut dubbelt
+553	Inget
+554	Dubblad hand
+555	Allt räknas dubbelt
+556	Insats från 1 till {0} klunkar, bestäms av värden. Korten kommer från en sko med {1} lekar à 52 kort, som blandas om när mindre än en fjärdedel är kvar.
+557	BLACKOUT (en unik 3:a)
+558	(tillfällig kraft)
+559	Knektar · attack
+560	Damer · försvar (gäller den runda du har dem)
+561	Kungar · straff
+562	Ess · legendariska
+563	klunkar per hand
+564	klunk per hand
+565	Förlust: du dricker din insats. Vinst: du delar ut den. Blackjack: du delar ut dubbelt. Oavgjort: inget.
+566	Dagens utmaningar
+567	Laddar…
+568	🥤 Utan alkohol: du spelar ensam med dina riktiga mynt ({0}). Du väljer din insats varje runda, före utdelningen.
+569	🍺 Version med alkohol: vi spelar om klunkar. Ändra i Inställningar.
+570	Varje spelares insats
+571	Vinst: ×2. Blackjack: ×2,5. Oavgjort: tillbaka. Förlust: du förlorar din insats.
+572	Antal rundor
+573	Spela solo
+574	Starta · {0} spelare
+575	Kortpacke med 210 kort: 4 lekar, varav 32 specialkort (2 exemplar av varje Knekt, Dam, Kung och Ess) och 2 förbannade BLACKOUT-kort, alltså 34 specialkort. Specialkort hamnar bara bland varje spelares 2 första kort. Krafterna gäller i slutet av rundan.
+576	Se de 17 specialkorten (×2)
+577	En slumpvis specialregel varje runda, av 26. Rundorna fortsätter utan gräns.
+578	Se de 26 reglerna
+579	Klassisk blackjack
+580	Inställningar
+581	Standardinsats (bestäms av värden)
+582	Maxinsats: {0} klunkar. 20 sekunder att bestämma sig varje tur.
+583	Solo · {0}
+584	Du spelar med dina mynt: {0}
+585	{0} spelare
+586	Ändra
+587	🍺 Bara med alkohol
+588	🪙 Dina mynt i spel
+589	1 till 6 spelare
+590	🥤 Även utan alkohol
+591	Välj läge
+592	Mest spelat
+593	En galen regel varje runda. 26 regler att upptäcka.
+594	2 till 6 spelare
+595	Klunkar
+596	För att börja
+597	KLASSISKT
+598	Riktig blackjack, valfritt antal rundor.
+599	34 kraftkort inblandade i kortpacken. Se upp för de förbannade korten.
+600	Din profil, nivå {0}
+601	Blackjacken för kvällar med vänner
+602	Var du spelar
+603	På den här mobilen
+604	Online
+605	{0} · ändra
+606	Virtuella mynt, inga riktiga pengar. Överdriven alkoholkonsumtion skadar hälsan, drick med måtta.
+607	Du
+608	Namn på spelare {0}
+609	Ta bort {0}
+611	+ Lägg till spelare
+612	Du är spelare 1, med namnet från din profil. Lägg till upp till 5 vänner: listans ordning är spelordningen runt bordet.
+613	PARTY spelas med alkohol. Ändra i Inställningar för att spela det.
+614	BLACKOUT spelas med alkohol. Ändra i Inställningar för att spela det.
+615	Din åtkomst tillåter inte onlinespel. Be ägaren av BLACKOUT om bidragsgivaråtkomst.
+616	Onlinespel är inte tillgängligt för det här kontot här.
+617	För många rum öppna på den här sidan. Försök igen om en stund.
+618	Det går inte att ansluta just nu. Försök igen om en stund.
+619	Värd
+620	Rumskoden har 4 tecken.
+621	Skriv ditt förnamn för att gå med.
+622	Värden har stängt rummet.
+623	Inget rum hittades med koden {0}. Kolla koden och att värden har BLACKOUT öppet.
+624	{0} stjäl ett kort…
+625	{0}s tur, på sin mobil.
+626	Väntar på värden…
+627	Avsluta
+628	Online · {0}
+629	Frånkopplad
+630	Du · niv. {0}
+631	Niv. {0}
+632	Bjud in en vän
+633	Bjud in
+634	Ledig
+635	En galen regel per runda
+636	Riktig blackjack
+637	34 kraftkort
+638	klunkar
+639	klunk
+640	Läge
+641	Spelläge
+642	1 regel per runda
+643	{0} {0|one:runda|other:rundor}
+644	franska
+645	amerikanska
+646	Värdens inställningar
+647	{0} {1} per hand
+648	{0} regler
+649	↗ Dela länken
+650	⧉ Kopiera
+651	🌍 Offentligt rum
+652	🔒 Privat rum
+653	Syns bland offentliga spel
+654	Bara med koden eller länken
+655	Väntar på spelare…
+656	Starta · {0} spelare
+657	Väntar på att värden startar partiet
+658	Rum
+659	Rumskod
+660	Kod {0}
+661	✓ Inbjuden
+662	Du har inga vänner än. Lägg till dem under fliken Social, eller skicka länken till rummet.
+663	Skicka rumskoden till dina vänner: de väljer ”Online” och sedan ”Gå med”.
+664	Dina vänner
+665	Bjud in vänner
+666	Eller dela rummet
+667	⧉ Kopiera koden
+668	Avbryt
+669	Rum {0}
+670	Ansluter…
+671	Letar efter rum {0}. Håll den här sidan öppen.
+672	Skapa ett rum
+673	Du får en kod att dela
+674	Gå med
+675	Med värdens kod
+676	Alla spelar på sin egen mobil · upp till 6 spelare per rum
+677	Gå med i ett öppet spel
+678	Öppna ett offentligt spel
+679	{0} av 6
+680	Inga öppna spel just nu.
+681	Starta ett ”Snabbspel”: andra spelare kan gå med dig.
+682	Snabbspel
+683	{0} online
+684	Offentliga spel
+685	{0} öppna
+686	Offentligt rum öppet: andra spelare kan gå med dig
+687	Ditt förnamn
+688	Du väljer läge och insats i rummet.
+689	Skapar…
+690	Skapa rummet
+691	Gå med i ett rum
+692	Onlinespel är inte tillgängligt här. Öppna BLACKOUT i claude.ai, inloggad på ditt konto.
+693	Det här läget spelas med alkohol. Ändra i Inställningar.
+694	Koden kopierad
+695	Kod: {0}
+696	Gröngöling
+697	Stammis
+698	Festprisse
+699	Stämningsfixare
+700	Festens stöttepelare
+701	Kung/drottning vid bordet
+702	Mästare på 21
+703	BLACKOUT-legend
+704	Spel
+705	Spelade partier
+706	Spelade rundor
+707	Vinnare
+708	Vunna händer
+709	Blackjack!
+710	För girig
+711	Vunna dubblade händer
+712	Törstig
+713	Druckna klunkar
+714	Generös
+715	Festprisse online
+716	Onlinepartier
+717	Festens kung
+718	Spelade PARTY-partier
+719	Spelade BLACKOUT-partier
+720	Paketöppnare
+721	Öppnade paket
+722	Samlare
+723	Baksidor, filtar och bakgrunder du äger
+724	Kompletta lekar
+725	Kompletta kortlekar
+726	Inredare
+727	Appbakgrunder du äger
+728	Nivå
+729	Kontonivå
+730	Litet mirakel
+731	Vinn en hand med 5 kort eller fler
+732	Överlevare
+733	Vinn en BLACKOUT-runda med det förbannade kortet på hand
+734	Dubbel Blackjack
+735	Få 21 på 2 kort på båda händerna efter en delning
+736	Jorden runt
+737	Se alla 26 PARTY-regler
+738	Oberörbar
+739	Spela 10 rundor i rad utan att förlora en hand
+740	Kompisgänget
+741	Spela ett onlineparti med 6 spelare
+742	Silver
+743	Guld
+744	Platina
+745	{0} {1} · +{2} mynt{3}
+746	Bakgrunden Trofé upplåst
+747	{0} medaljer: den exklusiva bakgrunden finns i din samling
+748	Prestationer
+749	{0} prestationer upplåsta!
+750	Dina gamla partier räknas · +{0} mynt
+751	{0} · +2 000 mynt + 1 paket i present
+752	Specialprestation
+753	Prestation upplåst · {0}
+754	Välj en bild (foto, skärmbild…).
+755	Profilbilden uppdaterad
+756	Det går inte att spara det här fotot på den här mobilen.
+757	Bilden kunde inte läsas. Prova ett annat foto.
+758	Ditt smeknamn
+759	Ändra smeknamn
+760	Byt foto
+761	Lägg till foto
+762	Byt
+763	Foto
+764	Ta bort
+765	Färg {0}
+766	Högsta nivå
+767	+ Festpaket
+768	till nivå {0} ·
+769	🎁 Paket
+770	👑 Titel
+771	Förlorade händer
+772	Vunna mynt
+773	Avatarfärg
+774	+{0} XP per runda · +{1} per vunnen hand · +{2} per Blackjack
+775	Statistik
+776	🍺 Med
+777	🥤 Utan
+778	partier
+779	vinster
+780	blackjack
+781	Titlar
+782	Du loggar ut. Dina framsteg är sparade på ditt konto: du får tillbaka dem när du loggar in igen. Den här mobilen börjar med en ny profil.
+783	Logga ut
+784	Inloggad med
+785	Dina framsteg är sparade på ditt konto. Logga in med samma e-post på en annan mobil för att hitta dem.
+786	Din nuvarande profil, dina mynt och din samling kopplas till det här kontot.
+787	Framstegen som sparats på det här kontot ersätter dem på den här mobilen.
+788	Vänta…
+789	Skapa mitt konto
+790	Logga in
+791	du@email.se
+792	E-post
+793	Lösenord (minst 6 tecken)
+794	Lösenord
+795	Just nu är dina framsteg knutna till den här mobilen. Skapa ett konto med din e-post för att hitta dem på vilken mobil som helst.
+796	Skapa ett konto
+797	Jag har redan ett konto
+798	Mitt konto
+799	Fel e-post eller lösenord.
+800	Det finns redan ett konto med den här e-posten: välj ”Jag har redan ett konto”.
+801	För kort lösenord: minst 6 tecken.
+802	Ogiltig e-postadress.
+803	Servern kräver bekräftelse via e-post: ”Confirm email” måste stängas av i Supabase.
+804	För många försök: försök igen om några minuter.
+805	Det går inte att ansluta just nu. Kolla din internetanslutning.
+806	Utloggad. Den här mobilen börjar med en ny profil.
+807	Kontot skapat! Dina framsteg är nu kopplade till {0}.
+808	Inloggad! Välkommen tillbaka, {0}.
+809	Ofullständig kod: början av koden är skadad.
+810	Ofullständig kod: {0} {0|one:tecken|other:tecken} saknas i slutet. Kopiera hela koden igen.
+811	Den här koden innehåller inget BLACKOUT-konto.
+812	Koden skadades vid kopieringen. Kopiera den igen i sin helhet.
+813	Gammal ofullständig kod. Öppna spelet igen på den andra enheten och gör ”Skicka mitt konto” en gång till för att få en ny, kortare kod.
+814	Det här är ingen BLACKOUT-kod. Den måste börja med ”BLK2:”.
+815	För att hitta din profil, dina mynt och din samling på en annan mobil, eller mellan appen och claude.ai.
+816	Skicka mitt konto
+817	Återställ ett konto
+818	Skapar koden…
+819	1. Kopiera den här koden. 2. Gå till Profil på den andra enheten, ”Återställ ett konto”, och klistra in den. Profilbilden förs inte över.
+820	Ditt kontos kod
+821	Kopiera koden
+822	Konto hittat: {0}
+823	Nivå {0} · {1} mynt
+824	Den ersätter profilen på den här mobilen ({0}).
+825	Ersätt
+826	Återställ
+827	Klistra in koden som du kopierade på din andra enhet här (Profil, ”Skicka mitt konto”).
+828	Kod att klistra in
+829	Flytta mitt konto
+830	Det går inte att skapa koden på den här enheten.
+831	Koden kopierad. Klistra in den på din andra enhet.
+832	Automatisk kopiering går inte här: håll fingret på koden, ”Markera allt” och sedan ”Kopiera”.
+833	Kontot återställt! Välkommen tillbaka, {0}.
+834	Bakgrunden Trofé upplåst 🏆
+835	Exklusiv bakgrund ”Trofé” vid {0} medaljer
+836	{0} av {2} medaljer
+837	Alla
+838	Special
+839	Att låsa upp
+840	Klart ✓
+841	+{0} mynt{1}
+842	Upplåst ✓
+843	{0} / {1} regler sedda
+844	Inte än
+845	Special
+846	+2 000 mynt + paket
+847	← Profil
+848	En vänkod ser ut som ABCD-1234.
+849	Ingen spelare med den koden.
+850	Det är din egen kod 😄
+851	Ni är redan vänner.
+852	Förfrågan redan skickad, väntar på svar.
+853	Det går inte att lägga till den här spelaren.
+854	Ta det lugnt! Vänta lite innan du skickar fler meddelanden.
+855	Social är inte aktiverat på servern än.
+856	Det går inte att ansluta just nu.
+857	I ett parti {0}
+858	I ett rum
+859	🎲 {0} bjuder in dig att spela
+860	Igår
+861	kl. {0}
+862	den {0}
+863	Sågs {0}
+864	Offline
+865	Vänner
+866	Meddelanden
+867	Skapa ditt konto
+868	För att lägga till vänner och chatta behöver du ett konto med din e-post: dina vänner hittar dig på vilken mobil som helst.
+869	Skapa mitt konto (Profil)
+870	Social är inte tillgängligt
+871	Försök igen
+872	Niv. {0} · vill lägga till dig
+873	Mottagna förfrågningar · {0}
+874	{0} · Niv. {1}
+875	Skriv till {0}
+876	Inga vänner än: dela din kod eller skriv in en kompis kod.
+877	Förfrågan skickad
+878	Väntar · {0}
+879	Blockerad
+880	Avblockera
+881	Blockerade · {0}
+882	Din vänkod
+883	Dela
+884	En väns kod (t.ex. ABCD-1234)
+885	Vänkod
+886	Vänner · {0}
+887	Du:
+888	🎲 Inbjudan · rum {0}
+889	Inga meddelanden
+890	Öppna vänlistan och tryck på 💬 för att skriva till en kompis.
+891	🍺 Törstiga
+892	🎁 Generösa
+893	Vem som druckit mest bland dina vänner
+894	Vem som delat ut mest bland dina vänner
+895	Bästa vinsterna utan alkohol bland vänner
+896	Inga vänner än
+897	Lägg till vänner under fliken Vänner för att jämföra er.
+898	🎲 Bjud in
+899	⋯ Alternativ
+900	vunna händer
+901	Hens stil
+902	Hens finaste föremål
+903	Samling: {0} av {1} föremål
+904	{0} måste öppna appen igen för att hela profilen ska synas här.
+905	← Vänner
+906	Nivå {0} · {1}
+907	💬 Skriv
+908	Du bjöd in
+909	{0} bjuder in dig
+910	· {0}/6 spelare
+911	Gå med i rum {0}
+912	🎲 Inbjudan att spela
+913	{0} i ett rum {1}{2}
+914	· Läst
+915	🎲 Bjud in till mitt rum
+916	Ta bort från vänner
+917	Blockera
+918	Anmäl
+919	Ni är vänner: säg hej 👋
+920	Skicka {0}
+921	Tillbaka
+922	Alternativ
+923	Skriv ett meddelande…
+924	Meddelande
+925	Skicka
+926	Lägg till mig på BLACKOUT 🃏 Min vänkod: {0} https://lecureurl-max.github.io/blackout/
+927	Koden kopierad: klistra in den i ett meddelande till din kompis.
+928	Din kod: {0}
+929	Du och {0} är nu vänner!
+930	Förfrågan skickad till {0}.
+931	Ny vän tillagd!
+932	Tryck på ”Ta bort från vänner” igen för att bekräfta.
+933	Tryck på ”Blockera” igen för att bekräfta: hen kan inte längre skriva till dig.
+934	Spelaren blockerad.
+935	Anmäld från konversationen
+936	Tack, spelaren har anmälts.
+937	Skapa först ett onlinerum och bjud sedan in dina vänner från rummet.
+938	Inbjudan skickad!
+939	Du är redan i ett rum.
+940	Häng med i mitt BLACKOUT-parti 🃏 (rum {0}): {1}
+941	Länken kopierad: klistra in den i ett meddelande
+942	Rumskod: {0}
+943	Vinn 3 händer
+944	Vinn 6 händer
+945	Få en Blackjack
+946	Spela 10 rundor
+947	Spela ett BLACKOUT-parti
+948	Spela ett PARTY-parti
+949	Spela ett onlineparti
+950	Dela ut 10 klunkar
+951	Öppna ett paket
+952	Vinn en dubblad hand
+953	Utmana ödet: bli tjock 2 gånger
+954	Vinn 200 mynt i blackjack
+955	Vinn 1 000 mynt i blackjack
+956	Vinn 3 händer utan alkohol
+957	Vinn 6 händer utan alkohol
+958	Få en Blackjack utan alkohol
+959	Spela ett parti utan alkohol
+960	Spela 3 partier utan alkohol
+961	Spela 10 rundor utan alkohol
+962	{0} att hämta
+963	Dagens utmaningar · {0}/3
+964	{0} 🔥 {1} {1|one:dag|other:dagar} i rad
+965	✓ Hämtad
+966	Dagens present hämtad. Kom tillbaka i morgon för att fortsätta din svit!
+967	Hämta dagens present
+968	Festpaket hämtat ✓
+969	Ett Festpaket i present när alla 3 är hämtade
+970	Inloggningspresent · 🔥 {0} {0|one:dag|other:dagar} i rad
+971	Bonus: alla 3 utmaningar
+972	Utmaningarna byts varje dag vid midnatt. Missar du en dag börjar sviten om på 1.
+973	🔥 Dag {0}: +{1} mynt{2}
+974	🎯 Utmaning klarad: +{0} mynt
+975	🎁 Alla 3 utmaningar klarade: ett Festpaket i present!
+976	Hur vill du spela?
+977	Hur spelar du?
+978	Du kan ändra när som helst i Inställningar.
+979	Med alkohol
+980	Festspelet: man dricker och delar ut klunkar. PARTY, BLACKOUT och Klassiskt. Bara för vuxna, drick med måtta.
+981	Utan alkohol
+982	Blackjack om poäng, för alla: vinn poäng, förlora några, klättra på topplistan utan alkohol.
+983	+{0} nivåer under partiet
+984	Ny titel: {0}
+985	{0} Festpaket i present
+986	Festpaket i present
+987	Ny nivå
+988	Partiet är slut · ny nivå
+989	Nivå {0}
+990	Toppen
+991	Profilen återställd från ditt konto
+992	+100 000 000 mynt och alla samlingar upplåsta
+993	+100 000 mynt tillagda
+994	Din poäng skickas inte: din åtkomst till BLACKOUT är skrivskyddad. Be ägaren om bidragsgivaråtkomst.
+995	Topplistan är full just nu.
+996	Din poäng kunde inte skickas. Den skickas vid nästa runda.
+997	De generösaste
+998	{0} d {1} h
+999	+ {0} paket
+1000	🏆 Belöningar för veckans topp 3
+1001	Nollställs på måndag · {0} kvar
+1002	Veckans topplista · {0}
+1003	Nr {0} den här veckan!
+1004	+{0} mynt och {1} paket i present
+1005	mynt
+1006	Törstiga
+1007	Bara en plats från pallen
+1008	{0} {1} från pallen
+1009	Din placering
+1010	Inte placerad än
+1011	Du måste ta dig in på topp 100
+1012	· du
+1013	Niv. {0}{1}
+1014	🌍 Hela världen
+1015	👥 Bland vänner
+1016	Vecka
+1017	Totalt
+1018	Topplistan är inte tillgänglig
+1019	Topplistan online är inte tillgänglig här. Öppna BLACKOUT i claude.ai, inloggad på ditt konto.
+1020	Ansluter till topplistan…
+1021	Topplistan svarar inte just nu. Försök igen senare.
+1022	Laddar topplistan…
+1023	Ingen är placerad än
+1024	Spela en runda för att synas på topplistan.
+1025	Topplistan kanske inte är uppdaterad.
+1026	Druckna klunkar sedan starten
+1027	Mynt vunna i blackjack, förluster avdragna
+1028	· slutar om {0}
+1029	Se {0}s hand
+1030	spelar
+1031	Omvänd spelordning (regel 02)
+1032	Påhittade regler: {0}
+1033	Regel {0}
+1034	TA KORT
+1035	{0}s tur…
+1036	Din hand är klar.
+1037	{0} ska spela
+1038	Alla har spelat
+1039	Rundan är slut
+1040	DEALERN DRAR TILL 17
+1041	De andra spelarna
+1042	På
+1043	Av
+1044	Musikvolym
+1045	På
+1046	Av
+1047	Ljud
+1048	Bakgrundsmusik
+1049	Ljudeffekter
+1050	Testa ljudet
+1051	Inget ljud? Höj volymen på mobilen. På iPhone ska du också stänga av ljudlöst läge (knappen på sidan).
+1052	Det går inte att ansluta. Kolla din internetanslutning och försök igen.
+1053	För att hitta din profil, dina mynt och din samling på en annan mobil.
+1054	Topplistan behöver en internetanslutning. Försök igen när du är ansluten.
+1055	ingen kunde få
+1056	en spelare
+1057	3 slumpvisa föremål.
+1058	det här paketet
+1059	poäng per hand
+1060	poäng per hand
+1061	+ 1 paket i present
+1062	och ett paket i present
+1063	mynt
+1064	ta kort
+1065	stanna
+1066	bakgrunder
+1067	bakgrund
+1068	kort
+1069	föremål
+1070	rundor
+1071	runda
+1072	poäng
+1073	poäng
+1074	foto
+1075	igår
+1076	Påhittade regler (glömma = 3 klunkar)
+1077	Vanlig blackjack, men 34 kort har en kraft: 2 exemplar av vart och ett av de 17 specialkorten. Kraften tillhör spelaren som har kortet på hand i slutet av rundan. Dealerns specialkort har ingen effekt. Ett straff = klunkar som kommer från en kraft. Specialkort hamnar bara bland spelarnas 2 första kort, aldrig när man drar och aldrig hos dealern. Man kan inte ha en Dam (försvar) och en Knekt (attack) i samma hand.
+1078	{0}, specialkort {1}
+1079	VIP-kort
+1080	VIP-föremål
+1081	Kort
+1082	Föremål
+1083	{0} och {1}

@@ -1,0 +1,1082 @@
+1	Hráč {0}
+2	Jazyk
+3	Hráč 1
+4	Hráč 2
+5	Hráč 3
+6	{0} {0|one:bod|few:body|many:bodu|other:bodů}
+7	{0} {0|one:lok|few:loky|many:loku|other:loků}
+8	{0}{1} {1|one:bod|few:body|many:bodu|other:bodů}
+9	Hrajeme o body: výhra +tvoje sázka, Blackjack +dvojnásobek, prohra −tvoje sázka. Vyhrává nejlepší skóre.
+10	Hrajeme o loky: když prohraješ, vypiješ svou sázku, když vyhraješ, rozdáš ji.
+11	Verze hry
+12	🍺 S alkoholem
+13	🥤 Bez alkoholu
+14	Zákaz koukání
+15	Tvoje první karta je pro tebe skrytá. Ostatní ji vidí. Hraj, aniž bys ji znal.
+16	Otočka
+17	Pořadí hry je obrácené, dokud se toto pravidlo nevrátí a nevrátí ho zpátky.
+18	Pořadí je od teď obrácené
+19	Pořadí je zase normální
+20	Bonusová karta
+21	Hráč dostane osobní bonusovou kartu. Může ji přijmout, nebo odmítnout.
+22	Bonusová karta pro: {0}
+23	Krupiér rozhoduje
+24	Krupiér zvolí Táhnout, nebo Stát za náhodně vylosovaného hráče. Pod 17 táhne.
+25	Dotčený hráč: {0}
+26	Společná karta
+27	Všichni hráči dostanou stejnou druhou kartu.
+28	Výměna
+29	Dva hráči si vymění ruce, aniž by věděli, co v nich je.
+30	Výměna: {0}
+31	Jen jedna karta
+32	Každý hráč si může líznout jen jednu kartu navíc.
+33	Terč
+34	Když jiný hráč porazí krupiéra, terč vypije 5 loků.
+35	Terč: {0}
+36	Dvojnásobek nebo nic
+37	Každý hráč musí zdvojit sázku. Prohra: pije dvojnásobek. Výhra: rozdává dvojnásobek.
+38	Zrcadlo
+39	Každý hráč musí zopakovat první tah předchozího hráče: Táhnout, nebo Stát.
+40	Výzva
+41	Vylosovaný hráč musí porazit krupiéra. Když se mu to nepovede: 10 loků.
+42	Vyzvaný: {0}
+43	Souboj
+44	Dva hráči se utkají. Vítěz vymyslí pravidlo, které platí do konce hry. Kdo ho zapomene: 3 loky.
+45	Souboj: {0} proti {1}
+46	Král / královna stolu
+47	Nejlepší hráč kola se stane králem nebo královnou: imunní vůči rozdaným lokům, ne vůči trestům. Vláda trvá, dokud se toto pravidlo nevrátí.
+48	Současný král/královna: {0}
+49	Krádež
+50	Zloději si vyberou oběť, podívají se na jednu z jejích karet a vymění ji za jednu svou.
+51	Zloději
+52	Zloděj
+53	Překvapení
+54	Losuje se tajné číslo od 5 do 21. Přesný součet tvých prvních dvou karet: 8 loků k rozdání. O jeden bod vedle: 3.
+55	Soused
+56	Vyhraješ: tvůj levý soused (další hráč) vypije 3 loky. Prohraješ: vypiješ 1 lok. Remíza: nic.
+57	Žolík
+58	Dva hráči dostanou Žolíka: jednou za kolo můžou zrušit taženou kartu.
+59	Žolíci: {0}
+60	Pakt
+61	Dva hráči utvoří tým. Když oba porazí krupiéra: každý rozdá 4 loky.
+62	Pakt: {0}
+63	Lovec
+64	Lovec si vybere terč. Lovec vyhraje: terč vypije 3 loky. Lovec prohraje: sám vypije 3 loky.
+65	Lovec: {0}
+66	Poslední naděje
+67	Vybraný hráč vyhraje: všechny loky vypité v kole se ruší. Prohraje: zdvojnásobí se.
+68	Poslední naděje: {0}
+69	Odveta
+70	Každý hráč si vybere soupeře. Porovnají se výsledky: poražený vypije 3 loky.
+71	Skrytý hráč
+72	Karty skrytého hráče jsou pro ostatní neviditelné. Vsaďte na jeho výhru, nebo prohru. Dobrá sázka: 2 k rozdání. Špatná: 2 k vypití.
+73	Skrytý hráč: {0}
+74	Odpočet
+75	5 sekund na volbu Táhnout, nebo Stát. Čas vypršel: automaticky Stát.
+76	Rival
+77	Nejlepší skóre bez překročení 21. Poražený vypije 4 loky. Remíza: nic.
+78	Rivalové: {0}
+79	Krupiérovo štěstí
+80	Krupiér dostane jednu skrytou kartu navíc, která se odkryje na konci kola a přičte se k jeho součtu.
+81	Protější soused
+82	Hráč si vybere soupeře. Počítají se jen první dvě karty. Poražený vypije 3 loky.
+83	Vybírá soupeře: {0}
+84	{0} a {1} si vyměnili ruce.
+85	Krupiér má Blackjack.
+86	{0}: tahle ruka je prohraná
+87	Dokonalá ruka!
+88	Přesně 21!
+89	Ruka skončila
+90	Pokračovat
+91	před dalším hráčem
+92	Dvojnásobek nebo nic: sázka zvýšena na {0}.
+93	Žolík použit: poslední karta je zrušena.
+94	Táhnout
+95	Stát
+96	Krupiér rozhodl: {0} ({1}).
+97	(ruka {0})
+98	Ruka vyhraná
+99	Ruka prohraná
+100	Blackjack: sázka zdvojnásobena{0}
+101	Ruka vyhraná{0}
+102	Ruka prohraná{0}
+103	Přes{0}
+104	Výzva nesplněna
+105	Překvapení: přesný součet ({0})
+106	Překvapení: o bod vedle ({0})
+107	Soused hráče {0}
+108	Soused: ruka prohraná
+109	Pakt splněn
+110	Uloven hráčem {0}
+111	Lovec minul
+112	Odveta prohraná
+113	Dobrá sázka na skrytého hráče
+114	Špatná sázka na skrytého hráče
+115	Rival poražen
+116	Protější soused
+117	Poslední naděje: loky zrušeny
+118	Poslední naděje: loky zdvojnásobeny
+119	Čas vypršel: automatické rozhodnutí.
+120	Skrytá karta
+121	Karta BLACKOUT, má hodnotu 3
+122	, speciální karta {0}
+123	{0} · Přes
+124	Výhra
+125	Prohra
+126	Remíza
+127	Klasika
+128	KRÁL/KRÁLOVNA
+129	Vypnout hudbu
+130	Zapnout hudbu
+131	Odejít?
+132	Kolo {0}/{1}
+133	Volba: {0}
+134	Čekáme na volbu…
+135	Jsi lovec, vyber si terč:
+136	{0}, vyber si terč:
+137	{0} vybírá terč.
+138	Vyber si soupeře:
+139	{0}, vyber si soupeře:
+140	{0} vybírá soupeře.
+141	Tvůj soupeř:
+142	{0} hraje proti:
+143	Sázíš, že {0}:
+144	{0} sází, že {1}:
+145	{0} sází.
+146	Vyhraje
+147	Prohraje
+148	· 2. a naposledy
+149	Rozumím
+150	Udělejte své volby
+151	Nové pravidlo · kolo {0}{1}
+152	Pravidlo {0} · vylosováno
+153	Obrácené pořadí
+154	Méně
+155	Více
+156	{0} ve hře · {1} vypito, {2} rozdáno od začátku
+157	Na sázku potřebuješ aspoň {0} mincí. Získej je denními výzvami a úrovněmi.
+158	Ukončit hru
+159	Došly žetony: dobít 500
+160	Vše
+161	Smazat
+162	Sázka
+163	Sázky v lokách (určuje hostitel)
+164	Tvoje sázka v mincích · kolo {0}/{1}
+165	Vsaďte si
+166	Výhra: ×2 · Blackjack: ×2,5 · Remíza: vráceno · Prohra: sázka propadá. Maximální sázka {0} mincí.
+167	Udělejte volby pravidla před rozdáním.
+168	mincí
+169	Vsaď aspoň {0} {1}.
+170	Rozdat
+171	Ruka {0}
+172	Sázka {0}
+173	Přes! Tvůj Žolík může tuhle kartu zrušit.
+174	Použít Žolíka
+175	Přijmout
+176	Vzít
+177	Odmítnout
+178	Krupiér rozhoduje za tebe
+179	Dvojnásobek nebo nic: tvoje sázka se automaticky zdvojnásobí ({0}).
+180	Žolík: zrušit poslední kartu
+181	Zrcadlo: musíš {0}, jako předchozí hráč.
+182	Povolena je jen jedna karta navíc.
+183	Zdvojit
+184	Rozdělit
+185	{0} (přes)
+186	Tvoje bonusová karta
+187	S ní by tvoje ruka měla
+188	. Vezmi si ji, nebo ji odmítni.
+189	Jsi na tahu,
+190	Zbývá {0} {1}
+191	V tomhle kole máš Žolíka.
+192	na rozhodnutí
+193	Krádež:
+194	Tvoje ruka
+195	Vyber si oběť:
+196	Klepni na kartu, abys ji viděl.
+197	Klepni na jednu ze svých karet a vyměň ji za tuhle.
+198	Ruka hráče {0}
+199	svoje {0}
+200	svůj lok
+201	tajně rozdal {0}
+202	{0} tajně rozdává {1}
+203	Podej telefon hráči {0}. Ostatní se nedívají!
+204	Rozdat tajně
+205	rozdal: {0}
+206	rozdává svoje {0}…
+207	: nikdo nemůže dostat loky.
+208	Zbývá {0}
+209	Vše rozdáno
+210	O lok méně pro: {0}
+211	O lok více pro: {0}
+212	{0} rozdává {1}
+213	Potvrdit rozdání
+214	{0} je král/královna: nemůže dostat rozdané loky.
+215	{0} je chráněn Dámou: nemůže dostat rozdané loky.
+216	Rozdej vyhrané loky
+217	Tajně obdržené loky
+218	Nikdo neví, kdo mu dal loky: každý vidí jen, kolik jich dostal.
+219	Každý vidí, kdo mu dává loky.
+220	Rozdávání loků
+221	Viditelné
+222	Tajné
+223	Od: {0}
+224	Výzva
+225	Když vyhraješ, vybraný hráč vypije 10 loků.
+226	Jed
+227	Ať to dopadne jakkoli, vybraný hráč vypije 3 loky.
+228	Upír
+229	Když vyhraješ, vybraný hráč vypije navíc tvou sázku.
+230	Přepadení
+231	Když vyhraješ, každý hráč, který kolo prohrál, vypije 3 loky navíc.
+232	Dáma ♠
+233	Zruší tvou prohranou sázku a trest 10 a více loků z tohoto kola.
+234	Dáma ♥
+235	Na konci kola odečte 5 loků.
+236	Dáma ♦
+237	Zruší tvou prohranou sázku a pošle první trest z tohoto kola zpátky odesílateli.
+238	Dáma ♣
+239	Zruší tvou prohranou sázku a první trest z tohoto kola, pak dáš 5 loků jednomu hráči.
+240	Král ♠
+241	Při prohře: +10 loků.
+242	Král ♥
+243	Zdvojnásobí loky, které musíš v tomhle kole vypít.
+244	Král ♦
+245	Při prohře vybraný hráč vypije 5 loků.
+246	Král ♣
+247	Při prohře: vypiješ 10 loků a vybraný hráč 5.
+248	Když máš Blackjack a vyhraješ, dva vybraní hráči vypijí po 10 locích.
+249	Zázrak
+250	Když vyhraješ, v tomhle kole nepiješ ani lok.
+251	Král tabulky
+252	Když vyhraješ, vybraný hráč vypije 10 loků při své další prohře.
+253	Chaos
+254	Když vyhraješ, všichni ostatní hráči vypijí 5 loků.
+255	Prokletá karta, má hodnotu 3. Když prohraješ: 20 loků.
+256	Kluk · útok
+257	Dáma · obrana
+258	Král · trest
+259	Eso · legendární
+260	Prokletá karta
+261	Prokletý: +{0} při další prohře
+262	{0}: zrušeno Esem ♥ (Zázrak)
+263	{0}: vráceno tvou Dámou ♦
+264	{0} (vráceno Dámou ♦ hráče {1})
+265	{0}: zrušeno tvou Dámou ♦
+266	{0}: zrušeno tvou Dámou ♣
+267	Protiútok Dámy ♣
+268	{0}: zrušeno tvou Dámou ♠
+269	{0}: chrání před dalším trestem v tomhle kole
+270	Kletba Esa ♦
+271	Král ♠: prohra
+272	Karta BLACKOUT: prohra
+273	Král ♣: prohra
+274	Král ♣ hráče {0}
+275	Král ♦ hráče {0}
+276	Výzva Kluka ♦ hráče {0}
+277	Jed Kluka ♠ hráče {0}
+278	Upír Kluka ♥ hráče {0}
+279	Přepadení Kluka ♣ hráče {0}
+280	Chaos Esa ♣ hráče {0}
+281	Blackjack Esa ♠ hráče {0}
+282	Král tabulky hráče {0}
+283	{0}: tvoje prohraná sázka je zrušena
+284	Eso ♥ Zázrak: v tomhle kole žádný lok
+285	Dáma ♥: odečteno 5 loků
+286	Král ♥: loky zdvojnásobeny
+287	Proklet Esem ♦ hráče {0}: +10 při další prohře
+288	Kletba 10
+289	× {0} hráčů
+290	vybírá terč ({0})…
+291	Hráči: {0}
+292	{0}: vyber {1}.
+293	Potvrdit
+294	Síly k použití
+295	Tajné číslo:
+296	se stává králem/královnou: imunní vůči rozdaným lokům, dokud se nevrátí pravidlo 13.
+297	{0} vyhrává souboj a vymýšlí pravidlo na zbytek hry.
+298	Např.: zakázáno říkat „karta“
+299	Přidat
+300	Souboj nerozhodně: žádné nové pravidlo.
+301	pro tvou úroveň
+302	{0} je král/královna: imunní vůči rozdaným lokům. Tresty platí.
+303	Krupiér
+304	přetáhl
+305	Výsledky
+306	V tomhle kole nic
+307	Vypij {0}
+308	Rozdej {0}
+309	Pije
+310	Ruší
+311	Rozdává
+312	· skóre {0}
+313	· vypito {0} · rozdáno {1}
+314	Výhry: {0} · blackjacky: {2} · přetažení: {4}{6}
+315	Hotovo
+316	Krupiér má Blackjack!
+317	Krupiér má 21!
+318	Krupiér dostane na začátku jen jednu kartu a druhou si lízne po hráčích. Zdvojit jen na 9, 10 nebo 11. Když má krupiér Blackjack, zdvojené sázky propadají celé.
+319	Krupiér dostane 2 karty, jednu skrytou. Když má hned Blackjack, ukáže ho a kolo končí. Zdvojit na libovolné 2 karty.
+320	Pravidla blackjacku
+321	Americká
+322	Francouzská
+323	Rozdávání
+324	Karty jsou na stole. Prohlédněte si rozdání a spusťte kolo.
+325	Hrát kolo
+326	Blackjack krupiéra
+327	Krupiér má 21
+328	Krupiér hraje…
+329	Výsledky přicházejí…
+330	Táhne, dokud nemá aspoň 17.
+331	Zavřít
+332	Podej telefon:
+333	To jsem já, hraju
+334	Hráči
+335	Krupiér
+336	Jeho šťastná karta se odkryje na konci.
+337	Táhne, dokud nemá aspoň 17.{0}
+338	Zobrazit souhrn hry
+339	Změnit sázky
+340	Další kolo
+341	+ šťastná karta
+342	Hráči u stolu
+343	Jsi na řadě s krádeží.
+344	Někdo
+345	{0} ti dal {1} {1|one:lok|few:loky|many:loku|other:loků}
+346	Tajné rozdávání
+347	Rozdané loky
+348	Běžné
+349	Epické
+350	Legendární
+351	Rubové strany karet
+352	Sbírky karet
+353	Pozadí aplikace
+354	Růžový neon
+355	Laguna
+356	Hvězdná půlnoc
+357	Šachovnice
+358	Zlatý
+359	Neon
+360	Holografický
+361	Láva
+362	Svítání
+363	Obsidián
+364	Diamant
+365	Kasinová zelená
+366	Noční modrá
+367	Bordó
+368	Neonová fialová
+369	Leopard
+370	Galaxie
+371	Královská modrá
+372	Písek
+373	Rubín
+374	Břidlice
+375	Karbon
+376	Mramor
+377	Vlny
+378	Neonový obvod
+379	Slonovina
+380	Noc
+381	Máta
+382	Broskev
+383	Levandule
+384	Nebe
+385	Grand cru
+386	Párty
+387	Neon Club
+388	Casino Royal
+389	Polární záře
+390	Taneční zábava
+391	Tropická noc
+392	Hyperprostor
+393	Ohňostroj
+394	Hlubiny
+395	Světlušky
+396	Rozkvetlé třešně
+397	Neonová srdce
+398	Trofej
+399	Balíček Párty
+400	Balíček VIP Karty
+401	5 sběratelských karet s vyšší šancí na Epické a Legendární.
+402	Balíček VIP Předměty
+403	5 rubů karet nebo suken s vyšší šancí na Epické a Legendární.
+404	Balíček Sbírka
+405	5 jednotlivých sběratelských karet z 54 karet každé sady.
+406	Balíček Pozadí
+407	1 animované pozadí aplikace, které změní vzhled celé hry.
+408	srdce
+409	kříže
+410	Eso
+411	Kluk
+412	Dáma
+413	Král
+414	Žolík {0}
+415	{1} {0}
+416	Novinky: {0}
+417	Odměny k vyzvednutí: {0}
+418	Novinky v obchodě
+419	tyto balíčky ({0})
+420	Chybí ti {0} mincí na: {1}. Hraj kola a vydělej si je.
+421	{0} z {1}
+422	Sady karet
+423	Pozadí
+424	Tvůj styl
+425	sbírky
+426	{0} / {1} předmětů
+427	Sada se odemkne, když máš všech jejích 54 karet (52 + 2 žolíci). Nasbírané karty:
+428	Nové
+429	Nasazeno
+430	Nasadit
+431	Za 50 medailí z úspěchů
+432	V balíčku Pozadí
+433	Jen v balíčcích
+434	Balíčky nebo denní nabídka
+435	Sbírka
+436	Otevírej balíčky
+437	Ještě
+438	{0|one:karta|few:karty|many:karty|other:karet} k nalezení
+439	Skrýt karty
+440	Zobrazit karty ({0})
+441	Základní sada, vždy k dispozici
+442	(min. {0} hráčů)
+443	V každém kole PARTY se vylosuje jedno z těchto pravidel. Přidá se k pravidlům klasického blackjacku.
+444	Pravidla
+445	Balíčky: {0}
+446	Denní nabídky
+447	Ještě {0} h {1}
+448	🎁 Otevřít zdarma ({0})
+449	{0} zdarma
+450	Otevřít{0}
+451	Počet balíčků
+452	animované pozadí
+453	{0} % Legendární
+454	Na dokončení tvých sad
+455	Ruby, sukna nebo karty
+456	★ Doporučený balíček
+457	Šance na předmět
+458	Párty / Sbírka
+459	Duplikát na mince
+460	Všechny podrobnosti
+461	V balíčku Párty má každý předmět šanci 1 ku 2, že bude sběratelskou kartou. VIP Karty dává jen karty, VIP Předměty jen ruby karet a sukna. Balíček Pozadí dává jen pozadí aplikace (Vzácné 50 %, Epické 40 %, Legendární 10 %). Sada karty se losuje ze sbírek její vzácnosti: {0}. Duplicitní karta: +{1} až +{2} mincí. Předmět, který už máš, se promění v mince. Všechno je jen kosmetické: žádná výhoda ve hře.
+462	Už je tvoje
+463	Ruby
+464	Nové nabídky za {0} h {1}
+465	4 předměty v přímém prodeji, každý den jiné. Legendární jsou jen v balíčcích.
+466	Ještě {0} {0|one:karta|few:karty|many:karty|other:karet} do odemčení sady
+467	Zobrazit karty
+468	Každá sada se odemkne, když máš všech jejích 54 karet: 52 karet a 2 žolíky. Karty získáváš po jedné v balíčcích.
+469	Koupit · {0}
+470	Sada kompletní!
+471	Duplikát · +{0}
+472	Nová · {0}/{1}
+473	Sada {0}
+474	Duplikát · +{0} mincí
+475	Nové!
+476	Sbírka kompletní: sada {0} je odemčená!
+477	Otevírání balíčku
+478	Zůstatek: {0}
+479	← Zpět
+480	Obchod
+481	Vydělávej mince postupem na vyšší úroveň: každá úroveň přinese mince a každých 5 úrovní dostaneš balíček Párty zdarma. Virtuální mince, žádné skutečné peníze.
+482	Chybí ti {0} mincí na „{1}“.
+483	{0}{1} mincí
+484	Odehraná kola v Klasice bez alkoholu: {0}. Zůstatek: {3} mincí.
+485	🏆 {0} vyhrává!
+486	Odehraná kola v Klasice bez alkoholu: {0}, body: {1}.
+487	Nejlepší skóre
+488	Největší šťastlivec
+489	Král Blackjacku
+490	Tvoje bilance
+491	Pořadí (nejvíc bodů nahoře)
+492	Mince
+493	Body
+494	Hrát znovu
+495	Hrát znovu se stejnými hráči
+496	Konec hry
+497	Kola: {0}
+498	Hráč
+499	Výhry
+500	Zpět do menu
+501	Všechna pravidla už padla 2krát.
+502	Největší žízeň
+503	vypitý lok
+504	vypité loky
+505	Nejštědřejší
+506	rozdaný lok
+507	rozdané loky
+508	Šampion přetažení
+509	Bilance večera
+510	Odehraná kola v režimu {1}: {0}.{2}
+511	Pořadí (nejméně vypitých loků nahoře)
+512	Vypito
+513	Rozdáno
+514	Hrát
+515	Žebříček
+516	Profil
+517	Navigace
+518	Cíl
+519	Mít ruku blíž k 21 než krupiér, aniž bys 21 překročil. Každý hráč hraje proti krupiérovi, ne proti ostatním hráčům.
+520	Hodnota karet
+521	2 až 10
+522	: jejich hodnota.
+523	Kluk, Dáma, Král
+524	: 11, nebo 1, pokud by 11 přesáhlo 21. Ruka zobrazená jako „7/17“ může ještě platit tak i tak.
+525	Průběh kola
+526	Každý hráč vsadí loky.
+527	Každý dostane 2 odkryté karty. Podle amerických pravidel dostane krupiér 2, z toho jednu skrytou. Podle francouzských jen jednu a druhou si lízne po hráčích.
+528	Každý hráč hraje, až je na řadě. Má 20 sekund na rozhodnutí, jinak automaticky stojí.
+529	Krupiér otočí skrytou kartu a táhne, dokud nemá aspoň 17. Na 17 a víc přestane.
+530	Každá ruka se porovná s rukou krupiéra.
+531	Tahy
+532	: vzít další kartu. Táhnout můžeš, kolikrát chceš.
+533	: nechat si ruku a ukončit tah.
+534	: jen se 2 kartami (podle francouzských pravidel při součtu 9, 10 nebo 11). Sázka se zdvojí, dostaneš přesně jednu kartu a tah končí.
+535	: se 2 kartami stejné hodnoty. Stanou se z nich 2 ruce, každá s počáteční sázkou. Jen jedno rozdělení za kolo. Dvě rozdělená esa dostanou každé jednu kartu a pak stojí.
+536	Výsledky
+537	: eso a karta za 10 jako první 2 karty. Porazí všechno kromě Blackjacku krupiéra. Po rozdělení není 21 Blackjack.
+538	: překročení 21. Ruka hned prohrává, i když krupiér pak taky přetáhne.
+539	: blíž k 21 než krupiér, nebo krupiér překročí 21.
+540	: krupiér je blíž k 21.
+541	: stejný součet jako krupiér.
+542	Americká pravidla: když je odkrytá karta krupiéra eso nebo za 10 a má Blackjack, hned ho ukáže a kolo končí.
+543	Francouzská pravidla: až na konci se ví, jestli má krupiér Blackjack. Pokud ano, zdvojené nebo rozdělené sázky propadají celé.
+544	Americká, nebo francouzská
+545	: skrytá karta krupiéra, kontrola Blackjacku, zdvojení na libovolné 2 karty.
+546	: jen jedna karta pro krupiéra na začátku, zdvojení jen při součtu 9, 10 nebo 11.
+547	Hostitel vybírá při spuštění hry.
+548	Loky
+549	Prohra nebo přetažení
+550	Vypiješ svou sázku
+551	Rozdáš svou sázku
+552	Rozdáš dvojnásobek
+553	Nic
+554	Zdvojená ruka
+555	Všechno se počítá dvakrát
+556	Sázka od 1 do {0} loků, určuje hostitel. Karty jdou z boxu s {1} sadami po 52 kartách, znovu zamíchaného, když zbývá méně než čtvrtina.
+557	BLACKOUT (jedinečná 3)
+558	(dočasná síla)
+559	Kluci · útok
+560	Dámy · obrana (platí v kole, kdy je máš)
+561	Králové · trest
+562	Esa · legendární
+563	loky na ruku
+564	lok na ruku
+565	Prohra: vypiješ svou sázku. Výhra: rozdáš ji. Blackjack: rozdáš dvojnásobek. Remíza: nic.
+566	Denní výzvy
+567	Načítání…
+568	🥤 Bez alkoholu: hraješ sám se svými skutečnými mincemi ({0}). Sázku volíš v každém kole před rozdáním.
+569	🍺 Verze s alkoholem: hrajeme o loky. Změň to v Nastavení.
+570	Sázka každého hráče
+571	Výhra: ×2. Blackjack: ×2,5. Remíza: vráceno. Prohra: přijdeš o sázku.
+572	Počet kol
+573	Hrát sólo
+574	Start · {0} {0|one:hráč|few:hráči|many:hráče|other:hráčů}
+575	Balíček 210 karet: 4 sady, z toho 32 speciálních karet (po 2 kusech každého Kluka, Dámy, Krále a Esa) a 2 prokleté karty BLACKOUT, tedy 34 speciálních karet. Speciální karty padají jen mezi první 2 karty každého hráče. Síly platí na konci kola.
+576	Zobrazit 17 speciálních karet (×2)
+577	V každém kole se vylosuje speciální pravidlo, z 26. Kola jedou bez omezení.
+578	Zobrazit 26 pravidel
+579	Klasický blackjack
+580	Nastavení
+581	Výchozí sázka (určuje hostitel)
+582	Maximální sázka: {0} loků. 20 sekund na rozhodnutí v každém tahu.
+583	Sólo · {0}
+584	Hraješ se svými mincemi: {0}
+585	{0} {0|one:hráč|few:hráči|many:hráče|other:hráčů}
+586	Upravit
+587	🍺 Jen s alkoholem
+588	🪙 Tvoje mince ve hře
+589	1 až 6 hráčů
+590	🥤 I bez alkoholu
+591	Vyber režim
+592	Nejhranější
+593	Šílené pravidlo každé kolo. 26 pravidel k objevení.
+594	2 až 6 hráčů
+595	Loky
+596	Pro začátek
+597	KLASIKA
+598	Skutečný blackjack, počet kol podle chuti.
+599	34 karet se silami zamíchaných v balíčku. Pozor na prokleté karty.
+600	Tvůj profil, úroveň {0}
+601	Blackjack na večery s přáteli
+602	Kde hrát
+603	Na tomhle telefonu
+604	Online
+605	{0} · změnit
+606	Virtuální mince, žádné skutečné peníze. Nadměrné pití alkoholu škodí zdraví, pij s mírou.
+607	Ty
+608	Jméno hráče {0}
+609	Odebrat: {0}
+611	+ Přidat hráče
+612	Jsi hráč 1 se jménem ze svého profilu. Přidej až 5 přátel: pořadí v seznamu je pořadí hry u stolu.
+613	PARTY se hraje s alkoholem. Změň to v Nastavení, abys ji mohl hrát.
+614	BLACKOUT se hraje s alkoholem. Změň to v Nastavení, abys ho mohl hrát.
+615	Tvůj přístup neumožňuje hrát online. Požádej majitele BLACKOUT o přístup přispěvatele.
+616	Online hra tu pro tento účet není dostupná.
+617	Na této stránce je otevřeno příliš mnoho místností. Zkus to za chvíli.
+618	Teď se nedá připojit. Zkus to za chvíli.
+619	Hostitel
+620	Kód místnosti má 4 znaky.
+621	Zadej své jméno, abys mohl hrát.
+622	Hostitel zavřel místnost.
+623	Žádná místnost s kódem {0}. Zkontroluj kód a jestli má hostitel otevřený BLACKOUT.
+624	{0} krade kartu…
+625	Na tahu je {0}, na svém telefonu.
+626	Čekáme na hostitele…
+627	Odejít
+628	Online · {0}
+629	Odpojeno
+630	Ty · úr. {0}
+631	Úr. {0}
+632	Pozvat přítele
+633	Pozvat
+634	Volno
+635	Šílené pravidlo každé kolo
+636	Skutečný blackjack
+637	34 karet se silami
+638	loky
+639	lok
+640	Režim
+641	Herní režim
+642	1 pravidlo na kolo
+643	Kola: {0}
+644	francouzská
+645	americká
+646	Nastavení hostitele
+647	{0} {1} na ruku
+648	Pravidla: {0}
+649	↗ Sdílet odkaz
+650	⧉ Kopírovat
+651	🌍 Veřejná místnost
+652	🔒 Soukromá místnost
+653	Viditelná mezi veřejnými hrami
+654	Jen s kódem nebo odkazem
+655	Čekáme na hráče…
+656	Start · hráči: {0}
+657	Čekáme, až hostitel spustí hru
+658	Místnost
+659	Kód místnosti
+660	Kód {0}
+661	✓ Pozváno
+662	Zatím nemáš přátele. Přidej je v záložce Social nebo jim pošli odkaz na místnost.
+663	Pošli kód místnosti přátelům: zvolí „Online“ a pak „Připojit se“.
+664	Tvoji přátelé
+665	Pozvat přátele
+666	Nebo sdílej místnost
+667	⧉ Kopírovat kód
+668	Zrušit
+669	Místnost {0}
+670	Připojování…
+671	Hledáme místnost {0}. Nech tuhle stránku otevřenou.
+672	Vytvořit místnost
+673	Dostaneš kód ke sdílení
+674	Připojit se
+675	S kódem hostitele
+676	Každý hraje na svém telefonu · až 6 hráčů v místnosti
+677	Připoj se k otevřené hře
+678	Otevři veřejnou hru
+679	{0} z 6
+680	Teď nejsou žádné otevřené hry.
+681	Spusť „Rychlou hru“: ostatní hráči se budou moct připojit.
+682	Rychlá hra
+683	Online: {0}
+684	Veřejné hry
+685	Otevřené: {0}
+686	Veřejná místnost otevřena: hráči se k tobě můžou připojit
+687	Tvoje jméno
+688	Režim a sázku vybereš v místnosti.
+689	Vytváření…
+690	Vytvořit místnost
+691	Připojit se k místnosti
+692	Online hra tu není dostupná. Otevři BLACKOUT v claude.ai, přihlášený ke svému účtu.
+693	Tento režim se hraje s alkoholem. Změň to v Nastavení.
+694	Kód zkopírován
+695	Kód: {0}
+696	Zelenáč
+697	Štamgast
+698	Pařmen
+699	Bavič
+700	Pilíř večírku
+701	Král/Královna stolu
+702	Mistr 21
+703	Legenda BLACKOUT
+704	Hra
+705	Odehrané hry
+706	Odehraná kola
+707	Vítěz
+708	Vyhrané ruce
+709	Blackjack!
+710	Moc chamtivý
+711	Vyhrané zdvojené ruce
+712	Žíznivec
+713	Vypité loky
+714	Štědrý
+715	Online pařmen
+716	Online hry
+717	Král párty
+718	Odehrané hry PARTY
+719	Odehrané hry BLACKOUT
+720	Otvírač balíčků
+721	Otevřené balíčky
+722	Sběratel
+723	Vlastněné ruby, sukna a pozadí
+724	Kompletní sady
+725	Kompletní sady karet
+726	Dekoratér
+727	Vlastněná pozadí aplikace
+728	Úroveň
+729	Úroveň účtu
+730	Malý zázrak
+731	Vyhraj ruku s 5 a více kartami
+732	Přeživší
+733	Vyhraj kolo BLACKOUT s prokletou kartou v ruce
+734	Dvojitý Blackjack
+735	Udělej 21 ze 2 karet na obou rukou po rozdělení
+736	Cesta kolem světa
+737	Uviď všech 26 pravidel PARTY
+738	Nedotknutelný
+739	Odehraj 10 kol v řadě bez prohrané ruky
+740	Parta přátel
+741	Odehraj online hru se 6 hráči
+742	Stříbro
+743	Zlato
+744	Platina
+745	{0} {1} · +{2} mincí{3}
+746	Pozadí Trofej odemčeno
+747	Medaile: {0}. Exkluzivní pozadí je ve tvé sbírce
+748	Úspěchy
+749	Odemčené úspěchy: {0}!
+750	Tvoje dřívější hry se počítají · +{0} mincí
+751	{0} · +2 000 mincí + 1 balíček zdarma
+752	Speciální úspěch
+753	Úspěch odemčen · {0}
+754	Vyber obrázek (fotku, snímek obrazovky…).
+755	Profilová fotka aktualizována
+756	Tuhle fotku nejde na tomto telefonu uložit.
+757	Obrázek se nepodařilo načíst. Zkus jinou fotku.
+758	Tvoje přezdívka
+759	Změnit přezdívku
+760	Změnit fotku
+761	Přidat fotku
+762	Změnit
+763	Fotka
+764	Odebrat
+765	Barva {0}
+766	Maximální úroveň
+767	+ Balíček Párty
+768	na úroveň {0} ·
+769	🎁 Balíček
+770	👑 Titul
+771	Prohrané ruce
+772	Vyhrané mince
+773	Barva avatara
+774	+{0} XP za kolo · +{1} za vyhranou ruku · +{2} za Blackjack
+775	Statistiky
+776	🍺 S
+777	🥤 Bez
+778	hry
+779	výhry
+780	blackjacky
+781	Tituly
+782	Chystáš se odhlásit. Tvůj postup zůstane uložený v účtu: po přihlášení ho najdeš. Tento telefon začne s novým profilem.
+783	Odhlásit se
+784	Přihlášen jako
+785	Tvůj postup je uložený v účtu. Přihlas se stejným e-mailem na jiném telefonu a najdeš ho tam.
+786	Tvůj současný profil, mince a sbírka se propojí s tímto účtem.
+787	Postup uložený v tomto účtu nahradí ten z tohoto telefonu.
+788	Moment…
+789	Vytvořit můj účet
+790	Přihlásit se
+791	ty@email.cz
+792	E-mail
+793	Heslo (min. 6 znaků)
+794	Heslo
+795	Zatím je tvůj postup vázaný na tento telefon. Vytvoř si účet se svým e-mailem a najdeš ho na jakémkoli telefonu.
+796	Vytvořit účet
+797	Už mám účet
+798	Můj účet
+799	Špatný e-mail nebo heslo.
+800	Účet s tímto e-mailem už existuje: zvol „Už mám účet“.
+801	Heslo je moc krátké: minimálně 6 znaků.
+802	Neplatná e-mailová adresa.
+803	Server vyžaduje potvrzení e-mailem: v Supabase je potřeba vypnout „Confirm email“.
+804	Příliš mnoho pokusů: zkus to znovu za pár minut.
+805	Teď se nedá připojit. Zkontroluj připojení k internetu.
+806	Odhlášeno. Tento telefon začíná s novým profilem.
+807	Účet vytvořen! Tvůj postup je teď propojený s {0}.
+808	Přihlášeno! Vítej zpátky, {0}.
+809	Neúplný kód: začátek kódu je poškozený.
+810	Neúplný kód: na konci chybí {0} {0|one:znak|few:znaky|many:znaku|other:znaků}. Zkopíruj celý kód znovu.
+811	Tento kód neobsahuje účet BLACKOUT.
+812	Kód se při kopírování poškodil. Zkopíruj ho znovu celý.
+813	Starý neúplný kód. Na druhém zařízení znovu otevři hru a dej znovu „Odeslat můj účet“, dostaneš nový, kratší kód.
+814	Tohle není kód BLACKOUT. Musí začínat „BLK2:“.
+815	Abys našel svůj profil, mince a sbírku na jiném telefonu nebo mezi aplikací a claude.ai.
+816	Odeslat můj účet
+817	Obnovit účet
+818	Vytváření kódu…
+819	1. Zkopíruj tento kód. 2. Na druhém zařízení jdi do Profilu, „Obnovit účet“, a vlož ho. Profilová fotka se nepřenáší.
+820	Kód tvého účtu
+821	Kopírovat kód
+822	Účet nalezen: {0}
+823	Úroveň {0} · {1} mincí
+824	Nahradí profil na tomto telefonu ({0}).
+825	Nahradit
+826	Obnovit
+827	Vlož sem kód zkopírovaný z druhého zařízení (Profil, „Odeslat můj účet“).
+828	Kód k vložení
+829	Přenést můj účet
+830	Na tomto zařízení nejde kód vytvořit.
+831	Kód zkopírován. Vlož ho na druhém zařízení.
+832	Automatické kopírování tu nejde: podrž prst na kódu, „Vybrat vše“ a pak „Kopírovat“.
+833	Účet obnoven! Vítej zpátky, {0}.
+834	Pozadí Trofej odemčeno 🏆
+835	Exkluzivní pozadí „Trofej“ za {0} medailí
+836	Medaile: {0} z {2}
+837	Vše
+838	Speciální
+839	K odemčení
+840	Hotovo ✓
+841	+{0} mincí{1}
+842	Odemčeno ✓
+843	{0} / {1} pravidel viděno
+844	Ještě ne
+845	Speciální
+846	+2 000 mincí + balíček
+847	← Profil
+848	Kód přítele vypadá jako ABCD-1234.
+849	Žádný hráč s tímto kódem.
+850	To je tvůj vlastní kód 😄
+851	Už jste přátelé.
+852	Žádost už byla odeslána, čeká se na odpověď.
+853	Tohoto hráče nejde přidat.
+854	Pomalu! Chvilku počkej, než pošleš další zprávy.
+855	Social ještě není na serveru zapnutý.
+856	Teď se nedá připojit.
+857	Ve hře {0}
+858	V místnosti
+859	🎲 {0} tě zve ke hře
+860	Včera
+861	v {0}
+862	{0}
+863	Viděn {0}
+864	Offline
+865	Přátelé
+866	Zprávy
+867	Vytvoř si účet
+868	Abys mohl přidávat přátele a chatovat, potřebuješ účet se svým e-mailem: přátelé tě najdou na jakémkoli telefonu.
+869	Vytvořit můj účet (Profil)
+870	Social není dostupný
+871	Zkusit znovu
+872	Úr. {0} · chce tě přidat
+873	Přijaté žádosti · {0}
+874	{0} · Úr. {1}
+875	Napsat: {0}
+876	Zatím nemáš přátele: sdílej svůj kód nebo zadej kód kamaráda.
+877	Žádost odeslána
+878	Čeká · {0}
+879	Zablokován
+880	Odblokovat
+881	Zablokovaní · {0}
+882	Tvůj kód přítele
+883	Sdílet
+884	Kód přítele (např. ABCD-1234)
+885	Kód přítele
+886	Přátelé · {0}
+887	Ty:
+888	🎲 Pozvánka · místnost {0}
+889	Žádné zprávy
+890	Otevři seznam přátel a klepni na 💬, abys kamarádovi napsal.
+891	🍺 Žízniví
+892	🎁 Štědří
+893	Kdo z tvých přátel vypil nejvíc
+894	Kdo z tvých přátel rozdal nejvíc
+895	Nejlepší výhry bez alkoholu mezi přáteli
+896	Zatím žádní přátelé
+897	Přidej přátele v záložce Přátelé a porovnejte se.
+898	🎲 Pozvat
+899	⋯ Možnosti
+900	vyhrané ruce
+901	Jeho styl
+902	Jeho nejhezčí předměty
+903	Sbírka: {0} z {1} předmětů
+904	{0} musí znovu otevřít aplikaci, aby se tu ukázal celý profil.
+905	← Přátelé
+906	Úroveň {0} · {1}
+907	💬 Napsat
+908	Pozval jsi
+909	{0} tě zve
+910	· {0}/6 hráčů
+911	Připojit se k místnosti {0}
+912	🎲 Pozvánka ke hře
+913	{0} v místnosti {1}{2}
+914	· Přečteno
+915	🎲 Pozvat do mé místnosti
+916	Odebrat z přátel
+917	Zablokovat
+918	Nahlásit
+919	Jste přátelé: pozdrav 👋
+920	Odeslat {0}
+921	Zpět
+922	Možnosti
+923	Napiš zprávu…
+924	Zpráva
+925	Odeslat
+926	Přidej si mě v BLACKOUT 🃏 Můj kód přítele: {0} https://lecureurl-max.github.io/blackout/
+927	Kód zkopírován: vlož ho do zprávy kamarádovi.
+928	Tvůj kód: {0}
+929	Teď jsi přítel s: {0}!
+930	Žádost odeslána: {0}.
+931	Nový přítel přidán!
+932	Klepni znovu na „Odebrat z přátel“ pro potvrzení.
+933	Klepni znovu na „Zablokovat“ pro potvrzení: už ti nebude moct psát.
+934	Hráč zablokován.
+935	Nahlášeno z konverzace
+936	Díky, hráč byl nahlášen.
+937	Nejdřív vytvoř online místnost a pak z ní pozvi přátele.
+938	Pozvánka odeslána!
+939	Už jsi v místnosti.
+940	Přidej se k mé hře BLACKOUT 🃏 (místnost {0}): {1}
+941	Odkaz zkopírován: vlož ho do zprávy
+942	Kód místnosti: {0}
+943	Vyhraj 3 ruce
+944	Vyhraj 6 rukou
+945	Udělej Blackjack
+946	Odehraj 10 kol
+947	Odehraj hru BLACKOUT
+948	Odehraj hru PARTY
+949	Odehraj online hru
+950	Rozdej 10 loků
+951	Otevři balíček
+952	Vyhraj zdvojenou ruku
+953	Pokoušej štěstí: přetáhni 2krát
+954	Vyhraj 200 mincí v blackjacku
+955	Vyhraj 1 000 mincí v blackjacku
+956	Vyhraj 3 ruce bez alkoholu
+957	Vyhraj 6 rukou bez alkoholu
+958	Udělej Blackjack bez alkoholu
+959	Odehraj hru bez alkoholu
+960	Odehraj 3 hry bez alkoholu
+961	Odehraj 10 kol bez alkoholu
+962	K vyzvednutí: {0}
+963	Denní výzvy · {0}/3
+964	{0} 🔥 Série: {1} {1|one:den|few:dny|many:dne|other:dní}
+965	✓ Vyzvednuto
+966	Denní dárek vyzvednut. Vrať se zítra a pokračuj v sérii!
+967	Vyzvednout denní dárek
+968	Balíček Párty vyzvednut ✓
+969	Balíček Párty zdarma, když vyzvedneš všechny 3
+970	Dárek za přihlášení · 🔥 {0} {0|one:den|few:dny|many:dne|other:dní} v řadě
+971	Bonus: všechny 3 výzvy
+972	Výzvy se mění každý den o půlnoci. Když vynecháš den, série začne znovu od 1.
+973	🔥 Den {0}: +{1} mincí{2}
+974	🎯 Výzva splněna: +{0} mincí
+975	🎁 Všechny 3 výzvy splněny: balíček Párty zdarma!
+976	Jak chceš hrát?
+977	Jak hraješ?
+978	Kdykoli to můžeš změnit v Nastavení.
+979	S alkoholem
+980	Párty hra: pije se a rozdávají se loky. PARTY, BLACKOUT a Klasika. Jen pro dospělé, pij s mírou.
+981	Bez alkoholu
+982	Blackjack o body pro každého: vyhrávej body, prohrávej je, šplhej v žebříčku bez alkoholu.
+983	+{0} úrovní během hry
+984	Nový titul: {0}
+985	Balíčky Párty zdarma: {0}
+986	Balíček Párty zdarma
+987	Nová úroveň
+988	Konec hry · nová úroveň
+989	Úroveň {0}
+990	Super
+991	Profil obnoven z tvého účtu
+992	+100 000 000 mincí a všechny sbírky odemčené
+993	Přidáno +100 000 mincí
+994	Tvoje skóre se neposílá: tvůj přístup k BLACKOUT je jen pro čtení. Požádej majitele o přístup přispěvatele.
+995	Žebříček je teď plný.
+996	Tvoje skóre se nepodařilo odeslat. Odešle se v dalším kole.
+997	Nejštědřejší
+998	{0} d {1} h
+999	+ balíčky: {0}
+1000	🏆 Odměny pro top 3 týdne
+1001	Reset v pondělí · ještě {0}
+1002	Týdenní žebříček · {0}
+1003	{0}. místo v týdnu!
+1004	+{0} mincí a balíčky zdarma: {1}
+1005	mince
+1006	Žízniví
+1007	Už jen jedno místo od stupně vítězů
+1008	{0} {1} od stupně vítězů
+1009	Tvoje pozice
+1010	Zatím nezařazen
+1011	Musíš se dostat do top 100
+1012	· ty
+1013	Úr. {0}{1}
+1014	🌍 Svět
+1015	👥 Mezi přáteli
+1016	Týden
+1017	Celkově
+1018	Žebříček není dostupný
+1019	Online žebříček tu není dostupný. Otevři BLACKOUT v claude.ai, přihlášený ke svému účtu.
+1020	Připojování k žebříčku…
+1021	Žebříček teď neodpovídá. Zkus to později.
+1022	Načítání žebříčku…
+1023	Zatím nikdo není zařazen
+1024	Odehraj kolo a objevíš se v žebříčku.
+1025	Žebříček nemusí být aktuální.
+1026	Loky vypité od začátku
+1027	Mince vyhrané v blackjacku, po odečtení ztrát
+1028	· konec za {0}
+1029	Zobrazit ruku hráče {0}
+1030	hraje
+1031	Obrácené pořadí hry (pravidlo 02)
+1032	Vymyšlená pravidla: {0}
+1033	Pravidlo {0}
+1034	TÁHNOUT
+1035	Na tahu je {0}…
+1036	Tvoje ruka skončila.
+1037	Na tahu: {0}
+1038	Všichni odehráli
+1039	Kolo skončilo
+1040	KRUPIÉR TÁHNE DO 17
+1041	Ostatní hráči
+1042	Zapnutá
+1043	Vypnutá
+1044	Hlasitost hudby
+1045	Zapnuté
+1046	Vypnuté
+1047	Zvuk
+1048	Hudba v pozadí
+1049	Zvukové efekty
+1050	Vyzkoušet zvuk
+1051	Žádný zvuk? Zesil telefon. Na iPhonu vypni i tichý režim (přepínač na boku).
+1052	Nedá se připojit. Zkontroluj připojení k internetu a zkus to znovu.
+1053	Abys našel svůj profil, mince a sbírku na jiném telefonu.
+1054	Žebříček potřebuje připojení k internetu. Zkus to znovu, až budeš online.
+1055	nikdo nemohl dostat
+1056	hráč
+1057	3 náhodné předměty.
+1058	tento balíček
+1059	body na ruku
+1060	bod na ruku
+1061	+ 1 balíček zdarma
+1062	a balíček zdarma
+1063	mincí
+1064	táhnout
+1065	stát
+1066	pozadí
+1067	pozadí
+1068	karet
+1069	předmětů
+1070	kol
+1071	kolo
+1072	bodů
+1073	bod
+1074	fotka
+1075	včera
+1076	Vymyšlená pravidla (zapomenutí = 3 loky)
+1077	Normální blackjack, ale 34 karet má sílu: po 2 kusech od každé ze 17 speciálních karet. Síla patří hráči, který má kartu v ruce na konci kola. Speciální karty krupiéra nemají účinek. Trest = loky, které pochází ze síly. Speciální karty padají jen mezi první 2 karty hráčů, nikdy při tažení ani krupiérovi. Nejde mít v jedné ruce Dámu (obrana) a Kluka (útok).
+1078	{0}, speciální karta {1}
+1079	VIP Karty
+1080	VIP Předměty
+1081	Karty
+1082	Předměty
+1083	{0} a {1}

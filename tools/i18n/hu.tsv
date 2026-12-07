@@ -1,0 +1,1082 @@
+1	{0}. játékos
+2	Nyelv
+3	1. játékos
+4	2. játékos
+5	3. játékos
+6	{0} pont
+7	{0} korty
+8	{0}{1} pont
+9	Pontokra játszunk: nyerés +a téted, Blackjack +a dupla, vesztés −a téted. A legjobb pontszám nyer.
+10	Kortyokra játszunk: ha veszítesz, megiszod a tétedet, ha nyersz, kiosztod.
+11	Játékverzió
+12	🍺 Alkohollal
+13	🥤 Alkohol nélkül
+14	Tilos megnézni
+15	Az első lapod előtted rejtve van. A többiek látják. Játssz úgy, hogy nem ismered.
+16	A fordítás
+17	A játéksorrend megfordul, amíg ez a szabály vissza nem tér és vissza nem fordítja.
+18	A sorrend mostantól fordított
+19	A sorrend újra a régi
+20	Bónuszlap
+21	Egy játékos személyes bónuszlapot kap. Elfogadhatja vagy elutasíthatja.
+22	Bónuszlap neki: {0}
+23	Az osztó dönt
+24	Az osztó választ Lapot vagy Megállást egy véletlen játékos helyett. 17 alatt lapot kér.
+25	Érintett játékos: {0}
+26	Közös lap
+27	Minden játékos ugyanazt a második lapot kapja.
+28	A csere
+29	Két játékos kezet cserél, anélkül hogy tudnák, mi van benne.
+30	Csere: {0}
+31	Csak egy lap
+32	Minden játékos csak egy plusz lapot kérhet.
+33	A célpont
+34	Ha egy másik játékos legyőzi az osztót, a célpont iszik 5 kortyot.
+35	Célpont: {0}
+36	Dupla vagy semmi
+37	Minden játékos köteles duplázni a tétjét. Vesztés: duplát iszik. Nyerés: duplát oszt ki.
+38	Tükör
+39	Minden játékosnak meg kell ismételnie az előző játékos első lépését: Lap vagy Megállás.
+40	A kihívás
+41	A kisorsolt játékosnak le kell győznie az osztót. Ha nem sikerül: 10 korty.
+42	Kihívott: {0}
+43	A párbaj
+44	Két játékos megmérkőzik. A győztes kitalál egy szabályt, ami a játék végéig él. Aki elfelejti: 3 korty.
+45	Párbaj: {0} – {1}
+46	Az asztal királya / királynője
+47	A kör legjobb játékosa király vagy királynő lesz: védett a kiosztott kortyok ellen, a büntetések ellen nem. Uralkodása addig tart, amíg ez a szabály vissza nem tér.
+48	Jelenlegi király/királynő: {0}
+49	A lopás
+50	A tolvajok kiválasztanak egy áldozatot, megnézik az egyik lapját, és kicserélik a sajátjukra.
+51	Tolvajok
+52	Tolvaj
+53	A meglepetés
+54	Kisorsolnak egy titkos számot 5 és 21 között. Az első két lapod pontos összege: 8 korty kiosztásra. Egy pont eltérés: 3.
+55	A szomszéd
+56	Nyersz: a bal oldali szomszédod (a következő játékos) iszik 3 kortyot. Veszítesz: iszol 1 kortyot. Döntetlen: semmi.
+57	A dzsóker
+58	Két játékos Dzsókert kap: körönként egyszer érvényteleníthetnek egy húzott lapot.
+59	Dzsókerek: {0}
+60	A paktum
+61	Két játékos szövetkezik. Ha mindketten legyőzik az osztót: fejenként 4 kortyot oszthatnak ki.
+62	Paktum: {0}
+63	A vadász
+64	A vadász kiválaszt egy célpontot. Ha a vadász nyer: a célpont iszik 3 kortyot. Ha veszít: ő iszik 3 kortyot.
+65	Vadász: {0}
+66	Az utolsó remény
+67	A kijelölt játékos nyer: a körben megivott összes korty törlődik. Veszít: duplázódnak.
+68	Utolsó remény: {0}
+69	A visszavágó
+70	Minden játékos választ egy ellenfelet. Összevetik az eredményeket: a vesztes iszik 3 kortyot.
+71	A rejtett játékos
+72	A rejtett játékos lapjai a többiek számára láthatatlanok. Fogadjatok a győzelmére vagy a vereségére. Jó tipp: 2 kiosztásra. Rossz: 2 meginni.
+73	Rejtett játékos: {0}
+74	A visszaszámlálás
+75	5 másodperc, hogy válassz Lap vagy Megállás között. Lejárt az idő: automatikus Megállás.
+76	A rivális
+77	Legjobb pontszám 21 túllépése nélkül. A vesztes iszik 4 kortyot. Döntetlen: semmi.
+78	Rivális: {0}
+79	Az osztó szerencséje
+80	Az osztó kap egy plusz rejtett lapot, amit a kör végén felfednek és hozzáadnak az összegéhez.
+81	A szemközti szomszéd
+82	Egy játékos választ egy ellenfelet. Csak az első két lap számít. A vesztes iszik 3 kortyot.
+83	Ellenfelet választ: {0}
+84	{0} és {1} kezet cseréltek.
+85	Az osztónak Blackjackje van.
+86	{0}: ez a kéz elveszett
+87	Tökéletes kéz!
+88	Pont 21!
+89	A kéz véget ért
+90	Tovább
+91	a következő játékos előtt
+92	Dupla vagy semmi: a tét {0}-ra nőtt.
+93	Dzsóker felhasználva: az utolsó lap érvénytelen.
+94	Lap
+95	Megállok
+96	Az osztó döntött: {0} ({1}).
+97	({0}. kéz)
+98	Nyert kéz
+99	Vesztes kéz
+100	Blackjack: duplázott tét{0}
+101	Nyert kéz{0}
+102	Vesztes kéz{0}
+103	Besokallt{0}
+104	A kihívás nem sikerült
+105	Meglepetés: pontos összeg ({0})
+106	Meglepetés: egy pont eltérés ({0})
+107	{0} szomszédja
+108	A szomszéd: vesztes kéz
+109	A paktum sikerült
+110	Levadászta: {0}
+111	A vadász mellélőtt
+112	Elvesztett visszavágó
+113	Jó tipp a rejtett játékosra
+114	Rossz tipp a rejtett játékosra
+115	Rivális legyőzve
+116	Szemközti szomszéd
+117	Utolsó remény: kortyok törölve
+118	Utolsó remény: kortyok duplázva
+119	Lejárt az idő: automatikus döntés.
+120	Rejtett lap
+121	BLACKOUT lap, 3-at ér
+122	, különleges lap: {0}
+123	{0} · Besokallt
+124	Nyert
+125	Vesztett
+126	Döntetlen
+127	Klasszikus
+128	KIRÁLY/KIRÁLYNŐ
+129	Zene kikapcsolása
+130	Zene bekapcsolása
+131	Kilépsz?
+132	{0}/{1}. kör
+133	Választás: {0}
+134	Várjuk a választást…
+135	Te vagy a vadász, válassz célpontot:
+136	{0}, válassz célpontot:
+137	{0} célpontot választ.
+138	Válassz ellenfelet:
+139	{0}, válassz ellenfelet:
+140	{0} ellenfelet választ.
+141	Az ellenfeled:
+142	{0} ellenfele:
+143	Arra fogadsz, hogy {0}:
+144	{0} arra fogad, hogy {1}:
+145	{0} fogad.
+146	Nyer
+147	Veszít
+148	· 2. és utolsó alkalom
+149	Értem
+150	Válasszatok
+151	Új szabály · {0}. kör{1}
+152	{0}. szabály · kisorsolva
+153	Fordított sorrend
+154	Kevesebb
+155	Több
+156	{0} játékban · eddig {1} megivott, {2} kiosztott
+157	Legalább {0} érme kell a fogadáshoz. Szerezz a napi kihívásokkal és a szintekkel.
+158	Játék befejezése
+159	Elfogytak a zsetonok: 500 feltöltése
+160	All-in
+161	Törlés
+162	Tét
+163	Tétek kortyban (a házigazda állítja be)
+164	A téted érmében · {0}/{1}. kör
+165	Tegyétek meg a téteket
+166	Nyerés: ×2 · Blackjack: ×2,5 · Döntetlen: visszajár · Vesztés: a tét elveszik. Maximális tét {0} érme.
+167	Osztás előtt válasszatok a szabályhoz.
+168	érme
+169	Tégy legalább {0} {1}.
+170	Osztás
+171	{0}. kéz
+172	Tét: {0}
+173	Besokalltál! A Dzsókered érvénytelenítheti ezt a lapot.
+174	Dzsóker használata
+175	Elfogadom
+176	Elveszem
+177	Elutasítom
+178	Az osztó dönt helyetted
+179	Dupla vagy semmi: a téted automatikusan duplázódik ({0}).
+180	Dzsóker: utolsó lap érvénytelenítése
+181	Tükör: {0} kell, mint az előző játékos.
+182	Csak egy plusz lap engedélyezett.
+183	Duplázás
+184	Felezés
+185	{0} (besokallt)
+186	A bónuszlapod
+187	Vele a kezed értéke
+188	lenne. Vedd el, vagy utasítsd el.
+189	Te jössz,
+190	Még {0} {1}
+191	Ebben a körben van egy Dzsókered.
+192	a döntésre
+193	A lopás:
+194	A kezed
+195	Válaszd ki az áldozatot:
+196	Koppints egy lapra, hogy megnézd.
+197	Koppints az egyik lapodra, hogy kicseréld erre.
+198	{0} keze
+199	a saját {0}
+200	a saját kortyát
+201	titokban kiosztott {0}
+202	{0} titokban kioszt: {1}
+203	Add a telefont neki: {0}. A többiek ne nézzenek!
+204	Kiosztás titokban
+205	kiosztott: {0}
+206	kiosztja a saját {0}…
+207	: senki nem kaphat kortyot.
+208	Még {0}
+209	Minden kiosztva
+210	Eggyel kevesebb korty neki: {0}
+211	Eggyel több korty neki: {0}
+212	{0} kioszt: {1}
+213	Kiosztás megerősítése
+214	{0} király/királynő: nem kaphat kiosztott kortyot.
+215	{0}-t védi a Dámája: nem kaphat kiosztott kortyot.
+216	A nyert kortyok kiosztása
+217	Titokban kapott kortyok
+218	Senki sem tudja, ki adta neki a kortyokat: mindenki csak azt látja, mennyit kapott.
+219	Mindenki látja, ki ad neki kortyot.
+220	Kortyok kiosztása
+221	Látható
+222	Titkos
+223	Tőle: {0}
+224	Kihívás
+225	Ha nyersz, egy kiválasztott játékos iszik 10 kortyot.
+226	Méreg
+227	Bármi is lesz, egy kiválasztott játékos iszik 3 kortyot.
+228	Vámpír
+229	Ha nyersz, egy kiválasztott játékos a tétedet is megissza.
+230	Csapda
+231	Ha nyersz, minden játékos, aki elvesztette a kört, iszik még 3 kortyot.
+232	Dáma ♠
+233	Törli az elvesztett tétedet és egy ebben a körben kapott, legalább 10 kortyos büntetést.
+234	Dáma ♥
+235	A kör végén levon 5 kortyot.
+236	Dáma ♦
+237	Törli az elvesztett tétedet, és az első ebben a körben kapott büntetést visszaküldi a küldőjének.
+238	Dáma ♣
+239	Törli az elvesztett tétedet és az első ebben a körben kapott büntetést, aztán 5 kortyot adsz egy játékosnak.
+240	Király ♠
+241	Vereség esetén: +10 korty.
+242	Király ♥
+243	Megduplázza a kortyokat, amiket ebben a körben meg kell innod.
+244	Király ♦
+245	Vereség esetén egy kiválasztott játékos iszik 5 kortyot.
+246	Király ♣
+247	Vereség esetén: iszol 10 kortyot, és egy kiválasztott játékos 5-öt.
+248	Ha Blackjacked van és nyersz, két kiválasztott játékos iszik fejenként 10 kortyot.
+249	Csoda
+250	Ha nyersz, ebben a körben egy kortyot sem iszol.
+251	A tabella királya
+252	Ha nyersz, egy kiválasztott játékos a következő vereségénél iszik 10 kortyot.
+253	Káosz
+254	Ha nyersz, az összes többi játékos iszik 5 kortyot.
+255	Átkozott lap, 3-at ér. Ha veszítesz: 20 korty.
+256	Bubi · támadás
+257	Dáma · védekezés
+258	Király · büntetés
+259	Ász · legendás
+260	Átkozott lap
+261	Átkozott: +{0} a következő vereségednél
+262	{0}: a ♥ Ász (Csoda) törölte
+263	{0}: a ♦ Dámád visszaküldte
+264	{0} (visszaküldte {1} ♦ Dámája)
+265	{0}: a ♦ Dámád törölte
+266	{0}: a ♣ Dámád törölte
+267	A ♣ Dáma ellentámadása
+268	{0}: a ♠ Dámád törölte
+269	{0}: véd a kör következő büntetése ellen
+270	A ♦ Ász átka
+271	♠ Király: vereség
+272	BLACKOUT lap: vereség
+273	♣ Király: vereség
+274	{0} ♣ Királya
+275	{0} ♦ Királya
+276	{0} ♦ Bubijának kihívása
+277	{0} ♠ Bubijának mérge
+278	{0} ♥ Bubijának vámpírja
+279	{0} ♣ Bubijának csapdája
+280	{0} ♣ Ászának káosza
+281	{0} ♠ Ászának Blackjackje
+282	{0}: a tabella királya
+283	{0}: az elvesztett téted törölve
+284	♥ Ász Csoda: ebben a körben egy korty sem
+285	♥ Dáma: 5 korty levonva
+286	♥ Király: kortyok duplázva
+287	{0} ♦ Ásza megátkozott: +10 a következő vereségednél
+288	10-es átok
+289	× {0} játékos
+290	célpontot választ ({0})…
+291	{0} játékos
+292	{0}: válassz {1}.
+293	Megerősítés
+294	Felhasználható erők
+295	Titkos szám:
+296	király/királynő lesz: védett a kiosztott kortyok ellen, amíg a 13. szabály vissza nem tér.
+297	{0} megnyeri a párbajt, és kitalál egy szabályt a játék hátralevő részére.
+298	Pl.: tilos azt mondani, hogy „lap”
+299	Hozzáadás
+300	Döntetlen párbaj: nincs új szabály.
+301	a szintedhez
+302	{0} király/királynő: védett a kiosztott kortyok ellen. A büntetések érvényesek.
+303	Az osztó
+304	besokall
+305	Eredmények
+306	Ebben a körben semmi
+307	Igyál: {0}
+308	Ossz ki: {0}
+309	Iszik
+310	Töröl
+311	Kioszt
+312	· pontszám {0}
+313	· {0} megivott · {1} kiosztott
+314	{0} győzelem · {2} blackjack · {4} besokallás{6}
+315	Kész
+316	Az osztónak Blackjackje van!
+317	Az osztónak 21-e van!
+318	Az osztó az elején csak egy lapot kap, a 2.-at a játékosok után húzza. Duplázni csak 9-re, 10-re vagy 11-re lehet. Ha az osztónak Blackjackje van, a duplázott tétek teljesen elvesznek.
+319	Az osztó 2 lapot kap, az egyik rejtett. Ha rögtön Blackjackje van, azonnal megmutatja, és a kör véget ér. Duplázni bármely 2 lapra lehet.
+320	Blackjack-szabályok
+321	Amerikai
+322	Francia
+323	Osztás
+324	A lapok az asztalon vannak. Nézzétek meg az osztást, aztán indítsátok a kört.
+325	Kör indítása
+326	Az osztó Blackjackje
+327	Az osztónak 21-e van
+328	Az osztó játszik…
+329	Jönnek az eredmények…
+330	Legalább 17-ig húz.
+331	Bezárás
+332	Add a telefont neki:
+333	Én vagyok, játszom
+334	Játékosok
+335	Osztó
+336	A szerencselapját a végén fedik fel.
+337	Legalább 17-ig húz.{0}
+338	A játék összesítője
+339	Tétek módosítása
+340	Következő kör
+341	+ szerencselap
+342	Játékosok az asztalnál
+343	Te lopsz.
+344	Valaki
+345	{0} adott neked {1} kortyot
+346	Titkos kiosztás
+347	Kiosztott kortyok
+348	Gyakori
+349	Epikus
+350	Legendás
+351	Kártyahátak
+352	Kártyagyűjtemények
+353	Alkalmazás-háttér
+354	Rózsaszín neon
+355	Lagúna
+356	Csillagos éjfél
+357	Sakktábla
+358	Arany
+359	Neon
+360	Holografikus
+361	Láva
+362	Hajnal
+363	Obszidián
+364	Gyémánt
+365	Kaszinózöld
+366	Éjkék
+367	Bordó
+368	Neonlila
+369	Leopárd
+370	Galaxis
+371	Királykék
+372	Homok
+373	Rubin
+374	Pala
+375	Karbon
+376	Márvány
+377	Hullámok
+378	Neonáramkör
+379	Elefántcsont
+380	Éjszaka
+381	Menta
+382	Barack
+383	Levendula
+384	Ég
+385	Grand cru
+386	Buli
+387	Neon Club
+388	Casino Royal
+389	Sarki fény
+390	Táncmulatság
+391	Trópusi éj
+392	Hipertér
+393	Tűzijáték
+394	Mélység
+395	Szentjánosbogarak
+396	Virágzó cseresznyefák
+397	Neonszívek
+398	Trófea
+399	Buli csomag
+400	VIP Kártya csomag
+401	5 gyűjthető lap, nagyobb eséllyel Epikusra és Legendásra.
+402	VIP Tárgy csomag
+403	5 kártyahát vagy asztalterítő, nagyobb eséllyel Epikusra és Legendásra.
+404	Gyűjtemény csomag
+405	5 egyedi gyűjthető lap, minden pakli 54 lapja közül.
+406	Háttér csomag
+407	1 animált alkalmazás-háttér, ami az egész játék kinézetét megváltoztatja.
+408	kőr
+409	treff
+410	Ász
+411	Bubi
+412	Dáma
+413	Király
+414	Dzsóker {0}
+415	{1} {0}
+416	{0} újdonság
+417	{0} jutalom vár átvételre
+418	Újdonságok a boltban
+419	ez a(z) {0} csomag
+420	Még {0} érme kell ehhez: {1}. Játssz köröket, hogy szerezz.
+421	{0} / {1}
+422	Kártyapaklik
+423	Hátterek
+424	A stílusod
+425	a gyűjteményből
+426	{0} / {1} tárgy
+427	Egy pakli akkor nyílik meg, ha megvan mind az 54 lapja (52 + 2 dzsóker). Összegyűjtött lapok:
+428	Új
+429	Felszerelve
+430	Felszerelés
+431	50 sikermedállal
+432	A Háttér csomagban
+433	Csak csomagokban
+434	Csomagok vagy napi ajánlat
+435	Gyűjtemény
+436	Csomagok nyitása
+437	Még
+438	lap hiányzik
+439	Lapok elrejtése
+440	A(z) {0} lap megnézése
+441	Alappakli, mindig elérhető
+442	(min. {0} játékos)
+443	Minden PARTY körben kisorsolnak egyet ezekből a szabályokból. A klasszikus blackjack szabályai mellé jön.
+444	Szabályok
+445	{0} csomag
+446	Napi ajánlatok
+447	Még {0} ó {1}
+448	🎁 {0} ingyen megnyitása
+449	{0} ingyen
+450	Megnyitás{0}
+451	Csomagok száma
+452	animált háttér
+453	{0} % Legendás
+454	A paklijaid kiegészítéséhez
+455	Hátak, terítők vagy lapok
+456	★ Kiemelt csomag
+457	Esélyek tárgyanként
+458	Buli / Gyűjtemény
+459	Duplikátum érmében
+460	Minden részlet
+461	A Buli csomagban minden tárgy 1 a 2-höz eséllyel gyűjthető lap. A VIP Kártya csak lapokat ad, a VIP Tárgy csak kártyahátakat és terítőket. A Háttér csomag csak alkalmazás-háttereket ad (Ritka 50 %, Epikus 40 %, Legendás 10 %). A lap pakliját a ritkaságához tartozó gyűjtemények közül sorsolják: {0}. Dupla lap: +{1}–+{2} érme. A már meglévő tárgy érmévé alakul. Minden csak kozmetikai: semmi előny a játékban.
+462	Már a tiéd
+463	Hátak
+464	Új ajánlatok {0} ó {1} múlva
+465	4 tárgy közvetlen eladásban, naponta változnak. Legendás csak csomagokban van.
+466	Még {0} lap kell a pakli megnyitásához
+467	Lapok megnézése
+468	Minden pakli akkor nyílik meg, ha megvan mind az 54 lapja: 52 lap és 2 dzsóker. A lapokat egyenként kapod a csomagokban.
+469	Vásárlás · {0}
+470	Teljes pakli!
+471	Duplikátum · +{0}
+472	Új · {0}/{1}
+473	{0} pakli
+474	Duplikátum · +{0} érme
+475	Új!
+476	Teljes gyűjtemény: a(z) {0} pakli megnyílt!
+477	Csomag nyitása
+478	Egyenleg: {0}
+479	← Vissza
+480	Bolt
+481	Szerezz érmét szintlépéssel: minden szint érmét hoz, és minden 5. szintnél ajándék Buli csomagot kapsz. Virtuális érmék, nincs valódi pénz.
+482	Még {0} érme kell ehhez: „{1}”.
+483	{0}{1} érme
+484	{0} kör alkohol nélküli Klasszikusban. Egyenleg: {3} érme.
+485	🏆 {0} nyer!
+486	{0} kör alkohol nélküli Klasszikusban, {1} ponttal.
+487	Legjobb pontszám
+488	A legszerencsésebb
+489	A Blackjack királya
+490	A mérleged
+491	Rangsor (legtöbb pont elöl)
+492	Érmék
+493	Pontok
+494	Újra
+495	Újra ugyanazokkal a játékosokkal
+496	Vége a játéknak
+497	{0} kör
+498	Játékos
+499	Győz.
+500	Vissza a menübe
+501	Minden szabály kétszer kijött már.
+502	A legszomjasabb
+503	megivott korty
+504	megivott korty
+505	A legbőkezűbb
+506	kiosztott korty
+507	kiosztott korty
+508	A besokallás bajnoka
+509	Az este mérlege
+510	{0} kör {1} módban.{2}
+511	Rangsor (legkevesebb megivott korty elöl)
+512	Megivott
+513	Kiosztott
+514	Játék
+515	Rangsor
+516	Profil
+517	Navigáció
+518	A cél
+519	Olyan kezet szerezni, ami közelebb van a 21-hez, mint az osztóé, de nem lépi túl a 21-et. Mindenki az osztó ellen játszik, nem a többi játékos ellen.
+520	A lapok értéke
+521	2-től 10-ig
+522	: a saját értékük.
+523	Bubi, Dáma, Király
+524	: 11, vagy 1, ha a 11-gyel túllépnéd a 21-et. A „7/17”-ként mutatott kéz még bármelyiket érheti.
+525	Egy kör menete
+526	Minden játékos kortyokat tesz fel.
+527	Mindenki 2 nyitott lapot kap. Amerikai szabállyal az osztó 2-t kap, az egyik rejtett. Francia szabállyal csak egyet, és a 2.-at a játékosok után húzza.
+528	Mindenki sorban játszik. 20 másodperce van dönteni, különben automatikusan megáll.
+529	Az osztó felfordítja a rejtett lapját, és addig húz, amíg legalább 17-e nincs. 17-nél vagy többnél megáll.
+530	Minden kezet összevetnek az osztóéval.
+531	A lépések
+532	: kérsz még egy lapot. Annyiszor kérhetsz, ahányszor akarsz.
+533	: megtartod a kezed, és befejezed a köröd.
+534	: csak 2 lappal (francia szabállyal 9, 10 vagy 11 összegnél). A tét duplázódik, pontosan egy lapot kapsz, és a köröd véget ér.
+535	: 2 azonos értékű lappal. 2 kéz lesz belőlük, mindkettő a kezdő téttel. Körönként csak egy felezés. Két felezett ász egy-egy lapot kap, aztán megáll.
+536	Az eredmények
+537	: egy ász és egy 10-es értékű lap az első 2 lapban. Mindent üt, kivéve az osztó Blackjackjét. Felezés után a 21 nem Blackjack.
+538	: túllépni a 21-et. A kéz azonnal elveszett, akkor is, ha az osztó utána besokall.
+539	: közelebb a 21-hez, mint az osztó, vagy az osztó túllépi a 21-et.
+540	: az osztó van közelebb a 21-hez.
+541	: ugyanannyi, mint az osztóé.
+542	Amerikai szabály: ha az osztó nyitott lapja ász vagy 10-es értékű, és Blackjackje van, azonnal megmutatja, és a kör véget ér.
+543	Francia szabály: csak a végén derül ki, hogy az osztónak van-e Blackjackje. Ha van, a duplázott vagy felezett tétek teljesen elvesznek.
+544	Amerikai vagy francia
+545	: az osztó rejtett lapja, Blackjack-ellenőrzés, duplázás bármely 2 lapra.
+546	: az elején csak egy lap az osztónak, duplázás csak 9, 10 vagy 11 összegnél.
+547	A házigazda választ a játék indításakor.
+548	A kortyok
+549	Vesztés vagy besokallás
+550	Megiszod a tétedet
+551	Kiosztod a tétedet
+552	A duplát osztod ki
+553	Semmi
+554	Duplázott kéz
+555	Minden duplán számít
+556	Tét 1-től {0} kortyig, a házigazda állítja be. A lapok {1} darab 52 lapos pakliból álló sabotból jönnek, amit újrakevernek, ha kevesebb mint negyede marad.
+557	BLACKOUT (egy egyedi 3-as)
+558	(ideiglenes erő)
+559	Bubik · támadás
+560	Dámák · védekezés (abban a körben érvényesek, amikor nálad vannak)
+561	Királyok · büntetés
+562	Ászok · legendás
+563	korty kezenként
+564	korty kezenként
+565	Vesztés: megiszod a tétedet. Nyerés: kiosztod. Blackjack: a duplát osztod ki. Döntetlen: semmi.
+566	Napi kihívások
+567	Betöltés…
+568	🥤 Alkohol nélkül: egyedül játszol a valódi érméiddel ({0}). Minden körben osztás előtt választod a tétedet.
+569	🍺 Alkoholos változat: kortyokra játszunk. A Beállításokban módosíthatod.
+570	Minden játékos tétje
+571	Nyerés: ×2. Blackjack: ×2,5. Döntetlen: visszajár. Vesztés: elveszíted a tétedet.
+572	Körök száma
+573	Egyedül játszom
+574	Indítás · {0} játékos
+575	210 lapos pakli: 4 pakli, benne 32 különleges lap (minden Bubiból, Dámából, Királyból és Ászból 2-2) és 2 átkozott BLACKOUT lap, összesen 34 különleges lap. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek. Az erők a kör végén hatnak.
+576	A 17 különleges lap megnézése (×2)
+577	Minden körben egy véletlen különleges szabály, 26 közül. A körök korlát nélkül követik egymást.
+578	A 26 szabály megnézése
+579	Klasszikus blackjack
+580	Beállítások
+581	Alapértelmezett tét (a házigazda állítja be)
+582	Maximális tét: {0} korty. Minden körben 20 másodperc a döntésre.
+583	Egyedül · {0}
+584	Az érméiddel játszol: {0}
+585	{0} játékos
+586	Módosítás
+587	🍺 Csak alkohollal
+588	🪙 Az érméid a tét
+589	1–6 játékos
+590	🥤 Alkohol nélkül is
+591	Válassz módot
+592	A legnépszerűbb
+593	Minden körben egy őrült szabály. 26 felfedezendő szabály.
+594	2–6 játékos
+595	Kortyok
+596	Kezdésnek
+597	KLASSZIKUS
+598	Az igazi blackjack, tetszőleges számú körrel.
+599	34 erővel bíró lap a pakliba keverve. Vigyázz az átkozott lapokkal.
+600	A profilod, {0}. szint
+601	A baráti bulik blackjackje
+602	Hol játszol
+603	Ezen a telefonon
+604	Online
+605	{0} · módosítás
+606	Virtuális érmék, nincs valódi pénz. A túlzott alkoholfogyasztás káros az egészségre, mértékkel igyál.
+607	Te
+608	{0}. játékos neve
+609	Eltávolítás: {0}
+611	+ Játékos hozzáadása
+612	Te vagy az 1. játékos, a profilneveddel. Adj hozzá legfeljebb 5 barátot: a lista sorrendje a játéksorrend az asztal körül.
+613	A PARTY-t alkohollal játsszák. Módosítsd a Beállításokban, hogy játszhasd.
+614	A BLACKOUT-ot alkohollal játsszák. Módosítsd a Beállításokban, hogy játszhasd.
+615	A hozzáférésed nem enged online játékot. Kérj közreműködői hozzáférést a BLACKOUT tulajdonosától.
+616	Az online játék itt nem érhető el ehhez a fiókhoz.
+617	Túl sok szoba van nyitva ezen az oldalon. Próbáld újra kicsit később.
+618	Most nem lehet csatlakozni. Próbáld újra kicsit később.
+619	Házigazda
+620	A szobakód 4 karakter.
+621	Add meg a keresztneved a csatlakozáshoz.
+622	A házigazda bezárta a szobát.
+623	Nincs szoba ezzel a kóddal: {0}. Ellenőrizd a kódot, és hogy a házigazdánál nyitva van-e a BLACKOUT.
+624	{0} éppen lapot lop…
+625	{0} jön, a saját telefonján.
+626	Várjuk a házigazdát…
+627	Kilépés
+628	Online · {0}
+629	Kapcsolat bontva
+630	Te · {0}. szint
+631	{0}. szint
+632	Barát meghívása
+633	Meghívás
+634	Szabad
+635	Körönként egy őrült szabály
+636	Az igazi blackjack
+637	34 erővel bíró lap
+638	korty
+639	korty
+640	Mód
+641	Játékmód
+642	1 szabály körönként
+643	{0} kör
+644	francia
+645	amerikai
+646	A házigazda beállításai
+647	{0} {1} kezenként
+648	{0} szabályok
+649	↗ Link megosztása
+650	⧉ Másolás
+651	🌍 Nyilvános szoba
+652	🔒 Privát szoba
+653	Látható a nyilvános játékok között
+654	Csak a kóddal vagy a linkkel
+655	Várjuk a játékosokat…
+656	Indítás · {0} játékos
+657	Várjuk, hogy a házigazda elindítsa a játékot
+658	Szoba
+659	Szobakód
+660	Kód: {0}
+661	✓ Meghívva
+662	Még nincsenek barátaid. Add hozzá őket a Social fülön, vagy küldd el nekik a szoba linkjét.
+663	Küldd el a szobakódot a barátaidnak: az „Online”, majd a „Csatlakozás” gombot választják.
+664	A barátaid
+665	Barátok meghívása
+666	Vagy oszd meg a szobát
+667	⧉ Kód másolása
+668	Mégse
+669	{0} szoba
+670	Csatlakozás…
+671	A(z) {0} szobát keressük. Hagyd nyitva ezt az oldalt.
+672	Szoba létrehozása
+673	Kapsz egy megosztható kódot
+674	Csatlakozás
+675	A házigazda kódjával
+676	Mindenki a saját telefonján játszik · szobánként legfeljebb 6 játékos
+677	Csatlakozz egy nyitott játékhoz
+678	Nyiss egy nyilvános játékot
+679	{0} / 6
+680	Most nincs nyitott játék.
+681	Indíts egy „Gyors játékot”: mások csatlakozhatnak hozzád.
+682	Gyors játék
+683	{0} online
+684	Nyilvános játékok
+685	{0} nyitott
+686	Nyilvános szoba nyitva: mások csatlakozhatnak hozzád
+687	A keresztneved
+688	A módot és a tétet a szobában választod ki.
+689	Létrehozás…
+690	Szoba létrehozása
+691	Csatlakozás szobához
+692	Az online játék itt nem érhető el. Nyisd meg a BLACKOUT-ot a claude.ai-on, bejelentkezve a fiókodba.
+693	Ezt a módot alkohollal játsszák. Módosítsd a Beállításokban.
+694	Kód másolva
+695	Kód: {0}
+696	Gólya
+697	Törzsvendég
+698	Bulizós
+699	Hangulatfelelős
+700	A buli oszlopa
+701	Az asztal királya/királynője
+702	A 21 mestere
+703	BLACKOUT legenda
+704	Játék
+705	Lejátszott játékok
+706	Lejátszott körök
+707	Nyertes
+708	Nyert kezek
+709	Blackjack!
+710	Túl mohó
+711	Nyert duplázott kezek
+712	Szomjas
+713	Megivott kortyok
+714	Bőkezű
+715	Online bulizós
+716	Online játékok
+717	A buli királya
+718	Lejátszott PARTY játékok
+719	Lejátszott BLACKOUT játékok
+720	Csomagbontó
+721	Megnyitott csomagok
+722	Gyűjtő
+723	Meglévő hátak, terítők és hátterek
+724	Teljes paklik
+725	Teljes kártyapaklik
+726	Dekoratőr
+727	Meglévő alkalmazás-hátterek
+728	Szint
+729	Fiókszint
+730	Kis csoda
+731	Nyerj meg egy kezet 5 vagy több lappal
+732	Túlélő
+733	Nyerj meg egy BLACKOUT kört az átkozott lappal a kezedben
+734	Dupla Blackjack
+735	Szerezz 21-et 2 lapból mindkét kézen felezés után
+736	Világkörüli út
+737	Lásd mind a 26 PARTY szabályt
+738	Érinthetetlen
+739	Játssz 10 kört egymás után vesztes kéz nélkül
+740	Baráti banda
+741	Játssz egy online játékot 6 játékossal
+742	Ezüst
+743	Arany
+744	Platina
+745	{0} {1} · +{2} érme{3}
+746	Trófea háttér megnyitva
+747	{0} medál: az exkluzív háttér a gyűjteményedben van
+748	Sikerek
+749	{0} siker megnyitva!
+750	A régi játékaid is számítanak · +{0} érme
+751	{0} · +2000 érme + 1 ajándék csomag
+752	Különleges siker
+753	Siker megnyitva · {0}
+754	Válassz egy képet (fotó, képernyőkép…).
+755	Profilkép frissítve
+756	Ezt a fotót nem lehet menteni ezen a telefonon.
+757	Ezt a képet nem sikerült beolvasni. Próbálj egy másik fotót.
+758	A beceneved
+759	Becenév módosítása
+760	Fotó cseréje
+761	Fotó hozzáadása
+762	Csere
+763	Fotó
+764	Eltávolítás
+765	{0}. szín
+766	Maximális szint
+767	+ Buli csomag
+768	a(z) {0}. szintig ·
+769	🎁 Csomag
+770	👑 Cím
+771	Vesztes kezek
+772	Nyert érmék
+773	Avatar színe
+774	+{0} XP körönként · +{1} nyert kezenként · +{2} Blackjackenként
+775	Statisztika
+776	🍺 Alkohollal
+777	🥤 Nélküle
+778	játék
+779	győzelem
+780	blackjack
+781	Címek
+782	Most kijelentkezel. A haladásod a fiókodban marad: visszakapod, ha újra bejelentkezel. Ez a telefon új profillal indul.
+783	Kijelentkezés
+784	Bejelentkezve:
+785	A haladásod a fiókodban van mentve. Jelentkezz be ugyanazzal az e-maillel egy másik telefonon, és megtalálod.
+786	A jelenlegi profilod, érméid és gyűjteményed ehhez a fiókhoz kapcsolódnak.
+787	A fiókban mentett haladás felülírja az ezen a telefonon lévőt.
+788	Várj…
+789	Fiókom létrehozása
+790	Bejelentkezés
+791	te@email.hu
+792	E-mail
+793	Jelszó (min. 6 karakter)
+794	Jelszó
+795	A haladásod egyelőre ehhez a telefonhoz kötődik. Hozz létre fiókot az e-mail-címeddel, hogy bármelyik telefonon megtaláld.
+796	Fiók létrehozása
+797	Már van fiókom
+798	Fiókom
+799	Hibás e-mail vagy jelszó.
+800	Ezzel az e-maillel már van fiók: válaszd a „Már van fiókom” lehetőséget.
+801	Túl rövid jelszó: legalább 6 karakter.
+802	Érvénytelen e-mail-cím.
+803	A szerver e-mailes megerősítést kér: a Supabase-ben ki kell kapcsolni a „Confirm email” opciót.
+804	Túl sok próbálkozás: próbáld újra néhány perc múlva.
+805	Most nem lehet csatlakozni. Ellenőrizd az internetkapcsolatot.
+806	Kijelentkeztél. Ez a telefon új profillal indul.
+807	Fiók létrehozva! A haladásod most ehhez kapcsolódik: {0}.
+808	Bejelentkeztél! Üdv újra, {0}.
+809	Hiányos kód: a kód eleje sérült.
+810	Hiányos kód: a végéről {0} karakter hiányzik. Másold ki újra az egész kódot.
+811	Ez a kód nem tartalmaz BLACKOUT fiókot.
+812	A kód másolás közben megsérült. Másold ki újra teljes egészében.
+813	Régi, hiányos kód. A másik eszközön nyisd meg újra a játékot, és csináld újra a „Fiókom küldése” lépést, hogy új, rövidebb kódot kapj.
+814	Ez nem BLACKOUT kód. „BLK2:”-vel kell kezdődnie.
+815	Hogy a profilod, érméid és gyűjteményed megtaláld egy másik telefonon, vagy az alkalmazás és a claude.ai között.
+816	Fiókom küldése
+817	Fiók visszaállítása
+818	Kód létrehozása…
+819	1. Másold ki ezt a kódot. 2. A másik eszközön menj a Profilba, „Fiók visszaállítása”, és illeszd be. A profilkép nem kerül át.
+820	A fiókod kódja
+821	Kód másolása
+822	Fiók megtalálva: {0}
+823	{0}. szint · {1} érme
+824	Felülírja a telefonon lévő profilt ({0}).
+825	Felülírás
+826	Visszaállítás
+827	Illeszd be ide a másik eszközről kimásolt kódot (Profil, „Fiókom küldése”).
+828	Beillesztendő kód
+829	Fiókom átvitele
+830	Ezen az eszközön nem lehet kódot létrehozni.
+831	Kód másolva. Illeszd be a másik eszközön.
+832	Itt nem megy az automatikus másolás: tartsd nyomva a kódot, „Összes kijelölése”, majd „Másolás”.
+833	Fiók visszaállítva! Üdv újra, {0}.
+834	Trófea háttér megnyitva 🏆
+835	Exkluzív „Trófea” háttér {0} medálnál
+836	{0} / {2} medál
+837	Mind
+838	Különleges
+839	Megnyitandó
+840	Kész ✓
+841	+{0} érme{1}
+842	Megnyitva ✓
+843	{0} / {1} szabály látva
+844	Még nem
+845	Különleges
+846	+2000 érme + csomag
+847	← Profil
+848	A barátkód így néz ki: ABCD-1234.
+849	Nincs játékos ezzel a kóddal.
+850	Ez a saját kódod 😄
+851	Már barátok vagytok.
+852	A kérés már elment, válaszra vár.
+853	Ezt a játékost nem lehet hozzáadni.
+854	Lassan! Várj egy kicsit, mielőtt újabb üzeneteket küldesz.
+855	A Social még nincs bekapcsolva a szerveren.
+856	Most nem lehet csatlakozni.
+857	Játékban {0}
+858	Egy szobában
+859	🎲 {0} meghív játszani
+860	Tegnap
+861	{0}-kor
+862	{0}
+863	Utoljára látva: {0}
+864	Offline
+865	Barátok
+866	Üzenetek
+867	Hozd létre a fiókod
+868	Barátok hozzáadásához és csevegéshez fiók kell az e-mail-címeddel: a barátaid bármelyik telefonon megtalálnak.
+869	Fiókom létrehozása (Profil)
+870	A Social nem érhető el
+871	Újra
+872	{0}. szint · hozzá akar adni
+873	Kapott kérések · {0}
+874	{0} · {1}. szint
+875	Üzenet neki: {0}
+876	Még nincsenek barátaid: oszd meg a kódodat, vagy írd be egy barátodét.
+877	Kérés elküldve
+878	Függőben · {0}
+879	Letiltva
+880	Tiltás feloldása
+881	Letiltottak · {0}
+882	A barátkódod
+883	Megosztás
+884	Egy barát kódja (pl. ABCD-1234)
+885	Barátkód
+886	Barátok · {0}
+887	Te:
+888	🎲 Meghívó · {0} szoba
+889	Nincs üzenet
+890	Nyisd meg a barátlistát, és koppints a 💬-ra, hogy írj egy barátodnak.
+891	🍺 Szomjasak
+892	🎁 Bőkezűek
+893	Ki ivott a legtöbbet a barátaid közül
+894	Ki osztott ki a legtöbbet a barátaid közül
+895	A legjobb alkohol nélküli nyeremények a barátok között
+896	Még nincsenek barátaid
+897	Adj hozzá barátokat a Barátok fülön, hogy összemérjétek magatokat.
+898	🎲 Meghívás
+899	⋯ Beállítások
+900	nyert kéz
+901	A stílusa
+902	A legszebb tárgyai
+903	Gyűjtemény: {0} / {1} tárgy
+904	{0} játékosnak újra meg kell nyitnia az alkalmazást, hogy itt látsszon a teljes profilja.
+905	← Barátok
+906	{0}. szint · {1}
+907	💬 Üzenet
+908	Meghívtad
+909	{0} meghív
+910	· {0}/6 játékos
+911	Csatlakozás a(z) {0} szobához
+912	🎲 Meghívás játékra
+913	{0} egy szobában {1}{2}
+914	· Olvasva
+915	🎲 Meghívás a szobámba
+916	Törlés a barátok közül
+917	Letiltás
+918	Jelentés
+919	Barátok vagytok: köszönj 👋
+920	Küldés: {0}
+921	Vissza
+922	Beállítások
+923	Írj üzenetet…
+924	Üzenet
+925	Küldés
+926	Adj hozzá a BLACKOUT-ban 🃏 A barátkódom: {0} https://lecureurl-max.github.io/blackout/
+927	Kód másolva: illeszd be egy üzenetbe a barátodnak.
+928	A kódod: {0}
+929	Mostantól barátok vagytok: {0}!
+930	Kérés elküldve neki: {0}.
+931	Új barát hozzáadva!
+932	Koppints újra a „Törlés a barátok közül” gombra a megerősítéshez.
+933	Koppints újra a „Letiltás” gombra a megerősítéshez: többé nem tud majd írni neked.
+934	Játékos letiltva.
+935	Jelentve a beszélgetésből
+936	Köszönjük, a játékost jelentettük.
+937	Először hozz létre egy online szobát, aztán onnan hívd meg a barátaidat.
+938	Meghívó elküldve!
+939	Már egy szobában vagy.
+940	Gyere a BLACKOUT játékomba 🃏 ({0} szoba): {1}
+941	Link másolva: illeszd be egy üzenetbe
+942	Szobakód: {0}
+943	Nyerj 3 kezet
+944	Nyerj 6 kezet
+945	Szerezz egy Blackjacket
+946	Játssz 10 kört
+947	Játssz egy BLACKOUT játékot
+948	Játssz egy PARTY játékot
+949	Játssz egy online játékot
+950	Ossz ki 10 kortyot
+951	Nyiss ki egy csomagot
+952	Nyerj egy duplázott kezet
+953	Tedd próbára a szerencséd: sokallj be kétszer
+954	Nyerj 200 érmét blackjacken
+955	Nyerj 1000 érmét blackjacken
+956	Nyerj 3 kezet alkohol nélkül
+957	Nyerj 6 kezet alkohol nélkül
+958	Szerezz egy Blackjacket alkohol nélkül
+959	Játssz egy alkohol nélküli játékot
+960	Játssz 3 alkohol nélküli játékot
+961	Játssz 10 kört alkohol nélkül
+962	{0} átvehető
+963	Napi kihívások · {0}/3
+964	{0} 🔥 {1} napos sorozat
+965	✓ Átvéve
+966	A napi ajándék átvéve. Gyere vissza holnap, hogy folytasd a sorozatot!
+967	Napi ajándék átvétele
+968	Buli csomag átvéve ✓
+969	Ajándék Buli csomag, ha mind a 3-at átvetted
+970	Belépési ajándék · 🔥 {0} nap egymás után
+971	Bónusz: mind a 3 kihívás
+972	A kihívások minden nap éjfélkor változnak. Ha kihagysz egy napot, a sorozatod újra 1-ről indul.
+973	🔥 {0}. nap: +{1} érme{2}
+974	🎯 Kihívás teljesítve: +{0} érme
+975	🎁 Mind a 3 kihívás teljesítve: ajándék Buli csomag!
+976	Hogyan szeretnél játszani?
+977	Hogyan játszol?
+978	Bármikor módosíthatod a Beállításokban.
+979	Alkohollal
+980	A bulijáték: iszunk és kortyokat osztunk. PARTY, BLACKOUT és Klasszikus. Csak felnőtteknek, mértékkel igyál.
+981	Alkohol nélkül
+982	Pontokra menő blackjack mindenkinek: nyerj pontokat, veszíts, mássz feljebb az alkohol nélküli rangsorban.
+983	+{0} szint a játék alatt
+984	Új cím: {0}
+985	{0} ajándék Buli csomag
+986	Ajándék Buli csomag
+987	Szintlépés
+988	Vége a játéknak · szintlépés
+989	{0}. szint
+990	Szuper
+991	Profil visszaállítva a fiókodból
+992	+100 000 000 érme és minden gyűjtemény megnyitva
+993	+100 000 érme hozzáadva
+994	A pontszámod nem kerül elküldésre: a BLACKOUT-hoz csak olvasási hozzáférésed van. Kérj közreműködői hozzáférést a tulajdonostól.
+995	A rangsor most tele van.
+996	A pontszámodat nem sikerült elküldeni. A következő körben elküldjük.
+997	A legbőkezűbbek
+998	{0} n {1} ó
+999	+ {0} csomag
+1000	🏆 A hét top 3 jutalmai
+1001	Nullázás hétfőn · még {0}
+1002	Heti rangsor · {0}
+1003	A hét {0}. helyezettje!
+1004	+{0} érme és {1} ajándék csomag
+1005	érme
+1006	Szomjasak
+1007	Már csak egy hely a dobogóig
+1008	{0} {1} a dobogóig
+1009	A helyezésed
+1010	Még nincs helyezés
+1011	Be kell jutnod a top 100-ba
+1012	· te
+1013	{0}. szint{1}
+1014	🌍 Világ
+1015	👥 Barátok között
+1016	Hét
+1017	Mindig
+1018	A rangsor nem érhető el
+1019	Az online rangsor itt nem érhető el. Nyisd meg a BLACKOUT-ot a claude.ai-on, bejelentkezve a fiókodba.
+1020	Csatlakozás a rangsorhoz…
+1021	A rangsor most nem válaszol. Próbáld később.
+1022	Rangsor betöltése…
+1023	Még senki sincs a rangsorban
+1024	Játssz egy kört, hogy megjelenj a rangsorban.
+1025	A rangsor lehet, hogy nem friss.
+1026	Megivott kortyok a kezdetektől
+1027	Blackjacken nyert érmék, a veszteségek levonásával
+1028	· vége: {0}
+1029	{0} kezének megnézése
+1030	játszik
+1031	Fordított játéksorrend (02. szabály)
+1032	Kitalált szabályok: {0}
+1033	{0}. szabály
+1034	LAP
+1035	{0} jön…
+1036	A kezed véget ért.
+1037	{0} jön
+1038	Mindenki játszott
+1039	A kör véget ért
+1040	AZ OSZTÓ 17-IG HÚZ
+1041	A többi játékos
+1042	Be
+1043	Ki
+1044	Zene hangereje
+1045	Be
+1046	Ki
+1047	Hang
+1048	Háttérzene
+1049	Hangeffektek
+1050	Hang tesztelése
+1051	Nincs hang? Hangosítsd fel a telefont. iPhone-on kapcsold ki a néma módot is (oldalsó kapcsoló).
+1052	Nem lehet csatlakozni. Ellenőrizd az internetkapcsolatot, és próbáld újra.
+1053	Hogy a profilod, érméid és gyűjteményed megtaláld egy másik telefonon.
+1054	A rangsorhoz internetkapcsolat kell. Próbáld újra, ha lesz kapcsolatod.
+1055	senki nem kaphatott
+1056	egy játékos
+1057	3 véletlen tárgy.
+1058	ez a csomag
+1059	pont kezenként
+1060	pont kezenként
+1061	+ 1 ajándék csomag
+1062	és egy ajándék csomag
+1063	érme
+1064	lapot kérni
+1065	megállni
+1066	hátterek
+1067	háttér
+1068	lap
+1069	tárgy
+1070	kör
+1071	kör
+1072	pont
+1073	pont
+1074	fotó
+1075	tegnap
+1076	Kitalált szabályok (felejtés = 3 korty)
+1077	Normál blackjack, de 34 lapnak ereje van: a 17 különleges lap mindegyikéből 2 példány. Az erő annak a játékosnak jár, akinél a kör végén a lap van. Az osztó különleges lapjainak nincs hatása. Büntetés = egy erőből származó kortyok. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek, húzáskor és az osztónál soha. Nem lehet egy kézben Dáma (védekezés) és Bubi (támadás).
+1078	{0}, különleges lap: {1}
+1079	VIP Kártya
+1080	VIP Tárgy
+1081	Kártyák
+1082	Tárgyak
+1083	{0} és {1}
