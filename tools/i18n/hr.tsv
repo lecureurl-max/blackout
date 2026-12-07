@@ -1,0 +1,1082 @@
+1	Igrač {0}
+2	Jezik
+3	Igrač 1
+4	Igrač 2
+5	Igrač 3
+6	{0} {0|one:bod|few:boda|other:bodova}
+7	{0} {0|one:gutljaj|few:gutljaja|other:gutljaja}
+8	{0}{1} {1|one:bod|few:boda|other:bodova}
+9	Igramo za bodove: pobjeda +tvoj ulog, Blackjack +dvostruko, poraz −tvoj ulog. Najbolji rezultat pobjeđuje.
+10	Igramo za gutljaje: ako izgubiš, piješ svoj ulog, ako pobijediš, dijeliš ga.
+11	Verzija igre
+12	🍺 S alkoholom
+13	🥤 Bez alkohola
+14	Zabranjeno gledati
+15	Tvoja prva karta skrivena je od tebe. Ostali je vide. Igraj bez da je znaš.
+16	Obrat
+17	Redoslijed igre je obrnut dok se ovo pravilo ne vrati i ne okrene ga natrag.
+18	Redoslijed je od sada obrnut
+19	Redoslijed je opet normalan
+20	Bonus karta
+21	Jedan igrač dobiva osobnu bonus kartu. Može je prihvatiti ili odbiti.
+22	Bonus karta za: {0}
+23	Djelitelj odlučuje
+24	Djelitelj bira Karta ili Stoj umjesto nasumičnog igrača. Ispod 17 vuče.
+25	Igrač na redu: {0}
+26	Zajednička karta
+27	Svi igrači dobivaju istu drugu kartu.
+28	Zamjena
+29	Dva igrača mijenjaju ruke ne znajući što je u njima.
+30	Zamjena: {0}
+31	Samo jedna karta
+32	Svaki igrač smije povući samo jednu dodatnu kartu.
+33	Meta
+34	Ako drugi igrač pobijedi djelitelja, meta pije 5 gutljaja.
+35	Meta: {0}
+36	Dvostruko ili ništa
+37	Svaki igrač mora udvostručiti ulog. Poraz: pije dvostruko. Pobjeda: dijeli dvostruko.
+38	Ogledalo
+39	Svaki igrač mora ponoviti prvi potez prethodnog igrača: Karta ili Stoj.
+40	Izazov
+41	Izvučeni igrač mora pobijediti djelitelja. Ako ne uspije: 10 gutljaja.
+42	Izazvan: {0}
+43	Dvoboj
+44	Dva igrača se sučeljavaju. Pobjednik smišlja pravilo koje vrijedi do kraja igre. Tko ga zaboravi: 3 gutljaja.
+45	Dvoboj: {0} protiv {1}
+46	Kralj / kraljica stola
+47	Najbolji igrač runde postaje kralj ili kraljica: imun na podijeljene gutljaje, ali ne i na kazne. Vladavina traje dok se ovo pravilo ne vrati.
+48	Trenutni kralj/kraljica: {0}
+49	Krađa
+50	Lopovi biraju žrtvu, pogledaju jednu njezinu kartu i zamijene je jednom svojom.
+51	Lopovi
+52	Lopov
+53	Iznenađenje
+54	Izvlači se tajni broj između 5 i 21. Točan zbroj tvoje prve dvije karte: 8 gutljaja za podijeliti. Jedan bod razlike: 3.
+55	Susjed
+56	Pobijediš: tvoj susjed slijeva (sljedeći igrač) pije 3 gutljaja. Izgubiš: piješ 1 gutljaj. Neriješeno: ništa.
+57	Joker
+58	Dva igrača dobivaju Jokera: jednom u rundi mogu poništiti izvučenu kartu.
+59	Jokeri: {0}
+60	Pakt
+61	Dva igrača se udružuju. Ako oba pobijede djelitelja: svaki dijeli po 4 gutljaja.
+62	Pakt: {0}
+63	Lovac
+64	Lovac bira metu. Lovac pobijedi: meta pije 3 gutljaja. Lovac izgubi: on pije 3 gutljaja.
+65	Lovac: {0}
+66	Posljednja nada
+67	Odabrani igrač pobijedi: svi gutljaji popijeni u rundi se poništavaju. Izgubi: udvostručuju se.
+68	Posljednja nada: {0}
+69	Revanš
+70	Svaki igrač bira protivnika. Uspoređuju se rezultati: gubitnik pije 3 gutljaja.
+71	Skriveni igrač
+72	Karte skrivenog igrača nevidljive su ostalima. Kladite se na njegovu pobjedu ili poraz. Dobra oklada: 2 za podijeliti. Loša: 2 za popiti.
+73	Skriveni igrač: {0}
+74	Odbrojavanje
+75	5 sekundi za izbor Karta ili Stoj. Vrijeme je isteklo: automatski Stoj.
+76	Suparnik
+77	Najbolji rezultat bez prelaska 21. Gubitnik pije 4 gutljaja. Neriješeno: ništa.
+78	Suparnici: {0}
+79	Djeliteljeva sreća
+80	Djelitelj dobiva dodatnu skrivenu kartu, koja se otkriva na kraju runde i dodaje njegovu zbroju.
+81	Susjed preko puta
+82	Igrač bira protivnika. Broje se samo prve dvije karte. Gubitnik pije 3 gutljaja.
+83	Bira protivnika: {0}
+84	{0} i {1} zamijenili su ruke.
+85	Djelitelj ima Blackjack.
+86	{0}: ova ruka je izgubljena
+87	Savršena ruka!
+88	Točno 21!
+89	Ruka je gotova
+90	Nastavi
+91	prije sljedećeg igrača
+92	Dvostruko ili ništa: ulog povećan na {0}.
+93	Joker iskorišten: posljednja karta je poništena.
+94	Karta
+95	Stoj
+96	Djelitelj je odlučio: {0} ({1}).
+97	(ruka {0})
+98	Dobivena ruka
+99	Izgubljena ruka
+100	Blackjack: udvostručen ulog{0}
+101	Dobivena ruka{0}
+102	Izgubljena ruka{0}
+103	Preko{0}
+104	Izazov nije uspio
+105	Iznenađenje: točan zbroj ({0})
+106	Iznenađenje: bod razlike ({0})
+107	Susjed igrača {0}
+108	Susjed: izgubljena ruka
+109	Pakt uspio
+110	Ulovio te: {0}
+111	Lovac je promašio
+112	Izgubljen revanš
+113	Dobra oklada na skrivenog igrača
+114	Loša oklada na skrivenog igrača
+115	Suparnik pobijeđen
+116	Susjed preko puta
+117	Posljednja nada: gutljaji poništeni
+118	Posljednja nada: gutljaji udvostručeni
+119	Vrijeme je isteklo: automatska odluka.
+120	Skrivena karta
+121	Karta BLACKOUT, vrijedi 3
+122	, posebna karta {0}
+123	{0} · Preko
+124	Pobjeda
+125	Poraz
+126	Neriješeno
+127	Klasično
+128	KRALJ/KRALJICA
+129	Isključi glazbu
+130	Uključi glazbu
+131	Izaći?
+132	Runda {0}/{1}
+133	Odabrano: {0}
+134	Čeka se izbor…
+135	Ti si lovac, odaberi metu:
+136	{0}, odaberi metu:
+137	{0} bira metu.
+138	Odaberi protivnika:
+139	{0}, odaberi protivnika:
+140	{0} bira protivnika.
+141	Tvoj protivnik:
+142	{0} igra protiv:
+143	Kladiš se da {0}:
+144	{0} se kladi da {1}:
+145	{0} se kladi.
+146	Pobijedi
+147	Izgubi
+148	· 2. i posljednji put
+149	Razumijem
+150	Napravite svoje izbore
+151	Novo pravilo · runda {0}{1}
+152	Pravilo {0} · izvučeno
+153	Obrnuti redoslijed
+154	Manje
+155	Više
+156	{0} u igri · {1} popijeno, {2} podijeljeno od početka
+157	Trebaš barem {0} kovanica za ulog. Zaradi ih dnevnim izazovima i razinama.
+158	Završi igru
+159	Nema više žetona: dopuni 500
+160	Sve
+161	Obriši
+162	Ulog
+163	Ulozi u gutljajima (određuje domaćin)
+164	Tvoj ulog u kovanicama · runda {0}/{1}
+165	Uložite
+166	Pobjeda: ×2 · Blackjack: ×2,5 · Neriješeno: povrat · Poraz: ulog izgubljen. Najveći ulog {0} kovanica.
+167	Napravite izbore pravila prije dijeljenja.
+168	kovanica
+169	Uloži barem {0} {1}.
+170	Podijeli
+171	Ruka {0}
+172	Ulog {0}
+173	Preko! Tvoj Joker može poništiti ovu kartu.
+174	Iskoristi Jokera
+175	Prihvati
+176	Uzmi
+177	Odbij
+178	Djelitelj odlučuje umjesto tebe
+179	Dvostruko ili ništa: tvoj ulog je automatski udvostručen ({0}).
+180	Joker: poništi posljednju kartu
+181	Ogledalo: moraš {0}, kao prethodni igrač.
+182	Dopuštena je samo jedna dodatna karta.
+183	Udvostruči
+184	Razdvoji
+185	{0} (preko)
+186	Tvoja bonus karta
+187	S njom bi tvoja ruka imala
+188	. Uzmi je ili je odbij.
+189	Tvoj red,
+190	Ostalo {0} {1}
+191	U ovoj rundi imaš Jokera.
+192	za odluku
+193	Krađa:
+194	Tvoja ruka
+195	Odaberi žrtvu:
+196	Dodirni kartu da je vidiš.
+197	Dodirni jednu od svojih karata da je zamijeniš ovom.
+198	Ruka igrača {0}
+199	svoje {0}
+200	svoj gutljaj
+201	tajno je podijelio {0}
+202	{0} tajno dijeli {1}
+203	Daj mobitel igraču {0}. Ostali ne gledaju!
+204	Podijeli tajno
+205	podijelio je: {0}
+206	dijeli svoje {0}…
+207	: nitko ne može dobiti gutljaje.
+208	Ostalo {0}
+209	Sve je podijeljeno
+210	Gutljaj manje za: {0}
+211	Gutljaj više za: {0}
+212	{0} dijeli {1}
+213	Potvrdi dijeljenje
+214	{0} je kralj/kraljica: ne može dobiti podijeljene gutljaje.
+215	{0} je zaštićen svojom Damom: ne može dobiti podijeljene gutljaje.
+216	Podijeli osvojene gutljaje
+217	Tajno primljeni gutljaji
+218	Nitko ne zna tko mu je dao gutljaje: svatko vidi samo koliko ih je dobio.
+219	Svatko vidi tko mu daje gutljaje.
+220	Dijeljenje gutljaja
+221	Vidljivo
+222	Tajno
+223	Od: {0}
+224	Izazov
+225	Ako pobijediš, odabrani igrač pije 10 gutljaja.
+226	Otrov
+227	Kako god završilo, odabrani igrač pije 3 gutljaja.
+228	Vampir
+229	Ako pobijediš, odabrani igrač pije i tvoj ulog.
+230	Zasjeda
+231	Ako pobijediš, svaki igrač koji je izgubio rundu pije 3 gutljaja više.
+232	Dama ♠
+233	Poništava tvoj izgubljeni ulog i kaznu od 10 ili više gutljaja iz ove runde.
+234	Dama ♥
+235	Oduzima 5 gutljaja na kraju runde.
+236	Dama ♦
+237	Poništava tvoj izgubljeni ulog i vraća prvu kaznu iz ove runde pošiljatelju.
+238	Dama ♣
+239	Poništava tvoj izgubljeni ulog i prvu kaznu iz ove runde, a zatim daješ 5 gutljaja jednom igraču.
+240	Kralj ♠
+241	Kod poraza: +10 gutljaja.
+242	Kralj ♥
+243	Udvostručuje gutljaje koje moraš popiti u ovoj rundi.
+244	Kralj ♦
+245	Kod poraza odabrani igrač pije 5 gutljaja.
+246	Kralj ♣
+247	Kod poraza: piješ 10 gutljaja, a odabrani igrač 5.
+248	Ako napraviš Blackjack i pobijediš, dva odabrana igrača piju po 10 gutljaja.
+249	Čudo
+250	Ako pobijediš, u ovoj rundi ne piješ nijedan gutljaj.
+251	Kralj ljestvice
+252	Ako pobijediš, odabrani igrač popit će 10 gutljaja kod svog sljedećeg poraza.
+253	Kaos
+254	Ako pobijediš, svi ostali igrači piju 5 gutljaja.
+255	Ukleta karta, vrijedi 3. Ako izgubiš: 20 gutljaja.
+256	Dečko · napad
+257	Dama · obrana
+258	Kralj · kazna
+259	As · legendarno
+260	Ukleta karta
+261	Uklet: +{0} kod sljedećeg poraza
+262	{0}: poništio As ♥ (Čudo)
+263	{0}: vratila tvoja Dama ♦
+264	{0} (vratila Dama ♦ igrača {1})
+265	{0}: poništila tvoja Dama ♦
+266	{0}: poništila tvoja Dama ♣
+267	Protunapad Dame ♣
+268	{0}: poništila tvoja Dama ♠
+269	{0}: štiti od sljedeće kazne u ovoj rundi
+270	Kletva Asa ♦
+271	Kralj ♠: poraz
+272	Karta BLACKOUT: poraz
+273	Kralj ♣: poraz
+274	Kralj ♣ igrača {0}
+275	Kralj ♦ igrača {0}
+276	Izazov Dečka ♦ igrača {0}
+277	Otrov Dečka ♠ igrača {0}
+278	Vampir Dečka ♥ igrača {0}
+279	Zasjeda Dečka ♣ igrača {0}
+280	Kaos Asa ♣ igrača {0}
+281	Blackjack Asa ♠ igrača {0}
+282	Kralj ljestvice igrača {0}
+283	{0}: tvoj izgubljeni ulog je poništen
+284	As ♥ Čudo: nijedan gutljaj u ovoj rundi
+285	Dama ♥: oduzeto 5 gutljaja
+286	Kralj ♥: gutljaji udvostručeni
+287	Proklet Asom ♦ igrača {0}: +10 kod sljedećeg poraza
+288	Kletva od 10
+289	× {0} igrača
+290	bira metu ({0})…
+291	Igrači: {0}
+292	{0}: odaberi {1}.
+293	Potvrdi
+294	Moći za korištenje
+295	Tajni broj:
+296	postaje kralj/kraljica: imun na podijeljene gutljaje dok se ne vrati pravilo 13.
+297	{0} pobjeđuje u dvoboju i smišlja pravilo za ostatak igre.
+298	Npr.: zabranjeno je reći „karta”
+299	Dodaj
+300	Dvoboj neriješen: nema novog pravila.
+301	za tvoju razinu
+302	{0} je kralj/kraljica: imun na podijeljene gutljaje. Kazne vrijede.
+303	Djelitelj
+304	prelazi 21
+305	Rezultati
+306	Ništa u ovoj rundi
+307	Popij {0}
+308	Podijeli {0}
+309	Pije
+310	Poništava
+311	Dijeli
+312	· rezultat {0}
+313	· popijeno {0} · podijeljeno {1}
+314	Pobjede: {0} · blackjackovi: {2} · preko: {4}{6}
+315	Gotovo
+316	Djelitelj ima Blackjack!
+317	Djelitelj ima 21!
+318	Djelitelj na početku dobiva samo jednu kartu i vuče drugu nakon igrača. Udvostručenje samo na 9, 10 ili 11. Ako djelitelj ima Blackjack, udvostručeni ulozi gube se u cijelosti.
+319	Djelitelj dobiva 2 karte, jednu skrivenu. Ako odmah ima Blackjack, pokazuje ga i runda završava. Udvostručenje na bilo koje 2 karte.
+320	Pravila blackjacka
+321	Američka
+322	Francuska
+323	Dijeljenje
+324	Karte su na stolu. Pogledajte podjelu i pokrenite rundu.
+325	Igraj rundu
+326	Djeliteljev Blackjack
+327	Djelitelj ima 21
+328	Djelitelj igra…
+329	Stižu rezultati…
+330	Vuče do najmanje 17.
+331	Zatvori
+332	Daj mobitel:
+333	To sam ja, igram
+334	Igrači
+335	Djelitelj
+336	Njegova sretna karta otkrit će se na kraju.
+337	Vuče do najmanje 17.{0}
+338	Pogledaj sažetak igre
+339	Promijeni uloge
+340	Sljedeća runda
+341	+ sretna karta
+342	Igrači za stolom
+343	Tvoj je red za krađu.
+344	Netko
+345	{0} ti je dao {1} {1|one:gutljaj|few:gutljaja|other:gutljaja}
+346	Tajno dijeljenje
+347	Podijeljeni gutljaji
+348	Obično
+349	Epsko
+350	Legendarno
+351	Poleđine karata
+352	Kolekcije karata
+353	Pozadina aplikacije
+354	Ružičasti neon
+355	Laguna
+356	Zvjezdana ponoć
+357	Šahovnica
+358	Zlatno
+359	Neon
+360	Holografsko
+361	Lava
+362	Zora
+363	Opsidijan
+364	Dijamant
+365	Kasino zelena
+366	Noćno plava
+367	Bordo
+368	Neon ljubičasta
+369	Leopard
+370	Galaksija
+371	Kraljevsko plava
+372	Pijesak
+373	Rubin
+374	Škriljevac
+375	Karbon
+376	Mramor
+377	Valovi
+378	Neonski krug
+379	Bjelokost
+380	Noć
+381	Metvica
+382	Breskva
+383	Lavanda
+384	Nebo
+385	Grand cru
+386	Tulum
+387	Neon Club
+388	Casino Royal
+389	Polarna svjetlost
+390	Pučka zabava
+391	Tropska noć
+392	Hiperprostor
+393	Vatromet
+394	Ponori
+395	Krijesnice
+396	Rascvjetane trešnje
+397	Neonska srca
+398	Trofej
+399	Paket Tulum
+400	Paket VIP Karte
+401	5 kolekcionarskih karata, s većom šansom za Epsko i Legendarno.
+402	Paket VIP Predmeti
+403	5 poleđina karata ili čoja, s većom šansom za Epsko i Legendarno.
+404	Paket Kolekcija
+405	5 pojedinačnih kolekcionarskih karata, od 54 iz svakog špila.
+406	Paket Pozadine
+407	1 animirana pozadina aplikacije, koja mijenja izgled cijele igre.
+408	herc
+409	tref
+410	As
+411	Dečko
+412	Dama
+413	Kralj
+414	Joker {0}
+415	{0} {1}
+416	Novosti: {0}
+417	Nagrade za preuzeti: {0}
+418	Novo u trgovini
+419	ovi paketi ({0})
+420	Nedostaje ti {0} kovanica za: {1}. Igraj runde da ih zaradiš.
+421	{0} od {1}
+422	Špilovi karata
+423	Pozadine
+424	Tvoj stil
+425	kolekcije
+426	{0} / {1} predmeta
+427	Špil se otključava kad imaš sve njegove 54 karte (52 + 2 jokera). Skupljene karte:
+428	Novo
+429	Opremljeno
+430	Opremi
+431	S 50 medalja postignuća
+432	U paketu Pozadine
+433	Samo u paketima
+434	Paketi ili dnevna ponuda
+435	Kolekcija
+436	Otvaraj pakete
+437	Još
+438	{0|one:karta|few:karte|other:karata} za pronaći
+439	Sakrij karte
+440	Pogledaj karte ({0})
+441	Osnovni špil, uvijek dostupan
+442	(min. {0} igrača)
+443	U svakoj rundi PARTY izvlači se jedno od ovih pravila. Dodaje se pravilima klasičnog blackjacka.
+444	Pravila
+445	Paketi: {0}
+446	Dnevne ponude
+447	Još {0} h {1}
+448	🎁 Otvori besplatno ({0})
+449	{0} besplatno
+450	Otvori{0}
+451	Broj paketa
+452	animirana pozadina
+453	{0} % Legendarno
+454	Da dovršiš svoje špilove
+455	Poleđine, čoje ili karte
+456	★ Istaknuti paket
+457	Šanse po predmetu
+458	Tulum / Kolekcija
+459	Duplikat u kovanice
+460	Svi detalji
+461	U paketu Tulum svaki predmet ima 1 šansu od 2 da bude kolekcionarska karta. VIP Karte daje samo karte, VIP Predmeti samo poleđine karata i čoje. Paket Pozadine daje samo pozadine aplikacije (Rijetko 50 %, Epsko 40 %, Legendarno 10 %). Špil karte izvlači se iz kolekcija iste rijetkosti: {0}. Duplicirana karta: od +{1} do +{2} kovanica. Predmet koji već imaš pretvara se u kovanice. Sve je samo kozmetičko: nikakva prednost u igri.
+462	Već je tvoje
+463	Poleđine
+464	Nove ponude za {0} h {1}
+465	4 predmeta u izravnoj prodaji, mijenjaju se svaki dan. Legendarni se nalaze samo u paketima.
+466	Još {0} {0|one:karta|few:karte|other:karata} do otključavanja špila
+467	Pogledaj karte
+468	Svaki se špil otključava kad imaš sve njegove 54 karte: 52 karte i 2 jokera. Karte se dobivaju jedna po jedna u paketima.
+469	Kupi · {0}
+470	Špil je kompletan!
+471	Duplikat · +{0}
+472	Nova · {0}/{1}
+473	Špil {0}
+474	Duplikat · +{0} kovanica
+475	Novo!
+476	Kolekcija kompletna: špil {0} je otključan!
+477	Otvaranje paketa
+478	Stanje: {0}
+479	← Natrag
+480	Trgovina
+481	Zarađuj kovanice napredovanjem: svaka razina donosi kovanice, a svakih 5 razina dobivaš paket Tulum na poklon. Virtualne kovanice, bez pravog novca.
+482	Nedostaje ti {0} kovanica za „{1}”.
+483	{0}{1} kovanica
+484	Odigrane runde u Klasičnom bez alkohola: {0}. Stanje: {3} kovanica.
+485	🏆 {0} pobjeđuje!
+486	Odigrane runde u Klasičnom bez alkohola: {0}, bodovi: {1}.
+487	Najbolji rezultat
+488	Najveći sretnik
+489	Kralj Blackjacka
+490	Tvoj sažetak
+491	Poredak (najviše bodova gore)
+492	Kovanice
+493	Bodovi
+494	Igraj ponovno
+495	Igraj ponovno s istim igračima
+496	Kraj igre
+497	Runde: {0}
+498	Igrač
+499	Pobjede
+500	Natrag na izbornik
+501	Sva su pravila izašla po 2 puta.
+502	Najžedniji
+503	popijen gutljaj
+504	popijenih gutljaja
+505	Najdarežljiviji
+506	podijeljen gutljaj
+507	podijeljenih gutljaja
+508	Prvak prelaska
+509	Sažetak večeri
+510	Odigrane runde u načinu {1}: {0}.{2}
+511	Poredak (najmanje popijenih gutljaja gore)
+512	Popijeno
+513	Podijeljeno
+514	Igraj
+515	Ljestvica
+516	Profil
+517	Navigacija
+518	Cilj
+519	Imati ruku bližu 21 od djeliteljeve, bez prelaska 21. Svaki igrač igra protiv djelitelja, ne protiv drugih igrača.
+520	Vrijednost karata
+521	Od 2 do 10
+522	: njihova vrijednost.
+523	Dečko, Dama, Kralj
+524	: 11, ili 1 ako bi s 11 prešao 21. Ruka prikazana kao „7/17” još može vrijediti jedno ili drugo.
+525	Tijek runde
+526	Svaki igrač ulaže gutljaje.
+527	Svatko dobiva 2 otvorene karte. Prema američkim pravilima djelitelj dobiva 2, jednu skrivenu. Prema francuskim dobiva samo jednu i vuče drugu nakon igrača.
+528	Svaki igrač igra kad je na redu. Ima 20 sekundi za odluku, inače automatski staje.
+529	Djelitelj okreće skrivenu kartu i vuče dok nema najmanje 17. Na 17 ili više staje.
+530	Svaka se ruka uspoređuje s djeliteljevom.
+531	Potezi
+532	: uzmi još jednu kartu. Možeš vući koliko god puta želiš.
+533	: zadrži ruku i završi potez.
+534	: samo s 2 karte (prema francuskim pravilima na zbroj 9, 10 ili 11). Ulog se udvostručuje, dobivaš točno jednu kartu i potez završava.
+535	: s 2 karte iste vrijednosti. Postaju 2 ruke, svaka s početnim ulogom. Samo jedno razdvajanje po rundi. Dva razdvojena asa dobivaju po jednu kartu i staju.
+536	Rezultati
+537	: as i karta od 10 kao prve 2 karte. Pobjeđuje sve osim djeliteljeva Blackjacka. Nakon razdvajanja 21 nije Blackjack.
+538	: prelazak 21. Ruka je odmah izgubljena, čak i ako djelitelj poslije prijeđe.
+539	: bliže 21 od djelitelja, ili djelitelj prelazi 21.
+540	: djelitelj je bliže 21.
+541	: isti zbroj kao djelitelj.
+542	Američka pravila: ako je djeliteljeva otvorena karta as ili vrijedi 10 i ima Blackjack, odmah ga pokazuje i runda završava.
+543	Francuska pravila: tek se na kraju zna ima li djelitelj Blackjack. Ako ima, udvostručeni ili razdvojeni ulozi gube se u cijelosti.
+544	Američka ili francuska
+545	: djeliteljeva skrivena karta, provjera Blackjacka, udvostručenje na bilo koje 2 karte.
+546	: samo jedna karta djelitelju na početku, udvostručenje samo na zbroj 9, 10 ili 11.
+547	Domaćin bira pri pokretanju igre.
+548	Gutljaji
+549	Poraz ili preko
+550	Piješ svoj ulog
+551	Dijeliš svoj ulog
+552	Dijeliš dvostruko
+553	Ništa
+554	Udvostručena ruka
+555	Sve se broji dvostruko
+556	Ulog od 1 do {0} gutljaja, određuje domaćin. Karte dolaze iz kutije sa {1} špilova od 52 karte, ponovno promiješane kad ostane manje od četvrtine.
+557	BLACKOUT (jedinstvena 3)
+558	(privremena moć)
+559	Dečki · napad
+560	Dame · obrana (vrijede u rundi u kojoj ih imaš)
+561	Kraljevi · kazna
+562	Asovi · legendarni
+563	gutljaja po ruci
+564	gutljaj po ruci
+565	Poraz: piješ svoj ulog. Pobjeda: dijeliš ga. Blackjack: dijeliš dvostruko. Neriješeno: ništa.
+566	Dnevni izazovi
+567	Učitavanje…
+568	🥤 Bez alkohola: igraš sam sa svojim pravim kovanicama ({0}). Ulog biraš u svakoj rundi, prije dijeljenja.
+569	🍺 Verzija s alkoholom: igramo za gutljaje. Promijeni u Postavkama.
+570	Ulog svakog igrača
+571	Pobjeda: ×2. Blackjack: ×2,5. Neriješeno: povrat. Poraz: gubiš ulog.
+572	Broj rundi
+573	Igraj solo
+574	Kreni · {0} {0|one:igrač|few:igrača|other:igrača}
+575	Špil od 210 karata: 4 špila, od toga 32 posebne karte (po 2 primjerka svakog Dečka, Dame, Kralja i Asa) i 2 uklete karte BLACKOUT, ukupno 34 posebne karte. Posebne karte padaju samo među prve 2 karte svakog igrača. Moći djeluju na kraju runde.
+576	Pogledaj 17 posebnih karata (×2)
+577	U svakoj rundi izvlači se posebno pravilo, od 26. Runde se nižu bez ograničenja.
+578	Pogledaj 26 pravila
+579	Klasični blackjack
+580	Postavke
+581	Zadani ulog (određuje domaćin)
+582	Najveći ulog: {0} gutljaja. 20 sekundi za odluku u svakom potezu.
+583	Solo · {0}
+584	Igraš sa svojim kovanicama: {0}
+585	{0} {0|one:igrač|few:igrača|other:igrača}
+586	Uredi
+587	🍺 Samo s alkoholom
+588	🪙 Tvoje kovanice u igri
+589	1 do 6 igrača
+590	🥤 I bez alkohola
+591	Odaberi način
+592	Najigraniji
+593	Ludo pravilo u svakoj rundi. 26 pravila za otkriti.
+594	2 do 6 igrača
+595	Gutljaji
+596	Za početak
+597	KLASIČNO
+598	Pravi blackjack, s brojem rundi po želji.
+599	34 karte s moćima umiješane u špil. Pazi na uklete karte.
+600	Tvoj profil, razina {0}
+601	Blackjack za večeri s prijateljima
+602	Gdje igraš
+603	Na ovom mobitelu
+604	Online
+605	{0} · promijeni
+606	Virtualne kovanice, bez pravog novca. Prekomjerno pijenje alkohola šteti zdravlju, pij umjereno.
+607	Ti
+608	Ime igrača {0}
+609	Ukloni: {0}
+611	+ Dodaj igrača
+612	Ti si igrač 1, s imenom iz svog profila. Dodaj do 5 prijatelja: redoslijed na popisu je redoslijed igre za stolom.
+613	PARTY se igra s alkoholom. Promijeni u Postavkama da ga igraš.
+614	BLACKOUT se igra s alkoholom. Promijeni u Postavkama da ga igraš.
+615	Tvoj pristup ne dopušta online igru. Zatraži od vlasnika BLACKOUT-a pristup suradnika.
+616	Online igra ovdje nije dostupna za ovaj račun.
+617	Previše otvorenih soba na ovoj stranici. Pokušaj ponovno za trenutak.
+618	Trenutno se nije moguće povezati. Pokušaj ponovno za trenutak.
+619	Domaćin
+620	Kod sobe ima 4 znaka.
+621	Upiši svoje ime da se pridružiš.
+622	Domaćin je zatvorio sobu.
+623	Nema sobe s kodom {0}. Provjeri kod i ima li domaćin otvoren BLACKOUT.
+624	{0} krade kartu…
+625	Na redu je {0}, na svom mobitelu.
+626	Čeka se domaćin…
+627	Izađi
+628	Online · {0}
+629	Veza prekinuta
+630	Ti · raz. {0}
+631	Raz. {0}
+632	Pozovi prijatelja
+633	Pozovi
+634	Slobodno
+635	Ludo pravilo svaku rundu
+636	Pravi blackjack
+637	34 karte s moćima
+638	gutljaji
+639	gutljaj
+640	Način
+641	Način igre
+642	1 pravilo po rundi
+643	Runde: {0}
+644	francuska
+645	američka
+646	Postavke domaćina
+647	{0} {1} po ruci
+648	Pravila: {0}
+649	↗ Podijeli poveznicu
+650	⧉ Kopiraj
+651	🌍 Javna soba
+652	🔒 Privatna soba
+653	Vidljiva među javnim igrama
+654	Samo s kodom ili poveznicom
+655	Čeka se igrače…
+656	Kreni · igrači: {0}
+657	Čeka se da domaćin pokrene igru
+658	Soba
+659	Kod sobe
+660	Kod {0}
+661	✓ Pozvan
+662	Još nemaš prijatelja. Dodaj ih na kartici Social ili im pošalji poveznicu sobe.
+663	Pošalji kod sobe prijateljima: biraju „Online”, a zatim „Pridruži se”.
+664	Tvoji prijatelji
+665	Pozovi prijatelje
+666	Ili podijeli sobu
+667	⧉ Kopiraj kod
+668	Odustani
+669	Soba {0}
+670	Povezivanje…
+671	Tražimo sobu {0}. Ostavi ovu stranicu otvorenom.
+672	Napravi sobu
+673	Dobivaš kod za dijeljenje
+674	Pridruži se
+675	S domaćinovim kodom
+676	Svatko igra na svom mobitelu · do 6 igrača po sobi
+677	Pridruži se otvorenoj igri
+678	Otvori javnu igru
+679	{0} od 6
+680	Trenutno nema otvorenih igara.
+681	Pokreni „Brzu igru”: drugi igrači moći će ti se pridružiti.
+682	Brza igra
+683	Online: {0}
+684	Javne igre
+685	Otvoreno: {0}
+686	Javna soba otvorena: drugi igrači mogu ti se pridružiti
+687	Tvoje ime
+688	Način i ulog biraš u sobi.
+689	Izrada…
+690	Napravi sobu
+691	Pridruži se sobi
+692	Online igra ovdje nije dostupna. Otvori BLACKOUT na claude.ai, prijavljen na svoj račun.
+693	Ovaj se način igra s alkoholom. Promijeni u Postavkama.
+694	Kod je kopiran
+695	Kod: {0}
+696	Brucoš
+697	Stalni gost
+698	Tulumaš
+699	Zabavljač
+700	Stup tuluma
+701	Kralj/Kraljica stola
+702	Majstor 21
+703	Legenda BLACKOUT-a
+704	Igra
+705	Odigrane igre
+706	Odigrane runde
+707	Pobjednik
+708	Dobivene ruke
+709	Blackjack!
+710	Prepohlepan
+711	Dobivene udvostručene ruke
+712	Žedan
+713	Popijeni gutljaji
+714	Darežljiv
+715	Online tulumaš
+716	Online igre
+717	Kralj tuluma
+718	Odigrane igre PARTY
+719	Odigrane igre BLACKOUT
+720	Otvarač paketa
+721	Otvoreni paketi
+722	Kolekcionar
+723	Poleđine, čoje i pozadine u vlasništvu
+724	Kompletni špilovi
+725	Kompletni špilovi karata
+726	Dekorater
+727	Pozadine aplikacije u vlasništvu
+728	Razina
+729	Razina računa
+730	Malo čudo
+731	Dobij ruku s 5 ili više karata
+732	Preživjeli
+733	Dobij rundu BLACKOUT s ukletom kartom u ruci
+734	Dvostruki Blackjack
+735	Napravi 21 s 2 karte na obje ruke nakon razdvajanja
+736	Put oko svijeta
+737	Vidi svih 26 pravila PARTY
+738	Nedodirljiv
+739	Odigraj 10 rundi zaredom bez izgubljene ruke
+740	Ekipa prijatelja
+741	Odigraj online igru sa 6 igrača
+742	Srebro
+743	Zlato
+744	Platina
+745	{0} {1} · +{2} kovanica{3}
+746	Pozadina Trofej otključana
+747	Medalje: {0}. Ekskluzivna pozadina je u tvojoj kolekciji
+748	Postignuća
+749	Otključana postignuća: {0}!
+750	Tvoje stare igre se računaju · +{0} kovanica
+751	{0} · +2000 kovanica + 1 paket na poklon
+752	Posebno postignuće
+753	Postignuće otključano · {0}
+754	Odaberi sliku (fotografiju, snimku zaslona…).
+755	Profilna slika ažurirana
+756	Ova se fotografija ne može spremiti na ovaj mobitel.
+757	Slika se nije mogla učitati. Pokušaj s drugom fotografijom.
+758	Tvoj nadimak
+759	Promijeni nadimak
+760	Promijeni fotografiju
+761	Dodaj fotografiju
+762	Promijeni
+763	Fotografija
+764	Ukloni
+765	Boja {0}
+766	Najviša razina
+767	+ Paket Tulum
+768	do razine {0} ·
+769	🎁 Paket
+770	👑 Titula
+771	Izgubljene ruke
+772	Osvojene kovanice
+773	Boja avatara
+774	+{0} XP po rundi · +{1} po dobivenoj ruci · +{2} po Blackjacku
+775	Statistika
+776	🍺 S
+777	🥤 Bez
+778	igre
+779	pobjede
+780	blackjackovi
+781	Titule
+782	Upravo se odjavljuješ. Tvoj napredak ostaje spremljen na računu: vratit ćeš ga kad se ponovno prijaviš. Ovaj mobitel kreće s novim profilom.
+783	Odjavi se
+784	Prijavljen kao
+785	Tvoj napredak spremljen je na računu. Prijavi se istim e-mailom na drugom mobitelu da ga pronađeš.
+786	Tvoj trenutni profil, kovanice i kolekcija bit će povezani s ovim računom.
+787	Napredak spremljen na ovom računu zamijenit će onaj na ovom mobitelu.
+788	Pričekaj…
+789	Napravi moj račun
+790	Prijavi se
+791	ti@email.hr
+792	E-mail
+793	Lozinka (min. 6 znakova)
+794	Lozinka
+795	Za sada je tvoj napredak vezan uz ovaj mobitel. Napravi račun sa svojim e-mailom da ga pronađeš na bilo kojem mobitelu.
+796	Napravi račun
+797	Već imam račun
+798	Moj račun
+799	Pogrešan e-mail ili lozinka.
+800	Već postoji račun s ovim e-mailom: odaberi „Već imam račun”.
+801	Prekratka lozinka: najmanje 6 znakova.
+802	Neispravna e-mail adresa.
+803	Poslužitelj traži potvrdu e-mailom: u Supabaseu treba isključiti „Confirm email”.
+804	Previše pokušaja: pokušaj ponovno za nekoliko minuta.
+805	Trenutno se nije moguće povezati. Provjeri internetsku vezu.
+806	Odjavljen. Ovaj mobitel kreće s novim profilom.
+807	Račun napravljen! Tvoj napredak sada je povezan s {0}.
+808	Prijavljen! Dobro došao natrag, {0}.
+809	Nepotpun kod: početak koda je oštećen.
+810	Nepotpun kod: na kraju nedostaje {0} {0|one:znak|few:znaka|other:znakova}. Ponovno kopiraj cijeli kod.
+811	Ovaj kod ne sadrži račun BLACKOUT.
+812	Kod je oštećen pri kopiranju. Ponovno ga kopiraj u cijelosti.
+813	Stari nepotpun kod. Na drugom uređaju ponovno otvori igru i opet pokreni „Pošalji moj račun” da dobiješ novi, kraći kod.
+814	Ovo nije kod BLACKOUT. Mora počinjati s „BLK2:”.
+815	Da pronađeš svoj profil, kovanice i kolekciju na drugom mobitelu ili između aplikacije i claude.ai.
+816	Pošalji moj račun
+817	Vrati račun
+818	Izrada koda…
+819	1. Kopiraj ovaj kod. 2. Na drugom uređaju idi na Profil, „Vrati račun”, i zalijepi ga. Profilna slika se ne prenosi.
+820	Kod tvog računa
+821	Kopiraj kod
+822	Račun pronađen: {0}
+823	Razina {0} · {1} kovanica
+824	Zamijenit će profil na ovom mobitelu ({0}).
+825	Zamijeni
+826	Vrati
+827	Zalijepi ovdje kod kopiran s drugog uređaja (Profil, „Pošalji moj račun”).
+828	Kod za lijepljenje
+829	Prenesi moj račun
+830	Na ovom uređaju nije moguće napraviti kod.
+831	Kod je kopiran. Zalijepi ga na drugom uređaju.
+832	Automatsko kopiranje ovdje ne radi: pritisni i drži kod, „Odaberi sve”, zatim „Kopiraj”.
+833	Račun vraćen! Dobro došao natrag, {0}.
+834	Pozadina Trofej otključana 🏆
+835	Ekskluzivna pozadina „Trofej” za {0} medalja
+836	Medalje: {0} od {2}
+837	Sve
+838	Posebno
+839	Za otključati
+840	Gotovo ✓
+841	+{0} kovanica{1}
+842	Otključano ✓
+843	{0} / {1} viđenih pravila
+844	Još ne
+845	Posebno
+846	+2000 kovanica + paket
+847	← Profil
+848	Kod prijatelja izgleda kao ABCD-1234.
+849	Nema igrača s tim kodom.
+850	To je tvoj vlastiti kod 😄
+851	Već ste prijatelji.
+852	Zahtjev je već poslan, čeka se odgovor.
+853	Ovog igrača nije moguće dodati.
+854	Polako! Pričekaj malo prije slanja novih poruka.
+855	Social još nije uključen na poslužitelju.
+856	Trenutno se nije moguće povezati.
+857	U igri {0}
+858	U sobi
+859	🎲 {0} te poziva na igru
+860	Jučer
+861	u {0}
+862	{0}
+863	Viđen {0}
+864	Offline
+865	Prijatelji
+866	Poruke
+867	Napravi račun
+868	Za dodavanje prijatelja i dopisivanje trebaš račun sa svojim e-mailom: prijatelji te pronalaze na bilo kojem mobitelu.
+869	Napravi moj račun (Profil)
+870	Social nije dostupan
+871	Pokušaj ponovno
+872	Raz. {0} · želi te dodati
+873	Primljeni zahtjevi · {0}
+874	{0} · Raz. {1}
+875	Piši: {0}
+876	Još nemaš prijatelja: podijeli svoj kod ili upiši kod prijatelja.
+877	Zahtjev poslan
+878	Na čekanju · {0}
+879	Blokiran
+880	Odblokiraj
+881	Blokirani · {0}
+882	Tvoj kod prijatelja
+883	Podijeli
+884	Kod prijatelja (npr. ABCD-1234)
+885	Kod prijatelja
+886	Prijatelji · {0}
+887	Ti:
+888	🎲 Pozivnica · soba {0}
+889	Nema poruka
+890	Otvori popis prijatelja i dodirni 💬 da napišeš poruku prijatelju.
+891	🍺 Žedni
+892	🎁 Darežljivi
+893	Tko je od tvojih prijatelja popio najviše
+894	Tko je od tvojih prijatelja podijelio najviše
+895	Najbolji dobici bez alkohola među prijateljima
+896	Još nema prijatelja
+897	Dodaj prijatelje na kartici Prijatelji da se usporedite.
+898	🎲 Pozovi
+899	⋯ Opcije
+900	dobivene ruke
+901	Njegov stil
+902	Njegovi najljepši predmeti
+903	Kolekcija: {0} od {1} predmeta
+904	{0} mora ponovno otvoriti aplikaciju da se ovdje prikaže cijeli profil.
+905	← Prijatelji
+906	Razina {0} · {1}
+907	💬 Piši
+908	Pozvao si
+909	{0} te poziva
+910	· {0}/6 igrača
+911	Pridruži se sobi {0}
+912	🎲 Pozivnica na igru
+913	{0} u sobi {1}{2}
+914	· Pročitano
+915	🎲 Pozovi u moju sobu
+916	Ukloni iz prijatelja
+917	Blokiraj
+918	Prijavi
+919	Prijatelji ste: pozdravi 👋
+920	Pošalji {0}
+921	Natrag
+922	Opcije
+923	Napiši poruku…
+924	Poruka
+925	Pošalji
+926	Dodaj me na BLACKOUT-u 🃏 Moj kod prijatelja: {0} https://lecureurl-max.github.io/blackout/
+927	Kod je kopiran: zalijepi ga u poruku prijatelju.
+928	Tvoj kod: {0}
+929	Sada si prijatelj s: {0}!
+930	Zahtjev poslan: {0}.
+931	Novi prijatelj dodan!
+932	Ponovno dodirni „Ukloni iz prijatelja” za potvrdu.
+933	Ponovno dodirni „Blokiraj” za potvrdu: više ti neće moći pisati.
+934	Igrač blokiran.
+935	Prijavljeno iz razgovora
+936	Hvala, igrač je prijavljen.
+937	Najprije napravi online sobu, a zatim iz nje pozovi prijatelje.
+938	Pozivnica poslana!
+939	Već si u sobi.
+940	Pridruži se mojoj igri BLACKOUT 🃏 (soba {0}): {1}
+941	Poveznica kopirana: zalijepi je u poruku
+942	Kod sobe: {0}
+943	Dobij 3 ruke
+944	Dobij 6 ruku
+945	Napravi Blackjack
+946	Odigraj 10 rundi
+947	Odigraj igru BLACKOUT
+948	Odigraj igru PARTY
+949	Odigraj online igru
+950	Podijeli 10 gutljaja
+951	Otvori paket
+952	Dobij udvostručenu ruku
+953	Iskušaj sreću: prijeđi 21 dvaput
+954	Osvoji 200 kovanica u blackjacku
+955	Osvoji 1000 kovanica u blackjacku
+956	Dobij 3 ruke bez alkohola
+957	Dobij 6 ruku bez alkohola
+958	Napravi Blackjack bez alkohola
+959	Odigraj igru bez alkohola
+960	Odigraj 3 igre bez alkohola
+961	Odigraj 10 rundi bez alkohola
+962	Za preuzeti: {0}
+963	Dnevni izazovi · {0}/3
+964	{0} 🔥 Niz od {1} {1|one:dana|other:dana}
+965	✓ Preuzeto
+966	Dnevni poklon preuzet. Vrati se sutra da nastaviš niz!
+967	Preuzmi dnevni poklon
+968	Paket Tulum preuzet ✓
+969	Paket Tulum na poklon kad preuzmeš sva 3
+970	Poklon za prijavu · 🔥 {0} {0|one:dan|other:dana} zaredom
+971	Bonus: sva 3 izazova
+972	Izazovi se mijenjaju svaki dan u ponoć. Ako propustiš dan, niz kreće ispočetka od 1.
+973	🔥 Dan {0}: +{1} kovanica{2}
+974	🎯 Izazov ispunjen: +{0} kovanica
+975	🎁 Sva 3 izazova ispunjena: paket Tulum na poklon!
+976	Kako želiš igrati?
+977	Kako igraš?
+978	Možeš promijeniti bilo kada u Postavkama.
+979	S alkoholom
+980	Igra za tulum: pije se i dijele se gutljaji. PARTY, BLACKOUT i Klasično. Samo za odrasle, pij umjereno.
+981	Bez alkohola
+982	Blackjack za bodove, za sve: osvajaj bodove, gubi ih, penji se na ljestvici bez alkohola.
+983	+{0} razina tijekom igre
+984	Nova titula: {0}
+985	Paketi Tulum na poklon: {0}
+986	Paket Tulum na poklon
+987	Nova razina
+988	Kraj igre · nova razina
+989	Razina {0}
+990	Super
+991	Profil vraćen s tvog računa
+992	+100 000 000 kovanica i sve kolekcije otključane
+993	Dodano +100 000 kovanica
+994	Tvoj rezultat se ne šalje: tvoj pristup BLACKOUT-u je samo za čitanje. Zatraži od vlasnika pristup suradnika.
+995	Ljestvica je trenutno puna.
+996	Tvoj rezultat nije poslan. Bit će poslan u sljedećoj rundi.
+997	Najdarežljiviji
+998	{0} d {1} h
+999	+ paketi: {0}
+1000	🏆 Nagrade za top 3 tjedna
+1001	Poništavanje u ponedjeljak · još {0}
+1002	Tjedna ljestvica · {0}
+1003	{0}. mjesto u tjednu!
+1004	+{0} kovanica i paketi na poklon: {1}
+1005	kovanica
+1006	Žedni
+1007	Još samo jedno mjesto do postolja
+1008	{0} {1} do postolja
+1009	Tvoj položaj
+1010	Još nisi na ljestvici
+1011	Moraš ući u top 100
+1012	· ti
+1013	Raz. {0}{1}
+1014	🌍 Svijet
+1015	👥 Među prijateljima
+1016	Tjedan
+1017	Ukupno
+1018	Ljestvica nije dostupna
+1019	Online ljestvica ovdje nije dostupna. Otvori BLACKOUT na claude.ai, prijavljen na svoj račun.
+1020	Povezivanje s ljestvicom…
+1021	Ljestvica trenutno ne odgovara. Pokušaj kasnije.
+1022	Učitavanje ljestvice…
+1023	Još nitko nije na ljestvici
+1024	Odigraj rundu da se pojaviš na ljestvici.
+1025	Ljestvica možda nije ažurna.
+1026	Gutljaji popijeni od početka
+1027	Kovanice osvojene u blackjacku, nakon odbitka gubitaka
+1028	· završava za {0}
+1029	Pogledaj ruku igrača {0}
+1030	igra
+1031	Obrnuti redoslijed igre (pravilo 02)
+1032	Izmišljena pravila: {0}
+1033	Pravilo {0}
+1034	KARTA
+1035	Na redu je {0}…
+1036	Tvoja ruka je gotova.
+1037	Na redu: {0}
+1038	Svi su odigrali
+1039	Runda je gotova
+1040	DJELITELJ VUČE DO 17
+1041	Ostali igrači
+1042	Uključena
+1043	Isključena
+1044	Glasnoća glazbe
+1045	Uključeni
+1046	Isključeni
+1047	Zvuk
+1048	Glazba u pozadini
+1049	Zvučni efekti
+1050	Isprobaj zvuk
+1051	Nema zvuka? Pojačaj mobitel. Na iPhoneu isključi i tihi način (prekidač sa strane).
+1052	Nije moguće povezati se. Provjeri internetsku vezu i pokušaj ponovno.
+1053	Da pronađeš svoj profil, kovanice i kolekciju na drugom mobitelu.
+1054	Ljestvica treba internetsku vezu. Pokušaj ponovno kad budeš online.
+1055	nitko nije mogao dobiti
+1056	igrač
+1057	3 nasumična predmeta.
+1058	ovaj paket
+1059	bodova po ruci
+1060	bod po ruci
+1061	+ 1 paket na poklon
+1062	i paket na poklon
+1063	kovanica
+1064	vući kartu
+1065	stati
+1066	pozadine
+1067	pozadina
+1068	karata
+1069	predmeta
+1070	rundi
+1071	runda
+1072	bodova
+1073	bod
+1074	fotografija
+1075	jučer
+1076	Izmišljena pravila (zaborav = 3 gutljaja)
+1077	Normalan blackjack, ali 34 karte imaju moć: po 2 primjerka svake od 17 posebnih karata. Moć pripada igraču koji ima kartu u ruci na kraju runde. Posebne karte djelitelja nemaju učinka. Kazna = gutljaji koji dolaze od moći. Posebne karte padaju samo među prve 2 karte igrača, nikad pri vučenju ni kod djelitelja. Ne možeš imati Damu (obrana) i Dečka (napad) u istoj ruci.
+1078	{0}, posebna karta {1}
+1079	VIP Karte
+1080	VIP Predmeti
+1081	Karte
+1082	Predmeti
+1083	{0} i {1}
