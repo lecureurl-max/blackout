@@ -1773,6 +1773,10 @@ details.list li b{color:var(--gold)}
 .warn-chk.on{border-color:rgba(95,211,154,.7);background:rgba(95,211,154,.1)}
 .warn-chk.on i{background:var(--win);border-color:var(--win)}
 .warn-go:disabled{opacity:.4;filter:grayscale(.6)}
+.univ{overflow-y:auto;display:flex;flex-direction:column;-webkit-overflow-scrolling:touch}
+.univ>.univ-box,.univ>.warn-box{margin:auto}
+.univ.still{animation:none}
+.univ h2{text-wrap:balance}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -2757,6 +2761,7 @@ function render(){
   if(S.levelUp&&['end','setup','lobby','profile'].includes(S.phase))$app.insertAdjacentHTML('beforeend',levelUpHTML());
   if(S.phase==='setup'&&!S.warnOk)$app.insertAdjacentHTML('beforeend',warnHTML());
   else if(S.phase==='setup'&&(!S.univ||S.univOpen))$app.insertAdjacentHTML('beforeend',univHTML());
+  {const ov=$app.querySelector(':scope>.univ');if(ov){const ot=window.__ovTop||0;if(window.__ovOn)ov.classList.add('still');if(window.__ovOn===ov.className.replace(' still',''))ov.scrollTop=ot;window.__ovOn=ov.className.replace(' still','');ov.addEventListener('scroll',()=>{window.__ovTop=ov.scrollTop},{passive:true});window.__ovTop=ov.scrollTop}else window.__ovOn=''}
   {const nFx=document.getElementById('rv-fx');if(nFx&&oldFx&&oldFx.dataset.on&&nFx!==oldFx)nFx.replaceWith(oldFx);
    const nRv=document.querySelector('.rv');if(nRv&&oldRv&&rvTop)nRv.scrollTop=rvTop}
   if(oldSh&&shTop){const n=document.querySelector('.hm-sheet .hm-sheet-body');if(n&&n.closest('.hm-sheet').getAttribute('aria-label')===shKey)n.scrollTop=shTop}
