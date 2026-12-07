@@ -1922,9 +1922,6 @@ details.list li b{color:var(--gold)}
 .bgx-tropic .halo{position:absolute;left:71%;top:22%;width:90%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,rgba(255,240,190,.22),rgba(255,160,220,.08) 35%,transparent 60%);animation:bgGlowP 6s ease-in-out infinite alternate}
 .bgx-tropic svg.isl{left:0;width:100%;top:58.5%;height:3.6%}
 .bgx-tropic .glint{position:absolute;width:var(--w);height:2px;border-radius:2px;background:#fff6d8;box-shadow:0 0 6px rgba(255,240,190,.9);animation:bgTw var(--d) ease-in-out infinite alternate;animation-delay:var(--dl)}
-/* hyperespace */
-.bgx-hyper .hring{position:absolute;left:50%;top:42%;width:30%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:2px solid var(--c);box-shadow:0 0 14px var(--c),inset 0 0 14px var(--c);opacity:0;animation:bgRing 4.5s cubic-bezier(.55,0,1,.45) infinite;animation-delay:var(--dl)}
-@keyframes bgRing{0%{transform:scale(.1);opacity:0}20%{opacity:.55}100%{transform:scale(5.5);opacity:0}}
 /* feux d'artifice */
 .bgx-fworks .fflash{position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 25%,rgba(255,180,220,.22),transparent 70%);animation:bgFl 3.4s ease-out infinite}
 @keyframes bgFl{0%,100%{opacity:.15}12%{opacity:1}}
@@ -2972,8 +2969,6 @@ function bgMarkup(id,small){
   if(id==='tropic'){const r=bgRng(19);let g='';for(let i=0;i<(small?5:12);i++)g+=`<i class="glint" style="left:${(56+r()*30).toFixed(1)}%;top:${(64+r()*30).toFixed(1)}%;--w:${((small?4:10)+r()*(small?8:24)).toFixed(0)}px;--d:${(1.2+r()*2).toFixed(1)}s;--dl:-${(r()*3).toFixed(1)}s"></i>`;
     h=h.replace('<div class="sea">','<svg class="isl" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 10V8c4-1 7-4 11-4s6 3 9 4c3 0 5-2 8-2s4 2 6 4Z" fill="#0b0a24"/><path d="M70 10c3-3 6-5 10-5 5 0 8 3 12 5Z" fill="#0b0a24"/></svg><div class="sea">');
     return bgInj(h,bgStars(20,small?10:32,0,55,'#fff',S_)+'<div class="halo"></div>',g+bgShoot(21,1,S_,2,22))}
-  if(id==='hyper'){let rg='';for(let i=0;i<5;i++)rg+=`<i class="hring" style="--dl:-${(i*0.9).toFixed(1)}s;--c:${['#4fd8ff','#ff4f9a','#b26bff','#4fd8ff','#fff'][i]}"></i>`;
-    return bgInj(h,bgBokeh(22,3,['rgba(79,216,255,.35)','rgba(255,79,154,.3)','rgba(143,107,255,.35)'],S_)+rg,'')}
   if(id==='fworks'){const r=bgRng(23);let rk='';for(let i=0;i<(small?3:6);i++)rk+=`<i class="frk" style="left:${(10+r()*80).toFixed(0)}%;--h:${(small?40:260)+r()*(small?30:200)}px;--d:${(2.6+r()*2).toFixed(1)}s;--dl:-${(r()*4).toFixed(1)}s;--c:${['#ffd27a','#ff9ac6','#8fe9ff'][i%3]}"></i>`;
     return bgInj(h,bgStars(24,small?8:26,0,60,'#fff',S_)+'<div class="fflash"></div><div class="fsmoke"></div>',rk)}
   if(id==='arcade'){const px=(rows,c)=>`<svg viewBox="0 0 ${rows[0].length} ${rows.length}" shape-rendering="crispEdges">${rows.map((row,y)=>[...row].map((v,x)=>v==='1'?`<rect x="${x}" y="${y}" width="1" height="1" fill="${c}"/>`:'').join('')).join('')}</svg>`;
