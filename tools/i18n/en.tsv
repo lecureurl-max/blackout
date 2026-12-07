@@ -1,0 +1,1081 @@
+1	Player {0}
+2	Language
+3	Player 1
+4	Player 2
+5	Player 3
+6	{0} point{1}
+7	{0} sip{1}
+8	{0}{1} point{2}
+9	We play for points: win +your bet, Blackjack +double, lose −your bet. Best score wins the game.
+10	We play for sips: lose and you drink your bet, win and you hand it out.
+11	Game version
+12	🍺 With alcohol
+13	🥤 Alcohol-free
+14	No peeking
+15	Your first card is hidden from you. The others can see it. Play without knowing it.
+16	Reverse
+17	The turn order is reversed until this rule comes back and flips it again.
+18	Order reversed from now on
+19	Order back to normal
+20	Bonus card
+21	A player gets a personal bonus card. They can accept or refuse it.
+22	Bonus card for {0}
+23	The dealer decides
+24	The dealer chooses Hit or Stand for a random player. They hit below 17.
+25	Player concerned: {0}
+26	Shared card
+27	All players get the same second card.
+28	The swap
+29	Two players swap hands without knowing what's in them.
+30	Swap: {0}
+31	One card only
+32	Each player can only draw one extra card.
+33	The target
+34	If another player beats the dealer, the target takes 5 sips.
+35	Target: {0}
+36	Double or nothing
+37	Every player must double their bet. Lose: drink double. Win: hand out double.
+38	Mirror
+39	Each player must copy the first move of the previous player: Hit or Stand.
+40	The challenge
+41	The randomly picked player must beat the dealer. If they fail: 10 sips.
+42	Challenged: {0}
+43	The duel
+44	Two players face off. The winner invents a rule that lasts until the end of the game. Forget it: 3 sips.
+45	Duel: {0} vs {1}
+46	King / Queen of the table
+47	The round's best player becomes king or queen: immune to handed-out sips, not to penalties. Their reign lasts until this rule comes back.
+48	Current King/Queen: {0}
+49	The heist
+50	The thieves pick a victim, look at one of their cards and swap it for one of their own.
+51	Thieves
+52	Thief
+53	The surprise
+54	A secret number between 5 and 21 is drawn. Exact total of your first two cards: 8 sips to hand out. One point off: 3.
+55	The neighbour
+56	You win: your left neighbour (the next player) takes 3 sips. You lose: you take 1 sip. Tie: nothing.
+57	The joker
+58	Two players get a Joker: once during the round, they can cancel a drawn card.
+59	Jokers: {0}
+60	The pact
+61	Two players team up. If both beat the dealer: 4 sips each to hand out.
+62	Pact: {0}
+63	The hunter
+64	The hunter picks a target. Hunter wins: the target takes 3 sips. Hunter loses: the hunter takes 3 sips.
+65	Hunter: {0}
+66	Last hope
+67	The chosen player wins: all sips drunk this round are cancelled. They lose: they're doubled.
+68	Last hope: {0}
+69	The rematch
+70	Each player picks an opponent. Results are compared: the loser takes 3 sips.
+71	The hidden player
+72	The hidden player's cards are invisible to the others. Bet on their win or loss. Good bet: 2 to hand out. Bad: 2 to drink.
+73	Hidden player: {0}
+74	The countdown
+75	5 seconds to choose Hit or Stand. Time's up: automatic Stand.
+76	The rival
+77	Best score without going over 21. The loser takes 4 sips. Tie: nothing.
+78	Rivals: {0}
+79	Dealer's luck
+80	The dealer gets an extra hidden card, revealed at the end of the round and added to their total.
+81	Face-off
+82	A player picks an opponent. Only the first two cards count. The loser takes 3 sips.
+83	Picks an opponent: {0}
+84	{0} and {1} swapped hands.
+85	The dealer has Blackjack.
+86	{0}: this hand is lost
+87	Perfect hand!
+88	Exactly 21!
+89	Hand over
+90	Continue
+91	before the next player
+92	Double or nothing: bet raised to {0}.
+93	Joker used: the last card is cancelled.
+94	Hit
+95	Stand
+96	The dealer decided: {0} ({1}).
+97	(hand {0})
+98	Hand won
+99	Hand lost
+100	Blackjack: bet doubled{0}
+101	Hand won{0}
+102	Hand lost{0}
+103	Bust{0}
+104	Challenge failed
+105	Surprise: exact total ({0})
+106	Surprise: one point off ({0})
+107	{0}'s neighbour
+108	The neighbour: hand lost
+109	Pact succeeded
+110	Hunted by {0}
+111	Hunter missed
+112	Rematch lost
+113	Good bet on the hidden player
+114	Bad bet on the hidden player
+115	Rival beaten
+116	Face-off
+117	Last hope: sips cancelled
+118	Last hope: sips doubled
+119	Time's up: automatic decision.
+120	Hidden card
+121	BLACKOUT card, worth 3
+122	, special card {0}
+123	{0} · Bust
+124	Won
+125	Lost
+126	Tie
+127	Classic
+128	KING/QUEEN
+129	Mute music
+130	Turn music back on
+131	Quit?
+132	Round {0}/{1}
+133	Choice made: {0}
+134	Waiting for their choice…
+135	You're the hunter, pick your target:
+136	{0}, pick your target:
+137	{0} is picking a target.
+138	Pick your opponent:
+139	{0}, pick your opponent:
+140	{0} is picking an opponent.
+141	You face:
+142	{0} faces:
+143	You bet that {0}:
+144	{0} bets that {1}:
+145	{0} is placing a bet.
+146	Wins
+147	Loses
+148	· 2nd and last time
+149	Got it
+150	Make your choices
+151	New rule · round {0}{1}
+152	Rule {0} · drawn at random
+153	Order reversed
+154	Less
+155	More
+156	{0} in play · {1} drunk, {2} handed out so far
+157	You need at least {0} coins to bet. Earn some with daily challenges and levels.
+158	End the game
+159	Out of chips: reload 500
+160	All in
+161	Clear
+162	Bet
+163	Bets in sips (set by the host)
+164	Your bet in coins · round {0}/{1}
+165	Place your bets
+166	Win: ×2 · Blackjack: ×2.5 · Tie: refunded · Lose: bet lost. Max bet {0} coins.
+167	Make the rule's choices before dealing.
+168	coins
+169	Bet at least {0} {1}.
+170	Deal
+171	Hand {0}
+172	Bet {0}
+173	Bust! Your Joker can cancel this card.
+174	Use the Joker
+175	Accept
+176	Take
+177	Refuse
+178	The dealer decides for you
+179	Double or nothing: your bet is automatically doubled ({0}).
+180	Joker: cancel the last card
+181	Mirror: you must {0}, like the previous player.
+182	Only one extra card allowed.
+183	Double
+184	Split
+185	{0} (bust)
+186	Your bonus card
+187	With it, your hand would be
+188	. Take it or refuse it.
+189	Your turn,
+190	{0} {1} left
+191	You have a Joker this round.
+192	to decide
+193	The heist:
+194	Your hand
+195	Pick your victim:
+196	Tap a card to look at it.
+197	Tap one of your cards to swap it for this one.
+198	{0}'s hand
+199	their {0}
+200	their sip
+201	secretly handed out {0}
+202	{0} hands out {1} in secret
+203	Pass the phone to {0}. No peeking, everyone else!
+204	Hand out in secret
+205	handed out: {0}
+206	is handing out their {0}…
+207	: nobody can receive sips.
+208	{0} left
+209	All handed out
+210	One sip less for {0}
+211	One sip more for {0}
+212	{0} hands out {1}
+213	Confirm
+214	{0} is King/Queen: can't receive handed-out sips.
+215	{0} is protected by their Queen: can't receive handed-out sips.
+216	Hand out the sips you won
+217	Sips received in secret
+218	Nobody knows who gave them their sips: everyone only sees how many they got.
+219	Everyone sees who gives them sips.
+220	Handing out sips
+221	Visible
+222	Secret
+223	From {0}
+224	Challenge
+225	If you win, a chosen player takes 10 sips.
+226	Poison
+227	Whatever happens, a chosen player takes 3 sips.
+228	Vampire
+229	If you win, a chosen player also drinks your bet.
+230	Ambush
+231	If you win, every player who lost the round takes 3 extra sips.
+232	Queen ♠
+233	Cancels your lost bet and one penalty of 10 sips or more received this round.
+234	Queen ♥
+235	Removes 5 sips at the end of the round.
+236	Queen ♦
+237	Cancels your lost bet and sends the first penalty received this round back to its sender.
+238	Queen ♣
+239	Cancels your lost bet and the first penalty received this round, then you give 5 sips to a player.
+240	King ♠
+241	If you lose: +10 sips.
+242	King ♥
+243	Doubles the sips you have to drink this round.
+244	King ♦
+245	If you lose, a chosen player takes 5 sips.
+246	King ♣
+247	If you lose: you take 10 sips and a chosen player takes 5.
+248	If you get Blackjack and win, two chosen players take 10 sips each.
+249	Miracle
+250	If you win, you drink no sips this round.
+251	Top of the board
+252	If you win, a chosen player will take 10 sips on their next loss.
+253	Chaos
+254	If you win, all the other players take 5 sips.
+255	Cursed card, worth 3. If you lose: 20 sips.
+256	Jack · attack
+257	Queen · defence
+258	King · penalty
+259	Ace · legendary
+260	Cursed card
+261	Cursed: +{0} on your next loss
+262	{0}: cancelled by the Ace ♥ (Miracle)
+263	{0}: sent back by your Queen ♦
+264	{0} (sent back by {1}'s Queen ♦)
+265	{0}: cancelled by your Queen ♦
+266	{0}: cancelled by your Queen ♣
+267	Queen ♣ counter-attack
+268	{0}: cancelled by your Queen ♠
+269	{0}: protects against the next penalty this round
+270	Ace ♦ curse
+271	King ♠: loss
+272	BLACKOUT card: loss
+273	King ♣: loss
+274	{0}'s King ♣
+275	{0}'s King ♦
+276	{0}'s Jack ♦ challenge
+277	{0}'s Jack ♠ poison
+278	{0}'s Jack ♥ vampire
+279	{0}'s Jack ♣ ambush
+280	{0}'s Ace ♣ chaos
+281	{0}'s Ace ♠ Blackjack
+282	{0}'s Top of the board
+283	{0}: your lost bet is cancelled
+284	Ace ♥ Miracle: no sips this round
+285	Queen ♥: 5 sips removed
+286	King ♥: sips doubled
+287	Cursed by {0}'s Ace ♦: +10 on your next loss
+288	Curse of 10
+289	× {0} players
+290	is picking a target ({0})…
+291	{0} players
+292	{0}: pick {1}.
+293	Confirm
+294	Powers to use
+295	Secret number:
+296	becomes King/Queen: immune to handed-out sips until rule 13 comes back.
+297	{0} wins the duel and invents a rule for the rest of the game.
+298	E.g.: you can't say "card"
+299	Add
+300	Duel tied: no new rule.
+301	towards your level
+302	{0} is King/Queen: immune to handed-out sips. Penalties still apply.
+303	The dealer
+304	busts
+305	Results
+306	Nothing this round
+307	Drink {0}
+308	Hand out {0}
+309	Drinks
+310	Cancels
+311	Hands out
+312	· score {0}
+313	· {0} drunk · {1} handed out
+314	{0} win{1} · {2} blackjack{3} · {4} bust{5}{6}
+315	Done
+316	The dealer has Blackjack!
+317	The dealer hits 21!
+318	The dealer gets only one card at the start and draws the 2nd after the players. Double only on 9, 10 or 11. If the dealer gets Blackjack, doubled bets are lost in full.
+319	The dealer gets 2 cards, one face down. If they have Blackjack straight away, they show it immediately and the round ends. Double on any 2 cards.
+320	Blackjack rules
+321	American
+322	French
+323	Dealing
+324	The cards are on the table. Check the deal, then start the round.
+325	Play the round
+326	Dealer Blackjack
+327	The dealer hits 21
+328	The dealer is playing…
+329	Results coming…
+330	They draw to at least 17.
+331	Close
+332	Pass the phone to
+333	It's me, I'm playing
+334	Players
+335	Dealer
+336	Their lucky card will be revealed at the end.
+337	They draw to at least 17.{0}
+338	See the game summary
+339	Change bets
+340	Next round
+341	+ lucky card
+342	Players at the table
+343	Your turn to steal.
+344	Someone
+345	{0} gave you {1} sip{2}
+346	Secret hand-out
+347	Sips handed out
+348	Common
+349	Epic
+350	Legendary
+351	Card backs
+352	Card collections
+353	App background
+354	Pink neon
+355	Lagoon
+356	Starry midnight
+357	Checkerboard
+358	Golden
+359	Neon
+360	Holographic
+361	Lava
+362	Dawn
+363	Obsidian
+364	Diamond
+365	Casino green
+366	Midnight blue
+367	Burgundy
+368	Neon purple
+369	Leopard
+370	Galaxy
+371	Royal blue
+372	Sand
+373	Ruby
+374	Slate
+375	Carbon
+376	Marble
+377	Waves
+378	Neon circuit
+379	Ivory
+380	Night
+381	Mint
+382	Peach
+383	Lavender
+384	Sky
+385	Grand cru
+386	Party
+387	Neon Club
+388	Casino Royal
+389	Northern lights
+390	Open-air dance
+391	Tropical night
+392	Hyperspace
+393	Fireworks
+394	The Abyss
+395	Fireflies
+396	Cherry blossoms
+397	Neon hearts
+398	Trophy
+399	Party Pack
+400	VIP Cards Pack
+401	5 collection cards, with better odds of Epic and Legendary.
+402	VIP Items Pack
+403	5 card backs or felts, with better odds of Epic and Legendary.
+404	Collection Pack
+405	5 single collection cards, from the 54 of each deck.
+406	Backgrounds Pack
+407	1 animated app background that changes the look of the whole game.
+408	hearts
+409	clubs
+410	Ace
+411	Jack
+412	Queen
+413	King
+414	Joker {0}
+415	{0} of {1}
+416	{0} new item{1}
+417	{0} reward{1} to claim
+418	New in the shop
+419	these {0} packs
+420	You need {0} more coins for {1}. Play rounds to earn some.
+421	{0} of {1}
+422	Card decks
+423	Backgrounds
+424	Your style
+425	of the collection
+426	{0} / {1} items
+427	A deck unlocks when you have all 54 of its cards (52 + 2 jokers). Cards collected:
+428	New
+429	Equipped
+430	Equip
+431	With 50 achievement medals
+432	In the Backgrounds Pack
+433	Packs only
+434	Packs or daily offer
+435	Collection
+436	Open packs
+437	Still
+438	card{0} to find
+439	Hide cards
+440	See the {0} cards
+441	Base deck, always available
+442	({0} players min.)
+443	Each PARTY round, one of these rules is drawn at random. It adds to the classic blackjack rules.
+444	Rules
+445	{0} packs
+446	Daily offers
+447	{0} h {1} left
+448	🎁 Open {0} for free
+449	{0} free
+450	Open{0}
+451	Number of packs
+452	animated background
+453	{0} % Legendary
+454	To complete your decks
+455	Backs, felts or cards
+456	★ Featured pack
+457	Odds per item
+458	Party / Collection
+459	Duplicate to coins
+460	All the details
+461	In the Party Pack, each item has a 1 in 2 chance of being a collection card. VIP Cards only gives cards, VIP Items only card backs and felts. The Backgrounds Pack only gives app backgrounds (Rare 50 %, Epic 40 %, Legendary 10 %). The card's deck is drawn from the collections of its rarity: {0}. Duplicate card: +{1} to +{2} coins. An item you already own is converted into coins. Everything is purely cosmetic: no advantage in game.
+462	Already yours
+463	Backs
+464	New offers in {0} h {1}
+465	4 items for direct sale, changing every day. Legendaries can only be found in packs.
+466	{0} more card{1} to unlock this deck
+467	See the cards
+468	Each deck unlocks when you have all 54 of its cards: 52 cards and 2 jokers. Cards are found one by one in packs.
+469	Buy · {0}
+470	Deck complete!
+471	Duplicate · +{0}
+472	New · {0}/{1}
+473	{0} deck
+474	Duplicate · +{0} coins
+475	New!
+476	Collection complete: the {0} deck is unlocked!
+477	Opening the pack
+478	Balance: {0}
+479	← Back
+480	Shop
+481	Earn coins by levelling up: every level gives coins, and a Party Pack is offered every 5 levels. Virtual coins, no real money.
+482	You need {0} more coins for "{1}".
+483	{0}{1} coins
+484	{0} round{1} played in alcohol-free Classic. Balance: {3} coins.
+485	🏆 {0} wins!
+486	{0} rounds played in alcohol-free Classic, with {1} points.
+487	Best score
+488	Luckiest
+489	Blackjack King
+490	Your summary
+491	Ranking (most points first)
+492	Coins
+493	Points
+494	Play again
+495	Play again with the same players
+496	Game over
+497	{0} rounds
+498	Player
+499	Wins
+500	Back to menu
+501	All the rules have come up twice.
+502	Thirstiest
+503	sip drunk
+504	sips drunk
+505	Most generous
+506	sip handed out
+507	sips handed out
+508	Bust champion
+509	Party summary
+510	{0} rounds played in {1} mode.{2}
+511	Ranking (fewest sips drunk first)
+512	Drunk
+513	Given
+514	Play
+515	Leaderboard
+516	Profile
+517	Navigation
+518	The goal
+519	Get a hand closer to 21 than the dealer's, without going over 21. Each player plays against the dealer, not against the other players.
+520	Card values
+521	2 to 10
+522	: their value.
+523	Jack, Queen, King
+524	: 11, or 1 if 11 would take you over 21. A hand shown as "7/17" can still be worth either.
+525	How a round works
+526	Each player bets sips.
+527	Everyone gets 2 face-up cards. With American rules, the dealer gets 2, one face down. With French rules, they get only one and draw the 2nd after the players.
+528	Each player plays in turn. They have 20 seconds to decide, otherwise they stand automatically.
+529	The dealer flips their hidden card and draws until they have at least 17. At 17 or more, they stop.
+530	Each hand is compared with the dealer's.
+531	Actions
+532	: take one more card. You can hit as many times as you like.
+533	: keep your hand and end your turn.
+534	: with 2 cards only (with French rules, on a total of 9, 10 or 11). The bet doubles, you get one single card and your turn ends.
+535	: with 2 cards of the same value. They become 2 hands, each with the starting bet. Only one split per round. Two split Aces get one card each, then stop.
+536	Results
+537	: an Ace and a 10-value card as your first 2 cards. It beats everything except a dealer Blackjack. After a split, 21 is not a Blackjack.
+538	: going over 21. The hand is lost straight away, even if the dealer busts afterwards.
+539	: closer to 21 than the dealer, or the dealer goes over 21.
+540	: the dealer is closer to 21.
+541	: same total as the dealer.
+542	American rules: if the dealer's face-up card is an Ace or worth 10 and they have Blackjack, they show it straight away and the round ends.
+543	French rules: you only find out at the end whether the dealer has Blackjack. If they do, doubled or split bets are lost in full.
+544	American or French
+545	: dealer's hidden card, Blackjack check, double on any 2 cards.
+546	: only one card for the dealer at the start, double only on a total of 9, 10 or 11.
+547	The host chooses when starting the game.
+548	Sips
+549	Lost or bust
+550	You drink your bet
+551	You hand out your bet
+552	You hand out double
+553	Nothing
+554	Doubled hand
+555	Everything counts double
+556	Bet from 1 to {0} sips, set by the host. Cards come from a shoe of {1} 52-card decks, reshuffled when less than a quarter is left.
+557	BLACKOUT (a unique 3)
+558	(temporary power)
+559	Jacks · attack
+560	Queens · defence (valid during the round you hold them)
+561	Kings · penalties
+562	Aces · legendary
+563	sips per hand
+564	sip per hand
+565	Lose: you drink your bet. Win: you hand it out. Blackjack: you hand out double. Tie: nothing.
+566	Daily challenges
+567	Loading…
+568	🥤 Alcohol-free: you play solo with your real coins ({0}). You choose your bet each round, before the deal.
+569	🍺 Alcohol version: we play for sips. Change it in Settings.
+570	Each player's bet
+571	Win: ×2. Blackjack: ×2.5. Tie: refunded. Lose: you lose your bet.
+572	Number of rounds
+573	Play solo
+574	Start · {0} player{1}
+575	210-card pack: 4 decks, including 32 special cards (2 copies of each Jack, Queen, King and Ace) and 2 cursed BLACKOUT cards, so 34 special cards. Special cards only show up in each player's first 2 cards. Powers apply at the end of the round.
+576	See the 17 special cards (×2)
+577	A special rule drawn at random each round, out of 26. Rounds keep going with no limit.
+578	See the 26 rules
+579	Classic blackjack
+580	Settings
+581	Default bet (set by the host)
+582	Max bet: {0} sips. 20 seconds to decide each turn.
+583	Solo · {0}
+584	You play with your coins: {0}
+585	{0} player{1}
+586	Edit
+587	🍺 With alcohol only
+588	🪙 Your coins at stake
+589	1 to 6 players
+590	🥤 Alcohol-free available
+591	Choose your mode
+592	Most played
+593	A crazy rule drawn every round. 26 rules to discover.
+594	2 to 6 players
+595	Sips
+596	To get started
+597	CLASSIC
+598	Real blackjack, choose the number of rounds.
+599	34 power cards shuffled into the pack. Watch out for the cursed cards.
+600	Your profile, level {0}
+601	The party blackjack for nights with friends
+602	Where to play
+603	On this phone
+604	Online
+605	{0} · change
+606	Virtual coins, no real money. Drinking too much is bad for your health, please drink responsibly.
+607	You
+608	Player {0} name
+609	Remove {0}
+611	+ Add a player
+612	You're player 1, with your profile name. Add up to 5 friends: the list order is the playing order around the table.
+613	PARTY is played with alcohol. Change it in Settings to play it.
+614	BLACKOUT is played with alcohol. Change it in Settings to play it.
+615	Your access doesn't allow online play. Ask the owner of BLACKOUT to give you Contributor access.
+616	Online play isn't available for this account here.
+617	Too many rooms open on this page. Try again in a moment.
+618	Can't connect right now. Try again in a moment.
+619	Host
+620	The room code is 4 characters long.
+621	Enter your first name to join.
+622	The host closed the room.
+623	No room found with code {0}. Check the code and that the host has BLACKOUT open.
+624	{0} is stealing a card…
+625	{0}'s turn, on their phone.
+626	Waiting for the host…
+627	Quit
+628	Online · {0}
+629	Disconnected
+630	You · lvl {0}
+631	Lvl {0}
+632	Invite a friend
+633	Invite
+634	Free
+635	A crazy rule every round
+636	Real blackjack
+637	34 power cards
+638	sips
+639	sip
+640	Mode
+641	Game mode
+642	1 rule per round
+643	{0} round{1}
+644	French
+645	American
+646	Host settings
+647	{0} {1} per hand
+648	{0} rules
+649	↗ Share the link
+650	⧉ Copy
+651	🌍 Public room
+652	🔒 Private room
+653	Visible in public games
+654	Only with the code or the link
+655	Waiting for players…
+656	Start · {0} players
+657	Waiting for the host to start the game
+658	Room
+659	Room code
+660	Code {0}
+661	✓ Invited
+662	You don't have any friends yet. Add them in the Social tab, or send them the room link.
+663	Send the room code to your friends: they choose "Online" then "Join".
+664	Your friends
+665	Invite friends
+666	Or share the room
+667	⧉ Copy the code
+668	Cancel
+669	Room {0}
+670	Connecting…
+671	Looking for room {0}. Keep this page open.
+672	Create a room
+673	You get a code to share
+674	Join
+675	With the host's code
+676	Everyone plays on their own phone · up to 6 players per room
+677	Join an open game
+678	Open a public game
+679	{0} of 6
+680	No open games right now.
+681	Start a "Quick game": other players will be able to join you.
+682	Quick game
+683	{0} online
+684	Public games
+685	{0} open
+686	Public room open: players will be able to join you
+687	Your first name
+688	You'll choose the mode and the bet in the room.
+689	Creating…
+690	Create the room
+691	Join a room
+692	Online play isn't available here. Open BLACKOUT in claude.ai, signed in to your account.
+693	This mode is played with alcohol. Change it in Settings.
+694	Code copied
+695	Code: {0}
+696	Rookie
+697	Regular
+698	Party animal
+699	Hype master
+700	Life of the party
+701	King/Queen of the table
+702	Master of 21
+703	BLACKOUT Legend
+704	Game
+705	Games played
+706	Rounds played
+707	Winner
+708	Hands won
+709	Blackjack!
+710	Too greedy
+711	Doubled hands won
+712	Thirsty
+713	Sips drunk
+714	Generous
+715	Online party animal
+716	Online games
+717	King of the party
+718	PARTY games played
+719	BLACKOUT games played
+720	Pack opener
+721	Packs opened
+722	Collector
+723	Backs, felts and backgrounds owned
+724	Complete decks
+725	Complete card decks
+726	Decorator
+727	App backgrounds owned
+728	Level
+729	Account level
+730	Small miracle
+731	Win a hand with 5 cards or more
+732	Survivor
+733	Win a BLACKOUT round with the cursed card in hand
+734	Double Blackjack
+735	Get 21 in 2 cards on both hands after a Split
+736	World tour
+737	See all 26 PARTY rules come up
+738	Untouchable
+739	Play 10 rounds in a row without losing a hand
+740	Squad
+741	Play an online game with 6 players
+742	Silver
+743	Gold
+744	Platinum
+745	{0} {1} · +{2} coins{3}
+746	Trophy background unlocked
+747	{0} medals: the exclusive background is in your collection
+748	Achievements
+749	{0} achievements unlocked!
+750	Your past games count · +{0} coins
+751	{0} · +2,000 coins + 1 free pack
+752	Special achievement
+753	Achievement unlocked · {0}
+754	Choose an image (photo, screenshot…).
+755	Profile picture updated
+756	Couldn't save this photo on this phone.
+757	This image couldn't be read. Try another photo.
+758	Your nickname
+759	Edit nickname
+760	Change photo
+761	Add a photo
+762	Change
+763	Photo
+764	Remove
+765	Colour {0}
+766	Max level
+767	+ Party Pack
+768	for level {0} ·
+769	🎁 Pack
+770	👑 Title
+771	Hands lost
+772	Coins won
+773	Avatar colour
+774	+{0} XP per round · +{1} per hand won · +{2} per Blackjack
+775	Stats
+776	🍺 With
+777	🥤 Without
+778	games
+779	wins
+780	blackjacks
+781	Titles
+782	You're about to sign out. Your progress stays saved on your account: you'll get it back when you sign in again. This phone will start from a fresh profile.
+783	Sign out
+784	Signed in with
+785	Your progress is saved on your account. Sign in with the same e-mail on another phone to get it back.
+786	Your current profile, coins and collection will be linked to this account.
+787	The progress saved on this account will replace the one on this phone.
+788	Please wait…
+789	Create my account
+790	Sign in
+791	you@email.com
+792	E-mail
+793	Password (6 characters min.)
+794	Password
+795	For now, your progress is tied to this phone. Create an account with your e-mail to get it back on any phone.
+796	Create an account
+797	I already have an account
+798	My account
+799	Wrong e-mail or password.
+800	An account already exists with this e-mail: choose "I already have an account".
+801	Password too short: 6 characters minimum.
+802	Invalid e-mail address.
+803	The server asks for e-mail confirmation: "Confirm email" must be turned off in Supabase.
+804	Too many attempts: try again in a few minutes.
+805	Can't connect right now. Check your internet connection.
+806	Signed out. This phone starts from a fresh profile.
+807	Account created! Your progress is now linked to {0}.
+808	Signed in! Welcome back, {0}.
+809	Incomplete code: the start of the code is damaged.
+810	Incomplete code: {0} character{1} missing at the end. Copy the whole code again.
+811	This code doesn't contain a BLACKOUT account.
+812	Code damaged while copying. Copy it again in full.
+813	Old incomplete code. On the other device, reopen the game and do "Send my account" again to get a new, shorter code.
+814	This isn't a BLACKOUT code. It must start with "BLK2:".
+815	To get your profile, coins and collection back on another phone, or between the app and claude.ai.
+816	Send my account
+817	Recover an account
+818	Creating the code…
+819	1. Copy this code. 2. On the other device, go to Profile, "Recover an account", and paste it. Your profile picture isn't transferred.
+820	Your account code
+821	Copy the code
+822	Account found: {0}
+823	Level {0} · {1} coins
+824	It will replace the profile on this phone ({0}).
+825	Replace
+826	Recover
+827	Paste here the code copied from your other device (Profile, "Send my account").
+828	Code to paste
+829	Transfer my account
+830	Couldn't create the code on this device.
+831	Code copied. Paste it on your other device.
+832	Automatic copy isn't possible here: long-press the code, "Select all", then "Copy".
+833	Account recovered! Welcome back, {0}.
+834	Trophy background unlocked 🏆
+835	Exclusive "Trophy" background at {0} medals
+836	{0} medal{1} out of {2}
+837	All
+838	Special
+839	To unlock
+840	Done ✓
+841	+{0} coins{1}
+842	Unlocked ✓
+843	{0} / {1} rules seen
+844	Not yet
+845	Special
+846	+2,000 coins + pack
+847	← Profile
+848	A friend code looks like ABCD-1234.
+849	No player with this code.
+850	That's your own code 😄
+851	You're already friends.
+852	Request already sent, waiting for an answer.
+853	Couldn't add this player.
+854	Easy! Wait a bit before sending more messages.
+855	Social isn't enabled on the server yet.
+856	Can't connect right now.
+857	In a game {0}
+858	In a room
+859	🎲 {0} invites you to play
+860	Yesterday
+861	at {0}
+862	on {0}
+863	Seen {0}
+864	Offline
+865	Friends
+866	Messages
+867	Create your account
+868	To add friends and chat, you need an account with your e-mail: your friends follow you on any phone.
+869	Create my account (Profile)
+870	Social unavailable
+871	Try again
+872	Lvl {0} · wants to add you
+873	Requests received · {0}
+874	{0} · Lvl {1}
+875	Message {0}
+876	No friends yet: share your code or type in a friend's.
+877	Request sent
+878	Pending · {0}
+879	Blocked
+880	Unblock
+881	Blocked · {0}
+882	Your friend code
+883	Share
+884	A friend's code (e.g. ABCD-1234)
+885	Friend code
+886	Friends · {0}
+887	You:
+888	🎲 Invitation · room {0}
+889	No messages
+890	Open the friends list and tap 💬 to message a friend.
+891	🍺 Thirsty
+892	🎁 Generous
+893	Who drank the most among your friends
+894	Who handed out the most among your friends
+895	Best alcohol-free winnings among friends
+896	No friends yet
+897	Add friends in the Friends tab to compare.
+898	🎲 Invite
+899	⋯ Options
+900	hands won
+901	Their style
+902	Their best items
+903	Collection: {0} items out of {1}
+904	{0} needs to reopen the app for their full profile to show here.
+905	← Friends
+906	Level {0} · {1}
+907	💬 Message
+908	You invited
+909	{0} invites you
+910	· {0}/6 players
+911	Join room {0}
+912	🎲 Invitation to play
+913	{0} in a room {1}{2}
+914	· Read
+915	🎲 Invite to my room
+916	Remove from friends
+917	Block
+918	Report
+919	You're friends: say hi 👋
+920	Send {0}
+921	Back
+922	Options
+923	Write a message…
+924	Message
+925	Send
+926	Add me on BLACKOUT 🃏 My friend code: {0} https://lecureurl-max.github.io/blackout/
+927	Code copied: paste it in a message to your friend.
+928	Your code: {0}
+929	You're now friends with {0}!
+930	Request sent to {0}.
+931	New friend added!
+932	Tap "Remove from friends" again to confirm.
+933	Tap "Block" again to confirm: they won't be able to message you anymore.
+934	Player blocked.
+935	Reported from the conversation
+936	Thanks, the player has been reported.
+937	Create an online room first, then invite your friends from the room.
+938	Invitation sent!
+939	You're already in a room.
+940	Join my BLACKOUT game 🃏 (room {0}): {1}
+941	Link copied: paste it in a message
+942	Room code: {0}
+943	Win 3 hands
+944	Win 6 hands
+945	Get a Blackjack
+946	Play 10 rounds
+947	Play a BLACKOUT game
+948	Play a PARTY game
+949	Play an online game
+950	Hand out 10 sips
+951	Open a pack
+952	Win a doubled hand
+953	Push your luck: bust twice
+954	Win 200 coins at blackjack
+955	Win 1,000 coins at blackjack
+956	Win 3 hands alcohol-free
+957	Win 6 hands alcohol-free
+958	Get a Blackjack alcohol-free
+959	Play an alcohol-free game
+960	Play 3 alcohol-free games
+961	Play 10 alcohol-free rounds
+962	{0} to claim
+963	Daily challenges · {0}/3
+964	{0} 🔥 {1}-day streak
+965	✓ Claimed
+966	Daily gift claimed. Come back tomorrow to keep your streak going!
+967	Claim the daily gift
+968	Party Pack claimed ✓
+969	A free Party Pack when all 3 are claimed
+970	Login gift · 🔥 {0} day{1} in a row
+971	Bonus: all 3 challenges
+972	Challenges change every day at midnight. Miss a day and your streak goes back to 1.
+973	🔥 Day {0}: +{1} coins{2}
+974	🎯 Challenge done: +{0} coins
+975	🎁 All 3 challenges done: a free Party Pack!
+976	How do you want to play?
+977	How do you play?
+978	You can change this anytime in Settings.
+979	With alcohol
+980	The party game: drink and hand out sips. PARTY, BLACKOUT and Classic. Adults only, please drink responsibly.
+981	Alcohol-free
+982	Blackjack for points, for everyone: win points, lose some, climb the alcohol-free leaderboard.
+983	+{0} levels during the game
+984	New title: {0}
+985	{0} free Party Packs
+986	Free Party Pack
+987	Level up
+988	Game over · level up
+989	Level {0}
+990	Great
+991	Profile recovered from your account
+992	+100,000,000 coins and all collections unlocked
+993	+100,000 coins added
+994	Your score isn't sent: your access to BLACKOUT is read-only. Ask the owner for Contributor access.
+995	The leaderboard is full for now.
+996	Your score couldn't be sent. It will be at the next round.
+997	Most generous
+998	{0} d {1} h
+999	+ {0} pack{1}
+1000	🏆 This week's top 3 rewards
+1001	Reset on Monday · {0} left
+1002	Weekly leaderboard · {0}
+1003	No. {0} of the week!
+1004	+{0} coins and {1} free pack{2}
+1005	coin
+1006	Thirsty
+1007	Just one spot from the podium
+1008	{0} {1} from the podium
+1009	Your position
+1010	Not ranked yet
+1011	You need to reach the top 100
+1012	· you
+1013	Lvl {0}{1}
+1014	🌍 Global
+1015	👥 Friends
+1016	Week
+1017	All time
+1018	Leaderboard unavailable
+1019	The online leaderboard isn't available here. Open BLACKOUT in claude.ai, signed in to your account.
+1020	Connecting to the leaderboard…
+1021	The leaderboard isn't responding right now. Try again later.
+1022	Loading the leaderboard…
+1023	Nobody is ranked yet
+1024	Play a round to appear on the leaderboard.
+1025	The leaderboard may not be up to date.
+1026	Sips drunk since the start
+1027	Coins won at blackjack, losses deducted
+1028	· ends in {0}
+1029	See {0}'s hand
+1030	plays
+1031	Turn order reversed (rule 02)
+1032	Invented rules: {0}
+1033	Rule {0}
+1034	HIT
+1035	{0}'s turn…
+1036	Your hand is done.
+1037	{0} to play
+1038	Everyone has played
+1039	Round over
+1040	THE DEALER DRAWS TO 17
+1041	The other players
+1042	On
+1043	Off
+1044	Music volume
+1045	On
+1046	Off
+1047	Sound
+1048	Background music
+1049	Sound effects
+1050	Test the sound
+1051	No sound? Turn up the phone's volume. On iPhone, also turn off silent mode (switch on the side).
+1052	Can't connect. Check your internet connection and try again.
+1053	To get your profile, coins and collection back on another phone.
+1054	The leaderboard needs an internet connection. Try again once you're connected.
+1055	nobody could receive
+1056	a player
+1057	3 random items.
+1058	this pack
+1059	points per hand
+1060	point per hand
+1061	+ 1 free pack
+1062	and a free pack
+1063	coins
+1064	hit
+1065	stand
+1066	backgrounds
+1067	background
+1068	cards
+1069	items
+1070	rounds
+1071	round
+1072	points
+1073	point
+1074	photo
+1075	yesterday
+1076	Invented rules (forget = 3 sips)
+1077	Normal blackjack, but 34 cards have a power: 2 copies of each of the 17 special cards. The power belongs to the player holding the card at the end of the round. The dealer's special cards have no effect. A penalty = sips coming from a power. Special cards only show up in the players' first 2 cards, never when hitting nor for the dealer. You can't have a Queen (defence) and a Jack (attack) in the same hand.
+1078	{0}, special card {1}
+1079	VIP Cards
+1080	VIP Items
+1081	Cards
+1082	Items

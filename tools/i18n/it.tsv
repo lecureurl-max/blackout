@@ -1,0 +1,1081 @@
+1	Giocatore {0}
+2	Lingua
+3	Giocatore 1
+4	Giocatore 2
+5	Giocatore 3
+6	{0} {0|one:punto|other:punti}
+7	{0} {0|one:sorso|other:sorsi}
+8	{0}{1} {1|one:punto|other:punti}
+9	Si gioca a punti: vinci +la tua puntata, Blackjack +il doppio, perdi −la tua puntata. Vince la partita il punteggio migliore.
+10	Si gioca a sorsi: se perdi bevi la tua puntata, se vinci la distribuisci.
+11	Versione del gioco
+12	🍺 Con alcol
+13	🥤 Senza alcol
+14	Vietato guardare
+15	La tua prima carta è coperta per te. Gli altri possono vederla. Gioca senza conoscerla.
+16	L’inversione
+17	L’ordine di gioco è invertito finché questa regola non torna e lo rimette a posto.
+18	Ordine invertito da adesso
+19	Ordine rimesso a posto
+20	Carta bonus
+21	Un giocatore riceve una carta bonus personale. Può accettarla o rifiutarla.
+22	Carta bonus per {0}
+23	Decide il croupier
+24	Il croupier sceglie Carta o Stai al posto di un giocatore estratto a caso. Sotto il 17 chiede carta.
+25	Giocatore interessato: {0}
+26	Carta comune
+27	Tutti i giocatori ricevono la stessa seconda carta.
+28	Lo scambio
+29	Due giocatori si scambiano le mani senza conoscerne il contenuto.
+30	Scambio: {0}
+31	Una sola carta
+32	Ogni giocatore può chiedere una sola carta in più.
+33	Il bersaglio
+34	Se un altro giocatore batte il croupier, il bersaglio beve 5 sorsi.
+35	Bersaglio: {0}
+36	Doppio o niente
+37	Ogni giocatore deve raddoppiare la puntata. Perde: beve il doppio. Vince: distribuisce il doppio.
+38	Specchio
+39	Ogni giocatore deve ripetere la prima mossa del giocatore precedente: Carta o Stai.
+40	La sfida
+41	Il giocatore estratto deve battere il croupier. Se fallisce: 10 sorsi.
+42	Sfidato: {0}
+43	Il duello
+44	Due giocatori si sfidano. Il vincitore inventa una regola valida fino alla fine della partita. Chi la dimentica: 3 sorsi.
+45	Duello: {0} contro {1}
+46	Il re / la regina del tavolo
+47	Il miglior giocatore del round diventa re o regina: immune ai sorsi distribuiti, non alle penalità. Il regno dura finché questa regola non torna.
+48	Re/Regina attuale: {0}
+49	Il furto
+50	I ladri scelgono una vittima, guardano una delle sue carte e la scambiano con una delle loro.
+51	Ladri
+52	Ladro
+53	La sorpresa
+54	Viene estratto un numero segreto tra 5 e 21. Totale esatto delle tue prime due carte: 8 sorsi da distribuire. Per un punto: 3.
+55	Il vicino
+56	Vinci: il tuo vicino di sinistra (il giocatore successivo) beve 3 sorsi. Perdi: bevi 1 sorso. Pareggio: niente.
+57	Il jolly
+58	Due giocatori ricevono un Jolly: una volta nel round possono annullare una carta pescata.
+59	Jolly: {0}
+60	Il patto
+61	Due giocatori fanno coppia. Se entrambi battono il croupier: 4 sorsi da distribuire a testa.
+62	Patto: {0}
+63	Il cacciatore
+64	Il cacciatore sceglie un bersaglio. Cacciatore vincente: il bersaglio beve 3 sorsi. Cacciatore perdente: beve lui 3 sorsi.
+65	Cacciatore: {0}
+66	L’ultima speranza
+67	Il giocatore designato vince: tutti i sorsi bevuti nel round sono annullati. Perde: vengono raddoppiati.
+68	Ultima speranza: {0}
+69	La rivincita
+70	Ogni giocatore sceglie un avversario. Si confrontano i risultati: chi perde beve 3 sorsi.
+71	Il giocatore nascosto
+72	Le carte del giocatore nascosto sono invisibili agli altri. Scommettete sulla sua vittoria o sconfitta. Scommessa giusta: 2 da distribuire. Sbagliata: 2 da bere.
+73	Giocatore nascosto: {0}
+74	Il conto alla rovescia
+75	5 secondi per scegliere Carta o Stai. Tempo scaduto: Stai automatico.
+76	Il rivale
+77	Miglior punteggio senza superare 21. Chi perde beve 4 sorsi. Pareggio: niente.
+78	Rivali: {0}
+79	La fortuna del croupier
+80	Il croupier riceve una carta coperta in più, svelata a fine round e aggiunta al suo totale.
+81	Il vicino di fronte
+82	Un giocatore sceglie un avversario. Contano solo le prime due carte. Chi perde beve 3 sorsi.
+83	Sceglie un avversario: {0}
+84	{0} e {1} si sono scambiati le mani.
+85	Il croupier ha Blackjack.
+86	{0}: questa mano è persa
+87	Mano perfetta!
+88	21 esatto!
+89	Mano finita
+90	Continua
+91	prima del giocatore successivo
+92	Doppio o niente: puntata portata a {0}.
+93	Jolly usato: l’ultima carta è annullata.
+94	Carta
+95	Stai
+96	Il croupier ha deciso: {0} ({1}).
+97	(mano {0})
+98	Mano vinta
+99	Mano persa
+100	Blackjack: puntata raddoppiata{0}
+101	Mano vinta{0}
+102	Mano persa{0}
+103	Sballato{0}
+104	Sfida fallita
+105	Sorpresa: totale esatto ({0})
+106	Sorpresa: per un punto ({0})
+107	Vicino di {0}
+108	Il vicino: mano persa
+109	Patto riuscito
+110	Cacciato da {0}
+111	Cacciatore a vuoto
+112	Rivincita persa
+113	Scommessa giusta sul giocatore nascosto
+114	Scommessa sbagliata sul giocatore nascosto
+115	Rivale battuto
+116	Vicino di fronte
+117	Ultima speranza: sorsi annullati
+118	Ultima speranza: sorsi raddoppiati
+119	Tempo scaduto: decisione automatica.
+120	Carta coperta
+121	Carta BLACKOUT, vale 3
+122	, carta speciale {0}
+123	{0} · Sballato
+124	Vinto
+125	Perso
+126	Pareggio
+127	Classico
+128	RE/REGINA
+129	Togli la musica
+130	Rimetti la musica
+131	Uscire?
+132	Round {0}/{1}
+133	Scelta fatta: {0}
+134	In attesa della sua scelta…
+135	Sei il cacciatore, scegli il tuo bersaglio:
+136	{0}, scegli il tuo bersaglio:
+137	{0} sceglie il bersaglio.
+138	Scegli il tuo avversario:
+139	{0}, scegli il tuo avversario:
+140	{0} sceglie l’avversario.
+141	Affronti:
+142	{0} affronta:
+143	Scommetti che {0}:
+144	{0} scommette che {1}:
+145	{0} fa la sua scommessa.
+146	Vince
+147	Perde
+148	· 2ª e ultima volta
+149	Capito
+150	Fate le vostre scelte
+151	Nuova regola · round {0}{1}
+152	Regola {0} · estratta a sorte
+153	Ordine invertito
+154	Meno
+155	Più
+156	{0} in gioco · {1} bevuti, {2} distribuiti dall’inizio
+157	Ti servono almeno {0} monete per puntare. Guadagnale con le sfide del giorno e i livelli.
+158	Termina la partita
+159	Fiches finite: ricarica 500
+160	All-in
+161	Cancella
+162	Puntata
+163	Puntate in sorsi (decise dall’host)
+164	La tua puntata in monete · round {0}/{1}
+165	Fate le vostre puntate
+166	Vinci: ×2 · Blackjack: ×2,5 · Pareggio: rimborsata · Perdi: puntata persa. Puntata massima {0} monete.
+167	Fate le scelte della regola prima di distribuire.
+168	monete
+169	Punta almeno {0} {1}.
+170	Distribuisci
+171	Mano {0}
+172	Puntata {0}
+173	Sballato! Il tuo Jolly può annullare questa carta.
+174	Usa il Jolly
+175	Accetta
+176	Prendi
+177	Rifiuta
+178	Il croupier decide per te
+179	Doppio o niente: la tua puntata è raddoppiata d’ufficio ({0}).
+180	Jolly: annulla l’ultima carta
+181	Specchio: devi {0}, come il giocatore precedente.
+182	È consentita una sola carta in più.
+183	Raddoppia
+184	Dividi
+185	{0} (sballato)
+186	La tua carta bonus
+187	Con questa, la tua mano farebbe
+188	. Prendila o rifiutala.
+189	Tocca a te,
+190	Restano {0} {1}
+191	Hai un Jolly per questo round.
+192	per decidere
+193	Il furto:
+194	La tua mano
+195	Scegli la tua vittima:
+196	Tocca una carta per guardarla.
+197	Tocca una delle tue carte per scambiarla con questa.
+198	Mano di {0}
+199	i suoi {0}
+200	il suo sorso
+201	ha distribuito {0} in segreto
+202	{0} distribuisce {1} in segreto
+203	Passa il telefono a {0}. Gli altri non guardano!
+204	Distribuisci in segreto
+205	ha distribuito: {0}
+206	distribuisce i suoi {0}…
+207	: nessuno può ricevere sorsi.
+208	Restano {0}
+209	Tutto distribuito
+210	Un sorso in meno per {0}
+211	Un sorso in più per {0}
+212	{0} distribuisce {1}
+213	Conferma la distribuzione
+214	{0} è Re/Regina: non può ricevere sorsi distribuiti.
+215	{0} è protetto dalla sua Donna: non può ricevere sorsi distribuiti.
+216	Distribuisci i sorsi vinti
+217	Sorsi ricevuti in segreto
+218	Nessuno sa chi gli ha dato i sorsi: ognuno vede solo quanti ne ha ricevuti.
+219	Ognuno vede chi gli dà i sorsi.
+220	Distribuzione dei sorsi
+221	Visibile
+222	Segreta
+223	Ricevuto da {0}
+224	Sfida
+225	Se vinci, un giocatore scelto beve 10 sorsi.
+226	Veleno
+227	Comunque vada, un giocatore scelto beve 3 sorsi.
+228	Vampiro
+229	Se vinci, un giocatore scelto beve anche la tua puntata.
+230	Imboscata
+231	Se vinci, ogni giocatore che ha perso il round beve 3 sorsi in più.
+232	Donna ♠
+233	Annulla la tua puntata persa e una penalità di 10 sorsi o più ricevuta in questo round.
+234	Donna ♥
+235	Toglie 5 sorsi a fine round.
+236	Donna ♦
+237	Annulla la tua puntata persa e rimanda la prima penalità ricevuta in questo round a chi l’ha mandata.
+238	Donna ♣
+239	Annulla la tua puntata persa e la prima penalità ricevuta in questo round, poi imponi 5 sorsi a un giocatore.
+240	Re ♠
+241	In caso di sconfitta: +10 sorsi.
+242	Re ♥
+243	Raddoppia i sorsi che devi bere in questo round.
+244	Re ♦
+245	In caso di sconfitta, un giocatore scelto beve 5 sorsi.
+246	Re ♣
+247	In caso di sconfitta: bevi 10 sorsi e un giocatore scelto ne beve 5.
+248	Se fai Blackjack e vinci, due giocatori scelti bevono 10 sorsi a testa.
+249	Miracolo
+250	Se vinci, non bevi nessun sorso nel round.
+251	Re della classifica
+252	Se vinci, un giocatore scelto berrà 10 sorsi alla sua prossima sconfitta.
+253	Caos
+254	Se vinci, tutti gli altri giocatori bevono 5 sorsi.
+255	Carta maledetta, vale 3. Se perdi: 20 sorsi.
+256	Fante · attacco
+257	Donna · difesa
+258	Re · malus
+259	Asso · leggendario
+260	Carta maledetta
+261	Maledetto: +{0} alla tua prossima sconfitta
+262	{0}: annullato dall’Asso ♥ (Miracolo)
+263	{0}: rimandato dalla tua Donna ♦
+264	{0} (rimandato dalla Donna ♦ di {1})
+265	{0}: annullato dalla tua Donna ♦
+266	{0}: annullato dalla tua Donna ♣
+267	Contrattacco della Donna ♣
+268	{0}: annullato dalla tua Donna ♠
+269	{0}: protegge dalla prossima penalità di questo round
+270	Maledizione dell’Asso ♦
+271	Re ♠: sconfitta
+272	Carta BLACKOUT: sconfitta
+273	Re ♣: sconfitta
+274	Re ♣ di {0}
+275	Re ♦ di {0}
+276	Sfida del Fante ♦ di {0}
+277	Veleno del Fante ♠ di {0}
+278	Vampiro del Fante ♥ di {0}
+279	Imboscata del Fante ♣ di {0}
+280	Caos dell’Asso ♣ di {0}
+281	Blackjack dell’Asso ♠ di {0}
+282	Re della classifica di {0}
+283	{0}: la tua puntata persa è annullata
+284	Asso ♥ Miracolo: nessun sorso in questo round
+285	Donna ♥: 5 sorsi tolti
+286	Re ♥: sorsi raddoppiati
+287	Maledetto dall’Asso ♦ di {0}: +10 alla tua prossima sconfitta
+288	Maledizione da 10
+289	× {0} giocatori
+290	sceglie il bersaglio ({0})…
+291	{0} giocatori
+292	{0}: scegli {1}.
+293	Conferma
+294	Poteri da usare
+295	Numero segreto:
+296	diventa Re/Regina: immune ai sorsi distribuiti finché non torna la regola 13.
+297	{0} vince il duello e inventa una regola per il resto della partita.
+298	Es.: vietato dire «carta»
+299	Aggiungi
+300	Duello in pareggio: nessuna nuova regola.
+301	per il tuo livello
+302	{0} è Re/Regina: immune ai sorsi distribuiti. Le penalità valgono comunque.
+303	Il croupier
+304	sballa
+305	Risultati
+306	Niente in questo round
+307	Bevi {0}
+308	Distribuisci {0}
+309	Beve
+310	Annulla
+311	Distribuisce
+312	· punteggio {0}
+313	· {0} bevuti · {1} distribuiti
+314	{0} {0|one:vittoria|other:vittorie} · {2} blackjack · {4} {4|one:sballata|other:sballate}{6}
+315	Finito
+316	Il croupier ha Blackjack!
+317	Il croupier fa 21!
+318	Il croupier riceve una sola carta all’inizio e pesca la 2ª dopo i giocatori. Raddoppio solo su 9, 10 o 11. Se il croupier fa Blackjack, le puntate raddoppiate sono perse per intero.
+319	Il croupier riceve 2 carte, una coperta. Se ha subito Blackjack, lo mostra immediatamente e il round finisce. Raddoppio su qualsiasi coppia di carte.
+320	Regole del blackjack
+321	Americane
+322	Francesi
+323	Distribuzione
+324	Le carte sono sul tavolo. Guardate la mano, poi avviate il round.
+325	Gioca il round
+326	Blackjack del croupier
+327	Il croupier fa 21
+328	Il croupier gioca…
+329	Arrivano i risultati…
+330	Pesca fino ad almeno 17.
+331	Chiudi
+332	Passa il telefono a
+333	Sono io, gioco
+334	Giocatori
+335	Croupier
+336	La sua carta fortunata sarà svelata alla fine.
+337	Pesca fino ad almeno 17.{0}
+338	Vedi il riepilogo della partita
+339	Cambia le puntate
+340	Round successivo
+341	+ carta fortunata
+342	Giocatori al tavolo
+343	Tocca a te rubare.
+344	Qualcuno
+345	{0} ti ha dato {1} {1|one:sorso|other:sorsi}
+346	Distribuzione segreta
+347	Sorsi distribuiti
+348	Comune
+349	Epico
+350	Leggendario
+351	Dorsi delle carte
+352	Collezioni di carte
+353	Sfondo dell’app
+354	Neon rosa
+355	Laguna
+356	Mezzanotte stellata
+357	Scacchiera
+358	Dorato
+359	Neon
+360	Olografico
+361	Lava
+362	Aurora
+363	Ossidiana
+364	Diamante
+365	Verde casinò
+366	Blu notte
+367	Bordeaux
+368	Viola neon
+369	Leopardo
+370	Galassia
+371	Blu reale
+372	Sabbia
+373	Rubino
+374	Ardesia
+375	Carbonio
+376	Marmo
+377	Onde
+378	Circuito neon
+379	Avorio
+380	Notte
+381	Menta
+382	Pesca
+383	Lavanda
+384	Cielo
+385	Gran cru
+386	Serata
+387	Neon Club
+388	Casino Royal
+389	Aurora boreale
+390	Balera
+391	Notte tropicale
+392	Iperspazio
+393	Fuochi d’artificio
+394	Abissi
+395	Lucciole
+396	Ciliegi in fiore
+397	Cuori neon
+398	Trofeo
+399	Pack Serata
+400	Pack VIP Carte
+401	5 carte da collezione, con più probabilità di Epico e Leggendario.
+402	Pack VIP Oggetti
+403	5 dorsi di carte o tappeti, con più probabilità di Epico e Leggendario.
+404	Pack Collezione
+405	5 carte da collezione singole, tra le 54 di ogni mazzo.
+406	Pack Sfondi
+407	1 sfondo animato per l’app, che cambia l’aspetto di tutto il gioco.
+408	cuori
+409	fiori
+410	Asso
+411	Fante
+412	Donna
+413	Re
+414	Jolly {0}
+415	{0} di {1}
+416	{0} {0|one:novità|other:novità}
+417	{0} {0|one:ricompensa|other:ricompense} da riscuotere
+418	Novità nel negozio
+419	questi {0} pack
+420	Ti mancano {0} monete per {1}. Gioca dei round per guadagnarle.
+421	{0} su {1}
+422	Mazzi di carte
+423	Sfondi
+424	Il tuo stile
+425	della collezione
+426	{0} / {1} oggetti
+427	Un mazzo si sblocca quando hai tutte le sue 54 carte (52 + 2 jolly). Carte raccolte:
+428	Nuovo
+429	Equipaggiato
+430	Equipaggia
+431	Con 50 medaglie dei traguardi
+432	Nel Pack Sfondi
+433	Solo nei pack
+434	Pack o offerta del giorno
+435	Collezione
+436	Apri dei pack
+437	Ancora
+438	{0|one:carta|other:carte} da trovare
+439	Nascondi le carte
+440	Vedi le {0} carte
+441	Mazzo base, sempre disponibile
+442	({0} giocatori min.)
+443	A ogni round PARTY viene estratta una di queste regole. Si aggiunge alle regole del blackjack classico.
+444	Regole
+445	{0} pack
+446	Offerte del giorno
+447	Ancora {0} h {1}
+448	🎁 Apri {0} gratis
+449	{0} in regalo
+450	Apri{0}
+451	Numero di pack
+452	sfondo animato
+453	{0} % Leggendario
+454	Per completare i tuoi mazzi
+455	Dorsi, tappeti o carte
+456	★ Pack in vetrina
+457	Probabilità per oggetto
+458	Serata / Collezione
+459	Doppione in monete
+460	Tutti i dettagli
+461	Nel Pack Serata, ogni oggetto ha 1 probabilità su 2 di essere una carta da collezione. Il VIP Carte dà solo carte, il VIP Oggetti solo dorsi e tappeti. Il Pack Sfondi dà solo sfondi per l’app (Raro 50 %, Epico 40 %, Leggendario 10 %). Il mazzo della carta è estratto tra le collezioni della sua rarità: {0}. Carta doppia: da +{1} a +{2} monete. Un oggetto che hai già viene convertito in monete. È tutto solo estetico: nessun vantaggio in partita.
+462	Già tuo
+463	Dorsi
+464	Nuove offerte tra {0} h {1}
+465	4 oggetti in vendita diretta, che cambiano ogni giorno. I Leggendari si trovano solo nei pack.
+466	Ancora {0} {0|one:carta|other:carte} per sbloccare questo mazzo
+467	Vedi le carte
+468	Ogni mazzo si sblocca quando hai tutte le sue 54 carte: 52 carte e 2 jolly. Le carte si ottengono una alla volta nei pack.
+469	Compra · {0}
+470	Mazzo completo!
+471	Doppione · +{0}
+472	Nuova · {0}/{1}
+473	Mazzo {0}
+474	Doppione · +{0} monete
+475	Nuovo!
+476	Collezione completa: il mazzo {0} è sbloccato!
+477	Apertura del pack
+478	Saldo: {0}
+479	← Indietro
+480	Negozio
+481	Guadagna monete salendo di livello: ogni livello dà monete, e ogni 5 livelli ricevi in regalo un Pack Serata. Monete virtuali, nessun denaro reale.
+482	Ti mancano {0} monete per «{1}».
+483	{0}{1} monete
+484	{0} {0|one:round giocato|other:round giocati} in Classico senza alcol. Saldo: {3} monete.
+485	🏆 {0} vince!
+486	{0} round giocati in Classico senza alcol, con {1} punti.
+487	Miglior punteggio
+488	Il più fortunato
+489	Re del Blackjack
+490	Il tuo bilancio
+491	Classifica (più punti in testa)
+492	Monete
+493	Punti
+494	Gioca ancora
+495	Gioca ancora con gli stessi giocatori
+496	Fine partita
+497	{0} round
+498	Giocatore
+499	Vitt.
+500	Torna al menu
+501	Tutte le regole sono uscite 2 volte.
+502	Il più assetato
+503	sorso bevuto
+504	sorsi bevuti
+505	Il più generoso
+506	sorso distribuito
+507	sorsi distribuiti
+508	Campione dello sballo
+509	Bilancio della serata
+510	{0} round giocati in modalità {1}.{2}
+511	Classifica (meno sorsi bevuti in testa)
+512	Bevuti
+513	Distrib.
+514	Gioca
+515	Classifica
+516	Profilo
+517	Navigazione
+518	L’obiettivo
+519	Fare una mano più vicina a 21 di quella del croupier, senza superare 21. Ogni giocatore gioca contro il croupier, non contro gli altri giocatori.
+520	Il valore delle carte
+521	Dal 2 al 10
+522	: il loro valore.
+523	Fante, Donna, Re
+524	: 11, oppure 1 se con 11 superi 21. Una mano che mostra «7/17» può ancora valere l’uno o l’altro.
+525	Come si svolge un round
+526	Ogni giocatore punta dei sorsi.
+527	Ognuno riceve 2 carte scoperte. Con le regole americane, il croupier ne riceve 2, una coperta. Con le regole francesi, ne riceve solo una e pesca la 2ª dopo i giocatori.
+528	Ogni giocatore gioca al suo turno. Ha 20 secondi per decidere, altrimenti sta automaticamente.
+529	Il croupier gira la carta coperta e pesca finché non ha almeno 17. A 17 o più si ferma.
+530	Ogni mano viene confrontata con quella del croupier.
+531	Le azioni
+532	: prendere un’altra carta. Puoi chiedere carta quante volte vuoi.
+533	: tenere la mano e finire il turno.
+534	: solo con 2 carte (con le regole francesi, su un totale di 9, 10 o 11). La puntata raddoppia, ricevi una sola carta e il turno finisce.
+535	: con 2 carte dello stesso valore. Diventano 2 mani, ognuna con la puntata iniziale. Una sola divisione per round. Due Assi divisi ricevono una carta ciascuno, poi si fermano.
+536	I risultati
+537	: un Asso e una carta da 10 come prime 2 carte. Batte tutto, tranne un Blackjack del croupier. Dopo una divisione, 21 non è Blackjack.
+538	: superare 21. La mano è persa subito, anche se poi il croupier sballa.
+539	: più vicino a 21 del croupier, o il croupier supera 21.
+540	: il croupier è più vicino a 21.
+541	: stesso totale del croupier.
+542	Regole americane: se la carta scoperta del croupier è un Asso o vale 10 e lui ha Blackjack, lo mostra subito e il round finisce.
+543	Regole francesi: si sa solo alla fine se il croupier ha Blackjack. Se ce l’ha, le puntate raddoppiate o divise sono perse per intero.
+544	Americane o francesi
+545	: carta coperta del croupier, controllo del Blackjack, raddoppio su qualsiasi coppia di carte.
+546	: una sola carta al croupier all’inizio, raddoppio solo su un totale di 9, 10 o 11.
+547	L’host sceglie quando avvia la partita.
+548	I sorsi
+549	Perso o sballato
+550	Bevi la tua puntata
+551	Distribuisci la tua puntata
+552	Distribuisci il doppio
+553	Niente
+554	Mano raddoppiata
+555	Tutto conta doppio
+556	Puntata da 1 a {0} sorsi, decisa dall’host. Le carte escono da uno sabot di {1} mazzi da 52 carte, rimescolato quando ne resta meno di un quarto.
+557	BLACKOUT (un 3 unico)
+558	(potere temporaneo)
+559	Fanti · attacco
+560	Donne · difesa (valide nel round in cui le hai)
+561	Re · malus
+562	Assi · leggendari
+563	sorsi per mano
+564	sorso per mano
+565	Perdi: bevi la tua puntata. Vinci: la distribuisci. Blackjack: distribuisci il doppio. Pareggio: niente.
+566	Sfide del giorno
+567	Caricamento…
+568	🥤 Senza alcol: giochi da solo con le tue vere monete ({0}). Scegli la puntata a ogni round, prima della distribuzione.
+569	🍺 Versione con alcol: si gioca a sorsi. Cambialo nelle Impostazioni.
+570	Puntata di ogni giocatore
+571	Vinci: ×2. Blackjack: ×2,5. Pareggio: rimborsata. Perdi: perdi la puntata.
+572	Numero di round
+573	Gioca da solo
+574	Avvia · {0} {0|one:giocatore|other:giocatori}
+575	Mazzo da 210 carte: 4 mazzi, con 32 carte speciali (2 copie di ogni Fante, Donna, Re e Asso) e 2 carte maledette BLACKOUT, cioè 34 carte speciali. Le carte speciali escono solo tra le prime 2 carte di ogni giocatore. I poteri si applicano a fine round.
+576	Vedi le 17 carte speciali (×2)
+577	Una regola speciale estratta a ogni round, tra 26. I round si susseguono senza limite.
+578	Vedi le 26 regole
+579	Blackjack classico
+580	Impostazioni
+581	Puntata predefinita (decisa dall’host)
+582	Puntata massima: {0} sorsi. 20 secondi per decidere a ogni turno.
+583	Da solo · {0}
+584	Giochi con le tue monete: {0}
+585	{0} {0|one:giocatore|other:giocatori}
+586	Modifica
+587	🍺 Solo con alcol
+588	🪙 Le tue monete in gioco
+589	Da 1 a 6 giocatori
+590	🥤 Anche senza alcol
+591	Scegli la modalità
+592	La più giocata
+593	Una regola folle a ogni round. 26 regole da scoprire.
+594	Da 2 a 6 giocatori
+595	Sorsi
+596	Per iniziare
+597	CLASSICO
+598	Il vero blackjack, con il numero di round che vuoi.
+599	34 carte con poteri mescolate nel mazzo. Occhio alle carte maledette.
+600	Il tuo profilo, livello {0}
+601	Il blackjack delle serate tra amici
+602	Dove giocare
+603	Su questo telefono
+604	Online
+605	{0} · cambia
+606	Monete virtuali, nessun denaro reale. L’abuso di alcol nuoce alla salute, bevi responsabilmente.
+607	Tu
+608	Nome del giocatore {0}
+609	Rimuovi {0}
+611	+ Aggiungi un giocatore
+612	Sei il giocatore 1, con il nome del tuo profilo. Aggiungi fino a 5 amici: l’ordine della lista è l’ordine di gioco al tavolo.
+613	PARTY si gioca con alcol. Cambialo nelle Impostazioni per giocarci.
+614	BLACKOUT si gioca con alcol. Cambialo nelle Impostazioni per giocarci.
+615	Il tuo accesso non permette di giocare online. Chiedi al proprietario di BLACKOUT di darti l’accesso da Collaboratore.
+616	Il gioco online non è disponibile per questo account qui.
+617	Troppe stanze aperte su questa pagina. Riprova tra un attimo.
+618	Connessione impossibile al momento. Riprova tra un attimo.
+619	Host
+620	Il codice della stanza ha 4 caratteri.
+621	Inserisci il tuo nome per entrare.
+622	L’host ha chiuso la stanza.
+623	Nessuna stanza trovata con il codice {0}. Controlla il codice e che l’host abbia BLACKOUT aperto.
+624	{0} sta rubando una carta…
+625	Tocca a {0}, sul suo telefono.
+626	In attesa dell’host…
+627	Esci
+628	Online · {0}
+629	Disconnesso
+630	Tu · liv. {0}
+631	Liv. {0}
+632	Invita un amico
+633	Invita
+634	Libero
+635	Una regola folle a round
+636	Il vero blackjack
+637	34 carte con poteri
+638	sorsi
+639	sorso
+640	Modalità
+641	Modalità di gioco
+642	1 regola per round
+643	{0} round
+644	francesi
+645	americane
+646	Impostazioni dell’host
+647	{0} {1} per mano
+648	Regole {0}
+649	↗ Condividi il link
+650	⧉ Copia
+651	🌍 Stanza pubblica
+652	🔒 Stanza privata
+653	Visibile tra le partite pubbliche
+654	Solo con il codice o il link
+655	In attesa di giocatori…
+656	Avvia · {0} giocatori
+657	In attesa che l’host avvii la partita
+658	Stanza
+659	Codice della stanza
+660	Codice {0}
+661	✓ Invitato
+662	Non hai ancora amici. Aggiungili nella scheda Social, o mandagli il link della stanza.
+663	Manda il codice della stanza ai tuoi amici: scelgono «Online» e poi «Entra».
+664	I tuoi amici
+665	Invita amici
+666	Oppure condividi la stanza
+667	⧉ Copia il codice
+668	Annulla
+669	Stanza {0}
+670	Connessione…
+671	Stiamo cercando la stanza {0}. Tieni aperta questa pagina.
+672	Crea una stanza
+673	Ricevi un codice da condividere
+674	Entra
+675	Con il codice dell’host
+676	Ognuno gioca sul suo telefono · fino a 6 giocatori per stanza
+677	Entra in una partita aperta
+678	Apri una partita pubblica
+679	{0} su 6
+680	Nessuna partita aperta al momento.
+681	Avvia una «Partita rapida»: altri giocatori potranno raggiungerti.
+682	Partita rapida
+683	{0} online
+684	Partite pubbliche
+685	{0} {0|one:aperta|other:aperte}
+686	Stanza pubblica aperta: altri giocatori potranno raggiungerti
+687	Il tuo nome
+688	Sceglierai modalità e puntata nella stanza.
+689	Creazione…
+690	Crea la stanza
+691	Entra in una stanza
+692	Il gioco online non è disponibile qui. Apri BLACKOUT su claude.ai, con il tuo account.
+693	Questa modalità si gioca con alcol. Cambialo nelle Impostazioni.
+694	Codice copiato
+695	Codice: {0}
+696	Matricola
+697	Habitué
+698	Festaiolo
+699	Animatore
+700	Pilastro della serata
+701	Re/Regina del tavolo
+702	Maestro del 21
+703	Leggenda BLACKOUT
+704	Gioco
+705	Partite giocate
+706	Round giocati
+707	Vincente
+708	Mani vinte
+709	Blackjack!
+710	Troppo goloso
+711	Mani raddoppiate vinte
+712	Assetato
+713	Sorsi bevuti
+714	Generoso
+715	Festaiolo online
+716	Partite online
+717	Re della festa
+718	Partite PARTY giocate
+719	Partite BLACKOUT giocate
+720	Apri-pack
+721	Pack aperti
+722	Collezionista
+723	Dorsi, tappeti e sfondi posseduti
+724	Mazzi completi
+725	Mazzi di carte completi
+726	Decoratore
+727	Sfondi dell’app posseduti
+728	Livello
+729	Livello dell’account
+730	Piccolo miracolo
+731	Vinci una mano con 5 carte o più
+732	Sopravvissuto
+733	Vinci un round BLACKOUT con la carta maledetta in mano
+734	Doppio Blackjack
+735	Fai 21 con 2 carte su entrambe le mani dopo uno Split
+736	Giro del mondo
+737	Vedi uscire tutte le 26 regole PARTY
+738	Intoccabile
+739	Gioca 10 round di fila senza perdere una mano
+740	Banda di amici
+741	Gioca una partita online con 6 giocatori
+742	Argento
+743	Oro
+744	Platino
+745	{0} {1} · +{2} monete{3}
+746	Sfondo Trofeo sbloccato
+747	{0} medaglie: lo sfondo esclusivo è nella tua collezione
+748	Traguardi
+749	{0} traguardi sbloccati!
+750	Le tue vecchie partite contano · +{0} monete
+751	{0} · +2000 monete + 1 pack in regalo
+752	Traguardo speciale
+753	Traguardo sbloccato · {0}
+754	Scegli un’immagine (foto, screenshot…).
+755	Foto profilo aggiornata
+756	Impossibile salvare questa foto su questo telefono.
+757	Non è stato possibile leggere questa immagine. Prova un’altra foto.
+758	Il tuo nickname
+759	Modifica il nickname
+760	Cambia la foto
+761	Aggiungi una foto
+762	Cambia
+763	Foto
+764	Rimuovi
+765	Colore {0}
+766	Livello massimo
+767	+ Pack Serata
+768	per il livello {0} ·
+769	🎁 Pack
+770	👑 Titolo
+771	Mani perse
+772	Monete vinte
+773	Colore dell’avatar
+774	+{0} XP per round · +{1} per mano vinta · +{2} per Blackjack
+775	Statistiche
+776	🍺 Con
+777	🥤 Senza
+778	partite
+779	vittorie
+780	blackjack
+781	Titoli
+782	Stai per disconnetterti. I tuoi progressi restano salvati nel tuo account: li ritroverai quando ti riconnetti. Questo telefono ripartirà da un profilo nuovo.
+783	Disconnetti
+784	Connesso con
+785	I tuoi progressi sono salvati nel tuo account. Accedi con la stessa e-mail su un altro telefono per ritrovarli.
+786	Il tuo profilo, le tue monete e la tua collezione attuali saranno collegati a questo account.
+787	I progressi salvati su questo account sostituiranno quelli di questo telefono.
+788	Attendi…
+789	Crea il mio account
+790	Accedi
+791	tu@email.it
+792	E-mail
+793	Password (min. 6 caratteri)
+794	Password
+795	Per ora i tuoi progressi sono legati a questo telefono. Crea un account con la tua e-mail per ritrovarli su qualsiasi telefono.
+796	Crea un account
+797	Ho già un account
+798	Il mio account
+799	E-mail o password errata.
+800	Esiste già un account con questa e-mail: scegli «Ho già un account».
+801	Password troppo corta: minimo 6 caratteri.
+802	Indirizzo e-mail non valido.
+803	Il server chiede una conferma via e-mail: bisogna disattivare «Confirm email» in Supabase.
+804	Troppi tentativi: riprova tra qualche minuto.
+805	Connessione impossibile al momento. Controlla la connessione internet.
+806	Disconnesso. Questo telefono riparte da un profilo nuovo.
+807	Account creato! I tuoi progressi ora sono collegati a {0}.
+808	Connesso! Bentornato, {0}.
+809	Codice incompleto: l’inizio del codice è danneggiato.
+810	Codice incompleto: {0|one:manca|other:mancano} {0} {0|one:carattere|other:caratteri} alla fine. Ricopia tutto il codice.
+811	Questo codice non contiene un account BLACKOUT.
+812	Codice danneggiato durante la copia. Ricopialo per intero.
+813	Vecchio codice incompleto. Sull’altro dispositivo, riapri il gioco e rifai «Invia il mio account» per avere un codice nuovo, più corto.
+814	Non è un codice BLACKOUT. Deve iniziare con «BLK2:».
+815	Per ritrovare il tuo profilo, le tue monete e la tua collezione su un altro telefono, o tra l’app e claude.ai.
+816	Invia il mio account
+817	Recupera un account
+818	Creazione del codice…
+819	1. Copia questo codice. 2. Sull’altro dispositivo, vai su Profilo, «Recupera un account», e incollalo. La foto profilo non viene trasferita.
+820	Codice del tuo account
+821	Copia il codice
+822	Account trovato: {0}
+823	Livello {0} · {1} monete
+824	Sostituirà il profilo di questo telefono ({0}).
+825	Sostituisci
+826	Recupera
+827	Incolla qui il codice copiato dal tuo altro dispositivo (Profilo, «Invia il mio account»).
+828	Codice da incollare
+829	Trasferisci il mio account
+830	Impossibile creare il codice su questo dispositivo.
+831	Codice copiato. Incollalo sull’altro dispositivo.
+832	Copia automatica impossibile qui: tieni premuto sul codice, «Seleziona tutto», poi «Copia».
+833	Account recuperato! Bentornato, {0}.
+834	Sfondo Trofeo sbloccato 🏆
+835	Sfondo esclusivo «Trofeo» a {0} medaglie
+836	{0} {2|one:medaglia|other:medaglie} su {2}
+837	Tutti
+838	Speciali
+839	Da sbloccare
+840	Fatto ✓
+841	+{0} monete{1}
+842	Sbloccato ✓
+843	{0} / {1} regole viste
+844	Non ancora
+845	Speciale
+846	+2000 monete + pack
+847	← Profilo
+848	Un codice amico è fatto così: ABCD-1234.
+849	Nessun giocatore con questo codice.
+850	È il tuo codice 😄
+851	Siete già amici.
+852	Richiesta già inviata, in attesa di risposta.
+853	Impossibile aggiungere questo giocatore.
+854	Piano! Aspetta un po’ prima di mandare altri messaggi.
+855	Il Social non è ancora attivo sul server.
+856	Connessione impossibile al momento.
+857	In partita {0}
+858	In una stanza
+859	🎲 {0} ti invita a giocare
+860	Ieri
+861	alle {0}
+862	il {0}
+863	Visto {0}
+864	Offline
+865	Amici
+866	Messaggi
+867	Crea il tuo account
+868	Per aggiungere amici e chattare serve un account con la tua e-mail: i tuoi amici ti seguono su qualsiasi telefono.
+869	Crea il mio account (Profilo)
+870	Social non disponibile
+871	Riprova
+872	Liv. {0} · vuole aggiungerti
+873	Richieste ricevute · {0}
+874	{0} · Liv. {1}
+875	Scrivi a {0}
+876	Ancora nessun amico: condividi il tuo codice o inserisci quello di un amico.
+877	Richiesta inviata
+878	In attesa · {0}
+879	Bloccato
+880	Sblocca
+881	Bloccati · {0}
+882	Il tuo codice amico
+883	Condividi
+884	Codice di un amico (es. ABCD-1234)
+885	Codice amico
+886	Amici · {0}
+887	Tu:
+888	🎲 Invito · stanza {0}
+889	Nessun messaggio
+890	Apri la lista amici e tocca 💬 per scrivere a un amico.
+891	🍺 Assetati
+892	🎁 Generosi
+893	Chi ha bevuto di più tra i tuoi amici
+894	Chi ha distribuito di più tra i tuoi amici
+895	Le migliori vincite senza alcol tra amici
+896	Ancora nessun amico
+897	Aggiungi amici nella scheda Amici per confrontarvi.
+898	🎲 Invita
+899	⋯ Opzioni
+900	mani vinte
+901	Il suo stile
+902	I suoi oggetti più belli
+903	Collezione: {0} oggetti su {1}
+904	{0} deve riaprire l’app perché il suo profilo completo appaia qui.
+905	← Amici
+906	Livello {0} · {1}
+907	💬 Scrivi
+908	Hai invitato
+909	{0} ti invita
+910	· {0}/6 giocatori
+911	Entra nella stanza {0}
+912	🎲 Invito a giocare
+913	{0} in una stanza {1}{2}
+914	· Letto
+915	🎲 Invita nella mia stanza
+916	Rimuovi dagli amici
+917	Blocca
+918	Segnala
+919	Siete amici: saluta 👋
+920	Invia {0}
+921	Indietro
+922	Opzioni
+923	Scrivi un messaggio…
+924	Messaggio
+925	Invia
+926	Aggiungimi su BLACKOUT 🃏 Il mio codice amico: {0} https://lecureurl-max.github.io/blackout/
+927	Codice copiato: incollalo in un messaggio al tuo amico.
+928	Il tuo codice: {0}
+929	Ora sei amico di {0}!
+930	Richiesta inviata a {0}.
+931	Nuovo amico aggiunto!
+932	Tocca di nuovo «Rimuovi dagli amici» per confermare.
+933	Tocca di nuovo «Blocca» per confermare: non potrà più scriverti.
+934	Giocatore bloccato.
+935	Segnalato dalla conversazione
+936	Grazie, il giocatore è stato segnalato.
+937	Crea prima una stanza online, poi invita i tuoi amici dalla stanza.
+938	Invito inviato!
+939	Sei già in una stanza.
+940	Unisciti alla mia partita di BLACKOUT 🃏 (stanza {0}): {1}
+941	Link copiato: incollalo in un messaggio
+942	Codice della stanza: {0}
+943	Vinci 3 mani
+944	Vinci 6 mani
+945	Fai un Blackjack
+946	Gioca 10 round
+947	Gioca una partita BLACKOUT
+948	Gioca una partita PARTY
+949	Gioca una partita online
+950	Distribuisci 10 sorsi
+951	Apri un pack
+952	Vinci una mano raddoppiata
+953	Tenta la sorte: sballa 2 volte
+954	Vinci 200 monete a blackjack
+955	Vinci 1000 monete a blackjack
+956	Vinci 3 mani senza alcol
+957	Vinci 6 mani senza alcol
+958	Fai un Blackjack senza alcol
+959	Gioca una partita senza alcol
+960	Gioca 3 partite senza alcol
+961	Gioca 10 round senza alcol
+962	{0} da riscuotere
+963	Sfide del giorno · {0}/3
+964	{0} 🔥 Serie di {1} {1|one:giorno|other:giorni}
+965	✓ Riscosso
+966	Regalo del giorno riscosso. Torna domani per continuare la serie!
+967	Riscuoti il regalo del giorno
+968	Pack Serata riscosso ✓
+969	Un Pack Serata in regalo quando le hai riscosse tutte e 3
+970	Regalo di accesso · 🔥 {0} {0|one:giorno|other:giorni} di fila
+971	Bonus: le 3 sfide
+972	Le sfide cambiano ogni giorno a mezzanotte. Se salti un giorno, la serie riparte da 1.
+973	🔥 Giorno {0}: +{1} monete{2}
+974	🎯 Sfida riuscita: +{0} monete
+975	🎁 Tutte e 3 le sfide riuscite: un Pack Serata in regalo!
+976	Come vuoi giocare?
+977	Come giochi?
+978	Potrai cambiare quando vuoi nelle Impostazioni.
+979	Con alcol
+980	Il gioco da serata: si beve e si distribuiscono sorsi. PARTY, BLACKOUT e Classico. Riservato agli adulti, bevi responsabilmente.
+981	Senza alcol
+982	Il blackjack a punti, per tutti: vinci punti, perdine, scala la classifica senza alcol.
+983	+{0} livelli durante la partita
+984	Nuovo titolo: {0}
+985	{0} Pack Serata in regalo
+986	Pack Serata in regalo
+987	Livello superiore
+988	Fine partita · livello superiore
+989	Livello {0}
+990	Super
+991	Profilo recuperato dal tuo account
+992	+100.000.000 monete e tutte le collezioni sbloccate
+993	+100.000 monete aggiunte
+994	Il tuo punteggio non viene inviato: il tuo accesso a BLACKOUT è in sola lettura. Chiedi al proprietario l’accesso da Collaboratore.
+995	La classifica è piena per il momento.
+996	Non è stato possibile inviare il tuo punteggio. Verrà inviato al prossimo round.
+997	I più generosi
+998	{0} g {1} h
+999	+ {0} pack
+1000	🏆 Premi per la top 3 della settimana
+1001	Azzeramento lunedì · ancora {0}
+1002	Classifica della settimana · {0}
+1003	{0}° della settimana!
+1004	+{0} monete e {1} pack in regalo
+1005	moneta
+1006	Assetati
+1007	Solo un posto dal podio
+1008	A {0} {1} dal podio
+1009	La tua posizione
+1010	Non ancora in classifica
+1011	Devi entrare nella top 100
+1012	· tu
+1013	Liv. {0}{1}
+1014	🌍 Mondiale
+1015	👥 Tra amici
+1016	Settimana
+1017	Sempre
+1018	Classifica non disponibile
+1019	La classifica online non è disponibile qui. Apri BLACKOUT su claude.ai, con il tuo account.
+1020	Connessione alla classifica…
+1021	La classifica non risponde al momento. Riprova più tardi.
+1022	Caricamento della classifica…
+1023	Nessuno è ancora in classifica
+1024	Gioca un round per comparire in classifica.
+1025	La classifica potrebbe non essere aggiornata.
+1026	Sorsi bevuti dall’inizio
+1027	Monete vinte a blackjack, perdite dedotte
+1028	· fine tra {0}
+1029	Vedi la mano di {0}
+1030	gioca
+1031	Ordine di gioco invertito (regola 02)
+1032	Regole inventate: {0}
+1033	Regola {0}
+1034	CARTA
+1035	Tocca a {0}…
+1036	La tua mano è finita.
+1037	{0} da giocare
+1038	Hanno giocato tutti
+1039	Round finito
+1040	IL CROUPIER PESCA FINO A 17
+1041	Gli altri giocatori
+1042	Attiva
+1043	Disattivata
+1044	Volume musica
+1045	Attivi
+1046	Disattivati
+1047	Suono
+1048	Musica di sottofondo
+1049	Effetti sonori
+1050	Prova il suono
+1051	Niente suono? Alza il volume del telefono. Su iPhone, disattiva anche la modalità silenziosa (tasto laterale).
+1052	Connessione impossibile. Controlla la connessione internet e riprova.
+1053	Per ritrovare il tuo profilo, le tue monete e la tua collezione su un altro telefono.
+1054	La classifica ha bisogno di una connessione internet. Riprova quando sei connesso.
+1055	nessuno poteva ricevere
+1056	un giocatore
+1057	3 oggetti a caso.
+1058	questo pack
+1059	punti per mano
+1060	punto per mano
+1061	+ 1 pack in regalo
+1062	e un pack in regalo
+1063	monete
+1064	chiedere carta
+1065	stare
+1066	sfondi
+1067	sfondo
+1068	carte
+1069	oggetti
+1070	round
+1071	round
+1072	punti
+1073	punto
+1074	foto
+1075	ieri
+1076	Regole inventate (dimenticanza = 3 sorsi)
+1077	Blackjack normale, ma 34 carte hanno un potere: 2 copie di ciascuna delle 17 carte speciali. Il potere appartiene al giocatore che ha la carta in mano a fine round. Le carte speciali del croupier non hanno effetto. Una penalità = sorsi che vengono da un potere. Le carte speciali escono solo tra le prime 2 carte dei giocatori, mai pescando né al croupier. Non si può avere una Donna (difesa) e un Fante (attacco) nella stessa mano.
+1078	{0}, carta speciale {1}
+1079	VIP Carte
+1080	VIP Oggetti
+1081	Carte
+1082	Oggetti
