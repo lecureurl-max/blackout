@@ -1,0 +1,1082 @@
+1	Igralec {0}
+2	Jezik
+3	Igralec 1
+4	Igralec 2
+5	Igralec 3
+6	{0} {0|one:točka|two:točki|few:točke|other:točk}
+7	{0} {0|one:požirek|two:požirka|few:požirki|other:požirkov}
+8	{0}{1} {1|one:točka|two:točki|few:točke|other:točk}
+9	Igramo za točke: zmaga +tvoja stava, Blackjack +dvojno, poraz −tvoja stava. Zmaga najboljši rezultat.
+10	Igramo za požirke: če izgubiš, popiješ svojo stavo, če zmagaš, jo razdeliš.
+11	Različica igre
+12	🍺 Z alkoholom
+13	🥤 Brez alkohola
+14	Prepovedano gledanje
+15	Tvoja prva karta je skrita pred tabo. Drugi jo vidijo. Igraj, ne da bi jo poznal.
+16	Obrat
+17	Vrstni red igre je obrnjen, dokler se to pravilo ne vrne in ga obrne nazaj.
+18	Vrstni red je od zdaj obrnjen
+19	Vrstni red je spet običajen
+20	Bonus karta
+21	Igralec dobi osebno bonus karto. Lahko jo sprejme ali zavrne.
+22	Bonus karta za: {0}
+23	Delilec odloča
+24	Delilec izbere Vzemi ali Stoj namesto naključnega igralca. Pod 17 vleče.
+25	Izbrani igralec: {0}
+26	Skupna karta
+27	Vsi igralci dobijo isto drugo karto.
+28	Zamenjava
+29	Dva igralca zamenjata roki, ne da bi vedela, kaj je v njih.
+30	Zamenjava: {0}
+31	Samo ena karta
+32	Vsak igralec lahko vzame samo eno dodatno karto.
+33	Tarča
+34	Če drug igralec premaga delilca, tarča popije 5 požirkov.
+35	Tarča: {0}
+36	Dvojno ali nič
+37	Vsak igralec mora podvojiti stavo. Poraz: pije dvojno. Zmaga: deli dvojno.
+38	Ogledalo
+39	Vsak igralec mora ponoviti prvo potezo prejšnjega igralca: Vzemi ali Stoj.
+40	Izziv
+41	Izžrebani igralec mora premagati delilca. Če mu ne uspe: 10 požirkov.
+42	Izzvan: {0}
+43	Dvoboj
+44	Dva igralca se spopadeta. Zmagovalec si izmisli pravilo, ki velja do konca igre. Kdor ga pozabi: 3 požirki.
+45	Dvoboj: {0} proti {1}
+46	Kralj / kraljica mize
+47	Najboljši igralec kroga postane kralj ali kraljica: imun na razdeljene požirke, ne pa na kazni. Vladavina traja, dokler se to pravilo ne vrne.
+48	Trenutni kralj/kraljica: {0}
+49	Kraja
+50	Tatovi izberejo žrtev, pogledajo eno njeno karto in jo zamenjajo z eno svojo.
+51	Tatovi
+52	Tat
+53	Presenečenje
+54	Izžreba se skrivno število med 5 in 21. Točen seštevek tvojih prvih dveh kart: 8 požirkov za razdeliti. Točko stran: 3.
+55	Sosed
+56	Zmagaš: tvoj sosed na levi (naslednji igralec) popije 3 požirke. Izgubiš: popiješ 1 požirek. Neodločeno: nič.
+57	Joker
+58	Dva igralca dobita Jokerja: enkrat v krogu lahko razveljavita izvlečeno karto.
+59	Jokerji: {0}
+60	Pakt
+61	Dva igralca se povežeta. Če oba premagata delilca: vsak razdeli 4 požirke.
+62	Pakt: {0}
+63	Lovec
+64	Lovec izbere tarčo. Lovec zmaga: tarča popije 3 požirke. Lovec izgubi: sam popije 3 požirke.
+65	Lovec: {0}
+66	Zadnje upanje
+67	Izbrani igralec zmaga: vsi požirki, popiti v krogu, se razveljavijo. Izgubi: se podvojijo.
+68	Zadnje upanje: {0}
+69	Revanša
+70	Vsak igralec izbere nasprotnika. Rezultati se primerjajo: poraženec popije 3 požirke.
+71	Skriti igralec
+72	Karte skritega igralca so drugim nevidne. Stavite na njegovo zmago ali poraz. Pravilno: 2 za razdeliti. Napačno: 2 za popiti.
+73	Skriti igralec: {0}
+74	Odštevanje
+75	5 sekund za izbiro Vzemi ali Stoj. Čas je potekel: samodejno Stoj.
+76	Tekmec
+77	Najboljši rezultat brez preseganja 21. Poraženec popije 4 požirke. Neodločeno: nič.
+78	Tekmeca: {0}
+79	Delilčeva sreča
+80	Delilec dobi dodatno skrito karto, ki se razkrije na koncu kroga in prišteje k njegovemu seštevku.
+81	Sosed nasproti
+82	Igralec izbere nasprotnika. Štejeta samo prvi dve karti. Poraženec popije 3 požirke.
+83	Izbira nasprotnika: {0}
+84	{0} in {1} sta zamenjala roki.
+85	Delilec ima Blackjack.
+86	{0}: ta roka je izgubljena
+87	Popolna roka!
+88	Točno 21!
+89	Roka je končana
+90	Nadaljuj
+91	pred naslednjim igralcem
+92	Dvojno ali nič: stava zvišana na {0}.
+93	Joker uporabljen: zadnja karta je razveljavljena.
+94	Vzemi
+95	Stoj
+96	Delilec se je odločil: {0} ({1}).
+97	(roka {0})
+98	Dobljena roka
+99	Izgubljena roka
+100	Blackjack: podvojena stava{0}
+101	Dobljena roka{0}
+102	Izgubljena roka{0}
+103	Čez{0}
+104	Izziv ni uspel
+105	Presenečenje: točen seštevek ({0})
+106	Presenečenje: točko stran ({0})
+107	Sosed igralca {0}
+108	Sosed: izgubljena roka
+109	Pakt uspel
+110	Ulovil te je: {0}
+111	Lovec je zgrešil
+112	Izgubljena revanša
+113	Pravilna stava na skritega igralca
+114	Napačna stava na skritega igralca
+115	Tekmec premagan
+116	Sosed nasproti
+117	Zadnje upanje: požirki razveljavljeni
+118	Zadnje upanje: požirki podvojeni
+119	Čas je potekel: samodejna odločitev.
+120	Skrita karta
+121	Karta BLACKOUT, vredna 3
+122	, posebna karta {0}
+123	{0} · Čez
+124	Zmaga
+125	Poraz
+126	Neodločeno
+127	Klasično
+128	KRALJ/KRALJICA
+129	Izklopi glasbo
+130	Vklopi glasbo
+131	Izhod?
+132	Krog {0}/{1}
+133	Izbrano: {0}
+134	Čakamo na izbiro…
+135	Ti si lovec, izberi tarčo:
+136	{0}, izberi tarčo:
+137	{0} izbira tarčo.
+138	Izberi nasprotnika:
+139	{0}, izberi nasprotnika:
+140	{0} izbira nasprotnika.
+141	Tvoj nasprotnik:
+142	{0} igra proti:
+143	Staviš, da {0}:
+144	{0} stavi, da {1}:
+145	{0} stavi.
+146	Zmaga
+147	Izgubi
+148	· 2. in zadnjič
+149	Razumem
+150	Izberite
+151	Novo pravilo · krog {0}{1}
+152	Pravilo {0} · izžrebano
+153	Obrnjen vrstni red
+154	Manj
+155	Več
+156	{0} v igri · {1} popitih, {2} razdeljenih od začetka
+157	Za stavo potrebuješ vsaj {0} kovancev. Zasluži jih z dnevnimi izzivi in stopnjami.
+158	Končaj igro
+159	Žetonov ni več: napolni 500
+160	Vse
+161	Počisti
+162	Stava
+163	Stave v požirkih (določi gostitelj)
+164	Tvoja stava v kovancih · krog {0}/{1}
+165	Stavite
+166	Zmaga: ×2 · Blackjack: ×2,5 · Neodločeno: vračilo · Poraz: stava izgubljena. Največja stava {0} kovancev.
+167	Izberite pravilo pred deljenjem.
+168	kovancev
+169	Stavi vsaj {0} {1}.
+170	Deli
+171	Roka {0}
+172	Stava {0}
+173	Čez! Tvoj Joker lahko razveljavi to karto.
+174	Uporabi Jokerja
+175	Sprejmi
+176	Vzemi
+177	Zavrni
+178	Delilec odloča namesto tebe
+179	Dvojno ali nič: tvoja stava je samodejno podvojena ({0}).
+180	Joker: razveljavi zadnjo karto
+181	Ogledalo: moraš {0}, kot prejšnji igralec.
+182	Dovoljena je samo ena dodatna karta.
+183	Podvoji
+184	Razdeli
+185	{0} (čez)
+186	Tvoja bonus karta
+187	Z njo bi tvoja roka imela
+188	. Vzemi jo ali jo zavrni.
+189	Na vrsti si,
+190	Ostane {0} {1}
+191	V tem krogu imaš Jokerja.
+192	za odločitev
+193	Kraja:
+194	Tvoja roka
+195	Izberi žrtev:
+196	Dotakni se karte, da jo vidiš.
+197	Dotakni se ene svojih kart, da jo zamenjaš s to.
+198	Roka igralca {0}
+199	svoje {0}
+200	svoj požirek
+201	je skrivaj razdelil {0}
+202	{0} skrivaj deli {1}
+203	Daj telefon igralcu {0}. Drugi ne gledajo!
+204	Deli skrivaj
+205	je razdelil: {0}
+206	deli svoje {0}…
+207	: nihče ne more dobiti požirkov.
+208	Ostane {0}
+209	Vse je razdeljeno
+210	Požirek manj za: {0}
+211	Požirek več za: {0}
+212	{0} deli {1}
+213	Potrdi deljenje
+214	{0} je kralj/kraljica: ne more dobiti razdeljenih požirkov.
+215	{0} ščiti njegova Dama: ne more dobiti razdeljenih požirkov.
+216	Razdeli dobljene požirke
+217	Skrivaj prejeti požirki
+218	Nihče ne ve, kdo mu je dal požirke: vsak vidi samo, koliko jih je dobil.
+219	Vsak vidi, kdo mu daje požirke.
+220	Deljenje požirkov
+221	Vidno
+222	Skrito
+223	Od: {0}
+224	Izziv
+225	Če zmagaš, izbrani igralec popije 10 požirkov.
+226	Strup
+227	Ne glede na izid izbrani igralec popije 3 požirke.
+228	Vampir
+229	Če zmagaš, izbrani igralec popije še tvojo stavo.
+230	Zaseda
+231	Če zmagaš, vsak igralec, ki je izgubil krog, popije 3 požirke več.
+232	Dama ♠
+233	Razveljavi tvojo izgubljeno stavo in kazen 10 ali več požirkov iz tega kroga.
+234	Dama ♥
+235	Na koncu kroga odšteje 5 požirkov.
+236	Dama ♦
+237	Razveljavi tvojo izgubljeno stavo in prvo kazen iz tega kroga vrne pošiljatelju.
+238	Dama ♣
+239	Razveljavi tvojo izgubljeno stavo in prvo kazen iz tega kroga, nato daš 5 požirkov igralcu.
+240	Kralj ♠
+241	Ob porazu: +10 požirkov.
+242	Kralj ♥
+243	Podvoji požirke, ki jih moraš popiti v tem krogu.
+244	Kralj ♦
+245	Ob porazu izbrani igralec popije 5 požirkov.
+246	Kralj ♣
+247	Ob porazu: popiješ 10 požirkov, izbrani igralec pa 5.
+248	Če imaš Blackjack in zmagaš, dva izbrana igralca popijeta po 10 požirkov.
+249	Čudež
+250	Če zmagaš, v tem krogu ne popiješ nobenega požirka.
+251	Kralj lestvice
+252	Če zmagaš, bo izbrani igralec ob svojem naslednjem porazu popil 10 požirkov.
+253	Kaos
+254	Če zmagaš, vsi drugi igralci popijejo 5 požirkov.
+255	Prekleta karta, vredna 3. Če izgubiš: 20 požirkov.
+256	Fant · napad
+257	Dama · obramba
+258	Kralj · kazen
+259	As · legendarno
+260	Prekleta karta
+261	Preklet: +{0} ob naslednjem porazu
+262	{0}: razveljavil As ♥ (Čudež)
+263	{0}: vrnila tvoja Dama ♦
+264	{0} (vrnila Dama ♦ igralca {1})
+265	{0}: razveljavila tvoja Dama ♦
+266	{0}: razveljavila tvoja Dama ♣
+267	Protinapad Dame ♣
+268	{0}: razveljavila tvoja Dama ♠
+269	{0}: ščiti pred naslednjo kaznijo v tem krogu
+270	Prekletstvo Asa ♦
+271	Kralj ♠: poraz
+272	Karta BLACKOUT: poraz
+273	Kralj ♣: poraz
+274	Kralj ♣ igralca {0}
+275	Kralj ♦ igralca {0}
+276	Izziv Fanta ♦ igralca {0}
+277	Strup Fanta ♠ igralca {0}
+278	Vampir Fanta ♥ igralca {0}
+279	Zaseda Fanta ♣ igralca {0}
+280	Kaos Asa ♣ igralca {0}
+281	Blackjack Asa ♠ igralca {0}
+282	Kralj lestvice igralca {0}
+283	{0}: tvoja izgubljena stava je razveljavljena
+284	As ♥ Čudež: noben požirek v tem krogu
+285	Dama ♥: odštetih 5 požirkov
+286	Kralj ♥: požirki podvojeni
+287	Preklel te je As ♦ igralca {0}: +10 ob naslednjem porazu
+288	Prekletstvo 10
+289	× {0} igralcev
+290	izbira tarčo ({0})…
+291	Igralci: {0}
+292	{0}: izberi {1}.
+293	Potrdi
+294	Moči za uporabo
+295	Skrivno število:
+296	postane kralj/kraljica: imun na razdeljene požirke, dokler se ne vrne pravilo 13.
+297	{0} zmaga v dvoboju in si izmisli pravilo za preostanek igre.
+298	Npr.: prepovedano je reči »karta«
+299	Dodaj
+300	Dvoboj neodločen: ni novega pravila.
+301	za tvojo stopnjo
+302	{0} je kralj/kraljica: imun na razdeljene požirke. Kazni veljajo.
+303	Delilec
+304	gre čez
+305	Rezultati
+306	V tem krogu nič
+307	Popij {0}
+308	Razdeli {0}
+309	Pije
+310	Razveljavi
+311	Deli
+312	· rezultat {0}
+313	· popitih {0} · razdeljenih {1}
+314	Zmage: {0} · blackjacki: {2} · čez: {4}{6}
+315	Končano
+316	Delilec ima Blackjack!
+317	Delilec ima 21!
+318	Delilec na začetku dobi samo eno karto in drugo vleče po igralcih. Podvajanje samo na 9, 10 ali 11. Če ima delilec Blackjack, so podvojene stave v celoti izgubljene.
+319	Delilec dobi 2 karti, eno skrito. Če ima takoj Blackjack, ga pokaže in krog se konča. Podvajanje na kateri koli 2 karti.
+320	Pravila blackjacka
+321	Ameriška
+322	Francoska
+323	Deljenje
+324	Karte so na mizi. Poglejte delitev in začnite krog.
+325	Igraj krog
+326	Delilčev Blackjack
+327	Delilec ima 21
+328	Delilec igra…
+329	Prihajajo rezultati…
+330	Vleče do vsaj 17.
+331	Zapri
+332	Daj telefon:
+333	To sem jaz, igram
+334	Igralci
+335	Delilec
+336	Njegova srečna karta bo razkrita na koncu.
+337	Vleče do vsaj 17.{0}
+338	Poglej povzetek igre
+339	Spremeni stave
+340	Naslednji krog
+341	+ srečna karta
+342	Igralci za mizo
+343	Na vrsti si za krajo.
+344	Nekdo
+345	{0} ti je dal {1} {1|one:požirek|two:požirka|few:požirke|other:požirkov}
+346	Skrito deljenje
+347	Razdeljeni požirki
+348	Navadno
+349	Epsko
+350	Legendarno
+351	Hrbtne strani kart
+352	Zbirke kart
+353	Ozadje aplikacije
+354	Rožnati neon
+355	Laguna
+356	Zvezdnata polnoč
+357	Šahovnica
+358	Zlato
+359	Neon
+360	Holografsko
+361	Lava
+362	Zarja
+363	Obsidian
+364	Diamant
+365	Igralniško zelena
+366	Nočno modra
+367	Bordo
+368	Neonsko vijolična
+369	Leopard
+370	Galaksija
+371	Kraljevsko modra
+372	Pesek
+373	Rubin
+374	Skrilavec
+375	Karbon
+376	Marmor
+377	Valovi
+378	Neonsko vezje
+379	Slonovina
+380	Noč
+381	Meta
+382	Breskev
+383	Sivka
+384	Nebo
+385	Grand cru
+386	Žur
+387	Neon Club
+388	Casino Royal
+389	Severni sij
+390	Veselica
+391	Tropska noč
+392	Hiperprostor
+393	Ognjemet
+394	Brezna
+395	Kresnice
+396	Cvetoče češnje
+397	Neonska srca
+398	Trofeja
+399	Paket Žur
+400	Paket VIP Karte
+401	5 zbirateljskih kart, z večjo možnostjo za Epsko in Legendarno.
+402	Paket VIP Predmeti
+403	5 hrbtnih strani kart ali prtov, z večjo možnostjo za Epsko in Legendarno.
+404	Paket Zbirka
+405	5 posameznih zbirateljskih kart, izmed 54 iz vsakega kompleta.
+406	Paket Ozadja
+407	1 animirano ozadje aplikacije, ki spremeni videz celotne igre.
+408	srce
+409	križ
+410	As
+411	Fant
+412	Dama
+413	Kralj
+414	Joker {0}
+415	{1} {0}
+416	Novosti: {0}
+417	Nagrade za prevzem: {0}
+418	Novo v trgovini
+419	ti paketi ({0})
+420	Manjka ti {0} kovancev za: {1}. Igraj kroge, da jih zaslužiš.
+421	{0} od {1}
+422	Kompleti kart
+423	Ozadja
+424	Tvoj slog
+425	zbirke
+426	{0} / {1} predmetov
+427	Komplet se odklene, ko imaš vseh 54 kart (52 + 2 jokerja). Zbrane karte:
+428	Novo
+429	Opremljeno
+430	Opremi
+431	S 50 medaljami dosežkov
+432	V paketu Ozadja
+433	Samo v paketih
+434	Paketi ali dnevna ponudba
+435	Zbirka
+436	Odpiraj pakete
+437	Še
+438	{0|one:karta|two:karti|few:karte|other:kart} za najti
+439	Skrij karte
+440	Poglej karte ({0})
+441	Osnovni komplet, vedno na voljo
+442	(najmanj {0} igralcev)
+443	V vsakem krogu PARTY se izžreba eno od teh pravil. Doda se pravilom klasičnega blackjacka.
+444	Pravila
+445	Paketi: {0}
+446	Dnevne ponudbe
+447	Še {0} h {1}
+448	🎁 Odpri brezplačno ({0})
+449	{0} brezplačno
+450	Odpri{0}
+451	Število paketov
+452	animirano ozadje
+453	{0} % Legendarno
+454	Za dokončanje tvojih kompletov
+455	Hrbtne strani, prti ali karte
+456	★ Izpostavljeni paket
+457	Možnosti na predmet
+458	Žur / Zbirka
+459	Dvojnik v kovance
+460	Vse podrobnosti
+461	V paketu Žur ima vsak predmet 1 možnost od 2, da je zbirateljska karta. VIP Karte daje samo karte, VIP Predmeti samo hrbtne strani kart in prte. Paket Ozadja daje samo ozadja aplikacije (Redko 50 %, Epsko 40 %, Legendarno 10 %). Komplet karte se izžreba med zbirkami iste redkosti: {0}. Podvojena karta: od +{1} do +{2} kovancev. Predmet, ki ga že imaš, se spremeni v kovance. Vse je samo kozmetično: nobene prednosti v igri.
+462	Že tvoje
+463	Hrbtne strani
+464	Nove ponudbe čez {0} h {1}
+465	4 predmeti v neposredni prodaji, vsak dan drugi. Legendarni so samo v paketih.
+466	Še {0} {0|one:karta|two:karti|few:karte|other:kart} do odklepa kompleta
+467	Poglej karte
+468	Vsak komplet se odklene, ko imaš vseh 54 kart: 52 kart in 2 jokerja. Karte dobiš eno po eno v paketih.
+469	Kupi · {0}
+470	Komplet je popoln!
+471	Dvojnik · +{0}
+472	Nova · {0}/{1}
+473	Komplet {0}
+474	Dvojnik · +{0} kovancev
+475	Novo!
+476	Zbirka popolna: komplet {0} je odklenjen!
+477	Odpiranje paketa
+478	Stanje: {0}
+479	← Nazaj
+480	Trgovina
+481	Služi kovance z napredovanjem: vsaka stopnja prinese kovance, vsakih 5 stopenj pa dobiš paket Žur v dar. Virtualni kovanci, brez pravega denarja.
+482	Manjka ti {0} kovancev za »{1}«.
+483	{0}{1} kovancev
+484	Odigrani krogi v Klasičnem brez alkohola: {0}. Stanje: {3} kovancev.
+485	🏆 {0} zmaga!
+486	Odigrani krogi v Klasičnem brez alkohola: {0}, točke: {1}.
+487	Najboljši rezultat
+488	Največji srečnež
+489	Kralj Blackjacka
+490	Tvoj povzetek
+491	Lestvica (največ točk zgoraj)
+492	Kovanci
+493	Točke
+494	Igraj znova
+495	Igraj znova z istimi igralci
+496	Konec igre
+497	Krogi: {0}
+498	Igralec
+499	Zmage
+500	Nazaj v meni
+501	Vsa pravila so padla po 2-krat.
+502	Najbolj žejen
+503	popit požirek
+504	popitih požirkov
+505	Najbolj radodaren
+506	razdeljen požirek
+507	razdeljenih požirkov
+508	Prvak čez 21
+509	Povzetek večera
+510	Odigrani krogi v načinu {1}: {0}.{2}
+511	Lestvica (najmanj popitih požirkov zgoraj)
+512	Popito
+513	Razdeljeno
+514	Igraj
+515	Lestvica
+516	Profil
+517	Navigacija
+518	Cilj
+519	Imeti roko bližje 21 kot delilec, brez preseganja 21. Vsak igralec igra proti delilcu, ne proti drugim igralcem.
+520	Vrednost kart
+521	Od 2 do 10
+522	: njihova vrednost.
+523	Fant, Dama, Kralj
+524	: 11, ali 1, če bi z 11 presegel 21. Roka, prikazana kot »7/17«, je lahko še vedno vredna eno ali drugo.
+525	Potek kroga
+526	Vsak igralec stavi požirke.
+527	Vsak dobi 2 odprti karti. Po ameriških pravilih dobi delilec 2, eno skrito. Po francoskih dobi samo eno in drugo vleče po igralcih.
+528	Vsak igralec igra, ko je na vrsti. Za odločitev ima 20 sekund, sicer samodejno obstane.
+529	Delilec obrne skrito karto in vleče, dokler nima vsaj 17. Pri 17 ali več se ustavi.
+530	Vsaka roka se primerja z delilčevo.
+531	Poteze
+532	: vzemi še eno karto. Vlečeš lahko, kolikorkrat želiš.
+533	: obdrži roko in končaj potezo.
+534	: samo z 2 kartama (po francoskih pravilih pri seštevku 9, 10 ali 11). Stava se podvoji, dobiš točno eno karto in poteza se konča.
+535	: z 2 kartama enake vrednosti. Postaneta 2 roki, vsaka z začetno stavo. Samo ena razdelitev na krog. Dva razdeljena asa dobita vsak po eno karto in obstaneta.
+536	Rezultati
+537	: as in karta za 10 kot prvi 2 karti. Premaga vse razen delilčevega Blackjacka. Po razdelitvi 21 ni Blackjack.
+538	: preseganje 21. Roka je takoj izgubljena, tudi če delilec potem prav tako preseže.
+539	: bližje 21 kot delilec, ali delilec preseže 21.
+540	: delilec je bližje 21.
+541	: enak seštevek kot delilec.
+542	Ameriška pravila: če je delilčeva odprta karta as ali vredna 10 in ima Blackjack, ga takoj pokaže in krog se konča.
+543	Francoska pravila: šele na koncu se izve, ali ima delilec Blackjack. Če ga ima, so podvojene ali razdeljene stave v celoti izgubljene.
+544	Ameriška ali francoska
+545	: delilčeva skrita karta, preverjanje Blackjacka, podvajanje na kateri koli 2 karti.
+546	: samo ena karta delilcu na začetku, podvajanje samo pri seštevku 9, 10 ali 11.
+547	Gostitelj izbere ob začetku igre.
+548	Požirki
+549	Poraz ali čez
+550	Popiješ svojo stavo
+551	Razdeliš svojo stavo
+552	Razdeliš dvojno
+553	Nič
+554	Podvojena roka
+555	Vse šteje dvojno
+556	Stava od 1 do {0} požirkov, določi gostitelj. Karte prihajajo iz čevlja s {1} kompleti po 52 kart, ki se znova premeša, ko ostane manj kot četrtina.
+557	BLACKOUT (edinstvena 3)
+558	(začasna moč)
+559	Fantje · napad
+560	Dame · obramba (veljajo v krogu, ko jih imaš)
+561	Kralji · kazen
+562	Asi · legendarni
+563	požirkov na roko
+564	požirek na roko
+565	Poraz: popiješ svojo stavo. Zmaga: jo razdeliš. Blackjack: razdeliš dvojno. Neodločeno: nič.
+566	Dnevni izzivi
+567	Nalaganje…
+568	🥤 Brez alkohola: igraš sam s svojimi pravimi kovanci ({0}). Stavo izbereš v vsakem krogu, pred deljenjem.
+569	🍺 Različica z alkoholom: igramo za požirke. Spremeni v Nastavitvah.
+570	Stava vsakega igralca
+571	Zmaga: ×2. Blackjack: ×2,5. Neodločeno: vračilo. Poraz: izgubiš stavo.
+572	Število krogov
+573	Igraj sam
+574	Začni · {0} {0|one:igralec|two:igralca|few:igralci|other:igralcev}
+575	Komplet 210 kart: 4 kompleti, od tega 32 posebnih kart (po 2 izvoda vsakega Fanta, Dame, Kralja in Asa) in 2 prekleti karti BLACKOUT, skupaj 34 posebnih kart. Posebne karte padejo samo med prvi 2 karti vsakega igralca. Moči delujejo na koncu kroga.
+576	Poglej 17 posebnih kart (×2)
+577	V vsakem krogu se izžreba posebno pravilo, izmed 26. Krogi si sledijo brez omejitve.
+578	Poglej 26 pravil
+579	Klasični blackjack
+580	Nastavitve
+581	Privzeta stava (določi gostitelj)
+582	Največja stava: {0} požirkov. 20 sekund za odločitev v vsaki potezi.
+583	Sam · {0}
+584	Igraš s svojimi kovanci: {0}
+585	{0} {0|one:igralec|two:igralca|few:igralci|other:igralcev}
+586	Uredi
+587	🍺 Samo z alkoholom
+588	🪙 Tvoji kovanci v igri
+589	Od 1 do 6 igralcev
+590	🥤 Tudi brez alkohola
+591	Izberi način
+592	Najbolj igrano
+593	Noro pravilo v vsakem krogu. 26 pravil za odkriti.
+594	Od 2 do 6 igralcev
+595	Požirki
+596	Za začetek
+597	KLASIČNO
+598	Pravi blackjack, s poljubnim številom krogov.
+599	34 kart z močmi, primešanih v komplet. Pazi na preklete karte.
+600	Tvoj profil, stopnja {0}
+601	Blackjack za večere s prijatelji
+602	Kje igraš
+603	Na tem telefonu
+604	Na spletu
+605	{0} · spremeni
+606	Virtualni kovanci, brez pravega denarja. Čezmerno pitje alkohola škoduje zdravju, pij zmerno.
+607	Ti
+608	Ime igralca {0}
+609	Odstrani: {0}
+611	+ Dodaj igralca
+612	Ti si igralec 1, z imenom iz svojega profila. Dodaj do 5 prijateljev: vrstni red na seznamu je vrstni red igre za mizo.
+613	PARTY se igra z alkoholom. Spremeni v Nastavitvah, da ga igraš.
+614	BLACKOUT se igra z alkoholom. Spremeni v Nastavitvah, da ga igraš.
+615	Tvoj dostop ne dovoljuje spletne igre. Prosi lastnika BLACKOUT za dostop sodelavca.
+616	Spletna igra tukaj ni na voljo za ta račun.
+617	Na tej strani je odprtih preveč sob. Poskusi znova čez trenutek.
+618	Trenutno se ni mogoče povezati. Poskusi znova čez trenutek.
+619	Gostitelj
+620	Koda sobe ima 4 znake.
+621	Vpiši svoje ime, da se pridružiš.
+622	Gostitelj je zaprl sobo.
+623	Ni sobe s kodo {0}. Preveri kodo in ali ima gostitelj odprt BLACKOUT.
+624	{0} krade karto…
+625	Na vrsti je {0}, na svojem telefonu.
+626	Čakamo gostitelja…
+627	Izhod
+628	Na spletu · {0}
+629	Povezava prekinjena
+630	Ti · st. {0}
+631	St. {0}
+632	Povabi prijatelja
+633	Povabi
+634	Prosto
+635	Noro pravilo vsak krog
+636	Pravi blackjack
+637	34 kart z močmi
+638	požirki
+639	požirek
+640	Način
+641	Način igre
+642	1 pravilo na krog
+643	Krogi: {0}
+644	francoska
+645	ameriška
+646	Nastavitve gostitelja
+647	{0} {1} na roko
+648	Pravila: {0}
+649	↗ Deli povezavo
+650	⧉ Kopiraj
+651	🌍 Javna soba
+652	🔒 Zasebna soba
+653	Vidna med javnimi igrami
+654	Samo s kodo ali povezavo
+655	Čakamo igralce…
+656	Začni · igralci: {0}
+657	Čakamo, da gostitelj začne igro
+658	Soba
+659	Koda sobe
+660	Koda {0}
+661	✓ Povabljen
+662	Še nimaš prijateljev. Dodaj jih na zavihku Social ali jim pošlji povezavo do sobe.
+663	Pošlji kodo sobe prijateljem: izberejo »Na spletu« in nato »Pridruži se«.
+664	Tvoji prijatelji
+665	Povabi prijatelje
+666	Ali deli sobo
+667	⧉ Kopiraj kodo
+668	Prekliči
+669	Soba {0}
+670	Povezovanje…
+671	Iščemo sobo {0}. Pusti to stran odprto.
+672	Ustvari sobo
+673	Dobiš kodo za deljenje
+674	Pridruži se
+675	S kodo gostitelja
+676	Vsak igra na svojem telefonu · do 6 igralcev v sobi
+677	Pridruži se odprti igri
+678	Odpri javno igro
+679	{0} od 6
+680	Trenutno ni odprtih iger.
+681	Začni »Hitro igro«: drugi igralci se ti bodo lahko pridružili.
+682	Hitra igra
+683	Na spletu: {0}
+684	Javne igre
+685	Odprte: {0}
+686	Javna soba odprta: drugi igralci se ti lahko pridružijo
+687	Tvoje ime
+688	Način in stavo izbereš v sobi.
+689	Ustvarjanje…
+690	Ustvari sobo
+691	Pridruži se sobi
+692	Spletna igra tukaj ni na voljo. Odpri BLACKOUT na claude.ai, prijavljen v svoj račun.
+693	Ta način se igra z alkoholom. Spremeni v Nastavitvah.
+694	Koda kopirana
+695	Koda: {0}
+696	Novinec
+697	Stalni gost
+698	Žurer
+699	Zabavljač
+700	Steber žura
+701	Kralj/Kraljica mize
+702	Mojster 21
+703	Legenda BLACKOUT
+704	Igra
+705	Odigrane igre
+706	Odigrani krogi
+707	Zmagovalec
+708	Dobljene roke
+709	Blackjack!
+710	Preveč požrešen
+711	Dobljene podvojene roke
+712	Žejen
+713	Popiti požirki
+714	Radodaren
+715	Spletni žurer
+716	Spletne igre
+717	Kralj žura
+718	Odigrane igre PARTY
+719	Odigrane igre BLACKOUT
+720	Odpiralec paketov
+721	Odprti paketi
+722	Zbiratelj
+723	Hrbtne strani, prti in ozadja v lasti
+724	Popolni kompleti
+725	Popolni kompleti kart
+726	Dekorater
+727	Ozadja aplikacije v lasti
+728	Stopnja
+729	Stopnja računa
+730	Mali čudež
+731	Dobi roko s 5 ali več kartami
+732	Preživeli
+733	Dobi krog BLACKOUT s prekleto karto v roki
+734	Dvojni Blackjack
+735	Doseži 21 z 2 kartama na obeh rokah po razdelitvi
+736	Pot okoli sveta
+737	Poglej vseh 26 pravil PARTY
+738	Nedotakljiv
+739	Odigraj 10 krogov zapored brez izgubljene roke
+740	Prijateljska druščina
+741	Odigraj spletno igro s 6 igralci
+742	Srebro
+743	Zlato
+744	Platina
+745	{0} {1} · +{2} kovancev{3}
+746	Ozadje Trofeja odklenjeno
+747	Medalje: {0}. Ekskluzivno ozadje je v tvoji zbirki
+748	Dosežki
+749	Odklenjeni dosežki: {0}!
+750	Tvoje stare igre štejejo · +{0} kovancev
+751	{0} · +2000 kovancev + 1 paket v dar
+752	Posebni dosežek
+753	Dosežek odklenjen · {0}
+754	Izberi sliko (fotografijo, posnetek zaslona…).
+755	Profilna slika posodobljena
+756	Te fotografije ni mogoče shraniti na ta telefon.
+757	Slike ni bilo mogoče prebrati. Poskusi z drugo fotografijo.
+758	Tvoj vzdevek
+759	Spremeni vzdevek
+760	Spremeni fotografijo
+761	Dodaj fotografijo
+762	Spremeni
+763	Fotografija
+764	Odstrani
+765	Barva {0}
+766	Najvišja stopnja
+767	+ Paket Žur
+768	do stopnje {0} ·
+769	🎁 Paket
+770	👑 Naziv
+771	Izgubljene roke
+772	Priigrani kovanci
+773	Barva avatarja
+774	+{0} XP na krog · +{1} na dobljeno roko · +{2} na Blackjack
+775	Statistika
+776	🍺 Z
+777	🥤 Brez
+778	igre
+779	zmage
+780	blackjacki
+781	Nazivi
+782	Odjavil se boš. Tvoj napredek ostane shranjen v računu: dobiš ga nazaj, ko se znova prijaviš. Ta telefon bo začel z novim profilom.
+783	Odjava
+784	Prijavljen kot
+785	Tvoj napredek je shranjen v računu. Prijavi se z istim e-naslovom na drugem telefonu, da ga najdeš.
+786	Tvoj trenutni profil, kovanci in zbirka bodo povezani s tem računom.
+787	Napredek, shranjen v tem računu, bo nadomestil napredek na tem telefonu.
+788	Počakaj…
+789	Ustvari moj račun
+790	Prijava
+791	ti@email.si
+792	E-naslov
+793	Geslo (najmanj 6 znakov)
+794	Geslo
+795	Zaenkrat je tvoj napredek vezan na ta telefon. Ustvari račun s svojim e-naslovom, da ga najdeš na katerem koli telefonu.
+796	Ustvari račun
+797	Že imam račun
+798	Moj račun
+799	Napačen e-naslov ali geslo.
+800	Račun s tem e-naslovom že obstaja: izberi »Že imam račun«.
+801	Prekratko geslo: najmanj 6 znakov.
+802	Neveljaven e-naslov.
+803	Strežnik zahteva potrditev po e-pošti: v Supabase je treba izklopiti »Confirm email«.
+804	Preveč poskusov: poskusi znova čez nekaj minut.
+805	Trenutno se ni mogoče povezati. Preveri internetno povezavo.
+806	Odjavljen. Ta telefon začne z novim profilom.
+807	Račun ustvarjen! Tvoj napredek je zdaj povezan z {0}.
+808	Prijavljen! Dobrodošel nazaj, {0}.
+809	Nepopolna koda: začetek kode je poškodovan.
+810	Nepopolna koda: na koncu manjka {0} {0|one:znak|two:znaka|few:znaki|other:znakov}. Znova kopiraj celo kodo.
+811	Ta koda ne vsebuje računa BLACKOUT.
+812	Koda se je pri kopiranju poškodovala. Znova jo kopiraj v celoti.
+813	Stara nepopolna koda. Na drugi napravi znova odpri igro in ponovi »Pošlji moj račun«, da dobiš novo, krajšo kodo.
+814	To ni koda BLACKOUT. Začeti se mora z »BLK2:«.
+815	Da najdeš svoj profil, kovance in zbirko na drugem telefonu ali med aplikacijo in claude.ai.
+816	Pošlji moj račun
+817	Obnovi račun
+818	Ustvarjanje kode…
+819	1. Kopiraj to kodo. 2. Na drugi napravi pojdi v Profil, »Obnovi račun«, in jo prilepi. Profilna slika se ne prenese.
+820	Koda tvojega računa
+821	Kopiraj kodo
+822	Najden račun: {0}
+823	Stopnja {0} · {1} kovancev
+824	Nadomestil bo profil na tem telefonu ({0}).
+825	Nadomesti
+826	Obnovi
+827	Sem prilepi kodo, kopirano z druge naprave (Profil, »Pošlji moj račun«).
+828	Koda za lepljenje
+829	Prenesi moj račun
+830	Na tej napravi ni mogoče ustvariti kode.
+831	Koda kopirana. Prilepi jo na drugi napravi.
+832	Samodejno kopiranje tukaj ne deluje: pridrži kodo, »Izberi vse«, nato »Kopiraj«.
+833	Račun obnovljen! Dobrodošel nazaj, {0}.
+834	Ozadje Trofeja odklenjeno 🏆
+835	Ekskluzivno ozadje »Trofeja« pri {0} medaljah
+836	Medalje: {0} od {2}
+837	Vse
+838	Posebno
+839	Za odklepanje
+840	Končano ✓
+841	+{0} kovancev{1}
+842	Odklenjeno ✓
+843	{0} / {1} videnih pravil
+844	Še ne
+845	Posebno
+846	+2000 kovancev + paket
+847	← Profil
+848	Koda prijatelja je videti kot ABCD-1234.
+849	Ni igralca s to kodo.
+850	To je tvoja lastna koda 😄
+851	Že sta prijatelja.
+852	Prošnja je že poslana, čaka na odgovor.
+853	Tega igralca ni mogoče dodati.
+854	Počasi! Malo počakaj, preden pošlješ nova sporočila.
+855	Social na strežniku še ni vklopljen.
+856	Trenutno se ni mogoče povezati.
+857	V igri {0}
+858	V sobi
+859	🎲 {0} te vabi k igri
+860	Včeraj
+861	ob {0}
+862	{0}
+863	Viden {0}
+864	Brez povezave
+865	Prijatelji
+866	Sporočila
+867	Ustvari račun
+868	Za dodajanje prijateljev in klepet potrebuješ račun s svojim e-naslovom: prijatelji te najdejo na katerem koli telefonu.
+869	Ustvari moj račun (Profil)
+870	Social ni na voljo
+871	Poskusi znova
+872	St. {0} · te želi dodati
+873	Prejete prošnje · {0}
+874	{0} · St. {1}
+875	Piši: {0}
+876	Še nimaš prijateljev: deli svojo kodo ali vpiši kodo prijatelja.
+877	Prošnja poslana
+878	Na čakanju · {0}
+879	Blokiran
+880	Odblokiraj
+881	Blokirani · {0}
+882	Tvoja koda prijatelja
+883	Deli
+884	Koda prijatelja (npr. ABCD-1234)
+885	Koda prijatelja
+886	Prijatelji · {0}
+887	Ti:
+888	🎲 Vabilo · soba {0}
+889	Ni sporočil
+890	Odpri seznam prijateljev in se dotakni 💬, da pišeš prijatelju.
+891	🍺 Žejni
+892	🎁 Radodarni
+893	Kdo izmed tvojih prijateljev je popil največ
+894	Kdo izmed tvojih prijateljev je razdelil največ
+895	Najboljši dobitki brez alkohola med prijatelji
+896	Še ni prijateljev
+897	Dodaj prijatelje na zavihku Prijatelji, da se primerjate.
+898	🎲 Povabi
+899	⋯ Možnosti
+900	dobljene roke
+901	Njegov slog
+902	Njegovi najlepši predmeti
+903	Zbirka: {0} od {1} predmetov
+904	{0} mora znova odpreti aplikacijo, da se tu prikaže celoten profil.
+905	← Prijatelji
+906	Stopnja {0} · {1}
+907	💬 Piši
+908	Povabil si
+909	{0} te vabi
+910	· {0}/6 igralcev
+911	Pridruži se sobi {0}
+912	🎲 Vabilo k igri
+913	{0} v sobi {1}{2}
+914	· Prebrano
+915	🎲 Povabi v mojo sobo
+916	Odstrani iz prijateljev
+917	Blokiraj
+918	Prijavi
+919	Prijatelja sta: pozdravi 👋
+920	Pošlji {0}
+921	Nazaj
+922	Možnosti
+923	Napiši sporočilo…
+924	Sporočilo
+925	Pošlji
+926	Dodaj me v BLACKOUT 🃏 Moja koda prijatelja: {0} https://lecureurl-max.github.io/blackout/
+927	Koda kopirana: prilepi jo v sporočilo prijatelju.
+928	Tvoja koda: {0}
+929	Zdaj si prijatelj z: {0}!
+930	Prošnja poslana: {0}.
+931	Nov prijatelj dodan!
+932	Znova se dotakni »Odstrani iz prijateljev« za potrditev.
+933	Znova se dotakni »Blokiraj« za potrditev: ne bo ti mogel več pisati.
+934	Igralec blokiran.
+935	Prijavljeno iz pogovora
+936	Hvala, igralec je bil prijavljen.
+937	Najprej ustvari spletno sobo, nato iz nje povabi prijatelje.
+938	Vabilo poslano!
+939	Že si v sobi.
+940	Pridruži se moji igri BLACKOUT 🃏 (soba {0}): {1}
+941	Povezava kopirana: prilepi jo v sporočilo
+942	Koda sobe: {0}
+943	Dobi 3 roke
+944	Dobi 6 rok
+945	Doseži Blackjack
+946	Odigraj 10 krogov
+947	Odigraj igro BLACKOUT
+948	Odigraj igro PARTY
+949	Odigraj spletno igro
+950	Razdeli 10 požirkov
+951	Odpri paket
+952	Dobi podvojeno roko
+953	Preizkusi srečo: pojdi čez 21 dvakrat
+954	Priigraj 200 kovancev v blackjacku
+955	Priigraj 1000 kovancev v blackjacku
+956	Dobi 3 roke brez alkohola
+957	Dobi 6 rok brez alkohola
+958	Doseži Blackjack brez alkohola
+959	Odigraj igro brez alkohola
+960	Odigraj 3 igre brez alkohola
+961	Odigraj 10 krogov brez alkohola
+962	Za prevzem: {0}
+963	Dnevni izzivi · {0}/3
+964	{0} 🔥 Niz: {1} {1|one:dan|two:dneva|few:dnevi|other:dni}
+965	✓ Prevzeto
+966	Dnevno darilo prevzeto. Vrni se jutri, da nadaljuješ niz!
+967	Prevzemi dnevno darilo
+968	Paket Žur prevzet ✓
+969	Paket Žur v dar, ko prevzameš vse 3
+970	Darilo za prijavo · 🔥 {0} {0|one:dan|two:dneva|few:dnevi|other:dni} zapored
+971	Bonus: vsi 3 izzivi
+972	Izzivi se zamenjajo vsak dan opolnoči. Če zamudiš dan, niz začne znova pri 1.
+973	🔥 Dan {0}: +{1} kovancev{2}
+974	🎯 Izziv opravljen: +{0} kovancev
+975	🎁 Vsi 3 izzivi opravljeni: paket Žur v dar!
+976	Kako želiš igrati?
+977	Kako igraš?
+978	Kadar koli lahko spremeniš v Nastavitvah.
+979	Z alkoholom
+980	Igra za žur: pije se in delijo se požirki. PARTY, BLACKOUT in Klasično. Samo za odrasle, pij zmerno.
+981	Brez alkohola
+982	Blackjack za točke, za vse: zbiraj točke, izgubljaj jih, pleži po lestvici brez alkohola.
+983	+{0} stopenj med igro
+984	Nov naziv: {0}
+985	Paketi Žur v dar: {0}
+986	Paket Žur v dar
+987	Nova stopnja
+988	Konec igre · nova stopnja
+989	Stopnja {0}
+990	Super
+991	Profil obnovljen iz tvojega računa
+992	+100 000 000 kovancev in vse zbirke odklenjene
+993	Dodanih +100 000 kovancev
+994	Tvoj rezultat se ne pošlje: tvoj dostop do BLACKOUT je samo za branje. Prosi lastnika za dostop sodelavca.
+995	Lestvica je trenutno polna.
+996	Tvojega rezultata ni bilo mogoče poslati. Poslan bo v naslednjem krogu.
+997	Najbolj radodarni
+998	{0} d {1} h
+999	+ paketi: {0}
+1000	🏆 Nagrade za top 3 tedna
+1001	Ponastavitev v ponedeljek · še {0}
+1002	Tedenska lestvica · {0}
+1003	{0}. mesto v tednu!
+1004	+{0} kovancev in paketi v dar: {1}
+1005	kovanec
+1006	Žejni
+1007	Samo še eno mesto do odra
+1008	{0} {1} do odra
+1009	Tvoj položaj
+1010	Še nisi na lestvici
+1011	Priti moraš v top 100
+1012	· ti
+1013	St. {0}{1}
+1014	🌍 Svet
+1015	👥 Med prijatelji
+1016	Teden
+1017	Skupno
+1018	Lestvica ni na voljo
+1019	Spletna lestvica tukaj ni na voljo. Odpri BLACKOUT na claude.ai, prijavljen v svoj račun.
+1020	Povezovanje z lestvico…
+1021	Lestvica se trenutno ne odziva. Poskusi pozneje.
+1022	Nalaganje lestvice…
+1023	Še nihče ni na lestvici
+1024	Odigraj krog, da se pojaviš na lestvici.
+1025	Lestvica morda ni posodobljena.
+1026	Popiti požirki od začetka
+1027	Kovanci, priigrani v blackjacku, po odštetju izgub
+1028	· konča se čez {0}
+1029	Poglej roko igralca {0}
+1030	igra
+1031	Obrnjen vrstni red igre (pravilo 02)
+1032	Izmišljena pravila: {0}
+1033	Pravilo {0}
+1034	VZEMI
+1035	Na vrsti je {0}…
+1036	Tvoja roka je končana.
+1037	Na vrsti: {0}
+1038	Vsi so odigrali
+1039	Krog je končan
+1040	DELILEC VLEČE DO 17
+1041	Drugi igralci
+1042	Vklopljena
+1043	Izklopljena
+1044	Glasnost glasbe
+1045	Vklopljeni
+1046	Izklopljeni
+1047	Zvok
+1048	Glasba v ozadju
+1049	Zvočni učinki
+1050	Preizkusi zvok
+1051	Ni zvoka? Povečaj glasnost telefona. Na iPhonu izklopi tudi tihi način (stikalo ob strani).
+1052	Povezava ni mogoča. Preveri internetno povezavo in poskusi znova.
+1053	Da najdeš svoj profil, kovance in zbirko na drugem telefonu.
+1054	Lestvica potrebuje internetno povezavo. Poskusi znova, ko boš povezan.
+1055	nihče ni mogel dobiti
+1056	igralec
+1057	3 naključni predmeti.
+1058	ta paket
+1059	točk na roko
+1060	točka na roko
+1061	+ 1 paket v dar
+1062	in paket v dar
+1063	kovancev
+1064	vzeti karto
+1065	obstati
+1066	ozadja
+1067	ozadje
+1068	kart
+1069	predmetov
+1070	krogov
+1071	krog
+1072	točk
+1073	točka
+1074	fotografija
+1075	včeraj
+1076	Izmišljena pravila (pozaba = 3 požirki)
+1077	Običajen blackjack, a 34 kart ima moč: po 2 izvoda vsake od 17 posebnih kart. Moč pripada igralcu, ki ima karto v roki na koncu kroga. Delilčeve posebne karte nimajo učinka. Kazen = požirki, ki prihajajo iz moči. Posebne karte padejo samo med prvi 2 karti igralcev, nikoli pri vlečenju in nikoli delilcu. V isti roki ne moreš imeti Dame (obramba) in Fanta (napad).
+1078	{0}, posebna karta {1}
+1079	VIP Karte
+1080	VIP Predmeti
+1081	Karte
+1082	Predmeti
+1083	{0} in {1}

@@ -1,0 +1,1082 @@
+1	Žaidėjas {0}
+2	Kalba
+3	Žaidėjas 1
+4	Žaidėjas 2
+5	Žaidėjas 3
+6	{0} {0|one:taškas|few:taškai|other:taškų}
+7	{0} {0|one:gurkšnis|few:gurkšniai|other:gurkšnių}
+8	{0}{1} {1|one:taškas|few:taškai|other:taškų}
+9	Žaidžiame dėl taškų: laimėjus +tavo statymas, Blackjack +dvigubai, pralaimėjus −tavo statymas. Laimi geriausias rezultatas.
+10	Žaidžiame dėl gurkšnių: pralaimėjęs išgeri savo statymą, laimėjęs jį išdalini.
+11	Žaidimo versija
+12	🍺 Su alkoholiu
+13	🥤 Be alkoholio
+14	Nežiūrėti
+15	Tavo pirmoji korta tau paslėpta. Kiti ją mato. Žaisk jos nežinodamas.
+16	Apvertimas
+17	Žaidimo tvarka apversta, kol ši taisyklė sugrįš ir ją atstatys.
+18	Tvarka nuo dabar apversta
+19	Tvarka vėl įprasta
+20	Premijinė korta
+21	Žaidėjas gauna asmeninę premijinę kortą. Gali ją priimti arba atsisakyti.
+22	Premijinė korta: {0}
+23	Dalintojas sprendžia
+24	Dalintojas pasirenka Imti arba Stoti už atsitiktinį žaidėją. Mažiau nei 17 – ima.
+25	Žaidėjas: {0}
+26	Bendra korta
+27	Visi žaidėjai gauna tą pačią antrą kortą.
+28	Mainai
+29	Du žaidėjai apsikeičia rankomis nežinodami, kas jose.
+30	Mainai: {0}
+31	Tik viena korta
+32	Kiekvienas žaidėjas gali paimti tik vieną papildomą kortą.
+33	Taikinys
+34	Jei kitas žaidėjas nugali dalintoją, taikinys išgeria 5 gurkšnius.
+35	Taikinys: {0}
+36	Dvigubai arba nieko
+37	Kiekvienas žaidėjas privalo padvigubinti statymą. Pralaimėjus: geria dvigubai. Laimėjus: dalija dvigubai.
+38	Veidrodis
+39	Kiekvienas žaidėjas turi pakartoti pirmąjį ankstesnio žaidėjo ėjimą: Imti arba Stoti.
+40	Iššūkis
+41	Ištrauktas žaidėjas turi nugalėti dalintoją. Jei nepavyksta: 10 gurkšnių.
+42	Iššauktas: {0}
+43	Dvikova
+44	Du žaidėjai susiremia. Laimėtojas sugalvoja taisyklę, galiojančią iki žaidimo pabaigos. Kas ją pamiršta: 3 gurkšniai.
+45	Dvikova: {0} prieš {1}
+46	Stalo karalius / karalienė
+47	Geriausias raundo žaidėjas tampa karaliumi ar karaliene: neliečiamas išdalytiems gurkšniams, bet ne baudoms. Valdžia trunka, kol ši taisyklė sugrįš.
+48	Dabartinis karalius / karalienė: {0}
+49	Vagystė
+50	Vagys pasirenka auką, pažiūri vieną jos kortą ir iškeičia ją į savo.
+51	Vagys
+52	Vagis
+53	Staigmena
+54	Traukiamas slaptas skaičius nuo 5 iki 21. Tiksli tavo pirmų dviejų kortų suma: 8 gurkšniai išdalyti. Per vieną tašką: 3.
+55	Kaimynas
+56	Laimi: tavo kaimynas iš kairės (kitas žaidėjas) išgeria 3 gurkšnius. Pralaimi: išgeri 1 gurkšnį. Lygiosios: nieko.
+57	Džokeris
+58	Du žaidėjai gauna Džokerį: kartą per raundą gali anuliuoti paimtą kortą.
+59	Džokeriai: {0}
+60	Paktas
+61	Du žaidėjai susivienija. Jei abu nugali dalintoją: kiekvienas išdalija po 4 gurkšnius.
+62	Paktas: {0}
+63	Medžiotojas
+64	Medžiotojas pasirenka taikinį. Medžiotojas laimi: taikinys išgeria 3 gurkšnius. Pralaimi: pats išgeria 3 gurkšnius.
+65	Medžiotojas: {0}
+66	Paskutinė viltis
+67	Paskirtas žaidėjas laimi: visi raundo gurkšniai anuliuojami. Pralaimi: jie padvigubinami.
+68	Paskutinė viltis: {0}
+69	Revanšas
+70	Kiekvienas žaidėjas pasirenka priešininką. Rezultatai palyginami: pralaimėjęs išgeria 3 gurkšnius.
+71	Paslėptas žaidėjas
+72	Paslėpto žaidėjo kortos kitiems nematomos. Statykite už jo pergalę ar pralaimėjimą. Atspėjote: 2 išdalyti. Neatspėjote: 2 išgerti.
+73	Paslėptas žaidėjas: {0}
+74	Atgalinis skaičiavimas
+75	5 sekundės pasirinkti Imti arba Stoti. Laikas baigėsi: automatiškai Stoti.
+76	Varžovas
+77	Geriausias rezultatas neviršijant 21. Pralaimėjęs išgeria 4 gurkšnius. Lygiosios: nieko.
+78	Varžovai: {0}
+79	Dalintojo sėkmė
+80	Dalintojas gauna papildomą paslėptą kortą, kuri atskleidžiama raundo pabaigoje ir pridedama prie jo sumos.
+81	Kaimynas priešais
+82	Žaidėjas pasirenka priešininką. Skaičiuojamos tik pirmos dvi kortos. Pralaimėjęs išgeria 3 gurkšnius.
+83	Renkasi priešininką: {0}
+84	{0} ir {1} apsikeitė rankomis.
+85	Dalintojas turi Blackjack.
+86	{0}: ši ranka pralaimėta
+87	Tobula ranka!
+88	Lygiai 21!
+89	Ranka baigta
+90	Tęsti
+91	prieš kitą žaidėją
+92	Dvigubai arba nieko: statymas padidintas iki {0}.
+93	Džokeris panaudotas: paskutinė korta anuliuota.
+94	Imti
+95	Stoti
+96	Dalintojas nusprendė: {0} ({1}).
+97	(ranka {0})
+98	Laimėta ranka
+99	Pralaimėta ranka
+100	Blackjack: dvigubas statymas{0}
+101	Laimėta ranka{0}
+102	Pralaimėta ranka{0}
+103	Perteklius{0}
+104	Iššūkis nepavyko
+105	Staigmena: tiksli suma ({0})
+106	Staigmena: per vieną tašką ({0})
+107	Kaimynas: {0}
+108	Kaimynas: pralaimėta ranka
+109	Paktas pavyko
+110	Sumedžiojo: {0}
+111	Medžiotojas nepataikė
+112	Revanšas pralaimėtas
+113	Atspėta apie paslėptą žaidėją
+114	Neatspėta apie paslėptą žaidėją
+115	Varžovas nugalėtas
+116	Kaimynas priešais
+117	Paskutinė viltis: gurkšniai anuliuoti
+118	Paskutinė viltis: gurkšniai padvigubinti
+119	Laikas baigėsi: automatinis sprendimas.
+120	Paslėpta korta
+121	BLACKOUT korta, verta 3
+122	, speciali korta {0}
+123	{0} · Perteklius
+124	Laimėta
+125	Pralaimėta
+126	Lygiosios
+127	Klasikinis
+128	KARALIUS/KARALIENĖ
+129	Išjungti muziką
+130	Įjungti muziką
+131	Išeiti?
+132	Raundas {0}/{1}
+133	Pasirinkta: {0}
+134	Laukiama pasirinkimo…
+135	Tu esi medžiotojas, pasirink taikinį:
+136	{0}, pasirink taikinį:
+137	{0} renkasi taikinį.
+138	Pasirink priešininką:
+139	{0}, pasirink priešininką:
+140	{0} renkasi priešininką.
+141	Tavo priešininkas:
+142	{0} žaidžia prieš:
+143	Statai, kad {0}:
+144	{0} stato, kad {1}:
+145	{0} stato.
+146	Laimės
+147	Pralaimės
+148	· 2-as ir paskutinis kartas
+149	Supratau
+150	Pasirinkite
+151	Nauja taisyklė · raundas {0}{1}
+152	Taisyklė {0} · ištraukta
+153	Apversta tvarka
+154	Mažiau
+155	Daugiau
+156	{0} žaidime · {1} išgerta, {2} išdalyta nuo pradžios
+157	Statymui reikia bent {0} monetų. Uždirbk jų dienos iššūkiais ir lygiais.
+158	Baigti žaidimą
+159	Baigėsi žetonai: papildyti 500
+160	Viskas
+161	Išvalyti
+162	Statymas
+163	Statymai gurkšniais (nustato šeimininkas)
+164	Tavo statymas monetomis · raundas {0}/{1}
+165	Statykite
+166	Laimėjus: ×2 · Blackjack: ×2,5 · Lygiosios: grąžinama · Pralaimėjus: statymas prarastas. Didžiausias statymas {0} monetų.
+167	Pasirinkite taisyklės sąlygas prieš dalijant.
+168	monetų
+169	Statyk bent {0} {1}.
+170	Dalinti
+171	Ranka {0}
+172	Statymas {0}
+173	Perteklius! Tavo Džokeris gali anuliuoti šią kortą.
+174	Naudoti Džokerį
+175	Priimti
+176	Imti
+177	Atsisakyti
+178	Dalintojas sprendžia už tave
+179	Dvigubai arba nieko: tavo statymas automatiškai padvigubintas ({0}).
+180	Džokeris: anuliuoti paskutinę kortą
+181	Veidrodis: turi {0}, kaip ankstesnis žaidėjas.
+182	Leidžiama tik viena papildoma korta.
+183	Dvigubinti
+184	Skaidyti
+185	{0} (perteklius)
+186	Tavo premijinė korta
+187	Su ja tavo ranka būtų
+188	. Imk ją arba atsisakyk.
+189	Tavo eilė,
+190	Liko {0} {1}
+191	Šiame raunde turi Džokerį.
+192	apsispręsti
+193	Vagystė:
+194	Tavo ranka
+195	Pasirink auką:
+196	Paliesk kortą, kad ją pamatytum.
+197	Paliesk vieną savo kortų, kad iškeistum ją į šią.
+198	Ranka: {0}
+199	savo {0}
+200	savo gurkšnį
+201	slapta išdalijo {0}
+202	{0} slapta dalija {1}
+203	Paduok telefoną: {0}. Kiti nežiūri!
+204	Dalinti slapta
+205	išdalijo: {0}
+206	dalija savo {0}…
+207	: niekas negali gauti gurkšnių.
+208	Liko {0}
+209	Viskas išdalyta
+210	Vienu gurkšniu mažiau: {0}
+211	Vienu gurkšniu daugiau: {0}
+212	{0} dalija {1}
+213	Patvirtinti dalijimą
+214	{0} yra karalius / karalienė: negali gauti išdalytų gurkšnių.
+215	{0} saugo Dama: negali gauti išdalytų gurkšnių.
+216	Išdalyk laimėtus gurkšnius
+217	Slapta gauti gurkšniai
+218	Niekas nežino, kas davė gurkšnius: kiekvienas mato tik, kiek gavo.
+219	Kiekvienas mato, kas jam duoda gurkšnių.
+220	Gurkšnių dalijimas
+221	Matomas
+222	Slaptas
+223	Nuo: {0}
+224	Iššūkis
+225	Jei laimi, pasirinktas žaidėjas išgeria 10 gurkšnių.
+226	Nuodai
+227	Kad ir kas nutiktų, pasirinktas žaidėjas išgeria 3 gurkšnius.
+228	Vampyras
+229	Jei laimi, pasirinktas žaidėjas papildomai išgeria tavo statymą.
+230	Pasala
+231	Jei laimi, kiekvienas raundą pralaimėjęs žaidėjas išgeria 3 gurkšnius daugiau.
+232	Dama ♠
+233	Anuliuoja tavo pralaimėtą statymą ir šio raundo 10 ar daugiau gurkšnių baudą.
+234	Dama ♥
+235	Raundo pabaigoje nuima 5 gurkšnius.
+236	Dama ♦
+237	Anuliuoja tavo pralaimėtą statymą ir pirmą šio raundo baudą grąžina siuntėjui.
+238	Dama ♣
+239	Anuliuoja tavo pralaimėtą statymą ir pirmą šio raundo baudą, tada duodi 5 gurkšnius žaidėjui.
+240	Karalius ♠
+241	Pralaimėjus: +10 gurkšnių.
+242	Karalius ♥
+243	Padvigubina gurkšnius, kuriuos turi išgerti šiame raunde.
+244	Karalius ♦
+245	Pralaimėjus pasirinktas žaidėjas išgeria 5 gurkšnius.
+246	Karalius ♣
+247	Pralaimėjus: išgeri 10 gurkšnių, o pasirinktas žaidėjas – 5.
+248	Jei surenki Blackjack ir laimi, du pasirinkti žaidėjai išgeria po 10 gurkšnių.
+249	Stebuklas
+250	Jei laimi, šiame raunde negeri nė gurkšnio.
+251	Lentelės karalius
+252	Jei laimi, pasirinktas žaidėjas išgers 10 gurkšnių per kitą savo pralaimėjimą.
+253	Chaosas
+254	Jei laimi, visi kiti žaidėjai išgeria 5 gurkšnius.
+255	Prakeikta korta, verta 3. Jei pralaimi: 20 gurkšnių.
+256	Valetas · ataka
+257	Dama · gynyba
+258	Karalius · bauda
+259	Tūzas · legendinis
+260	Prakeikta korta
+261	Prakeiktas: +{0} per kitą pralaimėjimą
+262	{0}: anuliavo Tūzas ♥ (Stebuklas)
+263	{0}: grąžino tavo Dama ♦
+264	{0} (grąžino {1} Dama ♦)
+265	{0}: anuliavo tavo Dama ♦
+266	{0}: anuliavo tavo Dama ♣
+267	Damos ♣ kontrataka
+268	{0}: anuliavo tavo Dama ♠
+269	{0}: saugo nuo kitos šio raundo baudos
+270	Tūzo ♦ prakeiksmas
+271	Karalius ♠: pralaimėjimas
+272	BLACKOUT korta: pralaimėjimas
+273	Karalius ♣: pralaimėjimas
+274	Karalius ♣ ({0})
+275	Karalius ♦ ({0})
+276	Valeto ♦ iššūkis ({0})
+277	Valeto ♠ nuodai ({0})
+278	Valeto ♥ vampyras ({0})
+279	Valeto ♣ pasala ({0})
+280	Tūzo ♣ chaosas ({0})
+281	Tūzo ♠ Blackjack ({0})
+282	Lentelės karalius ({0})
+283	{0}: tavo pralaimėtas statymas anuliuotas
+284	Tūzas ♥ Stebuklas: šiame raunde jokio gurkšnio
+285	Dama ♥: nuimti 5 gurkšniai
+286	Karalius ♥: gurkšniai padvigubinti
+287	Prakeikė Tūzas ♦ ({0}): +10 per kitą pralaimėjimą
+288	10 prakeiksmas
+289	× {0} žaid.
+290	renkasi taikinį ({0})…
+291	Žaidėjai: {0}
+292	{0}: pasirink {1}.
+293	Patvirtinti
+294	Galios panaudojimui
+295	Slaptas skaičius:
+296	tampa karaliumi / karaliene: neliečiamas išdalytiems gurkšniams, kol sugrįš 13 taisyklė.
+297	{0} laimi dvikovą ir sugalvoja taisyklę likusiam žaidimui.
+298	Pvz.: draudžiama sakyti „korta“
+299	Pridėti
+300	Dvikova lygiosiomis: naujos taisyklės nėra.
+301	tavo lygiui
+302	{0} yra karalius / karalienė: neliečiamas išdalytiems gurkšniams. Baudos galioja.
+303	Dalintojas
+304	viršija 21
+305	Rezultatai
+306	Šiame raunde nieko
+307	Gerk {0}
+308	Dalink {0}
+309	Geria
+310	Anuliuoja
+311	Dalija
+312	· rezultatas {0}
+313	· išgerta {0} · išdalyta {1}
+314	Pergalės: {0} · blackjack: {2} · perteklius: {4}{6}
+315	Baigta
+316	Dalintojas turi Blackjack!
+317	Dalintojas surenka 21!
+318	Dalintojas pradžioje gauna tik vieną kortą, o antrą ima po žaidėjų. Dvigubinti tik turint 9, 10 ar 11. Jei dalintojas surenka Blackjack, dvigubinti statymai prarandami visiškai.
+319	Dalintojas gauna 2 kortas, viena paslėpta. Jei iškart turi Blackjack, jį parodo ir raundas baigiasi. Dvigubinti galima su bet kuriomis 2 kortomis.
+320	Blackjack taisyklės
+321	Amerikietiškos
+322	Prancūziškos
+323	Dalijimas
+324	Kortos ant stalo. Pažiūrėkite padalijimą ir pradėkite raundą.
+325	Žaisti raundą
+326	Dalintojo Blackjack
+327	Dalintojas surenka 21
+328	Dalintojas žaidžia…
+329	Rezultatai jau tuoj…
+330	Ima iki bent 17.
+331	Uždaryti
+332	Paduok telefoną:
+333	Tai aš, žaidžiu
+334	Žaidėjai
+335	Dalintojas
+336	Jo sėkmės korta bus atskleista pabaigoje.
+337	Ima iki bent 17.{0}
+338	Žiūrėti žaidimo suvestinę
+339	Keisti statymus
+340	Kitas raundas
+341	+ sėkmės korta
+342	Žaidėjai prie stalo
+343	Tavo eilė vogti.
+344	Kažkas
+345	{0} tau davė {1} {1|one:gurkšnį|few:gurkšnius|other:gurkšnių}
+346	Slaptas dalijimas
+347	Išdalyti gurkšniai
+348	Įprastas
+349	Epinis
+350	Legendinis
+351	Kortų nugarėlės
+352	Kortų kolekcijos
+353	Programėlės fonas
+354	Rožinis neonas
+355	Lagūna
+356	Žvaigždėtas vidurnaktis
+357	Šachmatų lenta
+358	Auksinis
+359	Neonas
+360	Holografinis
+361	Lava
+362	Aušra
+363	Obsidianas
+364	Deimantas
+365	Kazino žalia
+366	Nakties mėlyna
+367	Bordo
+368	Neoninė violetinė
+369	Leopardas
+370	Galaktika
+371	Karališka mėlyna
+372	Smėlis
+373	Rubinas
+374	Skalūnas
+375	Anglies pluoštas
+376	Marmuras
+377	Bangos
+378	Neoninė grandinė
+379	Dramblio kaulas
+380	Naktis
+381	Mėta
+382	Persikas
+383	Levanda
+384	Dangus
+385	Grand cru
+386	Vakarėlis
+387	Neon Club
+388	Casino Royal
+389	Šiaurės pašvaistė
+390	Gegužinė
+391	Tropinė naktis
+392	Hipererdvė
+393	Fejerverkai
+394	Gelmės
+395	Jonvabaliai
+396	Žydinčios vyšnios
+397	Neoninės širdys
+398	Trofėjus
+399	Vakarėlio paketas
+400	VIP kortų paketas
+401	5 kolekcinės kortos, su didesne Epinio ir Legendinio tikimybe.
+402	VIP daiktų paketas
+403	5 kortų nugarėlės ar staltiesės, su didesne Epinio ir Legendinio tikimybe.
+404	Kolekcijos paketas
+405	5 pavienės kolekcinės kortos iš 54 kiekvienos kaladės kortų.
+406	Fonų paketas
+407	1 animuotas programėlės fonas, keičiantis viso žaidimo išvaizdą.
+408	širdys
+409	kryžiai
+410	Tūzas
+411	Valetas
+412	Dama
+413	Karalius
+414	Džokeris {0}
+415	{1} {0}
+416	Naujienos: {0}
+417	Atsiimti apdovanojimų: {0}
+418	Naujienos parduotuvėje
+419	šie paketai ({0})
+420	Trūksta {0} monetų: {1}. Žaisk raundus ir uždirbk.
+421	{0} iš {1}
+422	Kortų kaladės
+423	Fonai
+424	Tavo stilius
+425	kolekcijos
+426	{0} / {1} daiktų
+427	Kaladė atrakinama, kai turi visas 54 jos kortas (52 + 2 džokeriai). Surinktos kortos:
+428	Nauja
+429	Naudojama
+430	Naudoti
+431	Už 50 pasiekimų medalių
+432	Fonų pakete
+433	Tik paketuose
+434	Paketai arba dienos pasiūlymas
+435	Kolekcija
+436	Atidaryk paketus
+437	Dar
+438	{0|one:korta|few:kortos|other:kortų} rasti
+439	Slėpti kortas
+440	Žiūrėti kortas ({0})
+441	Bazinė kaladė, visada prieinama
+442	(min. {0} žaid.)
+443	Kiekviename PARTY raunde ištraukiama viena iš šių taisyklių. Ji pridedama prie klasikinio blackjack taisyklių.
+444	Taisyklės
+445	Paketai: {0}
+446	Dienos pasiūlymai
+447	Dar {0} val. {1}
+448	🎁 Atidaryti nemokamai ({0})
+449	{0} nemokamai
+450	Atidaryti{0}
+451	Paketų skaičius
+452	animuotas fonas
+453	{0} % Legendinis
+454	Kad užbaigtum savo kalades
+455	Nugarėlės, staltiesės ar kortos
+456	★ Rekomenduojamas paketas
+457	Tikimybės daiktui
+458	Vakarėlis / Kolekcija
+459	Dublikatas į monetas
+460	Visa informacija
+461	Vakarėlio pakete kiekvienas daiktas turi 1 iš 2 tikimybę būti kolekcine korta. VIP kortos duoda tik kortas, VIP daiktai – tik kortų nugarėles ir staltieses. Fonų paketas duoda tik programėlės fonus (Retas 50 %, Epinis 40 %, Legendinis 10 %). Kortos kaladė traukiama iš tos pačios retumo kolekcijų: {0}. Pasikartojusi korta: nuo +{1} iki +{2} monetų. Jau turimas daiktas paverčiamas monetomis. Viskas tik kosmetinis: jokio pranašumo žaidime.
+462	Jau tavo
+463	Nugarėlės
+464	Nauji pasiūlymai po {0} val. {1}
+465	4 daiktai tiesioginiam pardavimui, keičiasi kasdien. Legendiniai būna tik paketuose.
+466	Dar {0} {0|one:korta|few:kortos|other:kortų} kaladei atrakinti
+467	Žiūrėti kortas
+468	Kiekviena kaladė atrakinama, kai turi visas 54 jos kortas: 52 kortas ir 2 džokerius. Kortas gauni po vieną paketuose.
+469	Pirkti · {0}
+470	Kaladė pilna!
+471	Dublikatas · +{0}
+472	Nauja · {0}/{1}
+473	Kaladė {0}
+474	Dublikatas · +{0} monetų
+475	Nauja!
+476	Kolekcija pilna: kaladė {0} atrakinta!
+477	Atidaromas paketas
+478	Balansas: {0}
+479	← Atgal
+480	Parduotuvė
+481	Uždirbk monetų kildamas lygiais: kiekvienas lygis duoda monetų, o kas 5 lygius gauni dovanų Vakarėlio paketą. Virtualios monetos, jokių tikrų pinigų.
+482	Trūksta {0} monetų: „{1}“.
+483	{0}{1} monetų
+484	Sužaista raundų Klasikiniame be alkoholio: {0}. Balansas: {3} monetų.
+485	🏆 {0} laimi!
+486	Sužaista raundų Klasikiniame be alkoholio: {0}, taškai: {1}.
+487	Geriausias rezultatas
+488	Didžiausias laimingasis
+489	Blackjack karalius
+490	Tavo suvestinė
+491	Reitingas (daugiausia taškų viršuje)
+492	Monetos
+493	Taškai
+494	Žaisti dar
+495	Žaisti dar su tais pačiais žaidėjais
+496	Žaidimo pabaiga
+497	Raundai: {0}
+498	Žaidėjas
+499	Perg.
+500	Atgal į meniu
+501	Visos taisyklės iškrito po 2 kartus.
+502	Labiausiai ištroškęs
+503	išgertas gurkšnis
+504	išgerti gurkšniai
+505	Dosniausias
+506	išdalytas gurkšnis
+507	išdalyti gurkšniai
+508	Pertekliaus čempionas
+509	Vakaro suvestinė
+510	Sužaista raundų režimu {1}: {0}.{2}
+511	Reitingas (mažiausiai išgerta viršuje)
+512	Išgerta
+513	Išdalyta
+514	Žaisti
+515	Reitingas
+516	Profilis
+517	Navigacija
+518	Tikslas
+519	Surinkti ranką arčiau 21 nei dalintojas, neviršijant 21. Kiekvienas žaidėjas žaidžia prieš dalintoją, ne prieš kitus žaidėjus.
+520	Kortų vertė
+521	Nuo 2 iki 10
+522	: jų vertė.
+523	Valetas, Dama, Karalius
+524	: 11 arba 1, jei su 11 viršytum 21. Ranka, rodoma kaip „7/17“, dar gali būti verta vieno ar kito.
+525	Kaip vyksta raundas
+526	Kiekvienas žaidėjas stato gurkšnius.
+527	Kiekvienas gauna 2 atverstas kortas. Pagal amerikietiškas taisykles dalintojas gauna 2, viena paslėpta. Pagal prancūziškas – tik vieną, o antrą ima po žaidėjų.
+528	Kiekvienas žaidėjas žaidžia savo eile. Turi 20 sekundžių apsispręsti, kitaip automatiškai stoja.
+529	Dalintojas atverčia paslėptą kortą ir ima, kol turi bent 17. Esant 17 ar daugiau sustoja.
+530	Kiekviena ranka palyginama su dalintojo.
+531	Ėjimai
+532	: imk dar vieną kortą. Gali imti kiek nori kartų.
+533	: pasilik ranką ir baik ėjimą.
+534	: tik su 2 kortomis (pagal prancūziškas taisykles esant 9, 10 ar 11 sumai). Statymas padvigubėja, gauni lygiai vieną kortą ir ėjimas baigiasi.
+535	: su 2 tos pačios vertės kortomis. Jos tampa 2 rankomis, kiekviena su pradiniu statymu. Tik vienas skaidymas per raundą. Du suskaidyti tūzai gauna po vieną kortą ir sustoja.
+536	Rezultatai
+537	: tūzas ir 10 vertės korta pirmose 2 kortose. Nugali viską, išskyrus dalintojo Blackjack. Po skaidymo 21 nėra Blackjack.
+538	: viršyti 21. Ranka pralaimima iškart, net jei dalintojas paskui irgi viršija.
+539	: arčiau 21 nei dalintojas, arba dalintojas viršija 21.
+540	: dalintojas arčiau 21.
+541	: tokia pati suma kaip dalintojo.
+542	Amerikietiškos taisyklės: jei atversta dalintojo korta yra tūzas ar verta 10 ir jis turi Blackjack, iškart jį parodo ir raundas baigiasi.
+543	Prancūziškos taisyklės: tik pabaigoje sužinoma, ar dalintojas turi Blackjack. Jei turi, dvigubinti ar suskaidyti statymai prarandami visiškai.
+544	Amerikietiškos ar prancūziškos
+545	: paslėpta dalintojo korta, Blackjack patikra, dvigubinimas su bet kuriomis 2 kortomis.
+546	: pradžioje tik viena korta dalintojui, dvigubinimas tik esant 9, 10 ar 11 sumai.
+547	Šeimininkas renkasi pradedant žaidimą.
+548	Gurkšniai
+549	Pralaimėta ar perteklius
+550	Išgeri savo statymą
+551	Išdalini savo statymą
+552	Išdalini dvigubai
+553	Nieko
+554	Dvigubinta ranka
+555	Viskas skaičiuojama dvigubai
+556	Statymas nuo 1 iki {0} gurkšnių, nustato šeimininkas. Kortos imamos iš dėžės su {1} kaladėmis po 52 kortas, permaišomos, kai lieka mažiau nei ketvirtis.
+557	BLACKOUT (unikalus 3)
+558	(laikina galia)
+559	Valetai · ataka
+560	Damos · gynyba (galioja tame raunde, kai jas turi)
+561	Karaliai · bauda
+562	Tūzai · legendiniai
+563	gurkšniai rankai
+564	gurkšnis rankai
+565	Pralaimėjus: išgeri savo statymą. Laimėjus: jį išdalini. Blackjack: išdalini dvigubai. Lygiosios: nieko.
+566	Dienos iššūkiai
+567	Įkeliama…
+568	🥤 Be alkoholio: žaidi vienas su savo tikromis monetomis ({0}). Statymą renkiesi kiekvieną raundą prieš dalijimą.
+569	🍺 Versija su alkoholiu: žaidžiame dėl gurkšnių. Pakeisk Nustatymuose.
+570	Kiekvieno žaidėjo statymas
+571	Laimėjus: ×2. Blackjack: ×2,5. Lygiosios: grąžinama. Pralaimėjus: prarandi statymą.
+572	Raundų skaičius
+573	Žaisti vienam
+574	Pradėti · {0} {0|one:žaidėjas|few:žaidėjai|other:žaidėjų}
+575	210 kortų kaladė: 4 kaladės, iš jų 32 specialios kortos (po 2 kiekvieno Valeto, Damos, Karaliaus ir Tūzo) ir 2 prakeiktos BLACKOUT kortos, iš viso 34 specialios kortos. Specialios kortos patenka tik tarp pirmų 2 kiekvieno žaidėjo kortų. Galios veikia raundo pabaigoje.
+576	Žiūrėti 17 specialių kortų (×2)
+577	Kiekviename raunde ištraukiama speciali taisyklė iš 26. Raundai tęsiasi be ribų.
+578	Žiūrėti 26 taisykles
+579	Klasikinis blackjack
+580	Nustatymai
+581	Numatytasis statymas (nustato šeimininkas)
+582	Didžiausias statymas: {0} gurkšnių. 20 sekundžių sprendimui kiekvieną ėjimą.
+583	Vienas · {0}
+584	Žaidi savo monetomis: {0}
+585	{0} {0|one:žaidėjas|few:žaidėjai|other:žaidėjų}
+586	Keisti
+587	🍺 Tik su alkoholiu
+588	🪙 Tavo monetos žaidime
+589	Nuo 1 iki 6 žaidėjų
+590	🥤 Galima be alkoholio
+591	Pasirink režimą
+592	Populiariausias
+593	Beprotiška taisyklė kas raundą. 26 taisyklės atrasti.
+594	Nuo 2 iki 6 žaidėjų
+595	Gurkšniai
+596	Pradžiai
+597	KLASIKINIS
+598	Tikras blackjack, raundų skaičius pasirinktinai.
+599	34 kortos su galiomis sumaišytos kaladėje. Saugokis prakeiktų kortų.
+600	Tavo profilis, lygis {0}
+601	Blackjack vakarėliams su draugais
+602	Kur žaisti
+603	Šiame telefone
+604	Internetu
+605	{0} · keisti
+606	Virtualios monetos, jokių tikrų pinigų. Per didelis alkoholio vartojimas kenkia sveikatai, gerk saikingai.
+607	Tu
+608	Žaidėjo {0} vardas
+609	Pašalinti: {0}
+611	+ Pridėti žaidėją
+612	Tu esi 1 žaidėjas, su profilio vardu. Pridėk iki 5 draugų: sąrašo tvarka yra žaidimo tvarka prie stalo.
+613	PARTY žaidžiama su alkoholiu. Pakeisk Nustatymuose, kad galėtum žaisti.
+614	BLACKOUT žaidžiama su alkoholiu. Pakeisk Nustatymuose, kad galėtum žaisti.
+615	Tavo prieiga neleidžia žaisti internetu. Paprašyk BLACKOUT savininko bendradarbio prieigos.
+616	Žaidimas internetu šiai paskyrai čia neprieinamas.
+617	Šiame puslapyje atidaryta per daug kambarių. Pabandyk po akimirkos.
+618	Šiuo metu nepavyksta prisijungti. Pabandyk po akimirkos.
+619	Šeimininkas
+620	Kambario kodas turi 4 simbolius.
+621	Įvesk savo vardą, kad prisijungtum.
+622	Šeimininkas uždarė kambarį.
+623	Kambario su kodu {0} nerasta. Patikrink kodą ir ar šeimininkas turi atsidaręs BLACKOUT.
+624	{0} vagia kortą…
+625	Eilė: {0}, savo telefone.
+626	Laukiama šeimininko…
+627	Išeiti
+628	Internetu · {0}
+629	Atsijungta
+630	Tu · lyg. {0}
+631	Lyg. {0}
+632	Pakviesti draugą
+633	Pakviesti
+634	Laisva
+635	Beprotiška taisyklė kas raundą
+636	Tikras blackjack
+637	34 kortos su galiomis
+638	gurkšniai
+639	gurkšnis
+640	Režimas
+641	Žaidimo režimas
+642	1 taisyklė per raundą
+643	Raundai: {0}
+644	prancūziškos
+645	amerikietiškos
+646	Šeimininko nustatymai
+647	{0} {1} rankai
+648	Taisyklės: {0}
+649	↗ Dalintis nuoroda
+650	⧉ Kopijuoti
+651	🌍 Viešas kambarys
+652	🔒 Privatus kambarys
+653	Matomas tarp viešų žaidimų
+654	Tik su kodu ar nuoroda
+655	Laukiama žaidėjų…
+656	Pradėti · žaidėjai: {0}
+657	Laukiama, kol šeimininkas pradės žaidimą
+658	Kambarys
+659	Kambario kodas
+660	Kodas {0}
+661	✓ Pakviestas
+662	Dar neturi draugų. Pridėk juos skiltyje Social arba nusiųsk jiems kambario nuorodą.
+663	Nusiųsk kambario kodą draugams: jie pasirenka „Internetu“, tada „Prisijungti“.
+664	Tavo draugai
+665	Pakviesti draugus
+666	Arba pasidalink kambariu
+667	⧉ Kopijuoti kodą
+668	Atšaukti
+669	Kambarys {0}
+670	Jungiamasi…
+671	Ieškome kambario {0}. Laikyk puslapį atidarytą.
+672	Sukurti kambarį
+673	Gausi kodą, kuriuo galėsi dalintis
+674	Prisijungti
+675	Su šeimininko kodu
+676	Kiekvienas žaidžia savo telefone · iki 6 žaidėjų kambaryje
+677	Prisijunk prie atviro žaidimo
+678	Atidaryk viešą žaidimą
+679	{0} iš 6
+680	Šiuo metu atvirų žaidimų nėra.
+681	Pradėk „Greitą žaidimą“: kiti žaidėjai galės prisijungti.
+682	Greitas žaidimas
+683	Prisijungę: {0}
+684	Vieši žaidimai
+685	Atviri: {0}
+686	Viešas kambarys atidarytas: kiti žaidėjai gali prisijungti
+687	Tavo vardas
+688	Režimą ir statymą pasirinksi kambaryje.
+689	Kuriama…
+690	Sukurti kambarį
+691	Prisijungti prie kambario
+692	Žaidimas internetu čia neprieinamas. Atidaryk BLACKOUT claude.ai, prisijungęs prie savo paskyros.
+693	Šis režimas žaidžiamas su alkoholiu. Pakeisk Nustatymuose.
+694	Kodas nukopijuotas
+695	Kodas: {0}
+696	Naujokas
+697	Nuolatinis svečias
+698	Vakarėlių liūtas
+699	Nuotaikos kūrėjas
+700	Vakarėlio ramstis
+701	Stalo karalius / karalienė
+702	21 meistras
+703	BLACKOUT legenda
+704	Žaidimas
+705	Sužaisti žaidimai
+706	Sužaisti raundai
+707	Laimėtojas
+708	Laimėtos rankos
+709	Blackjack!
+710	Per godus
+711	Laimėtos dvigubintos rankos
+712	Ištroškęs
+713	Išgerti gurkšniai
+714	Dosnus
+715	Vakarėlių liūtas internete
+716	Žaidimai internetu
+717	Vakarėlio karalius
+718	Sužaisti PARTY žaidimai
+719	Sužaisti BLACKOUT žaidimai
+720	Paketų atidarytojas
+721	Atidaryti paketai
+722	Kolekcininkas
+723	Turimos nugarėlės, staltiesės ir fonai
+724	Pilnos kaladės
+725	Pilnos kortų kaladės
+726	Dekoratorius
+727	Turimi programėlės fonai
+728	Lygis
+729	Paskyros lygis
+730	Mažas stebuklas
+731	Laimėk ranką su 5 ar daugiau kortų
+732	Išgyvenęs
+733	Laimėk BLACKOUT raundą su prakeikta korta rankoje
+734	Dvigubas Blackjack
+735	Surink 21 iš 2 kortų abiejose rankose po skaidymo
+736	Kelionė aplink pasaulį
+737	Pamatyk visas 26 PARTY taisykles
+738	Nepaliečiamas
+739	Sužaisk 10 raundų iš eilės nepralaimėjęs rankos
+740	Draugų kompanija
+741	Sužaisk žaidimą internetu su 6 žaidėjais
+742	Sidabras
+743	Auksas
+744	Platina
+745	{0} {1} · +{2} monetų{3}
+746	Fonas Trofėjus atrakintas
+747	Medaliai: {0}. Išskirtinis fonas jau tavo kolekcijoje
+748	Pasiekimai
+749	Atrakinta pasiekimų: {0}!
+750	Tavo seni žaidimai skaičiuojami · +{0} monetų
+751	{0} · +2 000 monetų + 1 dovanų paketas
+752	Specialus pasiekimas
+753	Pasiekimas atrakintas · {0}
+754	Pasirink paveikslėlį (nuotrauką, ekrano kopiją…).
+755	Profilio nuotrauka atnaujinta
+756	Šios nuotraukos nepavyksta išsaugoti šiame telefone.
+757	Paveikslėlio nepavyko nuskaityti. Pabandyk kitą nuotrauką.
+758	Tavo slapyvardis
+759	Keisti slapyvardį
+760	Keisti nuotrauką
+761	Pridėti nuotrauką
+762	Keisti
+763	Nuotrauka
+764	Pašalinti
+765	Spalva {0}
+766	Aukščiausias lygis
+767	+ Vakarėlio paketas
+768	iki {0} lygio ·
+769	🎁 Paketas
+770	👑 Titulas
+771	Pralaimėtos rankos
+772	Laimėtos monetos
+773	Avataro spalva
+774	+{0} XP už raundą · +{1} už laimėtą ranką · +{2} už Blackjack
+775	Statistika
+776	🍺 Su
+777	🥤 Be
+778	žaidimai
+779	pergalės
+780	blackjack
+781	Titulai
+782	Tuoj atsijungsi. Tavo pažanga lieka išsaugota paskyroje: ją rasi vėl prisijungęs. Šis telefonas pradės nuo naujo profilio.
+783	Atsijungti
+784	Prisijungta su
+785	Tavo pažanga išsaugota paskyroje. Prisijunk tuo pačiu el. paštu kitame telefone ir ją rasi.
+786	Tavo dabartinis profilis, monetos ir kolekcija bus susieti su šia paskyra.
+787	Šioje paskyroje išsaugota pažanga pakeis šio telefono pažangą.
+788	Palauk…
+789	Sukurti mano paskyrą
+790	Prisijungti
+791	tu@email.lt
+792	El. paštas
+793	Slaptažodis (min. 6 simboliai)
+794	Slaptažodis
+795	Kol kas tavo pažanga susieta su šiuo telefonu. Susikurk paskyrą su el. paštu ir rasi ją bet kuriame telefone.
+796	Sukurti paskyrą
+797	Jau turiu paskyrą
+798	Mano paskyra
+799	Neteisingas el. paštas arba slaptažodis.
+800	Paskyra su šiuo el. paštu jau yra: pasirink „Jau turiu paskyrą“.
+801	Per trumpas slaptažodis: mažiausiai 6 simboliai.
+802	Neteisingas el. pašto adresas.
+803	Serveris prašo patvirtinimo el. paštu: Supabase reikia išjungti „Confirm email“.
+804	Per daug bandymų: pabandyk po kelių minučių.
+805	Šiuo metu nepavyksta prisijungti. Patikrink interneto ryšį.
+806	Atsijungta. Šis telefonas pradeda nuo naujo profilio.
+807	Paskyra sukurta! Tavo pažanga dabar susieta su {0}.
+808	Prisijungta! Sveikas sugrįžęs, {0}.
+809	Nepilnas kodas: kodo pradžia sugadinta.
+810	Nepilnas kodas: pabaigoje trūksta {0} {0|one:simbolio|few:simbolių|other:simbolių}. Nukopijuok visą kodą iš naujo.
+811	Šiame kode nėra BLACKOUT paskyros.
+812	Kodas sugadintas kopijuojant. Nukopijuok jį visą iš naujo.
+813	Senas nepilnas kodas. Kitame įrenginyje vėl atidaryk žaidimą ir dar kartą spausk „Siųsti mano paskyrą“, kad gautum naują, trumpesnį kodą.
+814	Tai ne BLACKOUT kodas. Jis turi prasidėti „BLK2:“.
+815	Kad rastum savo profilį, monetas ir kolekciją kitame telefone arba tarp programėlės ir claude.ai.
+816	Siųsti mano paskyrą
+817	Atkurti paskyrą
+818	Kuriamas kodas…
+819	1. Nukopijuok šį kodą. 2. Kitame įrenginyje eik į Profilį, „Atkurti paskyrą“, ir įklijuok jį. Profilio nuotrauka neperkeliama.
+820	Tavo paskyros kodas
+821	Kopijuoti kodą
+822	Rasta paskyra: {0}
+823	Lygis {0} · {1} monetų
+824	Pakeis šio telefono profilį ({0}).
+825	Pakeisti
+826	Atkurti
+827	Įklijuok čia kodą, nukopijuotą iš kito įrenginio (Profilis, „Siųsti mano paskyrą“).
+828	Įklijuojamas kodas
+829	Perkelti mano paskyrą
+830	Šiame įrenginyje kodo sukurti nepavyksta.
+831	Kodas nukopijuotas. Įklijuok jį kitame įrenginyje.
+832	Automatinis kopijavimas čia neveikia: ilgai paspausk kodą, „Žymėti viską“, tada „Kopijuoti“.
+833	Paskyra atkurta! Sveikas sugrįžęs, {0}.
+834	Fonas Trofėjus atrakintas 🏆
+835	Išskirtinis fonas „Trofėjus“ už {0} medalių
+836	Medaliai: {0} iš {2}
+837	Visi
+838	Specialūs
+839	Atrakinti
+840	Atlikta ✓
+841	+{0} monetų{1}
+842	Atrakinta ✓
+843	{0} / {1} matytų taisyklių
+844	Dar ne
+845	Specialus
+846	+2 000 monetų + paketas
+847	← Profilis
+848	Draugo kodas atrodo taip: ABCD-1234.
+849	Nėra žaidėjo su šiuo kodu.
+850	Tai tavo paties kodas 😄
+851	Jūs jau draugai.
+852	Prašymas jau išsiųstas, laukiama atsakymo.
+853	Šio žaidėjo pridėti nepavyksta.
+854	Lėčiau! Palauk truputį prieš siųsdamas daugiau žinučių.
+855	Social serveryje dar neįjungtas.
+856	Šiuo metu nepavyksta prisijungti.
+857	Žaidime {0}
+858	Kambaryje
+859	🎲 {0} kviečia tave žaisti
+860	Vakar
+861	{0}
+862	{0}
+863	Matytas {0}
+864	Neprisijungęs
+865	Draugai
+866	Žinutės
+867	Susikurk paskyrą
+868	Norint pridėti draugų ir kalbėtis, reikia paskyros su tavo el. paštu: draugai tave ras bet kuriame telefone.
+869	Sukurti mano paskyrą (Profilis)
+870	Social neprieinamas
+871	Bandyti dar kartą
+872	Lyg. {0} · nori tave pridėti
+873	Gauti prašymai · {0}
+874	{0} · Lyg. {1}
+875	Rašyti: {0}
+876	Dar neturi draugų: pasidalink savo kodu arba įvesk draugo kodą.
+877	Prašymas išsiųstas
+878	Laukiama · {0}
+879	Užblokuotas
+880	Atblokuoti
+881	Užblokuoti · {0}
+882	Tavo draugo kodas
+883	Dalintis
+884	Draugo kodas (pvz. ABCD-1234)
+885	Draugo kodas
+886	Draugai · {0}
+887	Tu:
+888	🎲 Kvietimas · kambarys {0}
+889	Žinučių nėra
+890	Atidaryk draugų sąrašą ir paliesk 💬, kad parašytum draugui.
+891	🍺 Ištroškę
+892	🎁 Dosnūs
+893	Kas iš tavo draugų išgėrė daugiausia
+894	Kas iš tavo draugų išdalijo daugiausia
+895	Geriausi laimėjimai be alkoholio tarp draugų
+896	Dar nėra draugų
+897	Pridėk draugų skiltyje Draugai ir palyginkite.
+898	🎲 Pakviesti
+899	⋯ Parinktys
+900	laimėtos rankos
+901	Jo stilius
+902	Gražiausi jo daiktai
+903	Kolekcija: {0} iš {1} daiktų
+904	{0} turi iš naujo atidaryti programėlę, kad čia matytųsi visas profilis.
+905	← Draugai
+906	Lygis {0} · {1}
+907	💬 Rašyti
+908	Pakvietei
+909	{0} tave kviečia
+910	· {0}/6 žaid.
+911	Prisijungti prie kambario {0}
+912	🎲 Kvietimas žaisti
+913	{0} kambaryje {1}{2}
+914	· Perskaityta
+915	🎲 Pakviesti į mano kambarį
+916	Pašalinti iš draugų
+917	Blokuoti
+918	Pranešti
+919	Jūs draugai: pasisveikink 👋
+920	Siųsti {0}
+921	Atgal
+922	Parinktys
+923	Parašyk žinutę…
+924	Žinutė
+925	Siųsti
+926	Pridėk mane BLACKOUT 🃏 Mano draugo kodas: {0} https://lecureurl-max.github.io/blackout/
+927	Kodas nukopijuotas: įklijuok jį žinutėje draugui.
+928	Tavo kodas: {0}
+929	Dabar tu draugauji su: {0}!
+930	Prašymas išsiųstas: {0}.
+931	Pridėtas naujas draugas!
+932	Dar kartą paliesk „Pašalinti iš draugų“, kad patvirtintum.
+933	Dar kartą paliesk „Blokuoti“, kad patvirtintum: jis nebegalės tau rašyti.
+934	Žaidėjas užblokuotas.
+935	Pranešta iš pokalbio
+936	Ačiū, apie žaidėją pranešta.
+937	Pirmiausia sukurk kambarį internete, tada iš jo pakviesk draugus.
+938	Kvietimas išsiųstas!
+939	Tu jau kambaryje.
+940	Prisijunk prie mano BLACKOUT žaidimo 🃏 (kambarys {0}): {1}
+941	Nuoroda nukopijuota: įklijuok ją žinutėje
+942	Kambario kodas: {0}
+943	Laimėk 3 rankas
+944	Laimėk 6 rankas
+945	Surink Blackjack
+946	Sužaisk 10 raundų
+947	Sužaisk BLACKOUT žaidimą
+948	Sužaisk PARTY žaidimą
+949	Sužaisk žaidimą internetu
+950	Išdalink 10 gurkšnių
+951	Atidaryk paketą
+952	Laimėk dvigubintą ranką
+953	Išbandyk sėkmę: viršyk 21 du kartus
+954	Laimėk 200 monetų blackjack
+955	Laimėk 1 000 monetų blackjack
+956	Laimėk 3 rankas be alkoholio
+957	Laimėk 6 rankas be alkoholio
+958	Surink Blackjack be alkoholio
+959	Sužaisk žaidimą be alkoholio
+960	Sužaisk 3 žaidimus be alkoholio
+961	Sužaisk 10 raundų be alkoholio
+962	Atsiimti: {0}
+963	Dienos iššūkiai · {0}/3
+964	{0} 🔥 Serija: {1} d.
+965	✓ Atsiimta
+966	Dienos dovana atsiimta. Grįžk rytoj, kad tęstum seriją!
+967	Atsiimti dienos dovaną
+968	Vakarėlio paketas atsiimtas ✓
+969	Dovanų Vakarėlio paketas, kai atsiimsi visas 3
+970	Dovana už prisijungimą · 🔥 {0} d. iš eilės
+971	Premija: visi 3 iššūkiai
+972	Iššūkiai keičiasi kasdien vidurnaktį. Praleidus dieną, serija vėl prasideda nuo 1.
+973	🔥 Diena {0}: +{1} monetų{2}
+974	🎯 Iššūkis įvykdytas: +{0} monetų
+975	🎁 Visi 3 iššūkiai įvykdyti: dovanų Vakarėlio paketas!
+976	Kaip nori žaisti?
+977	Kaip žaidi?
+978	Bet kada gali pakeisti Nustatymuose.
+979	Su alkoholiu
+980	Vakarėlio žaidimas: geriama ir dalijami gurkšniai. PARTY, BLACKOUT ir Klasikinis. Tik suaugusiems, gerk saikingai.
+981	Be alkoholio
+982	Blackjack dėl taškų, visiems: laimėk taškų, pralaimėk, kilk reitinge be alkoholio.
+983	+{0} lygiai per žaidimą
+984	Naujas titulas: {0}
+985	Dovanų Vakarėlio paketai: {0}
+986	Dovanų Vakarėlio paketas
+987	Naujas lygis
+988	Žaidimo pabaiga · naujas lygis
+989	Lygis {0}
+990	Puiku
+991	Profilis atkurtas iš tavo paskyros
+992	+100 000 000 monetų ir visos kolekcijos atrakintos
+993	Pridėta +100 000 monetų
+994	Tavo rezultatas nesiunčiamas: tavo prieiga prie BLACKOUT tik skaitymui. Paprašyk savininko bendradarbio prieigos.
+995	Reitingas šiuo metu pilnas.
+996	Tavo rezultato išsiųsti nepavyko. Jis bus išsiųstas kitame raunde.
+997	Dosniausi
+998	{0} d. {1} val.
+999	+ paketai: {0}
+1000	🏆 Savaitės top 3 apdovanojimai
+1001	Nunulinama pirmadienį · dar {0}
+1002	Savaitės reitingas · {0}
+1003	{0} vieta šią savaitę!
+1004	+{0} monetų ir dovanų paketai: {1}
+1005	moneta
+1006	Ištroškę
+1007	Liko viena vieta iki pakylos
+1008	{0} {1} iki pakylos
+1009	Tavo vieta
+1010	Dar neįtrauktas į reitingą
+1011	Reikia patekti į top 100
+1012	· tu
+1013	Lyg. {0}{1}
+1014	🌍 Pasaulis
+1015	👥 Tarp draugų
+1016	Savaitė
+1017	Visada
+1018	Reitingas neprieinamas
+1019	Reitingas internetu čia neprieinamas. Atidaryk BLACKOUT claude.ai, prisijungęs prie savo paskyros.
+1020	Jungiamasi prie reitingo…
+1021	Reitingas šiuo metu neatsako. Pabandyk vėliau.
+1022	Įkeliamas reitingas…
+1023	Dar niekas nėra reitinge
+1024	Sužaisk raundą, kad patektum į reitingą.
+1025	Reitingas gali būti neatnaujintas.
+1026	Išgerti gurkšniai nuo pradžios
+1027	Blackjack laimėtos monetos, atėmus nuostolius
+1028	· baigiasi po {0}
+1029	Žiūrėti ranką: {0}
+1030	žaidžia
+1031	Apversta žaidimo tvarka (02 taisyklė)
+1032	Sugalvotos taisyklės: {0}
+1033	Taisyklė {0}
+1034	IMTI
+1035	Eilė: {0}…
+1036	Tavo ranka baigta.
+1037	Žaidžia: {0}
+1038	Visi sužaidė
+1039	Raundas baigtas
+1040	DALINTOJAS IMA IKI 17
+1041	Kiti žaidėjai
+1042	Įjungta
+1043	Išjungta
+1044	Muzikos garsumas
+1045	Įjungti
+1046	Išjungti
+1047	Garsas
+1048	Foninė muzika
+1049	Garso efektai
+1050	Išbandyti garsą
+1051	Nėra garso? Pagarsink telefoną. iPhone taip pat išjunk tylųjį režimą (jungiklis šone).
+1052	Nepavyksta prisijungti. Patikrink interneto ryšį ir pabandyk dar kartą.
+1053	Kad rastum savo profilį, monetas ir kolekciją kitame telefone.
+1054	Reitingui reikia interneto ryšio. Pabandyk dar kartą, kai būsi prisijungęs.
+1055	niekas negalėjo gauti
+1056	žaidėjas
+1057	3 atsitiktiniai daiktai.
+1058	šis paketas
+1059	taškai rankai
+1060	taškas rankai
+1061	+ 1 dovanų paketas
+1062	ir dovanų paketas
+1063	monetų
+1064	imti kortą
+1065	stoti
+1066	fonai
+1067	fonas
+1068	kortų
+1069	daiktų
+1070	raundų
+1071	raundas
+1072	taškų
+1073	taškas
+1074	nuotrauka
+1075	vakar
+1076	Sugalvotos taisyklės (pamiršus = 3 gurkšniai)
+1077	Įprastas blackjack, bet 34 kortos turi galią: po 2 kiekvienos iš 17 specialių kortų. Galia priklauso žaidėjui, kuris raundo pabaigoje laiko kortą rankoje. Dalintojo specialios kortos neveikia. Bauda = gurkšniai, kilę iš galios. Specialios kortos patenka tik tarp pirmų 2 žaidėjų kortų, niekada imant ir niekada dalintojui. Vienoje rankoje negali būti Damos (gynyba) ir Valeto (ataka).
+1078	{0}, speciali korta {1}
+1079	VIP kortos
+1080	VIP daiktai
+1081	Kortos
+1082	Daiktai
+1083	{0} ir {1}

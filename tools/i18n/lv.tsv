@@ -1,0 +1,1082 @@
+1	Spēlētājs {0}
+2	Valoda
+3	Spēlētājs 1
+4	Spēlētājs 2
+5	Spēlētājs 3
+6	{0} {0|one:punkts|other:punkti}
+7	{0} {0|one:malks|other:malki}
+8	{0}{1} {1|one:punkts|other:punkti}
+9	Spēlējam uz punktiem: uzvara +tava likme, Blackjack +divkārši, zaudējums −tava likme. Uzvar labākais rezultāts.
+10	Spēlējam uz malkiem: zaudējot izdzer savu likmi, uzvarot to izdali.
+11	Spēles versija
+12	🍺 Ar alkoholu
+13	🥤 Bez alkohola
+14	Aizliegts skatīties
+15	Tava pirmā kārts tev ir paslēpta. Citi to redz. Spēlē, to nezinot.
+16	Apgriešana
+17	Spēles secība ir apgriezta, līdz šis noteikums atgriežas un to apgriež atpakaļ.
+18	Secība no šī brīža apgriezta
+19	Secība atkal parasta
+20	Bonusa kārts
+21	Spēlētājs saņem personīgu bonusa kārti. Viņš to var pieņemt vai atteikt.
+22	Bonusa kārts: {0}
+23	Dīleris izlemj
+24	Dīleris izvēlas Ņemt vai Stāt nejauša spēlētāja vietā. Zem 17 viņš ņem.
+25	Spēlētājs: {0}
+26	Kopīgā kārts
+27	Visi spēlētāji saņem vienu un to pašu otro kārti.
+28	Maiņa
+29	Divi spēlētāji samaina rokas, nezinot, kas tajās ir.
+30	Maiņa: {0}
+31	Tikai viena kārts
+32	Katrs spēlētājs drīkst paņemt tikai vienu papildu kārti.
+33	Mērķis
+34	Ja cits spēlētājs uzvar dīleri, mērķis izdzer 5 malkus.
+35	Mērķis: {0}
+36	Divkārši vai nekas
+37	Katram spēlētājam jādubulto likme. Zaudējums: dzer divkārši. Uzvara: dala divkārši.
+38	Spogulis
+39	Katram spēlētājam jāatkārto iepriekšējā spēlētāja pirmais gājiens: Ņemt vai Stāt.
+40	Izaicinājums
+41	Izlozētajam spēlētājam jāuzvar dīleris. Ja neizdodas: 10 malku.
+42	Izaicināts: {0}
+43	Duelis
+44	Divi spēlētāji stājas viens pret otru. Uzvarētājs izdomā noteikumu, kas darbojas līdz spēles beigām. Kas to aizmirst: 3 malki.
+45	Duelis: {0} pret {1}
+46	Galda karalis / karaliene
+47	Raunda labākais spēlētājs kļūst par karali vai karalieni: neaizskarams izdalītajiem malkiem, bet ne sodiem. Valdīšana ilgst, līdz šis noteikums atgriežas.
+48	Pašreizējais karalis/karaliene: {0}
+49	Zādzība
+50	Zagļi izvēlas upuri, apskata vienu tā kārti un apmaina to pret savu.
+51	Zagļi
+52	Zaglis
+53	Pārsteigums
+54	Tiek izlozēts slepens skaitlis no 5 līdz 21. Precīza tavu pirmo divu kāršu summa: 8 malki izdalīšanai. Viena punkta atšķirība: 3.
+55	Kaimiņš
+56	Uzvari: tavs kaimiņš pa kreisi (nākamais spēlētājs) izdzer 3 malkus. Zaudē: izdzer 1 malku. Neizšķirts: nekas.
+57	Džokers
+58	Divi spēlētāji saņem Džokeru: reizi raundā viņi var anulēt paņemtu kārti.
+59	Džokeri: {0}
+60	Pakts
+61	Divi spēlētāji apvienojas. Ja abi uzvar dīleri: katrs izdala 4 malkus.
+62	Pakts: {0}
+63	Mednieks
+64	Mednieks izvēlas mērķi. Mednieks uzvar: mērķis izdzer 3 malkus. Mednieks zaudē: pats izdzer 3 malkus.
+65	Mednieks: {0}
+66	Pēdējā cerība
+67	Izvēlētais spēlētājs uzvar: visi raunda laikā izdzertie malki tiek anulēti. Zaudē: tie tiek dubultoti.
+68	Pēdējā cerība: {0}
+69	Revanšs
+70	Katrs spēlētājs izvēlas pretinieku. Rezultātus salīdzina: zaudētājs izdzer 3 malkus.
+71	Slēptais spēlētājs
+72	Slēptā spēlētāja kārtis citiem nav redzamas. Derējiet uz viņa uzvaru vai zaudējumu. Pareizi: 2 izdalīšanai. Nepareizi: 2 izdzeršanai.
+73	Slēptais spēlētājs: {0}
+74	Atpakaļskaitīšana
+75	5 sekundes, lai izvēlētos Ņemt vai Stāt. Laiks beidzies: automātiski Stāt.
+76	Sāncensis
+77	Labākais rezultāts, nepārsniedzot 21. Zaudētājs izdzer 4 malkus. Neizšķirts: nekas.
+78	Sāncenši: {0}
+79	Dīlera veiksme
+80	Dīleris saņem papildu slēptu kārti, ko atklāj raunda beigās un pieskaita viņa summai.
+81	Kaimiņš pretī
+82	Spēlētājs izvēlas pretinieku. Skaitās tikai pirmās divas kārtis. Zaudētājs izdzer 3 malkus.
+83	Izvēlas pretinieku: {0}
+84	{0} un {1} samainīja rokas.
+85	Dīlerim ir Blackjack.
+86	{0}: šī roka zaudēta
+87	Ideāla roka!
+88	Tieši 21!
+89	Roka pabeigta
+90	Turpināt
+91	pirms nākamā spēlētāja
+92	Divkārši vai nekas: likme palielināta līdz {0}.
+93	Džokers izmantots: pēdējā kārts anulēta.
+94	Ņemt
+95	Stāt
+96	Dīleris izlēma: {0} ({1}).
+97	(roka {0})
+98	Uzvarēta roka
+99	Zaudēta roka
+100	Blackjack: dubultota likme{0}
+101	Uzvarēta roka{0}
+102	Zaudēta roka{0}
+103	Pārsniegts{0}
+104	Izaicinājums neizdevās
+105	Pārsteigums: precīza summa ({0})
+106	Pārsteigums: viena punkta atšķirība ({0})
+107	Kaimiņš: {0}
+108	Kaimiņš: zaudēta roka
+109	Pakts izdevās
+110	Nomedīja: {0}
+111	Mednieks netrāpīja
+112	Revanšs zaudēts
+113	Pareiza derība par slēpto spēlētāju
+114	Nepareiza derība par slēpto spēlētāju
+115	Sāncensis uzvarēts
+116	Kaimiņš pretī
+117	Pēdējā cerība: malki anulēti
+118	Pēdējā cerība: malki dubultoti
+119	Laiks beidzies: automātisks lēmums.
+120	Slēpta kārts
+121	BLACKOUT kārts, vērtība 3
+122	, īpašā kārts {0}
+123	{0} · Pārsniegts
+124	Uzvara
+125	Zaudējums
+126	Neizšķirts
+127	Klasiskā
+128	KARALIS/KARALIENE
+129	Izslēgt mūziku
+130	Ieslēgt mūziku
+131	Iziet?
+132	Raunds {0}/{1}
+133	Izvēlēts: {0}
+134	Gaidām izvēli…
+135	Tu esi mednieks, izvēlies mērķi:
+136	{0}, izvēlies mērķi:
+137	{0} izvēlas mērķi.
+138	Izvēlies pretinieku:
+139	{0}, izvēlies pretinieku:
+140	{0} izvēlas pretinieku.
+141	Tavs pretinieks:
+142	{0} spēlē pret:
+143	Tu liec, ka {0}:
+144	{0} liek, ka {1}:
+145	{0} liek derību.
+146	Uzvarēs
+147	Zaudēs
+148	· 2. un pēdējā reize
+149	Sapratu
+150	Izdariet izvēles
+151	Jauns noteikums · raunds {0}{1}
+152	Noteikums {0} · izlozēts
+153	Apgriezta secība
+154	Mazāk
+155	Vairāk
+156	{0} spēlē · {1} izdzerti, {2} izdalīti kopš sākuma
+157	Lai liktu likmi, vajag vismaz {0} monētas. Nopelni tās ar dienas izaicinājumiem un līmeņiem.
+158	Beigt spēli
+159	Žetoni beigušies: papildināt 500
+160	Viss
+161	Notīrīt
+162	Likme
+163	Likmes malkos (nosaka saimnieks)
+164	Tava likme monētās · raunds {0}/{1}
+165	Lieciet likmes
+166	Uzvara: ×2 · Blackjack: ×2,5 · Neizšķirts: atmaksāts · Zaudējums: likme zaudēta. Maksimālā likme {0} monētas.
+167	Izdariet noteikuma izvēles pirms dalīšanas.
+168	monētas
+169	Liec vismaz {0} {1}.
+170	Dalīt
+171	Roka {0}
+172	Likme {0}
+173	Pārsniegts! Tavs Džokers var anulēt šo kārti.
+174	Izmantot Džokeru
+175	Pieņemt
+176	Ņemt
+177	Atteikt
+178	Dīleris izlemj tavā vietā
+179	Divkārši vai nekas: tava likme automātiski dubultota ({0}).
+180	Džokers: anulēt pēdējo kārti
+181	Spogulis: tev jā{0}, kā iepriekšējam spēlētājam.
+182	Atļauta tikai viena papildu kārts.
+183	Dubultot
+184	Sadalīt
+185	{0} (pārsniegts)
+186	Tava bonusa kārts
+187	Ar to tavā rokā būtu
+188	. Ņem to vai atsaki.
+189	Tavs gājiens,
+190	Atlikuši {0} {1}
+191	Šajā raundā tev ir Džokers.
+192	izlemšanai
+193	Zādzība:
+194	Tava roka
+195	Izvēlies upuri:
+196	Pieskaries kārtij, lai to redzētu.
+197	Pieskaries kādai no savām kārtīm, lai to samainītu pret šo.
+198	Roka: {0}
+199	savus {0}
+200	savu malku
+201	slepeni izdalīja {0}
+202	{0} slepeni dala {1}
+203	Iedod telefonu: {0}. Pārējie neskatās!
+204	Dalīt slepeni
+205	izdalīja: {0}
+206	dala savus {0}…
+207	: neviens nevar saņemt malkus.
+208	Atlikuši {0}
+209	Viss izdalīts
+210	Par vienu malku mazāk: {0}
+211	Par vienu malku vairāk: {0}
+212	{0} dala {1}
+213	Apstiprināt dalīšanu
+214	{0} ir karalis/karaliene: nevar saņemt izdalītus malkus.
+215	{0} sargā Dāma: nevar saņemt izdalītus malkus.
+216	Izdali uzvarētos malkus
+217	Slepeni saņemtie malki
+218	Neviens nezina, kas viņam iedeva malkus: katrs redz tikai, cik saņēma.
+219	Katrs redz, kas viņam dod malkus.
+220	Malku dalīšana
+221	Redzama
+222	Slepena
+223	No: {0}
+224	Izaicinājums
+225	Ja uzvari, izvēlēts spēlētājs izdzer 10 malku.
+226	Inde
+227	Lai kā beigtos, izvēlēts spēlētājs izdzer 3 malkus.
+228	Vampīrs
+229	Ja uzvari, izvēlēts spēlētājs papildus izdzer tavu likmi.
+230	Slēpnis
+231	Ja uzvari, katrs raundu zaudējušais spēlētājs izdzer vēl 3 malkus.
+232	Dāma ♠
+233	Anulē tavu zaudēto likmi un šī raunda 10 vai vairāk malku sodu.
+234	Dāma ♥
+235	Raunda beigās noņem 5 malkus.
+236	Dāma ♦
+237	Anulē tavu zaudēto likmi un pirmo šī raunda sodu nosūta atpakaļ sūtītājam.
+238	Dāma ♣
+239	Anulē tavu zaudēto likmi un pirmo šī raunda sodu, pēc tam tu iedod 5 malkus spēlētājam.
+240	Karalis ♠
+241	Zaudējot: +10 malku.
+242	Karalis ♥
+243	Dubulto malkus, kas tev jāizdzer šajā raundā.
+244	Karalis ♦
+245	Zaudējot izvēlēts spēlētājs izdzer 5 malkus.
+246	Karalis ♣
+247	Zaudējot: tu izdzer 10 malku, bet izvēlēts spēlētājs 5.
+248	Ja tev ir Blackjack un tu uzvari, divi izvēlēti spēlētāji izdzer pa 10 malkiem.
+249	Brīnums
+250	Ja uzvari, šajā raundā nedzer neviena malka.
+251	Tabulas karalis
+252	Ja uzvari, izvēlēts spēlētājs izdzers 10 malku nākamajā zaudējumā.
+253	Haoss
+254	Ja uzvari, visi pārējie spēlētāji izdzer 5 malkus.
+255	Nolādēta kārts, vērtība 3. Ja zaudē: 20 malku.
+256	Kalps · uzbrukums
+257	Dāma · aizsardzība
+258	Karalis · sods
+259	Dūzis · leģendārs
+260	Nolādēta kārts
+261	Nolādēts: +{0} nākamajā zaudējumā
+262	{0}: anulēja Dūzis ♥ (Brīnums)
+263	{0}: atpakaļ nosūtīja tava Dāma ♦
+264	{0} (atpakaļ nosūtīja {1} Dāma ♦)
+265	{0}: anulēja tava Dāma ♦
+266	{0}: anulēja tava Dāma ♣
+267	Dāmas ♣ pretuzbrukums
+268	{0}: anulēja tava Dāma ♠
+269	{0}: sargā no nākamā šī raunda soda
+270	Dūža ♦ lāsts
+271	Karalis ♠: zaudējums
+272	BLACKOUT kārts: zaudējums
+273	Karalis ♣: zaudējums
+274	Karalis ♣ ({0})
+275	Karalis ♦ ({0})
+276	Kalpa ♦ izaicinājums ({0})
+277	Kalpa ♠ inde ({0})
+278	Kalpa ♥ vampīrs ({0})
+279	Kalpa ♣ slēpnis ({0})
+280	Dūža ♣ haoss ({0})
+281	Dūža ♠ Blackjack ({0})
+282	Tabulas karalis ({0})
+283	{0}: tava zaudētā likme anulēta
+284	Dūzis ♥ Brīnums: šajā raundā neviena malka
+285	Dāma ♥: noņemti 5 malki
+286	Karalis ♥: malki dubultoti
+287	Nolādēja Dūzis ♦ ({0}): +10 nākamajā zaudējumā
+288	10 lāsts
+289	× {0} spēlētāji
+290	izvēlas mērķi ({0})…
+291	Spēlētāji: {0}
+292	{0}: izvēlies {1}.
+293	Apstiprināt
+294	Izmantojamās spējas
+295	Slepenais skaitlis:
+296	kļūst par karali/karalieni: neaizskarams izdalītajiem malkiem, līdz atgriezīsies 13. noteikums.
+297	{0} uzvar dueli un izdomā noteikumu atlikušajai spēlei.
+298	Piem.: aizliegts teikt “kārts”
+299	Pievienot
+300	Duelis neizšķirts: jauna noteikuma nav.
+301	tavam līmenim
+302	{0} ir karalis/karaliene: neaizskarams izdalītajiem malkiem. Sodi ir spēkā.
+303	Dīleris
+304	pārsniedz 21
+305	Rezultāti
+306	Šajā raundā nekas
+307	Dzer {0}
+308	Izdali {0}
+309	Dzer
+310	Anulē
+311	Dala
+312	· rezultāts {0}
+313	· izdzerti {0} · izdalīti {1}
+314	Uzvaras: {0} · blackjack: {2} · pārsniegts: {4}{6}
+315	Gatavs
+316	Dīlerim ir Blackjack!
+317	Dīlerim ir 21!
+318	Dīleris sākumā saņem tikai vienu kārti un otro ņem pēc spēlētājiem. Dubultot tikai pie 9, 10 vai 11. Ja dīlerim ir Blackjack, dubultotās likmes zaudētas pilnībā.
+319	Dīleris saņem 2 kārtis, viena slēpta. Ja viņam uzreiz ir Blackjack, viņš to parāda un raunds beidzas. Dubultot ar jebkurām 2 kārtīm.
+320	Blackjack noteikumi
+321	Amerikāņu
+322	Franču
+323	Dalīšana
+324	Kārtis ir uz galda. Apskatiet dalījumu un sāciet raundu.
+325	Spēlēt raundu
+326	Dīlera Blackjack
+327	Dīlerim ir 21
+328	Dīleris spēlē…
+329	Rezultāti nāk…
+330	Ņem līdz vismaz 17.
+331	Aizvērt
+332	Iedod telefonu:
+333	Tas esmu es, spēlēju
+334	Spēlētāji
+335	Dīleris
+336	Viņa veiksmes kārts tiks atklāta beigās.
+337	Ņem līdz vismaz 17.{0}
+338	Skatīt spēles kopsavilkumu
+339	Mainīt likmes
+340	Nākamais raunds
+341	+ veiksmes kārts
+342	Spēlētāji pie galda
+343	Tava kārta zagt.
+344	Kāds
+345	{0} tev iedeva {1} {1|one:malku|other:malkus}
+346	Slepena dalīšana
+347	Izdalītie malki
+348	Parasts
+349	Episks
+350	Leģendārs
+351	Kāršu muguras
+352	Kāršu kolekcijas
+353	Lietotnes fons
+354	Rozā neons
+355	Lagūna
+356	Zvaigžņota pusnakts
+357	Šaha galdiņš
+358	Zelta
+359	Neons
+360	Hologrāfisks
+361	Lava
+362	Rītausma
+363	Obsidiāns
+364	Dimants
+365	Kazino zaļš
+366	Nakts zils
+367	Bordo
+368	Neona violets
+369	Leopards
+370	Galaktika
+371	Karaliski zils
+372	Smiltis
+373	Rubīns
+374	Slāneklis
+375	Oglekļa šķiedra
+376	Marmors
+377	Viļņi
+378	Neona shēma
+379	Ziloņkauls
+380	Nakts
+381	Piparmētra
+382	Persiks
+383	Lavanda
+384	Debesis
+385	Grand cru
+386	Ballīte
+387	Neon Club
+388	Casino Royal
+389	Ziemeļblāzma
+390	Zaļumballe
+391	Tropu nakts
+392	Hipertelpa
+393	Salūts
+394	Dzīles
+395	Jāņtārpiņi
+396	Ziedoši ķirši
+397	Neona sirdis
+398	Trofeja
+399	Ballītes paka
+400	VIP kāršu paka
+401	5 kolekcijas kārtis ar lielākām Episka un Leģendāra iespējām.
+402	VIP priekšmetu paka
+403	5 kāršu muguras vai galdauti ar lielākām Episka un Leģendāra iespējām.
+404	Kolekcijas paka
+405	5 atsevišķas kolekcijas kārtis no katras kavas 54 kārtīm.
+406	Fonu paka
+407	1 animēts lietotnes fons, kas maina visas spēles izskatu.
+408	ercens
+409	kreicis
+410	Dūzis
+411	Kalps
+412	Dāma
+413	Karalis
+414	Džokers {0}
+415	{1} {0}
+416	Jaunumi: {0}
+417	Saņemamas balvas: {0}
+418	Jaunumi veikalā
+419	šīs pakas ({0})
+420	Tev trūkst {0} monētu: {1}. Spēlē raundus, lai nopelnītu.
+421	{0} no {1}
+422	Kāršu kavas
+423	Foni
+424	Tavs stils
+425	no kolekcijas
+426	{0} / {1} priekšmeti
+427	Kava tiek atbloķēta, kad tev ir visas tās 54 kārtis (52 + 2 džokeri). Savāktās kārtis:
+428	Jauns
+429	Uzlikts
+430	Uzlikt
+431	Ar 50 sasniegumu medaļām
+432	Fonu pakā
+433	Tikai pakās
+434	Pakas vai dienas piedāvājums
+435	Kolekcija
+436	Atver pakas
+437	Vēl
+438	{0|one:kārts|other:kārtis} jāatrod
+439	Paslēpt kārtis
+440	Skatīt kārtis ({0})
+441	Pamata kava, vienmēr pieejama
+442	(min. {0} spēlētāji)
+443	Katrā PARTY raundā tiek izlozēts viens no šiem noteikumiem. Tas pievienojas klasiskā blackjack noteikumiem.
+444	Noteikumi
+445	Pakas: {0}
+446	Dienas piedāvājumi
+447	Vēl {0} st. {1}
+448	🎁 Atvērt bez maksas ({0})
+449	{0} dāvanā
+450	Atvērt{0}
+451	Paku skaits
+452	animēts fons
+453	{0} % Leģendārs
+454	Lai pabeigtu savas kavas
+455	Muguras, galdauti vai kārtis
+456	★ Ieteiktā paka
+457	Iespējas uz priekšmetu
+458	Ballīte / Kolekcija
+459	Dublikāts monētās
+460	Visas detaļas
+461	Ballītes pakā katram priekšmetam ir 1 iespēja no 2 būt kolekcijas kārtij. VIP kārtis dod tikai kārtis, VIP priekšmeti tikai kāršu muguras un galdautus. Fonu paka dod tikai lietotnes fonus (Rets 50 %, Episks 40 %, Leģendārs 10 %). Kārts kava tiek izlozēta no tā paša retuma kolekcijām: {0}. Dublēta kārts: no +{1} līdz +{2} monētām. Jau esošs priekšmets tiek pārvērsts monētās. Viss ir tikai kosmētisks: nekādu priekšrocību spēlē.
+462	Jau tavs
+463	Muguras
+464	Jauni piedāvājumi pēc {0} st. {1}
+465	4 priekšmeti tiešajā pārdošanā, mainās katru dienu. Leģendārie ir tikai pakās.
+466	Vēl {0} {0|one:kārts|other:kārtis} līdz kavas atbloķēšanai
+467	Skatīt kārtis
+468	Katra kava tiek atbloķēta, kad tev ir visas tās 54 kārtis: 52 kārtis un 2 džokeri. Kārtis saņem pa vienai pakās.
+469	Pirkt · {0}
+470	Kava pilna!
+471	Dublikāts · +{0}
+472	Jauna · {0}/{1}
+473	Kava {0}
+474	Dublikāts · +{0} monētas
+475	Jauns!
+476	Kolekcija pilna: kava {0} atbloķēta!
+477	Atver paku
+478	Bilance: {0}
+479	← Atpakaļ
+480	Veikals
+481	Pelni monētas, kāpjot līmeņos: katrs līmenis dod monētas, un ik pēc 5 līmeņiem tu saņem Ballītes paku dāvanā. Virtuālas monētas, nekādas īstas naudas.
+482	Tev trūkst {0} monētu: “{1}”.
+483	{0}{1} monētas
+484	Nospēlēti raundi Klasiskajā bez alkohola: {0}. Bilance: {3} monētas.
+485	🏆 {0} uzvar!
+486	Nospēlēti raundi Klasiskajā bez alkohola: {0}, punkti: {1}.
+487	Labākais rezultāts
+488	Lielākais laimes luteklis
+489	Blackjack karalis
+490	Tavs kopsavilkums
+491	Reitings (visvairāk punktu augšā)
+492	Monētas
+493	Punkti
+494	Spēlēt vēlreiz
+495	Spēlēt vēlreiz ar tiem pašiem spēlētājiem
+496	Spēles beigas
+497	Raundi: {0}
+498	Spēlētājs
+499	Uzv.
+500	Atpakaļ uz izvēlni
+501	Visi noteikumi izkrituši pa 2 reizēm.
+502	Izslāpušākais
+503	izdzerts malks
+504	izdzerti malki
+505	Dāsnākais
+506	izdalīts malks
+507	izdalīti malki
+508	Pārsniegšanas čempions
+509	Vakara kopsavilkums
+510	Nospēlēti raundi režīmā {1}: {0}.{2}
+511	Reitings (vismazāk izdzerto malku augšā)
+512	Izdzerti
+513	Izdalīti
+514	Spēlēt
+515	Reitings
+516	Profils
+517	Navigācija
+518	Mērķis
+519	Iegūt roku tuvāk 21 nekā dīlerim, nepārsniedzot 21. Katrs spēlētājs spēlē pret dīleri, nevis pret citiem spēlētājiem.
+520	Kāršu vērtība
+521	No 2 līdz 10
+522	: to vērtība.
+523	Kalps, Dāma, Karalis
+524	: 11 vai 1, ja ar 11 pārsniegtu 21. Roka, kas rādīta kā “7/17”, vēl var būt vērta vienu vai otru.
+525	Kā notiek raunds
+526	Katrs spēlētājs liek malkus.
+527	Katrs saņem 2 atvērtas kārtis. Pēc amerikāņu noteikumiem dīleris saņem 2, viena slēpta. Pēc franču – tikai vienu, un otro ņem pēc spēlētājiem.
+528	Katrs spēlētājs spēlē savā kārtā. Viņam ir 20 sekundes izlemt, citādi viņš automātiski stāj.
+529	Dīleris apgriež slēpto kārti un ņem, līdz ir vismaz 17. Pie 17 vai vairāk viņš apstājas.
+530	Katru roku salīdzina ar dīlera roku.
+531	Gājieni
+532	: paņem vēl vienu kārti. Vari ņemt, cik reizes vēlies.
+533	: patur savu roku un beidz gājienu.
+534	: tikai ar 2 kārtīm (pēc franču noteikumiem pie summas 9, 10 vai 11). Likme dubultojas, tu saņem tieši vienu kārti, un gājiens beidzas.
+535	: ar 2 vienādas vērtības kārtīm. Tās kļūst par 2 rokām, katra ar sākuma likmi. Tikai viena sadalīšana raundā. Divi sadalīti dūži saņem pa vienai kārtij un apstājas.
+536	Rezultāti
+537	: dūzis un 10 vērta kārts pirmajās 2 kārtīs. Uzvar visu, izņemot dīlera Blackjack. Pēc sadalīšanas 21 nav Blackjack.
+538	: pārsniegt 21. Roka zaudē uzreiz, pat ja dīleris pēc tam arī pārsniedz.
+539	: tuvāk 21 nekā dīlerim, vai dīleris pārsniedz 21.
+540	: dīleris ir tuvāk 21.
+541	: tāda pati summa kā dīlerim.
+542	Amerikāņu noteikumi: ja dīlera atvērtā kārts ir dūzis vai vērta 10 un viņam ir Blackjack, viņš to uzreiz parāda un raunds beidzas.
+543	Franču noteikumi: tikai beigās kļūst zināms, vai dīlerim ir Blackjack. Ja ir, dubultotās vai sadalītās likmes zaudētas pilnībā.
+544	Amerikāņu vai franču
+545	: dīlera slēptā kārts, Blackjack pārbaude, dubultošana ar jebkurām 2 kārtīm.
+546	: sākumā tikai viena kārts dīlerim, dubultošana tikai pie summas 9, 10 vai 11.
+547	Saimnieks izvēlas, sākot spēli.
+548	Malki
+549	Zaudējums vai pārsniegts
+550	Tu izdzer savu likmi
+551	Tu izdali savu likmi
+552	Tu izdali divkārši
+553	Nekas
+554	Dubultota roka
+555	Viss skaitās divkārši
+556	Likme no 1 līdz {0} malkiem, nosaka saimnieks. Kārtis nāk no kurpes ar {1} kavām pa 52 kārtīm, ko pārjauc, kad paliek mazāk par ceturtdaļu.
+557	BLACKOUT (unikāls 3)
+558	(īslaicīga spēja)
+559	Kalpi · uzbrukums
+560	Dāmas · aizsardzība (derīgas raundā, kurā tās tev ir)
+561	Karaļi · sods
+562	Dūži · leģendāri
+563	malki uz roku
+564	malks uz roku
+565	Zaudējums: tu izdzer savu likmi. Uzvara: tu to izdali. Blackjack: tu izdali divkārši. Neizšķirts: nekas.
+566	Dienas izaicinājumi
+567	Ielādē…
+568	🥤 Bez alkohola: tu spēlē viens ar savām īstajām monētām ({0}). Likmi izvēlies katrā raundā pirms dalīšanas.
+569	🍺 Versija ar alkoholu: spēlējam uz malkiem. Maini Iestatījumos.
+570	Katra spēlētāja likme
+571	Uzvara: ×2. Blackjack: ×2,5. Neizšķirts: atmaksāts. Zaudējums: zaudē likmi.
+572	Raundu skaits
+573	Spēlēt solo
+574	Sākt · {0} {0|one:spēlētājs|other:spēlētāji}
+575	210 kāršu kava: 4 kavas, tostarp 32 īpašās kārtis (pa 2 no katra Kalpa, Dāmas, Karaļa un Dūža) un 2 nolādētas BLACKOUT kārtis, kopā 34 īpašās kārtis. Īpašās kārtis nonāk tikai starp katra spēlētāja pirmajām 2 kārtīm. Spējas darbojas raunda beigās.
+576	Skatīt 17 īpašās kārtis (×2)
+577	Katrā raundā izlozēts īpašs noteikums no 26. Raundi turpinās bez ierobežojuma.
+578	Skatīt 26 noteikumus
+579	Klasiskais blackjack
+580	Iestatījumi
+581	Noklusējuma likme (nosaka saimnieks)
+582	Maksimālā likme: {0} malki. 20 sekundes lēmumam katrā gājienā.
+583	Solo · {0}
+584	Tu spēlē ar savām monētām: {0}
+585	{0} {0|one:spēlētājs|other:spēlētāji}
+586	Mainīt
+587	🍺 Tikai ar alkoholu
+588	🪙 Tavas monētas spēlē
+589	No 1 līdz 6 spēlētājiem
+590	🥤 Var arī bez alkohola
+591	Izvēlies režīmu
+592	Populārākais
+593	Traks noteikums katrā raundā. 26 noteikumi atklāšanai.
+594	No 2 līdz 6 spēlētājiem
+595	Malki
+596	Iesākumam
+597	KLASISKĀ
+598	Īsts blackjack, raundu skaits pēc izvēles.
+599	34 kārtis ar spējām iejauktas kavā. Uzmanies no nolādētajām kārtīm.
+600	Tavs profils, līmenis {0}
+601	Blackjack ballītēm ar draugiem
+602	Kur spēlēt
+603	Šajā telefonā
+604	Tiešsaistē
+605	{0} · mainīt
+606	Virtuālas monētas, nekādas īstas naudas. Pārmērīga alkohola lietošana kaitē veselībai, dzer ar mēru.
+607	Tu
+608	Spēlētāja {0} vārds
+609	Noņemt: {0}
+611	+ Pievienot spēlētāju
+612	Tu esi 1. spēlētājs ar sava profila vārdu. Pievieno līdz 5 draugiem: saraksta secība ir spēles secība pie galda.
+613	PARTY spēlē ar alkoholu. Maini Iestatījumos, lai to spēlētu.
+614	BLACKOUT spēlē ar alkoholu. Maini Iestatījumos, lai to spēlētu.
+615	Tava piekļuve neļauj spēlēt tiešsaistē. Palūdz BLACKOUT īpašniekam līdzstrādnieka piekļuvi.
+616	Tiešsaistes spēle šim kontam šeit nav pieejama.
+617	Šajā lapā atvērts pārāk daudz istabu. Mēģini vēlreiz pēc brīža.
+618	Pašlaik nevar savienoties. Mēģini vēlreiz pēc brīža.
+619	Saimnieks
+620	Istabas kodā ir 4 rakstzīmes.
+621	Ievadi savu vārdu, lai pievienotos.
+622	Saimnieks aizvēra istabu.
+623	Istaba ar kodu {0} nav atrasta. Pārbaudi kodu un vai saimniekam ir atvērts BLACKOUT.
+624	{0} zog kārti…
+625	Kārta: {0}, savā telefonā.
+626	Gaidām saimnieku…
+627	Iziet
+628	Tiešsaistē · {0}
+629	Atvienots
+630	Tu · līm. {0}
+631	Līm. {0}
+632	Uzaicināt draugu
+633	Uzaicināt
+634	Brīvs
+635	Traks noteikums katru raundu
+636	Īsts blackjack
+637	34 kārtis ar spējām
+638	malki
+639	malks
+640	Režīms
+641	Spēles režīms
+642	1 noteikums raundā
+643	Raundi: {0}
+644	franču
+645	amerikāņu
+646	Saimnieka iestatījumi
+647	{0} {1} uz roku
+648	Noteikumi: {0}
+649	↗ Kopīgot saiti
+650	⧉ Kopēt
+651	🌍 Publiska istaba
+652	🔒 Privāta istaba
+653	Redzama publiskajās spēlēs
+654	Tikai ar kodu vai saiti
+655	Gaidām spēlētājus…
+656	Sākt · spēlētāji: {0}
+657	Gaidām, kad saimnieks sāks spēli
+658	Istaba
+659	Istabas kods
+660	Kods {0}
+661	✓ Uzaicināts
+662	Tev vēl nav draugu. Pievieno viņus cilnē Social vai nosūti viņiem istabas saiti.
+663	Nosūti istabas kodu draugiem: viņi izvēlas “Tiešsaistē”, tad “Pievienoties”.
+664	Tavi draugi
+665	Uzaicināt draugus
+666	Vai kopīgo istabu
+667	⧉ Kopēt kodu
+668	Atcelt
+669	Istaba {0}
+670	Savienojas…
+671	Meklējam istabu {0}. Turi šo lapu atvērtu.
+672	Izveidot istabu
+673	Tu saņem kodu kopīgošanai
+674	Pievienoties
+675	Ar saimnieka kodu
+676	Katrs spēlē savā telefonā · līdz 6 spēlētājiem istabā
+677	Pievienojies atvērtai spēlei
+678	Atver publisku spēli
+679	{0} no 6
+680	Pašlaik nav atvērtu spēļu.
+681	Sāc “Ātro spēli”: citi spēlētāji varēs pievienoties.
+682	Ātrā spēle
+683	Tiešsaistē: {0}
+684	Publiskās spēles
+685	Atvērtas: {0}
+686	Publiska istaba atvērta: citi spēlētāji var pievienoties
+687	Tavs vārds
+688	Režīmu un likmi izvēlēsies istabā.
+689	Veido…
+690	Izveidot istabu
+691	Pievienoties istabai
+692	Tiešsaistes spēle šeit nav pieejama. Atver BLACKOUT claude.ai, pieslēdzies savam kontam.
+693	Šo režīmu spēlē ar alkoholu. Maini Iestatījumos.
+694	Kods nokopēts
+695	Kods: {0}
+696	Jauniņais
+697	Pastāvīgais viesis
+698	Ballētājs
+699	Noskaņojuma radītājs
+700	Ballītes balsts
+701	Galda karalis/karaliene
+702	21 meistars
+703	BLACKOUT leģenda
+704	Spēle
+705	Nospēlētās spēles
+706	Nospēlētie raundi
+707	Uzvarētājs
+708	Uzvarētās rokas
+709	Blackjack!
+710	Pārāk alkatīgs
+711	Uzvarētās dubultotās rokas
+712	Izslāpis
+713	Izdzertie malki
+714	Dāsns
+715	Tiešsaistes ballētājs
+716	Tiešsaistes spēles
+717	Ballītes karalis
+718	Nospēlētās PARTY spēles
+719	Nospēlētās BLACKOUT spēles
+720	Paku atvērējs
+721	Atvērtās pakas
+722	Kolekcionārs
+723	Piederošās muguras, galdauti un foni
+724	Pilnas kavas
+725	Pilnas kāršu kavas
+726	Dekorators
+727	Piederošie lietotnes foni
+728	Līmenis
+729	Konta līmenis
+730	Mazs brīnums
+731	Uzvari roku ar 5 vai vairāk kārtīm
+732	Izdzīvotājs
+733	Uzvari BLACKOUT raundu ar nolādēto kārti rokā
+734	Dubultais Blackjack
+735	Iegūsti 21 ar 2 kārtīm abās rokās pēc sadalīšanas
+736	Ceļojums apkārt pasaulei
+737	Ieraugi visus 26 PARTY noteikumus
+738	Neaizskaramais
+739	Nospēlē 10 raundus pēc kārtas, nezaudējot nevienu roku
+740	Draugu banda
+741	Nospēlē tiešsaistes spēli ar 6 spēlētājiem
+742	Sudrabs
+743	Zelts
+744	Platīns
+745	{0} {1} · +{2} monētas{3}
+746	Fons Trofeja atbloķēts
+747	Medaļas: {0}. Ekskluzīvais fons ir tavā kolekcijā
+748	Sasniegumi
+749	Atbloķēti sasniegumi: {0}!
+750	Tavas vecās spēles skaitās · +{0} monētas
+751	{0} · +2000 monētas + 1 paka dāvanā
+752	Īpašs sasniegums
+753	Sasniegums atbloķēts · {0}
+754	Izvēlies attēlu (foto, ekrānuzņēmumu…).
+755	Profila attēls atjaunināts
+756	Šo foto nevar saglabāt šajā telefonā.
+757	Attēlu neizdevās nolasīt. Mēģini citu foto.
+758	Tava iesauka
+759	Mainīt iesauku
+760	Mainīt foto
+761	Pievienot foto
+762	Mainīt
+763	Foto
+764	Noņemt
+765	Krāsa {0}
+766	Maksimālais līmenis
+767	+ Ballītes paka
+768	līdz līmenim {0} ·
+769	🎁 Paka
+770	👑 Tituls
+771	Zaudētās rokas
+772	Laimētās monētas
+773	Avatāra krāsa
+774	+{0} XP par raundu · +{1} par uzvarētu roku · +{2} par Blackjack
+775	Statistika
+776	🍺 Ar
+777	🥤 Bez
+778	spēles
+779	uzvaras
+780	blackjack
+781	Tituli
+782	Tu tūlīt izrakstīsies. Tavs progress paliek saglabāts kontā: to atgūsi, kad pieslēgsies atkal. Šis telefons sāks ar jaunu profilu.
+783	Izrakstīties
+784	Pieslēdzies kā
+785	Tavs progress ir saglabāts kontā. Pieslēdzies ar to pašu e-pastu citā telefonā, lai to atrastu.
+786	Tavs pašreizējais profils, monētas un kolekcija tiks piesaistīti šim kontam.
+787	Šajā kontā saglabātais progress aizstās šī telefona progresu.
+788	Uzgaidi…
+789	Izveidot manu kontu
+790	Pieslēgties
+791	tu@email.lv
+792	E-pasts
+793	Parole (min. 6 rakstzīmes)
+794	Parole
+795	Pagaidām tavs progress ir piesaistīts šim telefonam. Izveido kontu ar savu e-pastu, lai to atrastu jebkurā telefonā.
+796	Izveidot kontu
+797	Man jau ir konts
+798	Mans konts
+799	Nepareizs e-pasts vai parole.
+800	Konts ar šo e-pastu jau pastāv: izvēlies “Man jau ir konts”.
+801	Pārāk īsa parole: vismaz 6 rakstzīmes.
+802	Nederīga e-pasta adrese.
+803	Serveris pieprasa apstiprinājumu e-pastā: Supabase jāizslēdz “Confirm email”.
+804	Pārāk daudz mēģinājumu: mēģini vēlreiz pēc dažām minūtēm.
+805	Pašlaik nevar savienoties. Pārbaudi interneta savienojumu.
+806	Izrakstījies. Šis telefons sāk ar jaunu profilu.
+807	Konts izveidots! Tavs progress tagad piesaistīts {0}.
+808	Pieslēdzies! Laipni lūdzam atpakaļ, {0}.
+809	Nepilnīgs kods: koda sākums ir bojāts.
+810	Nepilnīgs kods: beigās trūkst {0} {0|one:rakstzīmes|other:rakstzīmju}. Nokopē visu kodu vēlreiz.
+811	Šajā kodā nav BLACKOUT konta.
+812	Kods kopējot sabojājās. Nokopē to vēlreiz pilnībā.
+813	Vecs nepilnīgs kods. Otrā ierīcē vēlreiz atver spēli un atkal nospied “Sūtīt manu kontu”, lai saņemtu jaunu, īsāku kodu.
+814	Tas nav BLACKOUT kods. Tam jāsākas ar “BLK2:”.
+815	Lai atrastu savu profilu, monētas un kolekciju citā telefonā vai starp lietotni un claude.ai.
+816	Sūtīt manu kontu
+817	Atjaunot kontu
+818	Veido kodu…
+819	1. Nokopē šo kodu. 2. Otrā ierīcē atver Profilu, “Atjaunot kontu”, un ielīmē to. Profila attēls netiek pārnests.
+820	Tava konta kods
+821	Kopēt kodu
+822	Atrasts konts: {0}
+823	Līmenis {0} · {1} monētas
+824	Tas aizstās šī telefona profilu ({0}).
+825	Aizstāt
+826	Atjaunot
+827	Ielīmē šeit kodu, kas nokopēts otrā ierīcē (Profils, “Sūtīt manu kontu”).
+828	Ielīmējamais kods
+829	Pārnest manu kontu
+830	Šajā ierīcē kodu izveidot nevar.
+831	Kods nokopēts. Ielīmē to otrā ierīcē.
+832	Automātiskā kopēšana šeit nedarbojas: ilgi turi kodu, “Atlasīt visu”, tad “Kopēt”.
+833	Konts atjaunots! Laipni lūdzam atpakaļ, {0}.
+834	Fons Trofeja atbloķēts 🏆
+835	Ekskluzīvs fons “Trofeja” par {0} medaļām
+836	Medaļas: {0} no {2}
+837	Visi
+838	Īpašie
+839	Jāatbloķē
+840	Gatavs ✓
+841	+{0} monētas{1}
+842	Atbloķēts ✓
+843	{0} / {1} redzēti noteikumi
+844	Vēl ne
+845	Īpašs
+846	+2000 monētas + paka
+847	← Profils
+848	Drauga kods izskatās šādi: ABCD-1234.
+849	Nav spēlētāja ar šo kodu.
+850	Tas ir tavs paša kods 😄
+851	Jūs jau esat draugi.
+852	Pieprasījums jau nosūtīts, gaida atbildi.
+853	Šo spēlētāju nevar pievienot.
+854	Lēnām! Mazliet pagaidi, pirms sūti vēl ziņas.
+855	Social serverī vēl nav ieslēgts.
+856	Pašlaik nevar savienoties.
+857	Spēlē {0}
+858	Istabā
+859	🎲 {0} aicina tevi spēlēt
+860	Vakar
+861	{0}
+862	{0}
+863	Redzēts {0}
+864	Bezsaistē
+865	Draugi
+866	Ziņas
+867	Izveido kontu
+868	Lai pievienotu draugus un tērzētu, vajag kontu ar tavu e-pastu: draugi tevi atradīs jebkurā telefonā.
+869	Izveidot manu kontu (Profils)
+870	Social nav pieejams
+871	Mēģināt vēlreiz
+872	Līm. {0} · grib tevi pievienot
+873	Saņemtie pieprasījumi · {0}
+874	{0} · Līm. {1}
+875	Rakstīt: {0}
+876	Tev vēl nav draugu: kopīgo savu kodu vai ievadi drauga kodu.
+877	Pieprasījums nosūtīts
+878	Gaida · {0}
+879	Bloķēts
+880	Atbloķēt
+881	Bloķētie · {0}
+882	Tavs drauga kods
+883	Kopīgot
+884	Drauga kods (piem. ABCD-1234)
+885	Drauga kods
+886	Draugi · {0}
+887	Tu:
+888	🎲 Uzaicinājums · istaba {0}
+889	Nav ziņu
+890	Atver draugu sarakstu un pieskaries 💬, lai uzrakstītu draugam.
+891	🍺 Izslāpušie
+892	🎁 Dāsnie
+893	Kurš no taviem draugiem izdzēris visvairāk
+894	Kurš no taviem draugiem izdalījis visvairāk
+895	Labākie laimesti bez alkohola draugu vidū
+896	Vēl nav draugu
+897	Pievieno draugus cilnē Draugi, lai salīdzinātos.
+898	🎲 Uzaicināt
+899	⋯ Opcijas
+900	uzvarētās rokas
+901	Viņa stils
+902	Viņa skaistākie priekšmeti
+903	Kolekcija: {0} no {1} priekšmetiem
+904	{0} jāatver lietotne vēlreiz, lai šeit parādītos viss profils.
+905	← Draugi
+906	Līmenis {0} · {1}
+907	💬 Rakstīt
+908	Tu uzaicināji
+909	{0} tevi aicina
+910	· {0}/6 spēlētāji
+911	Pievienoties istabai {0}
+912	🎲 Uzaicinājums spēlēt
+913	{0} istabā {1}{2}
+914	· Izlasīts
+915	🎲 Uzaicināt manā istabā
+916	Noņemt no draugiem
+917	Bloķēt
+918	Ziņot
+919	Jūs esat draugi: sasveicinies 👋
+920	Sūtīt {0}
+921	Atpakaļ
+922	Opcijas
+923	Uzraksti ziņu…
+924	Ziņa
+925	Sūtīt
+926	Pievieno mani BLACKOUT 🃏 Mans drauga kods: {0} https://lecureurl-max.github.io/blackout/
+927	Kods nokopēts: ielīmē to ziņā draugam.
+928	Tavs kods: {0}
+929	Tagad tu esi draugos ar: {0}!
+930	Pieprasījums nosūtīts: {0}.
+931	Jauns draugs pievienots!
+932	Vēlreiz pieskaries “Noņemt no draugiem”, lai apstiprinātu.
+933	Vēlreiz pieskaries “Bloķēt”, lai apstiprinātu: viņš vairs nevarēs tev rakstīt.
+934	Spēlētājs bloķēts.
+935	Ziņots no sarunas
+936	Paldies, par spēlētāju ziņots.
+937	Vispirms izveido tiešsaistes istabu, tad no tās uzaicini draugus.
+938	Uzaicinājums nosūtīts!
+939	Tu jau esi istabā.
+940	Pievienojies manai BLACKOUT spēlei 🃏 (istaba {0}): {1}
+941	Saite nokopēta: ielīmē to ziņā
+942	Istabas kods: {0}
+943	Uzvari 3 rokas
+944	Uzvari 6 rokas
+945	Iegūsti Blackjack
+946	Nospēlē 10 raundus
+947	Nospēlē BLACKOUT spēli
+948	Nospēlē PARTY spēli
+949	Nospēlē tiešsaistes spēli
+950	Izdali 10 malkus
+951	Atver paku
+952	Uzvari dubultotu roku
+953	Pārbaudi veiksmi: pārsniedz 21 divreiz
+954	Laimē 200 monētas blackjack
+955	Laimē 1000 monētas blackjack
+956	Uzvari 3 rokas bez alkohola
+957	Uzvari 6 rokas bez alkohola
+958	Iegūsti Blackjack bez alkohola
+959	Nospēlē spēli bez alkohola
+960	Nospēlē 3 spēles bez alkohola
+961	Nospēlē 10 raundus bez alkohola
+962	Saņemami: {0}
+963	Dienas izaicinājumi · {0}/3
+964	{0} 🔥 Sērija: {1} d.
+965	✓ Saņemts
+966	Dienas dāvana saņemta. Atgriezies rīt, lai turpinātu sēriju!
+967	Saņemt dienas dāvanu
+968	Ballītes paka saņemta ✓
+969	Ballītes paka dāvanā, kad saņemti visi 3
+970	Pieslēgšanās dāvana · 🔥 {0} d. pēc kārtas
+971	Bonuss: visi 3 izaicinājumi
+972	Izaicinājumi mainās katru dienu pusnaktī. Ja izlaid dienu, sērija sākas no 1.
+973	🔥 Diena {0}: +{1} monētas{2}
+974	🎯 Izaicinājums izpildīts: +{0} monētas
+975	🎁 Visi 3 izaicinājumi izpildīti: Ballītes paka dāvanā!
+976	Kā vēlies spēlēt?
+977	Kā tu spēlē?
+978	Jebkurā brīdī vari mainīt Iestatījumos.
+979	Ar alkoholu
+980	Ballītes spēle: dzer un dala malkus. PARTY, BLACKOUT un Klasiskā. Tikai pieaugušajiem, dzer ar mēru.
+981	Bez alkohola
+982	Blackjack uz punktiem, visiem: laimē punktus, zaudē tos, kāp reitingā bez alkohola.
+983	+{0} līmeņi spēles laikā
+984	Jauns tituls: {0}
+985	Ballītes pakas dāvanā: {0}
+986	Ballītes paka dāvanā
+987	Jauns līmenis
+988	Spēles beigas · jauns līmenis
+989	Līmenis {0}
+990	Super
+991	Profils atjaunots no tava konta
+992	+100 000 000 monētas un visas kolekcijas atbloķētas
+993	Pievienotas +100 000 monētas
+994	Tavs rezultāts netiek sūtīts: tava piekļuve BLACKOUT ir tikai lasīšanai. Palūdz īpašniekam līdzstrādnieka piekļuvi.
+995	Reitings pašlaik ir pilns.
+996	Tavu rezultātu neizdevās nosūtīt. Tas tiks nosūtīts nākamajā raundā.
+997	Dāsnākie
+998	{0} d. {1} st.
+999	+ pakas: {0}
+1000	🏆 Nedēļas top 3 balvas
+1001	Atiestatīšana pirmdien · vēl {0}
+1002	Nedēļas reitings · {0}
+1003	{0}. vieta šonedēļ!
+1004	+{0} monētas un pakas dāvanā: {1}
+1005	monēta
+1006	Izslāpušie
+1007	Vairs tikai viena vieta līdz pjedestālam
+1008	{0} {1} līdz pjedestālam
+1009	Tava vieta
+1010	Vēl nav reitingā
+1011	Tev jāiekļūst top 100
+1012	· tu
+1013	Līm. {0}{1}
+1014	🌍 Pasaule
+1015	👥 Draugu vidū
+1016	Nedēļa
+1017	Visu laiku
+1018	Reitings nav pieejams
+1019	Tiešsaistes reitings šeit nav pieejams. Atver BLACKOUT claude.ai, pieslēdzies savam kontam.
+1020	Savienojas ar reitingu…
+1021	Reitings pašlaik neatbild. Mēģini vēlāk.
+1022	Ielādē reitingu…
+1023	Reitingā vēl neviena nav
+1024	Nospēlē raundu, lai parādītos reitingā.
+1025	Reitings var nebūt aktuāls.
+1026	Izdzertie malki kopš sākuma
+1027	Blackjack laimētās monētas, atņemot zaudējumus
+1028	· beidzas pēc {0}
+1029	Skatīt roku: {0}
+1030	spēlē
+1031	Apgriezta spēles secība (02. noteikums)
+1032	Izdomātie noteikumi: {0}
+1033	Noteikums {0}
+1034	ŅEMT
+1035	Kārta: {0}…
+1036	Tava roka pabeigta.
+1037	Spēlē: {0}
+1038	Visi ir spēlējuši
+1039	Raunds beidzies
+1040	DĪLERIS ŅEM LĪDZ 17
+1041	Pārējie spēlētāji
+1042	Ieslēgta
+1043	Izslēgta
+1044	Mūzikas skaļums
+1045	Ieslēgti
+1046	Izslēgti
+1047	Skaņa
+1048	Fona mūzika
+1049	Skaņas efekti
+1050	Pārbaudīt skaņu
+1051	Nav skaņas? Pagriez telefonu skaļāk. iPhone izslēdz arī kluso režīmu (slēdzis sānā).
+1052	Nevar savienoties. Pārbaudi interneta savienojumu un mēģini vēlreiz.
+1053	Lai atrastu savu profilu, monētas un kolekciju citā telefonā.
+1054	Reitingam vajag interneta savienojumu. Mēģini vēlreiz, kad būsi tiešsaistē.
+1055	neviens nevarēja saņemt
+1056	spēlētājs
+1057	3 nejauši priekšmeti.
+1058	šī paka
+1059	punkti uz roku
+1060	punkts uz roku
+1061	+ 1 paka dāvanā
+1062	un paka dāvanā
+1063	monētas
+1064	ņem kārts
+1065	stāj
+1066	foni
+1067	fons
+1068	kārtis
+1069	priekšmeti
+1070	raundi
+1071	raunds
+1072	punkti
+1073	punkts
+1074	foto
+1075	vakar
+1076	Izdomātie noteikumi (aizmirsts = 3 malki)
+1077	Parasts blackjack, bet 34 kārtīm ir spēja: pa 2 eksemplāriem no katras no 17 īpašajām kārtīm. Spēja pieder spēlētājam, kuram kārts ir rokā raunda beigās. Dīlera īpašajām kārtīm nav ietekmes. Sods = malki, kas nāk no spējas. Īpašās kārtis nonāk tikai starp spēlētāju pirmajām 2 kārtīm, nekad ņemot un nekad pie dīlera. Vienā rokā nevar būt Dāma (aizsardzība) un Kalps (uzbrukums).
+1078	{0}, īpašā kārts {1}
+1079	VIP kārtis
+1080	VIP priekšmeti
+1081	Kārtis
+1082	Priekšmeti
+1083	{0} un {1}
