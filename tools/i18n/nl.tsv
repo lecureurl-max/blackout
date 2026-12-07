@@ -1,0 +1,1082 @@
+1	Speler {0}
+2	Taal
+3	Speler 1
+4	Speler 2
+5	Speler 3
+6	{0} {0|one:punt|other:punten}
+7	{0} {0|one:slok|other:slokken}
+8	{0}{1} {1|one:punt|other:punten}
+9	We spelen om punten: winst +je inzet, Blackjack +het dubbele, verlies −je inzet. De hoogste score wint het spel.
+10	We spelen om slokken: verlies je, dan drink je je inzet, win je, dan deel je hem uit.
+11	Spelversie
+12	🍺 Met alcohol
+13	🥤 Zonder alcohol
+14	Niet kijken
+15	Je eerste kaart is verborgen voor jou. De anderen kunnen hem zien. Speel zonder hem te kennen.
+16	De omkering
+17	De speelvolgorde is omgedraaid tot deze regel terugkomt en hem weer goed zet.
+18	Volgorde vanaf nu omgedraaid
+19	Volgorde weer normaal
+20	Bonuskaart
+21	Een speler krijgt een persoonlijke bonuskaart. Hij mag hem aannemen of weigeren.
+22	Bonuskaart voor {0}
+23	De dealer beslist
+24	De dealer kiest Kaart of Passen voor een willekeurige speler. Onder 17 neemt hij een kaart.
+25	Betrokken speler: {0}
+26	Gedeelde kaart
+27	Alle spelers krijgen dezelfde tweede kaart.
+28	De ruil
+29	Twee spelers ruilen hun handen zonder te weten wat erin zit.
+30	Ruil: {0}
+31	Maar één kaart
+32	Elke speler mag maar één extra kaart nemen.
+33	Het doelwit
+34	Als een andere speler de dealer verslaat, drinkt het doelwit 5 slokken.
+35	Doelwit: {0}
+36	Dubbel of niets
+37	Elke speler moet zijn inzet verdubbelen. Verloren: dubbel drinken. Gewonnen: dubbel uitdelen.
+38	Spiegel
+39	Elke speler moet de eerste actie van de vorige speler nadoen: Kaart of Passen.
+40	De uitdaging
+41	De gelote speler moet de dealer verslaan. Lukt het niet: 10 slokken.
+42	Uitgedaagd: {0}
+43	Het duel
+44	Twee spelers nemen het tegen elkaar op. De winnaar verzint een regel die geldt tot het einde van het spel. Wie hem vergeet: 3 slokken.
+45	Duel: {0} tegen {1}
+46	De koning / koningin van de tafel
+47	De beste speler van de ronde wordt koning of koningin: immuun voor uitgedeelde slokken, niet voor straffen. De heerschappij duurt tot deze regel terugkomt.
+48	Huidige koning/koningin: {0}
+49	De diefstal
+50	De dieven kiezen een slachtoffer, bekijken een van zijn kaarten en ruilen die met een van de hunne.
+51	Dieven
+52	Dief
+53	De verrassing
+54	Er wordt een geheim getal tussen 5 en 21 getrokken. Exact totaal van je eerste twee kaarten: 8 slokken om uit te delen. Eén punt ernaast: 3.
+55	De buurman
+56	Je wint: je linkerbuur (de volgende speler) drinkt 3 slokken. Je verliest: je drinkt 1 slok. Gelijkspel: niets.
+57	De joker
+58	Twee spelers krijgen een Joker: één keer per ronde mogen ze een getrokken kaart schrappen.
+59	Jokers: {0}
+60	Het pact
+61	Twee spelers vormen een team. Als ze allebei de dealer verslaan: elk 4 slokken om uit te delen.
+62	Pact: {0}
+63	De jager
+64	De jager kiest een doelwit. Jager wint: het doelwit drinkt 3 slokken. Jager verliest: hij drinkt zelf 3 slokken.
+65	Jager: {0}
+66	De laatste hoop
+67	De aangewezen speler wint: alle slokken van de ronde vervallen. Hij verliest: ze worden verdubbeld.
+68	Laatste hoop: {0}
+69	De revanche
+70	Elke speler kiest een tegenstander. De resultaten worden vergeleken: de verliezer drinkt 3 slokken.
+71	De verborgen speler
+72	De kaarten van de verborgen speler zijn onzichtbaar voor de anderen. Wed op zijn winst of verlies. Goed gewed: 2 om uit te delen. Fout: 2 om te drinken.
+73	Verborgen speler: {0}
+74	Het aftellen
+75	5 seconden om Kaart of Passen te kiezen. Tijd voorbij: automatisch Passen.
+76	De rivaal
+77	Hoogste score zonder over 21 te gaan. De verliezer drinkt 4 slokken. Gelijkspel: niets.
+78	Rivalen: {0}
+79	Het geluk van de dealer
+80	De dealer krijgt een extra verborgen kaart, die aan het einde van de ronde wordt onthuld en bij zijn totaal wordt opgeteld.
+81	De overbuur
+82	Een speler kiest een tegenstander. Alleen de eerste twee kaarten tellen. De verliezer drinkt 3 slokken.
+83	Kiest een tegenstander: {0}
+84	{0} en {1} hebben hun handen geruild.
+85	De dealer heeft Blackjack.
+86	{0}: deze hand is verloren
+87	Perfecte hand!
+88	Precies 21!
+89	Hand klaar
+90	Doorgaan
+91	voor de volgende speler
+92	Dubbel of niets: inzet verhoogd naar {0}.
+93	Joker gebruikt: de laatste kaart is geschrapt.
+94	Kaart
+95	Passen
+96	De dealer heeft beslist: {0} ({1}).
+97	(hand {0})
+98	Hand gewonnen
+99	Hand verloren
+100	Blackjack: inzet verdubbeld{0}
+101	Hand gewonnen{0}
+102	Hand verloren{0}
+103	Bust{0}
+104	Uitdaging mislukt
+105	Verrassing: exact totaal ({0})
+106	Verrassing: één punt ernaast ({0})
+107	Buurman van {0}
+108	De buurman: hand verloren
+109	Pact gelukt
+110	Gejaagd door {0}
+111	Jager mis
+112	Revanche verloren
+113	Goed gewed op de verborgen speler
+114	Fout gewed op de verborgen speler
+115	Rivaal verslagen
+116	Overbuur
+117	Laatste hoop: slokken vervallen
+118	Laatste hoop: slokken verdubbeld
+119	Tijd voorbij: automatische keuze.
+120	Verborgen kaart
+121	BLACKOUT-kaart, telt als 3
+122	, speciale kaart {0}
+123	{0} · Bust
+124	Gewonnen
+125	Verloren
+126	Gelijkspel
+127	Klassiek
+128	KONING/KONINGIN
+129	Muziek uit
+130	Muziek weer aan
+131	Stoppen?
+132	Ronde {0}/{1}
+133	Keuze gemaakt: {0}
+134	Wachten op de keuze…
+135	Jij bent de jager, kies je doelwit:
+136	{0}, kies je doelwit:
+137	{0} kiest een doelwit.
+138	Kies je tegenstander:
+139	{0}, kies je tegenstander:
+140	{0} kiest een tegenstander.
+141	Je speelt tegen:
+142	{0} speelt tegen:
+143	Je wedt dat {0}:
+144	{0} wedt dat {1}:
+145	{0} plaatst een weddenschap.
+146	Wint
+147	Verliest
+148	· 2e en laatste keer
+149	Begrepen
+150	Maak jullie keuzes
+151	Nieuwe regel · ronde {0}{1}
+152	Regel {0} · geloot
+153	Volgorde omgedraaid
+154	Minder
+155	Meer
+156	{0} in het spel · {1} gedronken, {2} uitgedeeld sinds het begin
+157	Je hebt minstens {0} munten nodig om in te zetten. Verdien ze met de dagelijkse uitdagingen en de levels.
+158	Spel beëindigen
+159	Geen fiches meer: 500 bijladen
+160	All-in
+161	Wissen
+162	Inzet
+163	Inzetten in slokken (bepaald door de host)
+164	Je inzet in munten · ronde {0}/{1}
+165	Plaats jullie inzetten
+166	Winst: ×2 · Blackjack: ×2,5 · Gelijkspel: terug · Verlies: inzet kwijt. Maximale inzet {0} munten.
+167	Maak de keuzes van de regel voordat je deelt.
+168	munten
+169	Zet minstens {0} {1} in.
+170	Delen
+171	Hand {0}
+172	Inzet {0}
+173	Bust! Je Joker kan deze kaart schrappen.
+174	Joker gebruiken
+175	Aannemen
+176	Nemen
+177	Weigeren
+178	De dealer beslist voor jou
+179	Dubbel of niets: je inzet wordt automatisch verdubbeld ({0}).
+180	Joker: laatste kaart schrappen
+181	Spiegel: je moet {0}, net als de vorige speler.
+182	Maar één extra kaart toegestaan.
+183	Verdubbelen
+184	Splitsen
+185	{0} (bust)
+186	Je bonuskaart
+187	Daarmee zou je hand worden
+188	. Neem hem of weiger hem.
+189	Jouw beurt,
+190	Nog {0} {1}
+191	Je hebt deze ronde een Joker.
+192	om te beslissen
+193	De diefstal:
+194	Je hand
+195	Kies je slachtoffer:
+196	Tik op een kaart om hem te bekijken.
+197	Tik op een van je kaarten om hem met deze te ruilen.
+198	Hand van {0}
+199	zijn {0}
+200	zijn slok
+201	heeft {0} in het geheim uitgedeeld
+202	{0} deelt {1} in het geheim uit
+203	Geef de telefoon aan {0}. De anderen kijken niet!
+204	In het geheim uitdelen
+205	heeft uitgedeeld: {0}
+206	deelt zijn {0} uit…
+207	: niemand kan slokken krijgen.
+208	Nog {0}
+209	Alles verdeeld
+210	Eén slok minder voor {0}
+211	Eén slok meer voor {0}
+212	{0} deelt {1} uit
+213	Verdeling bevestigen
+214	{0} is koning/koningin: kan geen uitgedeelde slokken krijgen.
+215	{0} wordt beschermd door de vrouw: kan geen uitgedeelde slokken krijgen.
+216	Gewonnen slokken uitdelen
+217	In het geheim gekregen slokken
+218	Niemand weet wie hem zijn slokken gaf: iedereen ziet alleen hoeveel hij er kreeg.
+219	Iedereen ziet wie hem slokken geeft.
+220	Verdeling van de slokken
+221	Zichtbaar
+222	Geheim
+223	Van {0}
+224	Uitdaging
+225	Als je wint, drinkt een gekozen speler 10 slokken.
+226	Gif
+227	Hoe het ook afloopt, een gekozen speler drinkt 3 slokken.
+228	Vampier
+229	Als je wint, drinkt een gekozen speler ook jouw inzet.
+230	Hinderlaag
+231	Als je wint, drinkt elke speler die de ronde verloor 3 slokken extra.
+232	Vrouw ♠
+233	Schrapt je verloren inzet en een straf van 10 slokken of meer van deze ronde.
+234	Vrouw ♥
+235	Haalt aan het einde van de ronde 5 slokken weg.
+236	Vrouw ♦
+237	Schrapt je verloren inzet en stuurt de eerste straf van deze ronde terug naar de afzender.
+238	Vrouw ♣
+239	Schrapt je verloren inzet en de eerste straf van deze ronde, daarna geef je een speler 5 slokken.
+240	Heer ♠
+241	Bij verlies: +10 slokken.
+242	Heer ♥
+243	Verdubbelt de slokken die je deze ronde moet drinken.
+244	Heer ♦
+245	Bij verlies drinkt een gekozen speler 5 slokken.
+246	Heer ♣
+247	Bij verlies: jij drinkt 10 slokken en een gekozen speler 5.
+248	Als je Blackjack hebt en wint, drinken twee gekozen spelers elk 10 slokken.
+249	Wonder
+250	Als je wint, drink je deze ronde geen enkele slok.
+251	Koning van het bord
+252	Als je wint, drinkt een gekozen speler 10 slokken bij zijn volgende verlies.
+253	Chaos
+254	Als je wint, drinken alle andere spelers 5 slokken.
+255	Vervloekte kaart, telt als 3. Als je verliest: 20 slokken.
+256	Boer · aanval
+257	Vrouw · verdediging
+258	Heer · straf
+259	Aas · legendarisch
+260	Vervloekte kaart
+261	Vervloekt: +{0} bij je volgende verlies
+262	{0}: geschrapt door de Aas ♥ (Wonder)
+263	{0}: teruggestuurd door je Vrouw ♦
+264	{0} (teruggestuurd door de Vrouw ♦ van {1})
+265	{0}: geschrapt door je Vrouw ♦
+266	{0}: geschrapt door je Vrouw ♣
+267	Tegenaanval van de Vrouw ♣
+268	{0}: geschrapt door je Vrouw ♠
+269	{0}: beschermt tegen de volgende straf van deze ronde
+270	Vloek van de Aas ♦
+271	Heer ♠: verlies
+272	BLACKOUT-kaart: verlies
+273	Heer ♣: verlies
+274	Heer ♣ van {0}
+275	Heer ♦ van {0}
+276	Uitdaging van de Boer ♦ van {0}
+277	Gif van de Boer ♠ van {0}
+278	Vampier van de Boer ♥ van {0}
+279	Hinderlaag van de Boer ♣ van {0}
+280	Chaos van de Aas ♣ van {0}
+281	Blackjack van de Aas ♠ van {0}
+282	Koning van het bord van {0}
+283	{0}: je verloren inzet is geschrapt
+284	Aas ♥ Wonder: geen slok deze ronde
+285	Vrouw ♥: 5 slokken eraf
+286	Heer ♥: slokken verdubbeld
+287	Vervloekt door de Aas ♦ van {0}: +10 bij je volgende verlies
+288	Vloek van 10
+289	× {0} spelers
+290	kiest een doelwit ({0})…
+291	{0} spelers
+292	{0}: kies {1}.
+293	Bevestigen
+294	Te gebruiken krachten
+295	Geheim getal:
+296	wordt koning/koningin: immuun voor uitgedeelde slokken tot regel 13 terugkomt.
+297	{0} wint het duel en verzint een regel voor de rest van het spel.
+298	Bijv.: verboden om „kaart” te zeggen
+299	Toevoegen
+300	Duel gelijk: geen nieuwe regel.
+301	voor je level
+302	{0} is koning/koningin: immuun voor uitgedeelde slokken. Straffen gelden wel.
+303	De dealer
+304	gaat bust
+305	Resultaten
+306	Niets deze ronde
+307	Drink {0}
+308	Deel {0} uit
+309	Drinkt
+310	Schrapt
+311	Deelt uit
+312	· score {0}
+313	· {0} gedronken · {1} uitgedeeld
+314	{0} {0|one:overwinning|other:overwinningen} · {2} blackjack{3} · {4} bust{5}{6}
+315	Klaar
+316	De dealer heeft Blackjack!
+317	De dealer heeft 21!
+318	De dealer krijgt in het begin maar één kaart en trekt de 2e na de spelers. Verdubbelen alleen op 9, 10 of 11. Heeft de dealer Blackjack, dan zijn verdubbelde inzetten helemaal verloren.
+319	De dealer krijgt 2 kaarten, waarvan één gesloten. Heeft hij meteen Blackjack, dan laat hij die direct zien en eindigt de ronde. Verdubbelen op elke 2 kaarten.
+320	Blackjackregels
+321	Amerikaans
+322	Frans
+323	Delen
+324	De kaarten liggen op tafel. Bekijk het deel en start dan de ronde.
+325	Ronde spelen
+326	Blackjack van de dealer
+327	De dealer heeft 21
+328	De dealer speelt…
+329	De resultaten komen eraan…
+330	Hij trekt tot minstens 17.
+331	Sluiten
+332	Geef de telefoon aan
+333	Ik ben het, ik speel
+334	Spelers
+335	Dealer
+336	Zijn gelukskaart wordt aan het einde onthuld.
+337	Hij trekt tot minstens 17.{0}
+338	Bekijk het overzicht van het spel
+339	Inzetten wijzigen
+340	Volgende ronde
+341	+ gelukskaart
+342	Spelers aan tafel
+343	Jij mag stelen.
+344	Iemand
+345	{0} gaf je {1} {1|one:slok|other:slokken}
+346	Geheime verdeling
+347	Uitgedeelde slokken
+348	Gewoon
+349	Episch
+350	Legendarisch
+351	Kaartruggen
+352	Kaartcollecties
+353	App-achtergrond
+354	Roze neon
+355	Lagune
+356	Sterrennacht
+357	Dambord
+358	Goud
+359	Neon
+360	Holografisch
+361	Lava
+362	Dageraad
+363	Obsidiaan
+364	Diamant
+365	Casinogroen
+366	Nachtblauw
+367	Bordeaux
+368	Neonpaars
+369	Luipaard
+370	Melkweg
+371	Koningsblauw
+372	Zand
+373	Robijn
+374	Leisteen
+375	Carbon
+376	Marmer
+377	Golven
+378	Neoncircuit
+379	Ivoor
+380	Nacht
+381	Munt
+382	Perzik
+383	Lavendel
+384	Lucht
+385	Grand cru
+386	Feest
+387	Neon Club
+388	Casino Royal
+389	Noorderlicht
+390	Dansfeest
+391	Tropische nacht
+392	Hyperruimte
+393	Vuurwerk
+394	Afgrond
+395	Vuurvliegjes
+396	Kersenbloesem
+397	Neonharten
+398	Trofee
+399	Feestpack
+400	VIP-kaartenpack
+401	5 verzamelkaarten, met meer kans op Episch en Legendarisch.
+402	VIP-objectenpack
+403	5 kaartruggen of tafelkleden, met meer kans op Episch en Legendarisch.
+404	Collectiepack
+405	5 losse verzamelkaarten, uit de 54 van elk spel.
+406	Achtergrondpack
+407	1 geanimeerde app-achtergrond, die het decor van het hele spel verandert.
+408	harten
+409	klaveren
+410	Aas
+411	Boer
+412	Vrouw
+413	Heer
+414	Joker {0}
+415	{1} {0}
+416	{0} {0|one:nieuwtje|other:nieuwtjes}
+417	{0} {0|one:beloning|other:beloningen} op te halen
+418	Nieuw in de winkel
+419	deze {0} packs
+420	Je mist {0} munten voor {1}. Speel rondes om ze te verdienen.
+421	{0} van {1}
+422	Kaartspellen
+423	Achtergronden
+424	Jouw stijl
+425	van de collectie
+426	{0} / {1} objecten
+427	Een spel wordt ontgrendeld als je alle 54 kaarten hebt (52 + 2 jokers). Verzamelde kaarten:
+428	Nieuw
+429	Uitgerust
+430	Uitrusten
+431	Met 50 prestatiemedailles
+432	In het Achtergrondpack
+433	Alleen in packs
+434	Packs of dagaanbieding
+435	Collectie
+436	Packs openen
+437	Nog
+438	{0|one:kaart|other:kaarten} te vinden
+439	Kaarten verbergen
+440	Bekijk de {0} kaarten
+441	Basisspel, altijd beschikbaar
+442	(min. {0} spelers)
+443	Elke PARTY-ronde wordt een van deze regels geloot. Hij komt bovenop de klassieke blackjackregels.
+444	Regels
+445	{0} packs
+446	Dagaanbiedingen
+447	Nog {0} u {1}
+448	🎁 {0} gratis openen
+449	{0} gratis
+450	Openen{0}
+451	Aantal packs
+452	geanimeerde achtergrond
+453	{0} % Legendarisch
+454	Om je spellen af te maken
+455	Ruggen, tafelkleden of kaarten
+456	★ Uitgelicht pack
+457	Kansen per object
+458	Feest / Collectie
+459	Dubbel in munten
+460	Alle details
+461	In het Feestpack heeft elk object 1 kans op 2 om een verzamelkaart te zijn. VIP-kaarten geeft alleen kaarten, VIP-objecten alleen kaartruggen en tafelkleden. Het Achtergrondpack geeft alleen app-achtergronden (Zeldzaam 50 %, Episch 40 %, Legendarisch 10 %). Het spel van de kaart wordt geloot uit de collecties van zijn zeldzaamheid: {0}. Dubbele kaart: +{1} tot +{2} munten. Een object dat je al hebt, wordt omgezet in munten. Alles is puur cosmetisch: geen voordeel in het spel.
+462	Al van jou
+463	Ruggen
+464	Nieuwe aanbiedingen over {0} u {1}
+465	4 objecten te koop, elke dag andere. Legendarische vind je alleen in packs.
+466	Nog {0} {0|one:kaart|other:kaarten} om dit spel te ontgrendelen
+467	Kaarten bekijken
+468	Elk spel wordt ontgrendeld als je alle 54 kaarten hebt: 52 kaarten en 2 jokers. Je krijgt de kaarten één voor één in packs.
+469	Kopen · {0}
+470	Spel compleet!
+471	Dubbel · +{0}
+472	Nieuw · {0}/{1}
+473	Spel {0}
+474	Dubbel · +{0} munten
+475	Nieuw!
+476	Collectie compleet: het spel {0} is ontgrendeld!
+477	Pack wordt geopend
+478	Saldo: {0}
+479	← Terug
+480	Winkel
+481	Verdien munten door levels te stijgen: elk level levert munten op, en elke 5 levels krijg je een gratis Feestpack. Virtuele munten, geen echt geld.
+482	Je mist {0} munten voor „{1}”.
+483	{0}{1} munten
+484	{0} {0|one:ronde|other:rondes} gespeeld in Klassiek zonder alcohol. Saldo: {3} munten.
+485	🏆 {0} wint!
+486	{0} rondes gespeeld in Klassiek zonder alcohol, met {1} punten.
+487	Beste score
+488	De gelukkigste
+489	Blackjackkoning
+490	Jouw overzicht
+491	Klassement (meeste punten eerst)
+492	Munten
+493	Punten
+494	Opnieuw spelen
+495	Opnieuw spelen met dezelfde spelers
+496	Einde van het spel
+497	{0} rondes
+498	Speler
+499	Winst
+500	Terug naar het menu
+501	Alle regels zijn 2 keer voorbijgekomen.
+502	De dorstigste
+503	slok gedronken
+504	slokken gedronken
+505	De gulste
+506	slok uitgedeeld
+507	slokken uitgedeeld
+508	Bustkampioen
+509	Overzicht van de avond
+510	{0} rondes gespeeld in modus {1}.{2}
+511	Klassement (minst gedronken slokken eerst)
+512	Gedronken
+513	Uitged.
+514	Spelen
+515	Klassement
+516	Profiel
+517	Navigatie
+518	Het doel
+519	Een hand maken die dichter bij 21 ligt dan die van de dealer, zonder over 21 te gaan. Elke speler speelt tegen de dealer, niet tegen de andere spelers.
+520	De waarde van de kaarten
+521	2 tot 10
+522	: hun waarde.
+523	Boer, Vrouw, Heer
+524	: 11, of 1 als je met 11 over 21 zou gaan. Een hand met „7/17” kan nog allebei waard zijn.
+525	Het verloop van een ronde
+526	Elke speler zet slokken in.
+527	Iedereen krijgt 2 open kaarten. Met Amerikaanse regels krijgt de dealer er 2, waarvan één gesloten. Met Franse regels krijgt hij er maar één en trekt hij de 2e na de spelers.
+528	Elke speler is om de beurt aan zet. Hij heeft 20 seconden om te beslissen, anders past hij automatisch.
+529	De dealer draait zijn gesloten kaart om en trekt tot hij minstens 17 heeft. Bij 17 of meer stopt hij.
+530	Elke hand wordt vergeleken met die van de dealer.
+531	De acties
+532	: nog een kaart nemen. Je mag zo vaak trekken als je wilt.
+533	: je hand houden en je beurt beëindigen.
+534	: alleen met 2 kaarten (met Franse regels bij een totaal van 9, 10 of 11). De inzet verdubbelt, je krijgt precies één kaart en je beurt eindigt.
+535	: met 2 kaarten van dezelfde waarde. Ze worden 2 handen, elk met de begininzet. Maar één keer splitsen per ronde. Twee gesplitste azen krijgen elk één kaart en stoppen dan.
+536	De resultaten
+537	: een aas en een kaart van 10 als eerste 2 kaarten. Verslaat alles behalve een Blackjack van de dealer. Na splitsen is 21 geen Blackjack.
+538	: over 21 gaan. De hand is meteen verloren, ook als de dealer daarna bust gaat.
+539	: dichter bij 21 dan de dealer, of de dealer gaat over 21.
+540	: de dealer zit dichter bij 21.
+541	: hetzelfde totaal als de dealer.
+542	Amerikaanse regels: als de open kaart van de dealer een aas is of 10 waard is en hij Blackjack heeft, laat hij die meteen zien en eindigt de ronde.
+543	Franse regels: pas aan het einde weet je of de dealer Blackjack heeft. Zo ja, dan zijn verdubbelde of gesplitste inzetten helemaal verloren.
+544	Amerikaans of Frans
+545	: gesloten kaart van de dealer, Blackjack-controle, verdubbelen op elke 2 kaarten.
+546	: maar één kaart voor de dealer in het begin, verdubbelen alleen bij een totaal van 9, 10 of 11.
+547	De host kiest bij het starten van het spel.
+548	De slokken
+549	Verloren of bust
+550	Je drinkt je inzet
+551	Je deelt je inzet uit
+552	Je deelt het dubbele uit
+553	Niets
+554	Verdubbelde hand
+555	Alles telt dubbel
+556	Inzet van 1 tot {0} slokken, bepaald door de host. De kaarten komen uit een schoen van {1} spellen van 52 kaarten, opnieuw geschud als er minder dan een kwart over is.
+557	BLACKOUT (een unieke 3)
+558	(tijdelijke kracht)
+559	Boeren · aanval
+560	Vrouwen · verdediging (geldig in de ronde waarin je ze hebt)
+561	Heren · straf
+562	Azen · legendarisch
+563	slokken per hand
+564	slok per hand
+565	Verloren: je drinkt je inzet. Gewonnen: je deelt hem uit. Blackjack: je deelt het dubbele uit. Gelijkspel: niets.
+566	Dagelijkse uitdagingen
+567	Laden…
+568	🥤 Zonder alcohol: je speelt alleen met je echte munten ({0}). Je kiest je inzet elke ronde, vóór het delen.
+569	🍺 Versie met alcohol: we spelen om slokken. Wijzig dit in de Instellingen.
+570	Inzet van elke speler
+571	Winst: ×2. Blackjack: ×2,5. Gelijkspel: terug. Verlies: je inzet is weg.
+572	Aantal rondes
+573	Solo spelen
+574	Starten · {0} {0|one:speler|other:spelers}
+575	Stapel van 210 kaarten: 4 spellen, met 32 speciale kaarten (2 exemplaren van elke Boer, Vrouw, Heer en Aas) en 2 vervloekte BLACKOUT-kaarten, dus 34 speciale kaarten. Speciale kaarten vallen alleen bij de eerste 2 kaarten van elke speler. De krachten werken aan het einde van de ronde.
+576	Bekijk de 17 speciale kaarten (×2)
+577	Elke ronde een willekeurig geloot speciale regel, uit 26. De rondes gaan door zonder limiet.
+578	Bekijk de 26 regels
+579	Klassiek blackjack
+580	Instellingen
+581	Standaardinzet (bepaald door de host)
+582	Maximale inzet: {0} slokken. 20 seconden bedenktijd per beurt.
+583	Solo · {0}
+584	Je speelt met je munten: {0}
+585	{0} {0|one:speler|other:spelers}
+586	Wijzigen
+587	🍺 Alleen met alcohol
+588	🪙 Jouw munten in het spel
+589	1 tot 6 spelers
+590	🥤 Ook zonder alcohol
+591	Kies je modus
+592	Meest gespeeld
+593	Elke ronde een gekke regel. 26 regels om te ontdekken.
+594	2 tot 6 spelers
+595	Slokken
+596	Om te beginnen
+597	KLASSIEK
+598	Echt blackjack, aantal rondes naar keuze.
+599	34 krachtkaarten in de stapel. Pas op voor de vervloekte kaarten.
+600	Je profiel, level {0}
+601	Het blackjack voor avondjes met vrienden
+602	Waar spelen
+603	Op deze telefoon
+604	Online
+605	{0} · wijzigen
+606	Virtuele munten, geen echt geld. Alcoholmisbruik schaadt de gezondheid, drink met mate.
+607	Jij
+608	Naam van speler {0}
+609	{0} verwijderen
+611	+ Speler toevoegen
+612	Jij bent speler 1, met de naam van je profiel. Voeg tot 5 vrienden toe: de volgorde van de lijst is de speelvolgorde aan tafel.
+613	PARTY wordt met alcohol gespeeld. Wijzig dit in de Instellingen om het te spelen.
+614	BLACKOUT wordt met alcohol gespeeld. Wijzig dit in de Instellingen om het te spelen.
+615	Met jouw toegang kun je niet online spelen. Vraag de eigenaar van BLACKOUT om bijdragerstoegang.
+616	Online spelen is hier niet beschikbaar voor dit account.
+617	Te veel kamers open op deze pagina. Probeer het zo opnieuw.
+618	Verbinden lukt nu niet. Probeer het zo opnieuw.
+619	Host
+620	De kamercode heeft 4 tekens.
+621	Vul je voornaam in om mee te doen.
+622	De host heeft de kamer gesloten.
+623	Geen kamer gevonden met code {0}. Controleer de code en of de host BLACKOUT open heeft.
+624	{0} steelt een kaart…
+625	{0} is aan de beurt, op zijn eigen telefoon.
+626	Wachten op de host…
+627	Verlaten
+628	Online · {0}
+629	Verbinding verbroken
+630	Jij · lvl {0}
+631	Lvl {0}
+632	Vriend uitnodigen
+633	Uitnodigen
+634	Vrij
+635	Elke ronde een gekke regel
+636	Echt blackjack
+637	34 krachtkaarten
+638	slokken
+639	slok
+640	Modus
+641	Spelmodus
+642	1 regel per ronde
+643	{0} {0|one:ronde|other:rondes}
+644	Franse
+645	Amerikaanse
+646	Instellingen van de host
+647	{0} {1} per hand
+648	{0} regels
+649	↗ Link delen
+650	⧉ Kopiëren
+651	🌍 Openbare kamer
+652	🔒 Privékamer
+653	Zichtbaar bij de openbare spellen
+654	Alleen met de code of de link
+655	Wachten op spelers…
+656	Starten · {0} spelers
+657	Wachten tot de host het spel start
+658	Kamer
+659	Kamercode
+660	Code {0}
+661	✓ Uitgenodigd
+662	Je hebt nog geen vrienden. Voeg ze toe in het tabblad Social, of stuur ze de link van de kamer.
+663	Stuur de kamercode naar je vrienden: ze kiezen „Online” en dan „Meedoen”.
+664	Je vrienden
+665	Vrienden uitnodigen
+666	Of deel de kamer
+667	⧉ Code kopiëren
+668	Annuleren
+669	Kamer {0}
+670	Verbinden…
+671	Kamer {0} wordt gezocht. Houd deze pagina open.
+672	Kamer maken
+673	Je krijgt een code om te delen
+674	Meedoen
+675	Met de code van de host
+676	Iedereen speelt op zijn eigen telefoon · tot 6 spelers per kamer
+677	Doe mee aan een open spel
+678	Open een openbaar spel
+679	{0} van 6
+680	Op dit moment geen open spellen.
+681	Start een „Snel spel”: andere spelers kunnen dan meedoen.
+682	Snel spel
+683	{0} online
+684	Openbare spellen
+685	{0} open
+686	Openbare kamer open: spelers kunnen nu meedoen
+687	Je voornaam
+688	Je kiest de modus en de inzet in de kamer.
+689	Bezig…
+690	Kamer maken
+691	Kamer binnengaan
+692	Online spelen is hier niet beschikbaar. Open BLACKOUT in claude.ai, ingelogd met je account.
+693	Deze modus wordt met alcohol gespeeld. Wijzig dit in de Instellingen.
+694	Code gekopieerd
+695	Code: {0}
+696	Groentje
+697	Vaste klant
+698	Feestbeest
+699	Sfeermaker
+700	Steunpilaar van het feest
+701	Koning/koningin van de tafel
+702	Meester van de 21
+703	BLACKOUT-legende
+704	Spel
+705	Gespeelde spellen
+706	Gespeelde rondes
+707	Winnaar
+708	Gewonnen handen
+709	Blackjack!
+710	Te gulzig
+711	Gewonnen verdubbelde handen
+712	Dorstig
+713	Gedronken slokken
+714	Gul
+715	Online feestbeest
+716	Online spellen
+717	Koning van het feest
+718	Gespeelde PARTY-spellen
+719	Gespeelde BLACKOUT-spellen
+720	Packopener
+721	Geopende packs
+722	Verzamelaar
+723	Ruggen, tafelkleden en achtergronden in bezit
+724	Complete spellen
+725	Complete kaartspellen
+726	Decorateur
+727	App-achtergronden in bezit
+728	Level
+729	Accountlevel
+730	Klein wonder
+731	Win een hand met 5 kaarten of meer
+732	Overlever
+733	Win een BLACKOUT-ronde met de vervloekte kaart in je hand
+734	Dubbele Blackjack
+735	Haal 21 met 2 kaarten op beide handen na een Split
+736	Wereldreis
+737	Zie alle 26 PARTY-regels voorbijkomen
+738	Onaantastbaar
+739	Speel 10 rondes op rij zonder een hand te verliezen
+740	Vriendengroep
+741	Speel een online spel met 6 spelers
+742	Zilver
+743	Goud
+744	Platina
+745	{0} {1} · +{2} munten{3}
+746	Trofee-achtergrond ontgrendeld
+747	{0} medailles: de exclusieve achtergrond zit in je collectie
+748	Prestaties
+749	{0} prestaties ontgrendeld!
+750	Je oude spellen tellen mee · +{0} munten
+751	{0} · +2.000 munten + 1 gratis pack
+752	Speciale prestatie
+753	Prestatie ontgrendeld · {0}
+754	Kies een afbeelding (foto, screenshot…).
+755	Profielfoto bijgewerkt
+756	Kan deze foto niet opslaan op deze telefoon.
+757	Deze afbeelding kon niet worden gelezen. Probeer een andere foto.
+758	Je bijnaam
+759	Bijnaam wijzigen
+760	Foto wijzigen
+761	Foto toevoegen
+762	Wijzigen
+763	Foto
+764	Verwijderen
+765	Kleur {0}
+766	Maximaal level
+767	+ Feestpack
+768	voor level {0} ·
+769	🎁 Pack
+770	👑 Titel
+771	Verloren handen
+772	Gewonnen munten
+773	Avatarkleur
+774	+{0} XP per ronde · +{1} per gewonnen hand · +{2} per Blackjack
+775	Statistieken
+776	🍺 Met
+777	🥤 Zonder
+778	spellen
+779	overwinningen
+780	blackjacks
+781	Titels
+782	Je gaat uitloggen. Je voortgang blijft bewaard in je account: je krijgt hem terug als je weer inlogt. Deze telefoon begint met een nieuw profiel.
+783	Uitloggen
+784	Ingelogd met
+785	Je voortgang is bewaard in je account. Log op een andere telefoon in met hetzelfde e-mailadres om hem terug te vinden.
+786	Je huidige profiel, munten en collectie worden aan dit account gekoppeld.
+787	De voortgang in dit account vervangt die op deze telefoon.
+788	Even geduld…
+789	Mijn account maken
+790	Inloggen
+791	jij@email.nl
+792	E-mail
+793	Wachtwoord (min. 6 tekens)
+794	Wachtwoord
+795	Je voortgang is nu nog aan deze telefoon gekoppeld. Maak een account met je e-mailadres om hem op elke telefoon terug te vinden.
+796	Account maken
+797	Ik heb al een account
+798	Mijn account
+799	E-mail of wachtwoord onjuist.
+800	Er bestaat al een account met dit e-mailadres: kies „Ik heb al een account”.
+801	Wachtwoord te kort: minimaal 6 tekens.
+802	Ongeldig e-mailadres.
+803	De server vraagt om bevestiging per e-mail: „Confirm email” moet uit staan in Supabase.
+804	Te veel pogingen: probeer het over een paar minuten opnieuw.
+805	Verbinden lukt nu niet. Controleer je internetverbinding.
+806	Uitgelogd. Deze telefoon begint met een nieuw profiel.
+807	Account gemaakt! Je voortgang is nu gekoppeld aan {0}.
+808	Ingelogd! Welkom terug, {0}.
+809	Onvolledige code: het begin van de code is beschadigd.
+810	Onvolledige code: er {0|one:ontbreekt|other:ontbreken} {0} {0|one:teken|other:tekens} aan het einde. Kopieer de hele code opnieuw.
+811	Deze code bevat geen BLACKOUT-account.
+812	Code beschadigd bij het kopiëren. Kopieer hem opnieuw helemaal.
+813	Oude onvolledige code. Open op het andere apparaat het spel opnieuw en doe nog eens „Mijn account versturen” voor een nieuwe, kortere code.
+814	Dit is geen BLACKOUT-code. Hij moet beginnen met „BLK2:”.
+815	Om je profiel, munten en collectie terug te vinden op een andere telefoon, of tussen de app en claude.ai.
+816	Mijn account versturen
+817	Account herstellen
+818	Code wordt gemaakt…
+819	1. Kopieer deze code. 2. Ga op het andere apparaat naar Profiel, „Account herstellen”, en plak hem. De profielfoto wordt niet overgezet.
+820	Code van je account
+821	Code kopiëren
+822	Account gevonden: {0}
+823	Level {0} · {1} munten
+824	Het vervangt het profiel op deze telefoon ({0}).
+825	Vervangen
+826	Herstellen
+827	Plak hier de code die je op je andere apparaat hebt gekopieerd (Profiel, „Mijn account versturen”).
+828	Code om te plakken
+829	Mijn account overzetten
+830	Kan de code niet maken op dit apparaat.
+831	Code gekopieerd. Plak hem op je andere apparaat.
+832	Automatisch kopiëren lukt hier niet: houd de code ingedrukt, „Alles selecteren”, dan „Kopiëren”.
+833	Account hersteld! Welkom terug, {0}.
+834	Trofee-achtergrond ontgrendeld 🏆
+835	Exclusieve achtergrond „Trofee” bij {0} medailles
+836	{0} van {2} {2|one:medaille|other:medailles}
+837	Alle
+838	Speciaal
+839	Te ontgrendelen
+840	Klaar ✓
+841	+{0} munten{1}
+842	Ontgrendeld ✓
+843	{0} / {1} regels gezien
+844	Nog niet
+845	Speciaal
+846	+2.000 munten + pack
+847	← Profiel
+848	Een vriendcode ziet eruit als ABCD-1234.
+849	Geen speler met deze code.
+850	Dat is je eigen code 😄
+851	Jullie zijn al vrienden.
+852	Verzoek al verstuurd, wachten op antwoord.
+853	Kan deze speler niet toevoegen.
+854	Rustig aan! Wacht even voordat je meer berichten stuurt.
+855	Social is nog niet ingeschakeld op de server.
+856	Verbinden lukt nu niet.
+857	In een spel {0}
+858	In een kamer
+859	🎲 {0} nodigt je uit om te spelen
+860	Gisteren
+861	om {0}
+862	op {0}
+863	Gezien {0}
+864	Offline
+865	Vrienden
+866	Berichten
+867	Maak je account
+868	Om vrienden toe te voegen en te chatten heb je een account met je e-mailadres nodig: je vrienden vinden je op elke telefoon.
+869	Mijn account maken (Profiel)
+870	Social niet beschikbaar
+871	Opnieuw proberen
+872	Lvl {0} · wil je toevoegen
+873	Ontvangen verzoeken · {0}
+874	{0} · Lvl {1}
+875	{0} een bericht sturen
+876	Nog geen vrienden: deel je code of typ die van een vriend in.
+877	Verzoek verstuurd
+878	In afwachting · {0}
+879	Geblokkeerd
+880	Deblokkeren
+881	Geblokkeerd · {0}
+882	Je vriendcode
+883	Delen
+884	Code van een vriend (bijv. ABCD-1234)
+885	Vriendcode
+886	Vrienden · {0}
+887	Jij:
+888	🎲 Uitnodiging · kamer {0}
+889	Geen berichten
+890	Open de vriendenlijst en tik op 💬 om een vriend een bericht te sturen.
+891	🍺 Dorstigen
+892	🎁 Gulle gevers
+893	Wie van je vrienden het meest heeft gedronken
+894	Wie van je vrienden het meest heeft uitgedeeld
+895	De beste winsten zonder alcohol onder vrienden
+896	Nog geen vrienden
+897	Voeg vrienden toe in het tabblad Vrienden om jullie te vergelijken.
+898	🎲 Uitnodigen
+899	⋯ Opties
+900	gewonnen handen
+901	Zijn stijl
+902	Zijn mooiste objecten
+903	Collectie: {0} van {1} objecten
+904	{0} moet de app opnieuw openen om het volledige profiel hier te tonen.
+905	← Vrienden
+906	Level {0} · {1}
+907	💬 Bericht
+908	Je hebt uitgenodigd
+909	{0} nodigt je uit
+910	· {0}/6 spelers
+911	Kamer {0} binnengaan
+912	🎲 Uitnodiging om te spelen
+913	{0} in een kamer {1}{2}
+914	· Gelezen
+915	🎲 Uitnodigen in mijn kamer
+916	Uit vrienden verwijderen
+917	Blokkeren
+918	Melden
+919	Jullie zijn vrienden: zeg hallo 👋
+920	{0} versturen
+921	Terug
+922	Opties
+923	Schrijf een bericht…
+924	Bericht
+925	Versturen
+926	Voeg me toe op BLACKOUT 🃏 Mijn vriendcode: {0} https://lecureurl-max.github.io/blackout/
+927	Code gekopieerd: plak hem in een bericht aan je vriend.
+928	Je code: {0}
+929	Je bent nu bevriend met {0}!
+930	Verzoek verstuurd naar {0}.
+931	Nieuwe vriend toegevoegd!
+932	Tik nog een keer op „Uit vrienden verwijderen” om te bevestigen.
+933	Tik nog een keer op „Blokkeren” om te bevestigen: diegene kan je dan geen berichten meer sturen.
+934	Speler geblokkeerd.
+935	Gemeld vanuit het gesprek
+936	Bedankt, de speler is gemeld.
+937	Maak eerst een online kamer en nodig dan je vrienden uit vanuit de kamer.
+938	Uitnodiging verstuurd!
+939	Je zit al in een kamer.
+940	Doe mee met mijn BLACKOUT-spel 🃏 (kamer {0}): {1}
+941	Link gekopieerd: plak hem in een bericht
+942	Kamercode: {0}
+943	Win 3 handen
+944	Win 6 handen
+945	Haal een Blackjack
+946	Speel 10 rondes
+947	Speel een BLACKOUT-spel
+948	Speel een PARTY-spel
+949	Speel een online spel
+950	Deel 10 slokken uit
+951	Open een pack
+952	Win een verdubbelde hand
+953	Waag een gokje: ga 2 keer bust
+954	Win 200 munten met blackjack
+955	Win 1.000 munten met blackjack
+956	Win 3 handen zonder alcohol
+957	Win 6 handen zonder alcohol
+958	Haal een Blackjack zonder alcohol
+959	Speel een spel zonder alcohol
+960	Speel 3 spellen zonder alcohol
+961	Speel 10 rondes zonder alcohol
+962	{0} op te halen
+963	Dagelijkse uitdagingen · {0}/3
+964	{0} 🔥 Reeks van {1} {1|one:dag|other:dagen}
+965	✓ Opgehaald
+966	Dagcadeau opgehaald. Kom morgen terug om je reeks voort te zetten!
+967	Dagcadeau ophalen
+968	Feestpack opgehaald ✓
+969	Een gratis Feestpack als alle 3 zijn opgehaald
+970	Inlogcadeau · 🔥 {0} {0|one:dag|other:dagen} op rij
+971	Bonus: alle 3 uitdagingen
+972	De uitdagingen veranderen elke dag om middernacht. Mis je een dag, dan begint je reeks weer bij 1.
+973	🔥 Dag {0}: +{1} munten{2}
+974	🎯 Uitdaging gehaald: +{0} munten
+975	🎁 Alle 3 uitdagingen gehaald: een gratis Feestpack!
+976	Hoe wil je spelen?
+977	Hoe speel jij?
+978	Je kunt dit altijd wijzigen in de Instellingen.
+979	Met alcohol
+980	Het feestspel: je drinkt en deelt slokken uit. PARTY, BLACKOUT en Klassiek. Alleen voor volwassenen, drink met mate.
+981	Zonder alcohol
+982	Blackjack om punten, voor iedereen: win punten, verlies ze, klim in het klassement zonder alcohol.
+983	+{0} levels tijdens het spel
+984	Nieuwe titel: {0}
+985	{0} gratis Feestpacks
+986	Gratis Feestpack
+987	Level omhoog
+988	Einde van het spel · level omhoog
+989	Level {0}
+990	Top
+991	Profiel hersteld vanuit je account
+992	+100.000.000 munten en alle collecties ontgrendeld
+993	+100.000 munten toegevoegd
+994	Je score wordt niet verstuurd: je toegang tot BLACKOUT is alleen-lezen. Vraag de eigenaar om bijdragerstoegang.
+995	Het klassement is nu vol.
+996	Je score kon niet worden verstuurd. Dat gebeurt bij de volgende ronde.
+997	De gulste
+998	{0} d {1} u
+999	+ {0} {0|one:pack|other:packs}
+1000	🏆 Beloningen voor de top 3 van de week
+1001	Reset op maandag · nog {0}
+1002	Weekklassement · {0}
+1003	{0}e van de week!
+1004	+{0} munten en {1} gratis {1|one:pack|other:packs}
+1005	munt
+1006	Dorstigen
+1007	Nog maar één plek van het podium
+1008	{0} {1} van het podium
+1009	Jouw positie
+1010	Nog niet geklasseerd
+1011	Je moet in de top 100 komen
+1012	· jij
+1013	Lvl {0}{1}
+1014	🌍 Wereldwijd
+1015	👥 Onder vrienden
+1016	Week
+1017	Altijd
+1018	Klassement niet beschikbaar
+1019	Het online klassement is hier niet beschikbaar. Open BLACKOUT in claude.ai, ingelogd met je account.
+1020	Verbinden met het klassement…
+1021	Het klassement reageert nu niet. Probeer het later opnieuw.
+1022	Klassement laden…
+1023	Nog niemand geklasseerd
+1024	Speel een ronde om in het klassement te komen.
+1025	Het klassement is misschien niet actueel.
+1026	Gedronken slokken sinds het begin
+1027	Met blackjack gewonnen munten, verliezen afgetrokken
+1028	· eindigt over {0}
+1029	Hand van {0} bekijken
+1030	speelt
+1031	Speelvolgorde omgedraaid (regel 02)
+1032	Verzonnen regels: {0}
+1033	Regel {0}
+1034	KAART
+1035	{0} is aan de beurt…
+1036	Je hand is klaar.
+1037	{0} aan zet
+1038	Iedereen heeft gespeeld
+1039	Ronde voorbij
+1040	DE DEALER TREKT TOT 17
+1041	De andere spelers
+1042	Aan
+1043	Uit
+1044	Muziekvolume
+1045	Aan
+1046	Uit
+1047	Geluid
+1048	Achtergrondmuziek
+1049	Geluidseffecten
+1050	Geluid testen
+1051	Geen geluid? Zet het volume van je telefoon hoger. Op een iPhone zet je ook de stille modus uit (schakelaar aan de zijkant).
+1052	Verbinden lukt niet. Controleer je internetverbinding en probeer het opnieuw.
+1053	Om je profiel, munten en collectie terug te vinden op een andere telefoon.
+1054	Het klassement heeft een internetverbinding nodig. Probeer het opnieuw als je verbonden bent.
+1055	niemand kon krijgen
+1056	een speler
+1057	3 willekeurige objecten.
+1058	dit pack
+1059	punten per hand
+1060	punt per hand
+1061	+ 1 gratis pack
+1062	en een gratis pack
+1063	munten
+1064	een kaart nemen
+1065	passen
+1066	achtergronden
+1067	achtergrond
+1068	kaarten
+1069	objecten
+1070	rondes
+1071	ronde
+1072	punten
+1073	punt
+1074	foto
+1075	gisteren
+1076	Verzonnen regels (vergeten = 3 slokken)
+1077	Gewoon blackjack, maar 34 kaarten hebben een kracht: 2 exemplaren van elk van de 17 speciale kaarten. De kracht hoort bij de speler die de kaart aan het einde van de ronde in zijn hand heeft. Speciale kaarten van de dealer hebben geen effect. Een straf = slokken die uit een kracht komen. Speciale kaarten vallen alleen bij de eerste 2 kaarten van de spelers, nooit bij het trekken en nooit bij de dealer. Je kunt niet tegelijk een Vrouw (verdediging) en een Boer (aanval) in dezelfde hand hebben.
+1078	{0}, speciale kaart {1}
+1079	VIP-kaarten
+1080	VIP-objecten
+1081	Kaarten
+1082	Objecten
+1083	{0} en {1}

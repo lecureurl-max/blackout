@@ -1,0 +1,1082 @@
+1	Jucătorul {0}
+2	Limbă
+3	Jucătorul 1
+4	Jucătorul 2
+5	Jucătorul 3
+6	{0} {0|one:punct|few:puncte|other:de puncte}
+7	{0} {0|one:gură|few:guri|other:de guri}
+8	{0}{1} {1|one:punct|few:puncte|other:de puncte}
+9	Jucăm pe puncte: câștigi +miza ta, Blackjack +dublul, pierzi −miza ta. Cel mai bun scor câștigă partida.
+10	Jucăm pe guri: dacă pierzi, îți bei miza, dacă câștigi, o împarți.
+11	Versiunea jocului
+12	🍺 Cu alcool
+13	🥤 Fără alcool
+14	Interzis să te uiți
+15	Prima ta carte e ascunsă pentru tine. Ceilalți o pot vedea. Joacă fără s-o știi.
+16	Inversarea
+17	Ordinea de joc e inversată până când regula asta revine și o pune la loc.
+18	Ordine inversată de acum
+19	Ordine pusă la loc
+20	Carte bonus
+21	Un jucător primește o carte bonus personală. O poate accepta sau refuza.
+22	Carte bonus pentru {0}
+23	Decide crupierul
+24	Crupierul alege Carte sau Stai în locul unui jucător tras la sorți. Sub 17 cere carte.
+25	Jucător vizat: {0}
+26	Carte comună
+27	Toți jucătorii primesc aceeași a doua carte.
+28	Schimbul
+29	Doi jucători își schimbă mâinile fără să știe ce conțin.
+30	Schimb: {0}
+31	O singură carte
+32	Fiecare jucător poate cere o singură carte în plus.
+33	Ținta
+34	Dacă alt jucător îl bate pe crupier, ținta bea 5 guri.
+35	Ținta: {0}
+36	Dublu sau nimic
+37	Fiecare jucător e obligat să-și dubleze miza. Pierde: bea dublu. Câștigă: împarte dublu.
+38	Oglinda
+39	Fiecare jucător trebuie să repete prima mutare a jucătorului dinainte: Carte sau Stai.
+40	Provocarea
+41	Jucătorul tras la sorți trebuie să-l bată pe crupier. Dacă nu reușește: 10 guri.
+42	Provocat: {0}
+43	Duelul
+44	Doi jucători se înfruntă. Câștigătorul inventează o regulă valabilă până la sfârșitul partidei. Cine o uită: 3 guri.
+45	Duel: {0} contra {1}
+46	Regele / regina mesei
+47	Cel mai bun jucător al rundei devine rege sau regină: imun la gurile împărțite, nu și la penalizări. Domnia durează până revine regula asta.
+48	Rege/Regină acum: {0}
+49	Furtul
+50	Hoții aleg o victimă, se uită la una dintre cărțile ei și o schimbă cu una de-a lor.
+51	Hoți
+52	Hoț
+53	Surpriza
+54	Se trage un număr secret între 5 și 21. Totalul exact al primelor tale două cărți: 8 guri de împărțit. La un punct: 3.
+55	Vecinul
+56	Câștigi: vecinul tău din stânga (jucătorul următor) bea 3 guri. Pierzi: bei 1 gură. Egalitate: nimic.
+57	Jokerul
+58	Doi jucători primesc un Joker: o dată pe rundă pot anula o carte trasă.
+59	Jokeri: {0}
+60	Pactul
+61	Doi jucători fac echipă. Dacă amândoi îl bat pe crupier: câte 4 guri de împărțit fiecare.
+62	Pact: {0}
+63	Vânătorul
+64	Vânătorul alege o țintă. Vânătorul câștigă: ținta bea 3 guri. Vânătorul pierde: bea el 3 guri.
+65	Vânător: {0}
+66	Ultima speranță
+67	Jucătorul desemnat câștigă: toate gurile băute în rundă se anulează. Pierde: se dublează.
+68	Ultima speranță: {0}
+69	Revanșa
+70	Fiecare jucător alege un adversar. Se compară rezultatele: cine pierde bea 3 guri.
+71	Jucătorul ascuns
+72	Cărțile jucătorului ascuns sunt invizibile pentru ceilalți. Pariați pe victoria sau înfrângerea lui. Pariu bun: 2 de împărțit. Greșit: 2 de băut.
+73	Jucător ascuns: {0}
+74	Numărătoarea inversă
+75	5 secunde ca să alegi Carte sau Stai. Timp expirat: Stai automat.
+76	Rivalul
+77	Cel mai bun scor fără să treci de 21. Cine pierde bea 4 guri. Egalitate: nimic.
+78	Rivali: {0}
+79	Norocul crupierului
+80	Crupierul primește o carte ascunsă în plus, dezvăluită la final de rundă și adăugată la totalul lui.
+81	Vecinul din față
+82	Un jucător alege un adversar. Contează doar primele două cărți. Cine pierde bea 3 guri.
+83	Alege un adversar: {0}
+84	{0} și {1} și-au schimbat mâinile.
+85	Crupierul are Blackjack.
+86	{0}: mâna asta e pierdută
+87	Mână perfectă!
+88	Fix 21!
+89	Mână terminată
+90	Continuă
+91	înainte de jucătorul următor
+92	Dublu sau nimic: miza a crescut la {0}.
+93	Joker folosit: ultima carte e anulată.
+94	Carte
+95	Stai
+96	Crupierul a decis: {0} ({1}).
+97	(mâna {0})
+98	Mână câștigată
+99	Mână pierdută
+100	Blackjack: miză dublată{0}
+101	Mână câștigată{0}
+102	Mână pierdută{0}
+103	Peste 21{0}
+104	Provocare ratată
+105	Surpriză: total exact ({0})
+106	Surpriză: la un punct ({0})
+107	Vecinul lui {0}
+108	Vecinul: mână pierdută
+109	Pact reușit
+110	Vânat de {0}
+111	Vânătorul a ratat
+112	Revanșă pierdută
+113	Pariu bun pe jucătorul ascuns
+114	Pariu greșit pe jucătorul ascuns
+115	Rival învins
+116	Vecinul din față
+117	Ultima speranță: guri anulate
+118	Ultima speranță: guri dublate
+119	Timp expirat: decizie automată.
+120	Carte ascunsă
+121	Carte BLACKOUT, valorează 3
+122	, carte specială {0}
+123	{0} · Peste 21
+124	Câștigat
+125	Pierdut
+126	Egalitate
+127	Clasic
+128	REGE/REGINĂ
+129	Oprește muzica
+130	Pornește muzica
+131	Ieși?
+132	Runda {0}/{1}
+133	Alegere făcută: {0}
+134	Se așteaptă alegerea…
+135	Tu ești vânătorul, alege-ți ținta:
+136	{0}, alege-ți ținta:
+137	{0} își alege ținta.
+138	Alege-ți adversarul:
+139	{0}, alege-ți adversarul:
+140	{0} își alege adversarul.
+141	Te înfrunți cu:
+142	{0} se înfruntă cu:
+143	Pariezi că {0}:
+144	{0} pariază că {1}:
+145	{0} își face pariul.
+146	Câștigă
+147	Pierde
+148	· a 2-a și ultima oară
+149	Am înțeles
+150	Faceți-vă alegerile
+151	Regulă nouă · runda {0}{1}
+152	Regula {0} · trasă la sorți
+153	Ordine inversată
+154	Mai puțin
+155	Mai mult
+156	{0} în joc · {1} băute, {2} împărțite de la început
+157	Ai nevoie de cel puțin {0} monede ca să pariezi. Câștigă-le cu provocările zilei și cu nivelurile.
+158	Încheie partida
+159	Fără jetoane: reîncarcă 500
+160	All-in
+161	Șterge
+162	Miză
+163	Mize în guri (stabilite de gazdă)
+164	Miza ta în monede · runda {0}/{1}
+165	Faceți-vă mizele
+166	Câștig: ×2 · Blackjack: ×2,5 · Egalitate: returnată · Pierdere: miză pierdută. Miză maximă {0} monede.
+167	Faceți alegerile regulii înainte de a împărți.
+168	monede
+169	Pariază cel puțin {0} {1}.
+170	Împarte
+171	Mâna {0}
+172	Miză {0}
+173	Peste 21! Jokerul tău poate anula cartea asta.
+174	Folosește Jokerul
+175	Acceptă
+176	Ia-o
+177	Refuză
+178	Crupierul decide pentru tine
+179	Dublu sau nimic: miza ta e dublată automat ({0}).
+180	Joker: anulează ultima carte
+181	Oglinda: trebuie să {0}, ca jucătorul dinainte.
+182	E permisă o singură carte în plus.
+183	Dublează
+184	Împarte
+185	{0} (peste 21)
+186	Cartea ta bonus
+187	Cu ea, mâna ta ar face
+188	. Ia-o sau refuz-o.
+189	E rândul tău,
+190	Mai sunt {0} {1}
+191	Ai un Joker în runda asta.
+192	ca să decizi
+193	Furtul:
+194	Mâna ta
+195	Alege-ți victima:
+196	Atinge o carte ca s-o vezi.
+197	Atinge una dintre cărțile tale ca s-o schimbi cu asta.
+198	Mâna lui {0}
+199	cele {0} ale sale
+200	gura sa
+201	a împărțit în secret {0}
+202	{0} împarte în secret {1}
+203	Dă telefonul lui {0}. Ceilalți nu se uită!
+204	Împarte în secret
+205	a împărțit: {0}
+206	își împarte {0}…
+207	: nimeni nu poate primi guri.
+208	Mai sunt {0}
+209	Totul e împărțit
+210	O gură în minus pentru {0}
+211	O gură în plus pentru {0}
+212	{0} împarte {1}
+213	Confirmă împărțirea
+214	{0} e rege/regină: nu poate primi guri împărțite.
+215	{0} e protejat de Damă: nu poate primi guri împărțite.
+216	Împarte gurile câștigate
+217	Guri primite în secret
+218	Nimeni nu știe cine i-a dat gurile: fiecare vede doar câte a primit.
+219	Fiecare vede cine îi dă guri.
+220	Împărțirea gurilor
+221	Vizibilă
+222	Secretă
+223	De la {0}
+224	Provocare
+225	Dacă câștigi, un jucător ales bea 10 guri.
+226	Otravă
+227	Orice s-ar întâmpla, un jucător ales bea 3 guri.
+228	Vampir
+229	Dacă câștigi, un jucător ales îți bea și miza.
+230	Ambuscadă
+231	Dacă câștigi, fiecare jucător care a pierdut runda bea 3 guri în plus.
+232	Damă ♠
+233	Anulează miza ta pierdută și o penalizare de 10 guri sau mai mult primită în runda asta.
+234	Damă ♥
+235	Scade 5 guri la finalul rundei.
+236	Damă ♦
+237	Anulează miza ta pierdută și trimite prima penalizare primită în runda asta înapoi la cel care a trimis-o.
+238	Damă ♣
+239	Anulează miza ta pierdută și prima penalizare primită în runda asta, apoi dai 5 guri unui jucător.
+240	Rege ♠
+241	Dacă pierzi: +10 guri.
+242	Rege ♥
+243	Dublează gurile pe care trebuie să le bei în runda asta.
+244	Rege ♦
+245	Dacă pierzi, un jucător ales bea 5 guri.
+246	Rege ♣
+247	Dacă pierzi: bei 10 guri și un jucător ales bea 5.
+248	Dacă faci Blackjack și câștigi, doi jucători aleși beau câte 10 guri.
+249	Miracol
+250	Dacă câștigi, nu bei nicio gură în runda asta.
+251	Regele tabelei
+252	Dacă câștigi, un jucător ales va bea 10 guri la următoarea lui înfrângere.
+253	Haos
+254	Dacă câștigi, toți ceilalți jucători beau 5 guri.
+255	Carte blestemată, valorează 3. Dacă pierzi: 20 de guri.
+256	Valet · atac
+257	Damă · apărare
+258	Rege · penalizare
+259	As · legendar
+260	Carte blestemată
+261	Blestemat: +{0} la următoarea înfrângere
+262	{0}: anulat de Asul ♥ (Miracol)
+263	{0}: trimis înapoi de Dama ta ♦
+264	{0} (trimis înapoi de Dama ♦ a lui {1})
+265	{0}: anulat de Dama ta ♦
+266	{0}: anulat de Dama ta ♣
+267	Contraatacul Damei ♣
+268	{0}: anulat de Dama ta ♠
+269	{0}: protejează de următoarea penalizare din runda asta
+270	Blestemul Asului ♦
+271	Rege ♠: înfrângere
+272	Carte BLACKOUT: înfrângere
+273	Rege ♣: înfrângere
+274	Regele ♣ al lui {0}
+275	Regele ♦ al lui {0}
+276	Provocarea Valetului ♦ al lui {0}
+277	Otrava Valetului ♠ al lui {0}
+278	Vampirul Valetului ♥ al lui {0}
+279	Ambuscada Valetului ♣ al lui {0}
+280	Haosul Asului ♣ al lui {0}
+281	Blackjackul Asului ♠ al lui {0}
+282	Regele tabelei al lui {0}
+283	{0}: miza ta pierdută e anulată
+284	As ♥ Miracol: nicio gură în runda asta
+285	Damă ♥: 5 guri scăzute
+286	Rege ♥: guri dublate
+287	Blestemat de Asul ♦ al lui {0}: +10 la următoarea înfrângere
+288	Blestem de 10
+289	× {0} jucători
+290	își alege ținta ({0})…
+291	{0} jucători
+292	{0}: alege {1}.
+293	Confirmă
+294	Puteri de folosit
+295	Număr secret:
+296	devine rege/regină: imun la gurile împărțite până revine regula 13.
+297	{0} câștigă duelul și inventează o regulă pentru restul partidei.
+298	Ex.: interzis să spui „carte”
+299	Adaugă
+300	Duel la egalitate: nicio regulă nouă.
+301	pentru nivelul tău
+302	{0} e rege/regină: imun la gurile împărțite. Penalizările se aplică.
+303	Crupierul
+304	trece de 21
+305	Rezultate
+306	Nimic în runda asta
+307	Bea {0}
+308	Împarte {0}
+309	Bea
+310	Anulează
+311	Împarte
+312	· scor {0}
+313	· {0} băute · {1} împărțite
+314	Victorii: {0} · blackjack: {2} · peste 21: {4}{6}
+315	Gata
+316	Crupierul are Blackjack!
+317	Crupierul face 21!
+318	Crupierul primește o singură carte la început și o trage pe a 2-a după jucători. Dublare doar pe 9, 10 sau 11. Dacă crupierul face Blackjack, mizele dublate se pierd integral.
+319	Crupierul primește 2 cărți, una ascunsă. Dacă are Blackjack din start, îl arată imediat și runda se termină. Dublare pe orice 2 cărți.
+320	Reguli de blackjack
+321	Americane
+322	Franțuzești
+323	Împărțire
+324	Cărțile sunt pe masă. Uitați-vă la mână, apoi porniți runda.
+325	Joacă runda
+326	Blackjackul crupierului
+327	Crupierul face 21
+328	Crupierul joacă…
+329	Vin rezultatele…
+330	Trage până la cel puțin 17.
+331	Închide
+332	Dă telefonul lui
+333	Eu sunt, joc
+334	Jucători
+335	Crupier
+336	Cartea lui norocoasă va fi dezvăluită la final.
+337	Trage până la cel puțin 17.{0}
+338	Vezi bilanțul partidei
+339	Schimbă mizele
+340	Runda următoare
+341	+ carte norocoasă
+342	Jucători la masă
+343	E rândul tău să furi.
+344	Cineva
+345	{0} ți-a dat {1} {1|one:gură|few:guri|other:de guri}
+346	Împărțire secretă
+347	Guri împărțite
+348	Comun
+349	Epic
+350	Legendar
+351	Spate de cărți
+352	Colecții de cărți
+353	Fundal aplicație
+354	Neon roz
+355	Lagună
+356	Miez de noapte înstelat
+357	Tablă de șah
+358	Auriu
+359	Neon
+360	Holografic
+361	Lavă
+362	Auroră
+363	Obsidian
+364	Diamant
+365	Verde cazino
+366	Albastru noapte
+367	Bordo
+368	Violet neon
+369	Leopard
+370	Galaxie
+371	Albastru regal
+372	Nisip
+373	Rubin
+374	Ardezie
+375	Carbon
+376	Marmură
+377	Valuri
+378	Circuit neon
+379	Fildeș
+380	Noapte
+381	Mentă
+382	Piersică
+383	Lavandă
+384	Cer
+385	Grand cru
+386	Petrecere
+387	Neon Club
+388	Casino Royal
+389	Auroră boreală
+390	Bal în aer liber
+391	Noapte tropicală
+392	Hiperspațiu
+393	Artificii
+394	Abisuri
+395	Licurici
+396	Cireși înfloriți
+397	Inimi neon
+398	Trofeu
+399	Pachet Petrecere
+400	Pachet VIP Cărți
+401	5 cărți de colecție, cu șanse mai mari de Epic și Legendar.
+402	Pachet VIP Obiecte
+403	5 spate de cărți sau postavuri, cu șanse mai mari de Epic și Legendar.
+404	Pachet Colecție
+405	5 cărți de colecție la bucată, dintre cele 54 ale fiecărui pachet.
+406	Pachet Fundaluri
+407	1 fundal animat pentru aplicație, care schimbă decorul întregului joc.
+408	inimă roșie
+409	treflă
+410	As
+411	Valet
+412	Damă
+413	Rege
+414	Joker {0}
+415	{0} de {1}
+416	{0} {0|one:noutate|few:noutăți|other:de noutăți}
+417	{0} {0|one:recompensă|few:recompense|other:de recompense} de ridicat
+418	Noutăți în magazin
+419	aceste {0} pachete
+420	Îți lipsesc {0} monede pentru {1}. Joacă runde ca să le câștigi.
+421	{0} din {1}
+422	Pachete de cărți
+423	Fundaluri
+424	Stilul tău
+425	din colecție
+426	{0} / {1} obiecte
+427	Un pachet se deblochează când ai toate cele 54 de cărți ale lui (52 + 2 jokeri). Cărți adunate:
+428	Nou
+429	Echipat
+430	Echipează
+431	Cu 50 de medalii de realizări
+432	În Pachetul Fundaluri
+433	Doar în pachete
+434	Pachete sau oferta zilei
+435	Colecție
+436	Deschide pachete
+437	Încă
+438	{0|one:carte|few:cărți|other:de cărți} de găsit
+439	Ascunde cărțile
+440	Vezi cele {0} cărți
+441	Pachet de bază, mereu disponibil
+442	(min. {0} jucători)
+443	În fiecare rundă PARTY se trage la sorți una dintre regulile astea. Se adaugă la regulile blackjackului clasic.
+444	Reguli
+445	{0} pachete
+446	Ofertele zilei
+447	Încă {0} h {1}
+448	🎁 Deschide {0} gratis
+449	{0} gratis
+450	Deschide{0}
+451	Număr de pachete
+452	fundal animat
+453	{0} % Legendar
+454	Ca să-ți completezi pachetele
+455	Spate, postavuri sau cărți
+456	★ Pachet recomandat
+457	Șanse pe obiect
+458	Petrecere / Colecție
+459	Dublură în monede
+460	Toate detaliile
+461	În Pachetul Petrecere, fiecare obiect are 1 șansă din 2 să fie o carte de colecție. VIP Cărți dă doar cărți, VIP Obiecte doar spate de cărți și postavuri. Pachetul Fundaluri dă doar fundaluri pentru aplicație (Rar 50 %, Epic 40 %, Legendar 10 %). Pachetul cărții e tras dintre colecțiile rarității ei: {0}. Carte dublă: de la +{1} la +{2} monede. Un obiect pe care îl ai deja e transformat în monede. Totul e doar cosmetic: niciun avantaj în joc.
+462	Deja al tău
+463	Spate
+464	Oferte noi în {0} h {1}
+465	4 obiecte la vânzare directă, care se schimbă zilnic. Legendarele se găsesc doar în pachete.
+466	Încă {0} {0|one:carte|few:cărți|other:de cărți} ca să deblochezi pachetul
+467	Vezi cărțile
+468	Fiecare pachet se deblochează când ai toate cele 54 de cărți ale lui: 52 de cărți și 2 jokeri. Cărțile se obțin una câte una în pachete.
+469	Cumpără · {0}
+470	Pachet complet!
+471	Dublură · +{0}
+472	Nouă · {0}/{1}
+473	Pachetul {0}
+474	Dublură · +{0} monede
+475	Nou!
+476	Colecție completă: pachetul {0} e deblocat!
+477	Se deschide pachetul
+478	Sold: {0}
+479	← Înapoi
+480	Magazin
+481	Câștigă monede urcând în nivel: fiecare nivel aduce monede, iar la fiecare 5 niveluri primești un Pachet Petrecere cadou. Monede virtuale, fără bani reali.
+482	Îți lipsesc {0} monede pentru „{1}”.
+483	{0}{1} monede
+484	Runde jucate în Clasic fără alcool: {0}. Sold: {3} monede.
+485	🏆 {0} câștigă!
+486	{0} runde jucate în Clasic fără alcool, cu {1} puncte.
+487	Cel mai bun scor
+488	Cel mai norocos
+489	Regele Blackjackului
+490	Bilanțul tău
+491	Clasament (cele mai multe puncte în frunte)
+492	Monede
+493	Puncte
+494	Joacă din nou
+495	Joacă din nou cu aceiași jucători
+496	Sfârșitul partidei
+497	{0} runde
+498	Jucător
+499	Vict.
+500	Înapoi la meniu
+501	Toate regulile au ieșit de 2 ori.
+502	Cel mai însetat
+503	gură băută
+504	guri băute
+505	Cel mai generos
+506	gură împărțită
+507	guri împărțite
+508	Campionul lui „peste 21”
+509	Bilanțul serii
+510	{0} runde jucate în modul {1}.{2}
+511	Clasament (cele mai puține guri băute în frunte)
+512	Băute
+513	Împărț.
+514	Joacă
+515	Clasament
+516	Profil
+517	Navigare
+518	Scopul
+519	Să faci o mână mai apropiată de 21 decât a crupierului, fără să treci de 21. Fiecare jucător joacă împotriva crupierului, nu împotriva celorlalți jucători.
+520	Valoarea cărților
+521	De la 2 la 10
+522	: valoarea lor.
+523	Valet, Damă, Rege
+524	: 11, sau 1 dacă 11 te-ar duce peste 21. O mână afișată „7/17” poate încă valora una sau alta.
+525	Desfășurarea unei runde
+526	Fiecare jucător pariază guri.
+527	Fiecare primește 2 cărți la vedere. Cu reguli americane, crupierul primește 2, dintre care una ascunsă. Cu reguli franțuzești, primește doar una și o trage pe a 2-a după jucători.
+528	Fiecare jucător joacă pe rând. Are 20 de secunde să decidă, altfel stă automat.
+529	Crupierul își întoarce cartea ascunsă și trage până are cel puțin 17. La 17 sau mai mult se oprește.
+530	Fiecare mână se compară cu a crupierului.
+531	Acțiunile
+532	: iei încă o carte. Poți cere de câte ori vrei.
+533	: îți păstrezi mâna și îți termini tura.
+534	: doar cu 2 cărți (cu reguli franțuzești, la un total de 9, 10 sau 11). Miza se dublează, primești o singură carte și tura se termină.
+535	: cu 2 cărți de aceeași valoare. Devin 2 mâini, fiecare cu miza de start. O singură împărțire pe rundă. Doi ași împărțiți primesc câte o carte, apoi se opresc.
+536	Rezultatele
+537	: un as și o carte de 10 din primele 2 cărți. Bate tot, în afară de un Blackjack al crupierului. După o împărțire, 21 nu e Blackjack.
+538	: treci de 21. Mâna e pierdută imediat, chiar dacă și crupierul trece apoi de 21.
+539	: mai aproape de 21 decât crupierul, sau crupierul trece de 21.
+540	: crupierul e mai aproape de 21.
+541	: același total ca crupierul.
+542	Reguli americane: dacă cartea la vedere a crupierului e un as sau valorează 10 și are Blackjack, îl arată imediat și runda se termină.
+543	Reguli franțuzești: abia la final afli dacă crupierul are Blackjack. Dacă are, mizele dublate sau împărțite se pierd integral.
+544	Americane sau franțuzești
+545	: carte ascunsă a crupierului, verificarea Blackjackului, dublare pe orice 2 cărți.
+546	: o singură carte pentru crupier la început, dublare doar la un total de 9, 10 sau 11.
+547	Gazda alege când pornește partida.
+548	Gurile
+549	Pierdut sau peste 21
+550	Îți bei miza
+551	Îți împarți miza
+552	Împarți dublul
+553	Nimic
+554	Mână dublată
+555	Totul contează dublu
+556	Miză de la 1 la {0} guri, stabilită de gazdă. Cărțile vin dintr-un sabot de {1} pachete de 52 de cărți, reamestecat când rămâne mai puțin de un sfert.
+557	BLACKOUT (un 3 unic)
+558	(putere temporară)
+559	Valeți · atac
+560	Dame · apărare (valabile în runda în care le ai)
+561	Regi · penalizare
+562	Ași · legendari
+563	guri pe mână
+564	gură pe mână
+565	Pierzi: îți bei miza. Câștigi: o împarți. Blackjack: împarți dublul. Egalitate: nimic.
+566	Provocările zilei
+567	Se încarcă…
+568	🥤 Fără alcool: joci singur cu monedele tale reale ({0}). Îți alegi miza la fiecare rundă, înainte de împărțire.
+569	🍺 Versiunea cu alcool: jucăm pe guri. Schimbă în Setări.
+570	Miza fiecărui jucător
+571	Câștig: ×2. Blackjack: ×2,5. Egalitate: returnată. Pierdere: îți pierzi miza.
+572	Număr de runde
+573	Joacă solo
+574	Pornește · {0} {0|one:jucător|few:jucători|other:de jucători}
+575	Pachet de 210 cărți: 4 pachete, cu 32 de cărți speciale (câte 2 din fiecare Valet, Damă, Rege și As) și 2 cărți blestemate BLACKOUT, adică 34 de cărți speciale. Cărțile speciale cad doar în primele 2 cărți ale fiecărui jucător. Puterile se aplică la finalul rundei.
+576	Vezi cele 17 cărți speciale (×2)
+577	O regulă specială trasă la sorți în fiecare rundă, din 26. Rundele se succed fără limită.
+578	Vezi cele 26 de reguli
+579	Blackjack clasic
+580	Setări
+581	Miză implicită (stabilită de gazdă)
+582	Miză maximă: {0} guri. 20 de secunde pentru decizie la fiecare tură.
+583	Solo · {0}
+584	Joci cu monedele tale: {0}
+585	{0} {0|one:jucător|few:jucători|other:de jucători}
+586	Modifică
+587	🍺 Doar cu alcool
+588	🪙 Monedele tale în joc
+589	1–6 jucători
+590	🥤 Și fără alcool
+591	Alege modul
+592	Cel mai jucat
+593	O regulă nebună în fiecare rundă. 26 de reguli de descoperit.
+594	2–6 jucători
+595	Guri
+596	Pentru început
+597	CLASIC
+598	Blackjackul adevărat, cu câte runde vrei.
+599	34 de cărți cu puteri amestecate în pachet. Atenție la cărțile blestemate.
+600	Profilul tău, nivelul {0}
+601	Blackjackul petrecerilor cu prietenii
+602	Unde joci
+603	Pe telefonul ăsta
+604	Online
+605	{0} · schimbă
+606	Monede virtuale, fără bani reali. Consumul excesiv de alcool dăunează sănătății, bea cu moderație.
+607	Tu
+608	Numele jucătorului {0}
+609	Elimină {0}
+611	+ Adaugă un jucător
+612	Tu ești jucătorul 1, cu numele din profil. Adaugă până la 5 prieteni: ordinea din listă e ordinea de joc la masă.
+613	PARTY se joacă cu alcool. Schimbă în Setări ca să-l joci.
+614	BLACKOUT se joacă cu alcool. Schimbă în Setări ca să-l joci.
+615	Accesul tău nu permite jocul online. Cere-i proprietarului BLACKOUT acces de Colaborator.
+616	Jocul online nu e disponibil aici pentru contul ăsta.
+617	Prea multe camere deschise pe pagina asta. Încearcă din nou peste puțin.
+618	Conectare imposibilă acum. Încearcă din nou peste puțin.
+619	Gazdă
+620	Codul camerei are 4 caractere.
+621	Scrie-ți prenumele ca să intri.
+622	Gazda a închis camera.
+623	Nicio cameră găsită cu codul {0}. Verifică codul și dacă gazda are BLACKOUT deschis.
+624	{0} fură o carte…
+625	E rândul lui {0}, pe telefonul lui.
+626	Se așteaptă gazda…
+627	Ieși
+628	Online · {0}
+629	Deconectat
+630	Tu · niv. {0}
+631	Niv. {0}
+632	Invită un prieten
+633	Invită
+634	Liber
+635	O regulă nebună pe rundă
+636	Blackjackul adevărat
+637	34 de cărți cu puteri
+638	guri
+639	gură
+640	Mod
+641	Mod de joc
+642	1 regulă pe rundă
+643	{0} {0|one:rundă|few:runde|other:de runde}
+644	franțuzești
+645	americane
+646	Setările gazdei
+647	{0} {1} pe mână
+648	Reguli {0}
+649	↗ Distribuie linkul
+650	⧉ Copiază
+651	🌍 Cameră publică
+652	🔒 Cameră privată
+653	Vizibilă în partidele publice
+654	Doar cu codul sau linkul
+655	Se așteaptă jucători…
+656	Pornește · {0} jucători
+657	Se așteaptă ca gazda să pornească partida
+658	Cameră
+659	Codul camerei
+660	Cod {0}
+661	✓ Invitat
+662	Nu ai încă prieteni. Adaugă-i în fila Social sau trimite-le linkul camerei.
+663	Trimite codul camerei prietenilor: ei aleg „Online”, apoi „Intră”.
+664	Prietenii tăi
+665	Invită prieteni
+666	Sau distribuie camera
+667	⧉ Copiază codul
+668	Anulează
+669	Camera {0}
+670	Conectare…
+671	Căutăm camera {0}. Ține pagina deschisă.
+672	Creează o cameră
+673	Primești un cod de distribuit
+674	Intră
+675	Cu codul gazdei
+676	Fiecare joacă pe telefonul lui · până la 6 jucători pe cameră
+677	Intră într-o partidă deschisă
+678	Deschide o partidă publică
+679	{0} din 6
+680	Nicio partidă deschisă momentan.
+681	Pornește o „Partidă rapidă”: alți jucători se vor putea alătura.
+682	Partidă rapidă
+683	{0} online
+684	Partide publice
+685	{0} {0|one:deschisă|other:deschise}
+686	Cameră publică deschisă: alți jucători se vor putea alătura
+687	Prenumele tău
+688	Alegi modul și miza în cameră.
+689	Se creează…
+690	Creează camera
+691	Intră într-o cameră
+692	Jocul online nu e disponibil aici. Deschide BLACKOUT în claude.ai, conectat la contul tău.
+693	Modul ăsta se joacă cu alcool. Schimbă în Setări.
+694	Cod copiat
+695	Cod: {0}
+696	Boboc
+697	Obișnuit
+698	Petrecăreț
+699	Animator
+700	Stâlpul petrecerii
+701	Rege/Regină a mesei
+702	Maestrul lui 21
+703	Legenda BLACKOUT
+704	Joc
+705	Partide jucate
+706	Runde jucate
+707	Câștigător
+708	Mâini câștigate
+709	Blackjack!
+710	Prea lacom
+711	Mâini dublate câștigate
+712	Însetat
+713	Guri băute
+714	Generos
+715	Petrecăreț online
+716	Partide online
+717	Regele petrecerii
+718	Partide PARTY jucate
+719	Partide BLACKOUT jucate
+720	Deschizător de pachete
+721	Pachete deschise
+722	Colecționar
+723	Spate, postavuri și fundaluri deținute
+724	Pachete complete
+725	Pachete de cărți complete
+726	Decorator
+727	Fundaluri de aplicație deținute
+728	Nivel
+729	Nivelul contului
+730	Mic miracol
+731	Câștigă o mână cu 5 cărți sau mai multe
+732	Supraviețuitor
+733	Câștigă o rundă BLACKOUT cu cartea blestemată în mână
+734	Blackjack dublu
+735	Fă 21 din 2 cărți pe ambele mâini după un Split
+736	Turul lumii
+737	Vezi trecând toate cele 26 de reguli PARTY
+738	De neatins
+739	Joacă 10 runde la rând fără să pierzi o mână
+740	Gașca de prieteni
+741	Joacă o partidă online cu 6 jucători
+742	Argint
+743	Aur
+744	Platină
+745	{0} {1} · +{2} monede{3}
+746	Fundalul Trofeu deblocat
+747	{0} medalii: fundalul exclusiv e în colecția ta
+748	Realizări
+749	{0} realizări deblocate!
+750	Partidele tale vechi contează · +{0} monede
+751	{0} · +2.000 de monede + 1 pachet cadou
+752	Realizare specială
+753	Realizare deblocată · {0}
+754	Alege o imagine (poză, captură…).
+755	Poza de profil a fost actualizată
+756	Poza nu poate fi salvată pe telefonul ăsta.
+757	Imaginea nu a putut fi citită. Încearcă altă poză.
+758	Porecla ta
+759	Schimbă porecla
+760	Schimbă poza
+761	Adaugă o poză
+762	Schimbă
+763	Poză
+764	Elimină
+765	Culoarea {0}
+766	Nivel maxim
+767	+ Pachet Petrecere
+768	pentru nivelul {0} ·
+769	🎁 Pachet
+770	👑 Titlu
+771	Mâini pierdute
+772	Monede câștigate
+773	Culoarea avatarului
+774	+{0} XP pe rundă · +{1} pe mână câștigată · +{2} pe Blackjack
+775	Statistici
+776	🍺 Cu
+777	🥤 Fără
+778	partide
+779	victorii
+780	blackjackuri
+781	Titluri
+782	Urmează să te deconectezi. Progresul tău rămâne salvat în cont: îl regăsești când te reconectezi. Telefonul ăsta va porni de la un profil nou.
+783	Deconectează-te
+784	Conectat cu
+785	Progresul tău e salvat în cont. Conectează-te cu același e-mail pe alt telefon ca să-l regăsești.
+786	Profilul, monedele și colecția ta actuale vor fi legate de contul ăsta.
+787	Progresul salvat în contul ăsta îl va înlocui pe cel de pe telefonul ăsta.
+788	Așteaptă…
+789	Creează-mi contul
+790	Conectează-mă
+791	tu@email.ro
+792	E-mail
+793	Parolă (min. 6 caractere)
+794	Parolă
+795	Deocamdată progresul tău e legat de telefonul ăsta. Creează un cont cu e-mailul tău ca să-l regăsești pe orice telefon.
+796	Creează un cont
+797	Am deja un cont
+798	Contul meu
+799	E-mail sau parolă greșită.
+800	Există deja un cont cu e-mailul ăsta: alege „Am deja un cont”.
+801	Parolă prea scurtă: minimum 6 caractere.
+802	Adresă de e-mail invalidă.
+803	Serverul cere confirmare prin e-mail: trebuie dezactivat „Confirm email” în Supabase.
+804	Prea multe încercări: încearcă din nou peste câteva minute.
+805	Conectare imposibilă acum. Verifică-ți conexiunea la internet.
+806	Deconectat. Telefonul ăsta pornește de la un profil nou.
+807	Cont creat! Progresul tău e acum legat de {0}.
+808	Conectat! Bine ai revenit, {0}.
+809	Cod incomplet: începutul codului e deteriorat.
+810	Cod incomplet: {0|one:lipsește|other:lipsesc} {0} {0|one:caracter|few:caractere|other:de caractere} la final. Copiază din nou tot codul.
+811	Codul ăsta nu conține un cont BLACKOUT.
+812	Cod deteriorat la copiere. Copiază-l din nou în întregime.
+813	Cod vechi incomplet. Pe celălalt dispozitiv, redeschide jocul și refă „Trimite contul meu” ca să ai un cod nou, mai scurt.
+814	Nu e un cod BLACKOUT. Trebuie să înceapă cu „BLK2:”.
+815	Ca să-ți regăsești profilul, monedele și colecția pe alt telefon, sau între aplicație și claude.ai.
+816	Trimite contul meu
+817	Recuperează un cont
+818	Se creează codul…
+819	1. Copiază codul ăsta. 2. Pe celălalt dispozitiv, mergi la Profil, „Recuperează un cont”, și lipește-l. Poza de profil nu se transferă.
+820	Codul contului tău
+821	Copiază codul
+822	Cont găsit: {0}
+823	Nivelul {0} · {1} monede
+824	Va înlocui profilul de pe telefonul ăsta ({0}).
+825	Înlocuiește
+826	Recuperează
+827	Lipește aici codul copiat de pe celălalt dispozitiv (Profil, „Trimite contul meu”).
+828	Cod de lipit
+829	Transferă-mi contul
+830	Codul nu poate fi creat pe dispozitivul ăsta.
+831	Cod copiat. Lipește-l pe celălalt dispozitiv.
+832	Copierea automată nu merge aici: ține apăsat pe cod, „Selectează tot”, apoi „Copiază”.
+833	Cont recuperat! Bine ai revenit, {0}.
+834	Fundalul Trofeu deblocat 🏆
+835	Fundal exclusiv „Trofeu” la {0} medalii
+836	{0} din {2} medalii
+837	Toate
+838	Speciale
+839	De deblocat
+840	Gata ✓
+841	+{0} monede{1}
+842	Deblocat ✓
+843	{0} / {1} reguli văzute
+844	Încă nu
+845	Special
+846	+2.000 de monede + pachet
+847	← Profil
+848	Un cod de prieten arată așa: ABCD-1234.
+849	Niciun jucător cu codul ăsta.
+850	E propriul tău cod 😄
+851	Sunteți deja prieteni.
+852	Cerere deja trimisă, se așteaptă răspunsul.
+853	Jucătorul nu poate fi adăugat.
+854	Încet! Așteaptă puțin înainte să trimiți alte mesaje.
+855	Social nu e încă activat pe server.
+856	Conectare imposibilă acum.
+857	În partidă {0}
+858	Într-o cameră
+859	🎲 {0} te invită să joci
+860	Ieri
+861	la {0}
+862	pe {0}
+863	Văzut {0}
+864	Offline
+865	Prieteni
+866	Mesaje
+867	Creează-ți contul
+868	Ca să adaugi prieteni și să vorbești, ai nevoie de un cont cu e-mailul tău: prietenii te găsesc pe orice telefon.
+869	Creează-mi contul (Profil)
+870	Social indisponibil
+871	Reîncearcă
+872	Niv. {0} · vrea să te adauge
+873	Cereri primite · {0}
+874	{0} · Niv. {1}
+875	Scrie-i lui {0}
+876	Încă nu ai prieteni: distribuie-ți codul sau scrie codul unui prieten.
+877	Cerere trimisă
+878	În așteptare · {0}
+879	Blocat
+880	Deblochează
+881	Blocați · {0}
+882	Codul tău de prieten
+883	Distribuie
+884	Codul unui prieten (ex. ABCD-1234)
+885	Cod de prieten
+886	Prieteni · {0}
+887	Tu:
+888	🎲 Invitație · camera {0}
+889	Niciun mesaj
+890	Deschide lista de prieteni și atinge 💬 ca să-i scrii unui prieten.
+891	🍺 Însetați
+892	🎁 Generoși
+893	Cine a băut cel mai mult dintre prietenii tăi
+894	Cine a împărțit cel mai mult dintre prietenii tăi
+895	Cele mai bune câștiguri fără alcool între prieteni
+896	Încă niciun prieten
+897	Adaugă prieteni în fila Prieteni ca să vă comparați.
+898	🎲 Invită
+899	⋯ Opțiuni
+900	mâini câștigate
+901	Stilul lui
+902	Cele mai frumoase obiecte ale lui
+903	Colecție: {0} obiecte din {1}
+904	{0} trebuie să redeschidă aplicația ca profilul complet să apară aici.
+905	← Prieteni
+906	Nivelul {0} · {1}
+907	💬 Scrie
+908	Ai invitat
+909	{0} te invită
+910	· {0}/6 jucători
+911	Intră în camera {0}
+912	🎲 Invitație la joc
+913	{0} într-o cameră {1}{2}
+914	· Citit
+915	🎲 Invită în camera mea
+916	Elimină din prieteni
+917	Blochează
+918	Raportează
+919	Sunteți prieteni: spune salut 👋
+920	Trimite {0}
+921	Înapoi
+922	Opțiuni
+923	Scrie un mesaj…
+924	Mesaj
+925	Trimite
+926	Adaugă-mă pe BLACKOUT 🃏 Codul meu de prieten: {0} https://lecureurl-max.github.io/blackout/
+927	Cod copiat: lipește-l într-un mesaj către prietenul tău.
+928	Codul tău: {0}
+929	Acum ești prieten cu {0}!
+930	Cerere trimisă către {0}.
+931	Prieten nou adăugat!
+932	Atinge din nou „Elimină din prieteni” ca să confirmi.
+933	Atinge din nou „Blochează” ca să confirmi: nu-ți va mai putea scrie.
+934	Jucător blocat.
+935	Raportat din conversație
+936	Mulțumim, jucătorul a fost raportat.
+937	Mai întâi creează o cameră online, apoi invită-ți prietenii din cameră.
+938	Invitație trimisă!
+939	Ești deja într-o cameră.
+940	Vino în partida mea de BLACKOUT 🃏 (camera {0}): {1}
+941	Link copiat: lipește-l într-un mesaj
+942	Codul camerei: {0}
+943	Câștigă 3 mâini
+944	Câștigă 6 mâini
+945	Fă un Blackjack
+946	Joacă 10 runde
+947	Joacă o partidă BLACKOUT
+948	Joacă o partidă PARTY
+949	Joacă o partidă online
+950	Împarte 10 guri
+951	Deschide un pachet
+952	Câștigă o mână dublată
+953	Încearcă-ți norocul: treci de 21 de 2 ori
+954	Câștigă 200 de monede la blackjack
+955	Câștigă 1.000 de monede la blackjack
+956	Câștigă 3 mâini fără alcool
+957	Câștigă 6 mâini fără alcool
+958	Fă un Blackjack fără alcool
+959	Joacă o partidă fără alcool
+960	Joacă 3 partide fără alcool
+961	Joacă 10 runde fără alcool
+962	{0} de ridicat
+963	Provocările zilei · {0}/3
+964	{0} 🔥 Serie de {1} {1|one:zi|other:zile}
+965	✓ Ridicat
+966	Cadoul zilei a fost ridicat. Revino mâine ca să-ți continui seria!
+967	Ridică cadoul zilei
+968	Pachet Petrecere ridicat ✓
+969	Un Pachet Petrecere cadou când le ridici pe toate 3
+970	Cadou de conectare · 🔥 {0} {0|one:zi|other:zile} la rând
+971	Bonus: toate cele 3 provocări
+972	Provocările se schimbă zilnic la miezul nopții. Dacă ratezi o zi, seria ta revine la 1.
+973	🔥 Ziua {0}: +{1} monede{2}
+974	🎯 Provocare reușită: +{0} monede
+975	🎁 Toate cele 3 provocări reușite: un Pachet Petrecere cadou!
+976	Cum vrei să joci?
+977	Cum joci?
+978	Poți schimba oricând în Setări.
+979	Cu alcool
+980	Jocul de petrecere: se bea și se împart guri. PARTY, BLACKOUT și Clasic. Doar pentru adulți, bea cu moderație.
+981	Fără alcool
+982	Blackjack pe puncte, pentru toată lumea: câștigă puncte, pierde-le, urcă în clasament fără alcool.
+983	+{0} niveluri în timpul partidei
+984	Titlu nou: {0}
+985	{0} Pachete Petrecere cadou
+986	Pachet Petrecere cadou
+987	Nivel nou
+988	Sfârșitul partidei · nivel nou
+989	Nivelul {0}
+990	Super
+991	Profil recuperat din contul tău
+992	+100.000.000 de monede și toate colecțiile deblocate
+993	+100.000 de monede adăugate
+994	Scorul tău nu e trimis: accesul tău la BLACKOUT e doar pentru citire. Cere-i proprietarului acces de Colaborator.
+995	Clasamentul e plin momentan.
+996	Scorul tău nu a putut fi trimis. Va fi trimis la runda următoare.
+997	Cei mai generoși
+998	{0} z {1} h
+999	+ {0} pachete
+1000	🏆 Recompensele top 3 ale săptămânii
+1001	Resetare luni · încă {0}
+1002	Clasamentul săptămânii · {0}
+1003	Locul {0} al săptămânii!
+1004	+{0} monede și {1} pachete cadou
+1005	monedă
+1006	Însetați
+1007	Doar un loc până la podium
+1008	{0} {1} până la podium
+1009	Poziția ta
+1010	Încă neclasat
+1011	Trebuie să intri în top 100
+1012	· tu
+1013	Niv. {0}{1}
+1014	🌍 Mondial
+1015	👥 Între prieteni
+1016	Săptămână
+1017	Mereu
+1018	Clasament indisponibil
+1019	Clasamentul online nu e disponibil aici. Deschide BLACKOUT în claude.ai, conectat la contul tău.
+1020	Conectare la clasament…
+1021	Clasamentul nu răspunde acum. Încearcă mai târziu.
+1022	Se încarcă clasamentul…
+1023	Nimeni nu e încă clasat
+1024	Joacă o rundă ca să apari în clasament.
+1025	Se poate ca clasamentul să nu fie la zi.
+1026	Guri băute de la început
+1027	Monede câștigate la blackjack, minus pierderile
+1028	· se termină în {0}
+1029	Vezi mâna lui {0}
+1030	joacă
+1031	Ordine de joc inversată (regula 02)
+1032	Reguli inventate: {0}
+1033	Regula {0}
+1034	CARTE
+1035	E rândul lui {0}…
+1036	Mâna ta s-a terminat.
+1037	{0} de jucat
+1038	Toată lumea a jucat
+1039	Rundă terminată
+1040	CRUPIERUL TRAGE PÂNĂ LA 17
+1041	Ceilalți jucători
+1042	Pornită
+1043	Oprită
+1044	Volum muzică
+1045	Pornite
+1046	Oprite
+1047	Sunet
+1048	Muzică de fundal
+1049	Efecte sonore
+1050	Testează sunetul
+1051	Nu e sunet? Dă volumul telefonului mai tare. Pe iPhone, dezactivează și modul silențios (butonul lateral).
+1052	Conectare imposibilă. Verifică-ți conexiunea la internet și încearcă din nou.
+1053	Ca să-ți regăsești profilul, monedele și colecția pe alt telefon.
+1054	Clasamentul are nevoie de conexiune la internet. Încearcă din nou când ești conectat.
+1055	nimeni nu putea primi
+1056	un jucător
+1057	3 obiecte la întâmplare.
+1058	pachetul ăsta
+1059	puncte pe mână
+1060	punct pe mână
+1061	+ 1 pachet cadou
+1062	și un pachet cadou
+1063	monede
+1064	ceri carte
+1065	stai
+1066	fundaluri
+1067	fundal
+1068	cărți
+1069	obiecte
+1070	runde
+1071	rundă
+1072	puncte
+1073	punct
+1074	poză
+1075	ieri
+1076	Reguli inventate (uitare = 3 guri)
+1077	Blackjack normal, dar 34 de cărți au o putere: câte 2 exemplare din fiecare dintre cele 17 cărți speciale. Puterea aparține jucătorului care are cartea în mână la finalul rundei. Cărțile speciale ale crupierului nu au efect. O penalizare = guri care vin de la o putere. Cărțile speciale cad doar în primele 2 cărți ale jucătorilor, niciodată la tras și niciodată la crupier. Nu poți avea o Damă (apărare) și un Valet (atac) în aceeași mână.
+1078	{0}, carte specială {1}
+1079	VIP Cărți
+1080	VIP Obiecte
+1081	Cărți
+1082	Obiecte
+1083	{0} și {1}
