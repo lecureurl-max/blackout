@@ -67,7 +67,11 @@ head_extra = '''
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <style>html,body{margin:0;color-scheme:dark;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}body{font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>'''
 sw = '''
-<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>'''
+<script>/* mise à jour automatique : on vérifie à chaque retour dans l'appli, et on recharge dès qu'on n'est pas en pleine partie */
+if('serviceWorker' in navigator)addEventListener('load',()=>{const had=!!navigator.serviceWorker.controller;let upd=false;
+  navigator.serviceWorker.register('sw.js').then(r=>{const chk=()=>{try{r.update()}catch(e){}};document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()});setInterval(chk,15*60000)}).catch(()=>{});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)upd=true});
+  setInterval(()=>{if(!upd)return;const calm=['setup','shop','collection','profile','rules','rank','social','ach'].includes(S.phase)&&!(typeof NET!=='undefined'&&NET.on)&&!document.querySelector('input:focus,textarea:focus');if(calm){upd=false;location.reload()}},2000)});</script>'''
 s = '<!doctype html>\n<html lang="fr">\n<head>\n' + s[:title_end] + head_extra + s[title_end:]
 # polices et styles du jeu restent dans le head, le reste va dans le body
 body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>')

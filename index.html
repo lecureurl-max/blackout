@@ -4473,6 +4473,10 @@ render();
 BOOTED=true; /* les sauvegardes faites au démarrage ne comptent pas comme une modification */
 </script>
 
-<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+<script>/* mise à jour automatique : on vérifie à chaque retour dans l'appli, et on recharge dès qu'on n'est pas en pleine partie */
+if('serviceWorker' in navigator)addEventListener('load',()=>{const had=!!navigator.serviceWorker.controller;let upd=false;
+  navigator.serviceWorker.register('sw.js').then(r=>{const chk=()=>{try{r.update()}catch(e){}};document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()});setInterval(chk,15*60000)}).catch(()=>{});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)upd=true});
+  setInterval(()=>{if(!upd)return;const calm=['setup','shop','collection','profile','rules','rank','social','ach'].includes(S.phase)&&!(typeof NET!=='undefined'&&NET.on)&&!document.querySelector('input:focus,textarea:focus');if(calm){upd=false;location.reload()}},2000)});</script>
 </body>
 </html>
