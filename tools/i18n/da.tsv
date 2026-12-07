@@ -1,0 +1,1082 @@
+1	Spiller {0}
+2	Sprog
+3	Spiller 1
+4	Spiller 2
+5	Spiller 3
+6	{0} {0|one:point|other:point}
+7	{0} {0|one:slurk|other:slurke}
+8	{0}{1} point
+9	Vi spiller om point: sejr +din indsats, Blackjack +det dobbelte, tab −din indsats. Den bedste score vinder spillet.
+10	Vi spiller om slurke: taber du, drikker du din indsats, vinder du, deler du den ud.
+11	Spilversion
+12	🍺 Med alkohol
+13	🥤 Uden alkohol
+14	Ingen kiggen
+15	Dit første kort er skjult for dig. De andre kan se det. Spil uden at kende det.
+16	Vendingen
+17	Spilrækkefølgen er vendt om, indtil denne regel kommer igen og vender den tilbage.
+18	Rækkefølgen er vendt fra nu af
+19	Rækkefølgen er normal igen
+20	Bonuskort
+21	En spiller får et personligt bonuskort. Vedkommende kan tage imod det eller sige nej.
+22	Bonuskort til {0}
+23	Dealeren bestemmer
+24	Dealeren vælger Kort eller Stå for en tilfældig spiller. Under 17 tager dealeren kort.
+25	Berørt spiller: {0}
+26	Fælles kort
+27	Alle spillere får det samme andet kort.
+28	Byttet
+29	To spillere bytter hænder uden at vide, hvad der er i dem.
+30	Byt: {0}
+31	Kun ét kort
+32	Hver spiller må kun tage ét ekstra kort.
+33	Målet
+34	Hvis en anden spiller slår dealeren, drikker målet 5 slurke.
+35	Mål: {0}
+36	Dobbelt eller intet
+37	Alle spillere skal doble deres indsats. Tab: drik det dobbelte. Sejr: del det dobbelte ud.
+38	Spejl
+39	Hver spiller skal gentage den forrige spillers første træk: Kort eller Stå.
+40	Udfordringen
+41	Den udtrukne spiller skal slå dealeren. Lykkes det ikke: 10 slurke.
+42	Udfordret: {0}
+43	Duellen
+44	To spillere mødes. Vinderen finder på en regel, der gælder resten af spillet. Glemmer man den: 3 slurke.
+45	Duel: {0} mod {1}
+46	Kongen / dronningen ved bordet
+47	Rundens bedste spiller bliver konge eller dronning: immun over for uddelte slurke, men ikke over for straffe. Styret varer, til denne regel kommer igen.
+48	Nuværende konge/dronning: {0}
+49	Tyveriet
+50	Tyvene vælger et offer, kigger på et af offerets kort og bytter det med et af deres egne.
+51	Tyve
+52	Tyv
+53	Overraskelsen
+54	Et hemmeligt tal mellem 5 og 21 trækkes. Præcis sum af dine to første kort: 8 slurke at dele ud. Ét point fra: 3.
+55	Naboen
+56	Du vinder: din venstre nabo (næste spiller) drikker 3 slurke. Du taber: du drikker 1 slurk. Uafgjort: intet.
+57	Jokeren
+58	To spillere får en Joker: én gang i runden kan de annullere et trukket kort.
+59	Jokere: {0}
+60	Pagten
+61	To spillere slår sig sammen. Slår begge dealeren: 4 slurke hver at dele ud.
+62	Pagt: {0}
+63	Jægeren
+64	Jægeren vælger et mål. Jægeren vinder: målet drikker 3 slurke. Jægeren taber: jægeren drikker 3 slurke.
+65	Jæger: {0}
+66	Det sidste håb
+67	Den valgte spiller vinder: alle slurke drukket i runden annulleres. Taber: de fordobles.
+68	Sidste håb: {0}
+69	Revanchen
+70	Hver spiller vælger en modstander. Resultaterne sammenlignes: taberen drikker 3 slurke.
+71	Den skjulte spiller
+72	Den skjulte spillers kort er usynlige for de andre. Sats på, om vedkommende vinder eller taber. Rigtigt: 2 at dele ud. Forkert: 2 at drikke.
+73	Skjult spiller: {0}
+74	Nedtællingen
+75	5 sekunder til at vælge Kort eller Stå. Tiden er gået: automatisk Stå.
+76	Rivalen
+77	Bedste sum uden at gå over 21. Taberen drikker 4 slurke. Uafgjort: intet.
+78	Rivaler: {0}
+79	Dealerens held
+80	Dealeren får et ekstra skjult kort, der vises i slutningen af runden og lægges til summen.
+81	Genboen
+82	En spiller vælger en modstander. Kun de to første kort tæller. Taberen drikker 3 slurke.
+83	Vælger en modstander: {0}
+84	{0} og {1} har byttet hænder.
+85	Dealeren har Blackjack.
+86	{0}: denne hånd er tabt
+87	Perfekt hånd!
+88	Præcis 21!
+89	Hånden er færdig
+90	Fortsæt
+91	før næste spiller
+92	Dobbelt eller intet: indsatsen hævet til {0}.
+93	Joker brugt: det sidste kort er annulleret.
+94	Kort
+95	Stå
+96	Dealeren har besluttet: {0} ({1}).
+97	(hånd {0})
+98	Vundet hånd
+99	Tabt hånd
+100	Blackjack: doblet indsats{0}
+101	Vundet hånd{0}
+102	Tabt hånd{0}
+103	Bust{0}
+104	Udfordring mislykket
+105	Overraskelse: præcis sum ({0})
+106	Overraskelse: ét point fra ({0})
+107	Nabo til {0}
+108	Naboen: tabt hånd
+109	Pagten lykkedes
+110	Jagtet af {0}
+111	Jægeren ramte forbi
+112	Tabt revanche
+113	Rigtigt bet på den skjulte spiller
+114	Forkert bet på den skjulte spiller
+115	Rivalen slået
+116	Genbo
+117	Sidste håb: slurke annulleret
+118	Sidste håb: slurke fordoblet
+119	Tiden er gået: automatisk valg.
+120	Skjult kort
+121	BLACKOUT-kort, tæller 3
+122	, specialkort {0}
+123	{0} · Bust
+124	Vundet
+125	Tabt
+126	Uafgjort
+127	Klassisk
+128	KONGE/DRONNING
+129	Sluk musikken
+130	Tænd musikken
+131	Afslut?
+132	Runde {0}/{1}
+133	Valgt: {0}
+134	Venter på valget…
+135	Du er jægeren, vælg dit mål:
+136	{0}, vælg dit mål:
+137	{0} vælger et mål.
+138	Vælg din modstander:
+139	{0}, vælg din modstander:
+140	{0} vælger en modstander.
+141	Du møder:
+142	{0} møder:
+143	Du satser på, at {0}:
+144	{0} satser på, at {1}:
+145	{0} satser.
+146	Vinder
+147	Taber
+148	· 2. og sidste gang
+149	Forstået
+150	Træf jeres valg
+151	Ny regel · runde {0}{1}
+152	Regel {0} · trukket
+153	Omvendt rækkefølge
+154	Mindre
+155	Mere
+156	{0} i spil · {1} drukket, {2} uddelt siden start
+157	Du skal have mindst {0} mønter for at satse. Tjen flere med dagens udfordringer og niveauerne.
+158	Afslut spillet
+159	Ikke flere jetoner: genopfyld 500
+160	All-in
+161	Ryd
+162	Indsats
+163	Indsatser i slurke (bestemt af værten)
+164	Din indsats i mønter · runde {0}/{1}
+165	Placer jeres indsatser
+166	Sejr: ×2 · Blackjack: ×2,5 · Uafgjort: tilbage · Tab: indsatsen tabt. Maks. indsats {0} mønter.
+167	Træf reglens valg, før I deler ud.
+168	mønter
+169	Sats mindst {0} {1}.
+170	Del ud
+171	Hånd {0}
+172	Indsats {0}
+173	Bust! Din Joker kan annullere dette kort.
+174	Brug Jokeren
+175	Tag imod
+176	Tag
+177	Afvis
+178	Dealeren bestemmer for dig
+179	Dobbelt eller intet: din indsats dobles automatisk ({0}).
+180	Joker: annuller sidste kort
+181	Spejl: du skal {0}, ligesom den forrige spiller.
+182	Kun ét ekstra kort tilladt.
+183	Doble
+184	Del
+185	{0} (bust)
+186	Dit bonuskort
+187	Med det ville din hånd blive
+188	. Tag det, eller afvis det.
+189	Din tur,
+190	{0} {1} tilbage
+191	Du har en Joker i denne runde.
+192	til at bestemme dig
+193	Tyveriet:
+194	Din hånd
+195	Vælg dit offer:
+196	Tryk på et kort for at se det.
+197	Tryk på et af dine kort for at bytte det med dette.
+198	{0}s hånd
+199	sine {0}
+200	sin slurk
+201	delte i hemmelighed {0} ud
+202	{0} deler i hemmelighed {1} ud
+203	Giv mobilen til {0}. De andre kigger ikke!
+204	Del ud i hemmelighed
+205	delte ud: {0}
+206	deler sine {0} ud…
+207	: ingen kan få slurke.
+208	{0} tilbage
+209	Alt er delt ud
+210	Én slurk mindre til {0}
+211	Én slurk mere til {0}
+212	{0} deler {1} ud
+213	Bekræft uddelingen
+214	{0} er konge/dronning: kan ikke få uddelte slurke.
+215	{0} er beskyttet af sin Dame: kan ikke få uddelte slurke.
+216	Del de vundne slurke ud
+217	Slurke modtaget i hemmelighed
+218	Ingen ved, hvem der gav dem slurkene: alle ser kun, hvor mange de fik.
+219	Alle ser, hvem der giver dem slurke.
+220	Uddeling af slurke
+221	Synlig
+222	Hemmelig
+223	Fra {0}
+224	Udfordring
+225	Hvis du vinder, drikker en valgt spiller 10 slurke.
+226	Gift
+227	Uanset udfaldet drikker en valgt spiller 3 slurke.
+228	Vampyr
+229	Hvis du vinder, drikker en valgt spiller også din indsats.
+230	Baghold
+231	Hvis du vinder, drikker hver spiller, der tabte runden, 3 slurke ekstra.
+232	Dame ♠
+233	Annullerer din tabte indsats og en straf på 10 slurke eller mere fra denne runde.
+234	Dame ♥
+235	Fjerner 5 slurke i slutningen af runden.
+236	Dame ♦
+237	Annullerer din tabte indsats og sender rundens første straf tilbage til afsenderen.
+238	Dame ♣
+239	Annullerer din tabte indsats og rundens første straf, derefter giver du 5 slurke til en spiller.
+240	Konge ♠
+241	Ved tab: +10 slurke.
+242	Konge ♥
+243	Fordobler de slurke, du skal drikke i denne runde.
+244	Konge ♦
+245	Ved tab drikker en valgt spiller 5 slurke.
+246	Konge ♣
+247	Ved tab: du drikker 10 slurke og en valgt spiller 5.
+248	Hvis du får Blackjack og vinder, drikker to valgte spillere 10 slurke hver.
+249	Mirakel
+250	Hvis du vinder, drikker du ingen slurke i denne runde.
+251	Tavlens konge
+252	Hvis du vinder, drikker en valgt spiller 10 slurke ved sit næste tab.
+253	Kaos
+254	Hvis du vinder, drikker alle de andre spillere 5 slurke.
+255	Forbandet kort, tæller 3. Hvis du taber: 20 slurke.
+256	Knægt · angreb
+257	Dame · forsvar
+258	Konge · straf
+259	Es · legendarisk
+260	Forbandet kort
+261	Forbandet: +{0} ved dit næste tab
+262	{0}: annulleret af Es ♥ (Mirakel)
+263	{0}: sendt tilbage af din Dame ♦
+264	{0} (sendt tilbage af {1}s Dame ♦)
+265	{0}: annulleret af din Dame ♦
+266	{0}: annulleret af din Dame ♣
+267	Dame ♣ slår igen
+268	{0}: annulleret af din Dame ♠
+269	{0}: beskytter mod rundens næste straf
+270	Es ♦ forbandelse
+271	Konge ♠: tab
+272	BLACKOUT-kort: tab
+273	Konge ♣: tab
+274	{0}s Konge ♣
+275	{0}s Konge ♦
+276	{0}s Knægt ♦-udfordring
+277	{0}s Knægt ♠-gift
+278	{0}s Knægt ♥-vampyr
+279	{0}s Knægt ♣-baghold
+280	{0}s Es ♣-kaos
+281	{0}s Es ♠-Blackjack
+282	{0}s Tavlens konge
+283	{0}: din tabte indsats er annulleret
+284	Es ♥ Mirakel: ingen slurke i denne runde
+285	Dame ♥: 5 slurke fjernet
+286	Konge ♥: slurke fordoblet
+287	Forbandet af {0}s Es ♦: +10 ved dit næste tab
+288	Forbandelse på 10
+289	× {0} spillere
+290	vælger mål ({0})…
+291	{0} spillere
+292	{0}: vælg {1}.
+293	Bekræft
+294	Kræfter at bruge
+295	Hemmeligt tal:
+296	bliver konge/dronning: immun over for uddelte slurke, til regel 13 kommer igen.
+297	{0} vinder duellen og finder på en regel for resten af spillet.
+298	F.eks.: forbudt at sige »kort«
+299	Tilføj
+300	Uafgjort duel: ingen ny regel.
+301	til dit niveau
+302	{0} er konge/dronning: immun over for uddelte slurke. Straffe gælder stadig.
+303	Dealeren
+304	går bust
+305	Resultater
+306	Intet i denne runde
+307	Drik {0}
+308	Del {0} ud
+309	Drikker
+310	Annullerer
+311	Deler ud
+312	· score {0}
+313	· {0} drukket · {1} uddelt
+314	{0} {0|one:sejr|other:sejre} · {2} blackjack · {4} bust{6}
+315	Færdig
+316	Dealeren har Blackjack!
+317	Dealeren får 21!
+318	Dealeren får kun ét kort i starten og trækker det 2. efter spillerne. Doble kun på 9, 10 eller 11. Får dealeren Blackjack, tabes doblede indsatser helt.
+319	Dealeren får 2 kort, det ene skjult. Har dealeren Blackjack med det samme, vises den straks, og runden er slut. Doble på alle 2 kort.
+320	Blackjackregler
+321	Amerikanske
+322	Franske
+323	Uddeling
+324	Kortene ligger på bordet. Se på givet, og start så runden.
+325	Spil runden
+326	Dealerens Blackjack
+327	Dealeren får 21
+328	Dealeren spiller…
+329	Resultaterne kommer…
+330	Trækker til mindst 17.
+331	Luk
+332	Giv mobilen til
+333	Det er mig, jeg spiller
+334	Spillere
+335	Dealer
+336	Dealerens lykkekort vises til sidst.
+337	Trækker til mindst 17.{0}
+338	Se spillets opsummering
+339	Skift indsatser
+340	Næste runde
+341	+ lykkekort
+342	Spillere ved bordet
+343	Din tur til at stjæle.
+344	Nogen
+345	{0} gav dig {1} {1|one:slurk|other:slurke}
+346	Hemmelig uddeling
+347	Uddelte slurke
+348	Almindelig
+349	Episk
+350	Legendarisk
+351	Kortbagsider
+352	Kortsamlinger
+353	App-baggrund
+354	Pink neon
+355	Lagune
+356	Stjerneklar midnat
+357	Skakternet
+358	Guld
+359	Neon
+360	Holografisk
+361	Lava
+362	Daggry
+363	Obsidian
+364	Diamant
+365	Casinogrøn
+366	Natblå
+367	Bordeaux
+368	Neonlilla
+369	Leopard
+370	Galakse
+371	Kongeblå
+372	Sand
+373	Rubin
+374	Skifer
+375	Kulfiber
+376	Marmor
+377	Bølger
+378	Neonkredsløb
+379	Elfenben
+380	Nat
+381	Mynte
+382	Fersken
+383	Lavendel
+384	Himmel
+385	Grand cru
+386	Fest
+387	Neon Club
+388	Casino Royal
+389	Nordlys
+390	Dansefest
+391	Tropenat
+392	Hyperrum
+393	Fyrværkeri
+394	Afgrund
+395	Ildfluer
+396	Kirsebærblomster
+397	Neonhjerter
+398	Trofæ
+399	Festpakke
+400	VIP-kortpakke
+401	5 samlekort med større chance for Episk og Legendarisk.
+402	VIP-genstandspakke
+403	5 kortbagsider eller borde med større chance for Episk og Legendarisk.
+404	Samlingspakke
+405	5 enkelte samlekort, blandt de 54 i hvert spil.
+406	Baggrundspakke
+407	1 animeret app-baggrund, der skifter udseende på hele spillet.
+408	hjerter
+409	klør
+410	Es
+411	Knægt
+412	Dame
+413	Konge
+414	Joker {0}
+415	{1} {0}
+416	{0} {0|one:nyhed|other:nyheder}
+417	{0} {0|one:belønning|other:belønninger} at hente
+418	Nyt i butikken
+419	disse {0} pakker
+420	Du mangler {0} mønter til {1}. Spil runder for at tjene flere.
+421	{0} af {1}
+422	Kortspil
+423	Baggrunde
+424	Din stil
+425	af samlingen
+426	{0} / {1} genstande
+427	Et spil låses op, når du har alle 54 kort (52 + 2 jokere). Samlede kort:
+428	Ny
+429	I brug
+430	Brug
+431	Med 50 præstationsmedaljer
+432	I Baggrundspakken
+433	Kun i pakker
+434	Pakker eller dagens tilbud
+435	Samling
+436	Åbn pakker
+437	Endnu
+438	{0|one:kort|other:kort} at finde
+439	Skjul kortene
+440	Se de {0} kort
+441	Grundspil, altid tilgængeligt
+442	(min. {0} spillere)
+443	Hver PARTY-runde trækkes en af disse regler. Den kommer oven i de klassiske blackjackregler.
+444	Regler
+445	{0} pakker
+446	Dagens tilbud
+447	{0} t {1} tilbage
+448	🎁 Åbn {0} gratis
+449	{0} gratis
+450	Åbn{0}
+451	Antal pakker
+452	animeret baggrund
+453	{0} % Legendarisk
+454	Til at gøre dine spil færdige
+455	Bagsider, borde eller kort
+456	★ Udvalgt pakke
+457	Chancer pr. genstand
+458	Fest / Samling
+459	Dublet til mønter
+460	Alle detaljer
+461	I Festpakken har hver genstand 1 chance ud af 2 for at være et samlekort. VIP-kort giver kun kort, VIP-genstande kun kortbagsider og borde. Baggrundspakken giver kun app-baggrunde (Sjælden 50 %, Episk 40 %, Legendarisk 10 %). Kortets spil trækkes blandt samlingerne med samme sjældenhed: {0}. Dobbelt kort: +{1} til +{2} mønter. En genstand, du allerede har, bliver til mønter. Alt er kun kosmetisk: ingen fordel i spillet.
+462	Allerede din
+463	Bagsider
+464	Nye tilbud om {0} t {1}
+465	4 genstande til direkte salg, nye hver dag. Legendariske findes kun i pakker.
+466	{0} {0|one:kort|other:kort} mere for at låse spillet op
+467	Se kortene
+468	Hvert spil låses op, når du har alle 54 kort: 52 kort og 2 jokere. Kortene får du et ad gangen i pakker.
+469	Køb · {0}
+470	Spillet er komplet!
+471	Dublet · +{0}
+472	Nyt · {0}/{1}
+473	Spillet {0}
+474	Dublet · +{0} mønter
+475	Nyt!
+476	Samlingen er komplet: spillet {0} er låst op!
+477	Åbner pakken
+478	Saldo: {0}
+479	← Tilbage
+480	Butik
+481	Tjen mønter ved at stige i niveau: hvert niveau giver mønter, og hvert 5. niveau får du en Festpakke i gave. Virtuelle mønter, ingen rigtige penge.
+482	Du mangler {0} mønter til »{1}«.
+483	{0}{1} mønter
+484	{0} {0|one:runde|other:runder} spillet i Klassisk uden alkohol. Saldo: {3} mønter.
+485	🏆 {0} vinder!
+486	{0} runder spillet i Klassisk uden alkohol, med {1} point.
+487	Bedste score
+488	Den heldigste
+489	Blackjackkongen
+490	Din opsummering
+491	Rangliste (flest point først)
+492	Mønter
+493	Point
+494	Spil igen
+495	Spil igen med de samme spillere
+496	Spillet er slut
+497	{0} runder
+498	Spiller
+499	Sejre
+500	Tilbage til menuen
+501	Alle regler er kommet 2 gange.
+502	Den tørstigste
+503	slurk drukket
+504	slurke drukket
+505	Den gavmildeste
+506	slurk uddelt
+507	slurke uddelt
+508	Bustmester
+509	Aftenens opsummering
+510	{0} runder spillet i tilstanden {1}.{2}
+511	Rangliste (færrest drukne slurke først)
+512	Drukket
+513	Uddelt
+514	Spil
+515	Rangliste
+516	Profil
+517	Navigation
+518	Målet
+519	At få en hånd tættere på 21 end dealerens uden at gå over 21. Hver spiller spiller mod dealeren, ikke mod de andre spillere.
+520	Kortenes værdi
+521	2 til 10
+522	: deres værdi.
+523	Knægt, Dame, Konge
+524	: 11, eller 1 hvis 11 ville føre dig over 21. En hånd vist som »7/17« kan stadig være det ene eller det andet værd.
+525	Sådan går en runde
+526	Hver spiller satser slurke.
+527	Alle får 2 åbne kort. Med amerikanske regler får dealeren 2, det ene skjult. Med franske regler får dealeren kun ét og trækker det 2. efter spillerne.
+528	Hver spiller spiller på skift. Man har 20 sekunder til at beslutte sig, ellers står man automatisk.
+529	Dealeren vender sit skjulte kort og trækker, til summen er mindst 17. Ved 17 eller mere stopper dealeren.
+530	Hver hånd sammenlignes med dealerens.
+531	Trækkene
+532	: tag et kort mere. Du må trække så mange gange, du vil.
+533	: behold din hånd og afslut din tur.
+534	: kun med 2 kort (med franske regler på en sum af 9, 10 eller 11). Indsatsen dobles, du får præcis ét kort, og din tur er slut.
+535	: med 2 kort af samme værdi. De bliver til 2 hænder, hver med startindsatsen. Kun én deling pr. runde. To delte esser får ét kort hver og står så.
+536	Resultaterne
+537	: et es og et kort til 10 som de 2 første kort. Slår alt undtagen dealerens Blackjack. Efter en deling er 21 ikke Blackjack.
+538	: at gå over 21. Hånden er tabt med det samme, også selvom dealeren bagefter går bust.
+539	: tættere på 21 end dealeren, eller dealeren går over 21.
+540	: dealeren er tættere på 21.
+541	: samme sum som dealeren.
+542	Amerikanske regler: hvis dealerens åbne kort er et es eller tæller 10, og dealeren har Blackjack, vises den med det samme, og runden er slut.
+543	Franske regler: først til sidst ved man, om dealeren har Blackjack. Hvis ja, tabes doblede eller delte indsatser helt.
+544	Amerikanske eller franske
+545	: dealerens skjulte kort, Blackjack-tjek, doble på alle 2 kort.
+546	: kun ét kort til dealeren i starten, doble kun på en sum af 9, 10 eller 11.
+547	Værten vælger, når spillet startes.
+548	Slurkene
+549	Tab eller bust
+550	Du drikker din indsats
+551	Du deler din indsats ud
+552	Du deler det dobbelte ud
+553	Intet
+554	Doblet hånd
+555	Alt tæller dobbelt
+556	Indsats fra 1 til {0} slurke, bestemt af værten. Kortene kommer fra en sko med {1} spil á 52 kort, der blandes igen, når der er under en fjerdedel tilbage.
+557	BLACKOUT (en unik 3'er)
+558	(midlertidig kraft)
+559	Knægte · angreb
+560	Damer · forsvar (gælder i den runde, du har dem)
+561	Konger · straf
+562	Esser · legendariske
+563	slurke pr. hånd
+564	slurk pr. hånd
+565	Tab: du drikker din indsats. Sejr: du deler den ud. Blackjack: du deler det dobbelte ud. Uafgjort: intet.
+566	Dagens udfordringer
+567	Indlæser…
+568	🥤 Uden alkohol: du spiller alene med dine rigtige mønter ({0}). Du vælger din indsats hver runde, før der deles ud.
+569	🍺 Version med alkohol: vi spiller om slurke. Skift i Indstillinger.
+570	Hver spillers indsats
+571	Sejr: ×2. Blackjack: ×2,5. Uafgjort: tilbage. Tab: du mister din indsats.
+572	Antal runder
+573	Spil solo
+574	Start · {0} {0|one:spiller|other:spillere}
+575	Bunke med 210 kort: 4 spil, heraf 32 specialkort (2 af hver Knægt, Dame, Konge og Es) og 2 forbandede BLACKOUT-kort, altså 34 specialkort. Specialkort lander kun blandt hver spillers 2 første kort. Kræfterne virker i slutningen af runden.
+576	Se de 17 specialkort (×2)
+577	En tilfældig specialregel hver runde, ud af 26. Runderne fortsætter uden grænse.
+578	Se de 26 regler
+579	Klassisk blackjack
+580	Indstillinger
+581	Standardindsats (bestemt af værten)
+582	Maks. indsats: {0} slurke. 20 sekunder til at beslutte sig hver tur.
+583	Solo · {0}
+584	Du spiller med dine mønter: {0}
+585	{0} {0|one:spiller|other:spillere}
+586	Rediger
+587	🍺 Kun med alkohol
+588	🪙 Dine mønter i spil
+589	1 til 6 spillere
+590	🥤 Også uden alkohol
+591	Vælg tilstand
+592	Mest spillet
+593	En vild regel hver runde. 26 regler at opdage.
+594	2 til 6 spillere
+595	Slurke
+596	Til at starte med
+597	KLASSISK
+598	Rigtig blackjack, med lige så mange runder du vil.
+599	34 kraftkort blandet ind i bunken. Pas på de forbandede kort.
+600	Din profil, niveau {0}
+601	Blackjack til aftener med vennerne
+602	Hvor du spiller
+603	På denne mobil
+604	Online
+605	{0} · skift
+606	Virtuelle mønter, ingen rigtige penge. Overdrevent alkoholforbrug skader helbredet, drik med måde.
+607	Dig
+608	Navn på spiller {0}
+609	Fjern {0}
+611	+ Tilføj en spiller
+612	Du er spiller 1, med navnet fra din profil. Tilføj op til 5 venner: listens rækkefølge er spillerækkefølgen rundt om bordet.
+613	PARTY spilles med alkohol. Skift i Indstillinger for at spille det.
+614	BLACKOUT spilles med alkohol. Skift i Indstillinger for at spille det.
+615	Din adgang tillader ikke onlinespil. Bed ejeren af BLACKOUT om bidragyderadgang.
+616	Onlinespil er ikke tilgængeligt for denne konto her.
+617	For mange rum åbne på denne side. Prøv igen om lidt.
+618	Kan ikke oprette forbindelse lige nu. Prøv igen om lidt.
+619	Vært
+620	Rumkoden er på 4 tegn.
+621	Skriv dit fornavn for at deltage.
+622	Værten har lukket rummet.
+623	Intet rum fundet med koden {0}. Tjek koden, og at værten har BLACKOUT åbent.
+624	{0} stjæler et kort…
+625	{0}s tur, på sin egen mobil.
+626	Venter på værten…
+627	Afslut
+628	Online · {0}
+629	Afbrudt
+630	Dig · niv. {0}
+631	Niv. {0}
+632	Inviter en ven
+633	Inviter
+634	Ledig
+635	En vild regel pr. runde
+636	Rigtig blackjack
+637	34 kraftkort
+638	slurke
+639	slurk
+640	Tilstand
+641	Spiltilstand
+642	1 regel pr. runde
+643	{0} {0|one:runde|other:runder}
+644	franske
+645	amerikanske
+646	Værtens indstillinger
+647	{0} {1} pr. hånd
+648	{0} regler
+649	↗ Del linket
+650	⧉ Kopiér
+651	🌍 Offentligt rum
+652	🔒 Privat rum
+653	Synligt blandt offentlige spil
+654	Kun med koden eller linket
+655	Venter på spillere…
+656	Start · {0} spillere
+657	Venter på, at værten starter spillet
+658	Rum
+659	Rumkode
+660	Kode {0}
+661	✓ Inviteret
+662	Du har ingen venner endnu. Tilføj dem under fanen Social, eller send dem linket til rummet.
+663	Send rumkoden til dine venner: de vælger »Online« og så »Deltag«.
+664	Dine venner
+665	Inviter venner
+666	Eller del rummet
+667	⧉ Kopiér koden
+668	Annuller
+669	Rum {0}
+670	Forbinder…
+671	Leder efter rum {0}. Hold siden åben.
+672	Opret et rum
+673	Du får en kode at dele
+674	Deltag
+675	Med værtens kode
+676	Alle spiller på deres egen mobil · op til 6 spillere pr. rum
+677	Deltag i et åbent spil
+678	Åbn et offentligt spil
+679	{0} af 6
+680	Ingen åbne spil lige nu.
+681	Start et »Hurtigt spil«: andre spillere kan så deltage.
+682	Hurtigt spil
+683	{0} online
+684	Offentlige spil
+685	{0} åbne
+686	Offentligt rum åbent: andre spillere kan nu deltage
+687	Dit fornavn
+688	Du vælger tilstand og indsats i rummet.
+689	Opretter…
+690	Opret rummet
+691	Deltag i et rum
+692	Onlinespil er ikke tilgængeligt her. Åbn BLACKOUT i claude.ai, logget ind på din konto.
+693	Denne tilstand spilles med alkohol. Skift i Indstillinger.
+694	Kode kopieret
+695	Kode: {0}
+696	Grønskolling
+697	Stamgæst
+698	Festabe
+699	Stemningsskaber
+700	Festens søjle
+701	Konge/dronning ved bordet
+702	Mester i 21
+703	BLACKOUT-legende
+704	Spil
+705	Spillede spil
+706	Spillede runder
+707	Vinder
+708	Vundne hænder
+709	Blackjack!
+710	For grådig
+711	Vundne doblede hænder
+712	Tørstig
+713	Drukne slurke
+714	Gavmild
+715	Online festabe
+716	Onlinespil
+717	Festens konge
+718	Spillede PARTY-spil
+719	Spillede BLACKOUT-spil
+720	Pakkeåbner
+721	Åbnede pakker
+722	Samler
+723	Bagsider, borde og baggrunde du ejer
+724	Komplette spil
+725	Komplette kortspil
+726	Indretter
+727	App-baggrunde du ejer
+728	Niveau
+729	Kontoniveau
+730	Lille mirakel
+731	Vind en hånd med 5 kort eller flere
+732	Overlever
+733	Vind en BLACKOUT-runde med det forbandede kort på hånden
+734	Dobbelt Blackjack
+735	Få 21 på 2 kort på begge hænder efter en deling
+736	Jorden rundt
+737	Se alle 26 PARTY-regler
+738	Urørlig
+739	Spil 10 runder i træk uden at tabe en hånd
+740	Vennebanden
+741	Spil et onlinespil med 6 spillere
+742	Sølv
+743	Guld
+744	Platin
+745	{0} {1} · +{2} mønter{3}
+746	Baggrunden Trofæ låst op
+747	{0} medaljer: den eksklusive baggrund er i din samling
+748	Præstationer
+749	{0} præstationer låst op!
+750	Dine gamle spil tæller · +{0} mønter
+751	{0} · +2.000 mønter + 1 pakke i gave
+752	Specialpræstation
+753	Præstation låst op · {0}
+754	Vælg et billede (foto, skærmbillede…).
+755	Profilbillede opdateret
+756	Billedet kan ikke gemmes på denne mobil.
+757	Billedet kunne ikke læses. Prøv et andet foto.
+758	Dit kaldenavn
+759	Skift kaldenavn
+760	Skift foto
+761	Tilføj foto
+762	Skift
+763	Foto
+764	Fjern
+765	Farve {0}
+766	Højeste niveau
+767	+ Festpakke
+768	til niveau {0} ·
+769	🎁 Pakke
+770	👑 Titel
+771	Tabte hænder
+772	Vundne mønter
+773	Avatarfarve
+774	+{0} XP pr. runde · +{1} pr. vundet hånd · +{2} pr. Blackjack
+775	Statistik
+776	🍺 Med
+777	🥤 Uden
+778	spil
+779	sejre
+780	blackjack
+781	Titler
+782	Du logger ud. Dine fremskridt er gemt på din konto: du får dem tilbage, når du logger ind igen. Denne mobil starter med en ny profil.
+783	Log ud
+784	Logget ind med
+785	Dine fremskridt er gemt på din konto. Log ind med den samme e-mail på en anden mobil for at finde dem.
+786	Din nuværende profil, dine mønter og din samling bliver koblet til denne konto.
+787	Fremskridtene på denne konto erstatter dem på denne mobil.
+788	Vent…
+789	Opret min konto
+790	Log ind
+791	dig@email.dk
+792	E-mail
+793	Adgangskode (min. 6 tegn)
+794	Adgangskode
+795	Lige nu er dine fremskridt bundet til denne mobil. Opret en konto med din e-mail for at finde dem på enhver mobil.
+796	Opret en konto
+797	Jeg har allerede en konto
+798	Min konto
+799	Forkert e-mail eller adgangskode.
+800	Der findes allerede en konto med denne e-mail: vælg »Jeg har allerede en konto«.
+801	For kort adgangskode: mindst 6 tegn.
+802	Ugyldig e-mailadresse.
+803	Serveren kræver bekræftelse via e-mail: »Confirm email« skal slås fra i Supabase.
+804	For mange forsøg: prøv igen om et par minutter.
+805	Kan ikke oprette forbindelse lige nu. Tjek din internetforbindelse.
+806	Logget ud. Denne mobil starter med en ny profil.
+807	Konto oprettet! Dine fremskridt er nu koblet til {0}.
+808	Logget ind! Velkommen tilbage, {0}.
+809	Ufuldstændig kode: starten af koden er beskadiget.
+810	Ufuldstændig kode: der mangler {0} {0|one:tegn|other:tegn} til sidst. Kopiér hele koden igen.
+811	Denne kode indeholder ingen BLACKOUT-konto.
+812	Koden blev beskadiget under kopieringen. Kopiér den igen i sin helhed.
+813	Gammel ufuldstændig kode. Åbn spillet igen på den anden enhed, og vælg »Send min konto« igen for at få en ny, kortere kode.
+814	Dette er ikke en BLACKOUT-kode. Den skal starte med »BLK2:«.
+815	For at finde din profil, dine mønter og din samling på en anden mobil eller mellem appen og claude.ai.
+816	Send min konto
+817	Gendan en konto
+818	Opretter koden…
+819	1. Kopiér denne kode. 2. Gå til Profil på den anden enhed, »Gendan en konto«, og indsæt den. Profilbilledet overføres ikke.
+820	Din kontos kode
+821	Kopiér koden
+822	Konto fundet: {0}
+823	Niveau {0} · {1} mønter
+824	Den erstatter profilen på denne mobil ({0}).
+825	Erstat
+826	Gendan
+827	Indsæt her koden, du kopierede på din anden enhed (Profil, »Send min konto«).
+828	Kode der skal indsættes
+829	Flyt min konto
+830	Kan ikke oprette koden på denne enhed.
+831	Koden kopieret. Indsæt den på din anden enhed.
+832	Automatisk kopiering virker ikke her: hold fingeren på koden, »Vælg alt« og så »Kopiér«.
+833	Konto gendannet! Velkommen tilbage, {0}.
+834	Baggrunden Trofæ låst op 🏆
+835	Eksklusiv baggrund »Trofæ« ved {0} medaljer
+836	{0} af {2} medaljer
+837	Alle
+838	Special
+839	Mangler
+840	Færdig ✓
+841	+{0} mønter{1}
+842	Låst op ✓
+843	{0} / {1} regler set
+844	Ikke endnu
+845	Special
+846	+2.000 mønter + pakke
+847	← Profil
+848	En vennekode ser sådan ud: ABCD-1234.
+849	Ingen spiller med den kode.
+850	Det er din egen kode 😄
+851	I er allerede venner.
+852	Anmodning allerede sendt, venter på svar.
+853	Kan ikke tilføje denne spiller.
+854	Rolig nu! Vent lidt, før du sender flere beskeder.
+855	Social er ikke slået til på serveren endnu.
+856	Kan ikke oprette forbindelse lige nu.
+857	I et spil {0}
+858	I et rum
+859	🎲 {0} inviterer dig til at spille
+860	I går
+861	kl. {0}
+862	den {0}
+863	Set {0}
+864	Offline
+865	Venner
+866	Beskeder
+867	Opret din konto
+868	For at tilføje venner og chatte skal du have en konto med din e-mail: dine venner finder dig på enhver mobil.
+869	Opret min konto (Profil)
+870	Social er ikke tilgængeligt
+871	Prøv igen
+872	Niv. {0} · vil tilføje dig
+873	Modtagne anmodninger · {0}
+874	{0} · Niv. {1}
+875	Skriv til {0}
+876	Ingen venner endnu: del din kode, eller skriv en vens kode.
+877	Anmodning sendt
+878	Afventer · {0}
+879	Blokeret
+880	Fjern blokering
+881	Blokerede · {0}
+882	Din vennekode
+883	Del
+884	En vens kode (f.eks. ABCD-1234)
+885	Vennekode
+886	Venner · {0}
+887	Dig:
+888	🎲 Invitation · rum {0}
+889	Ingen beskeder
+890	Åbn vennelisten, og tryk på 💬 for at skrive til en ven.
+891	🍺 Tørstige
+892	🎁 Gavmilde
+893	Hvem der har drukket mest blandt dine venner
+894	Hvem der har delt mest ud blandt dine venner
+895	De bedste gevinster uden alkohol blandt venner
+896	Ingen venner endnu
+897	Tilføj venner under fanen Venner for at sammenligne jer.
+898	🎲 Inviter
+899	⋯ Indstillinger
+900	vundne hænder
+901	Deres stil
+902	Deres flotteste genstande
+903	Samling: {0} af {1} genstande
+904	{0} skal åbne appen igen, før hele profilen vises her.
+905	← Venner
+906	Niveau {0} · {1}
+907	💬 Skriv
+908	Du inviterede
+909	{0} inviterer dig
+910	· {0}/6 spillere
+911	Deltag i rum {0}
+912	🎲 Invitation til at spille
+913	{0} i et rum {1}{2}
+914	· Læst
+915	🎲 Inviter til mit rum
+916	Fjern fra venner
+917	Bloker
+918	Anmeld
+919	I er venner: sig hej 👋
+920	Send {0}
+921	Tilbage
+922	Indstillinger
+923	Skriv en besked…
+924	Besked
+925	Send
+926	Tilføj mig på BLACKOUT 🃏 Min vennekode: {0} https://lecureurl-max.github.io/blackout/
+927	Koden kopieret: indsæt den i en besked til din ven.
+928	Din kode: {0}
+929	Du og {0} er nu venner!
+930	Anmodning sendt til {0}.
+931	Ny ven tilføjet!
+932	Tryk på »Fjern fra venner« igen for at bekræfte.
+933	Tryk på »Bloker« igen for at bekræfte: vedkommende kan ikke længere skrive til dig.
+934	Spiller blokeret.
+935	Anmeldt fra samtalen
+936	Tak, spilleren er blevet anmeldt.
+937	Opret først et onlinerum, og inviter så dine venner fra rummet.
+938	Invitation sendt!
+939	Du er allerede i et rum.
+940	Kom med i mit BLACKOUT-spil 🃏 (rum {0}): {1}
+941	Link kopieret: indsæt det i en besked
+942	Rumkode: {0}
+943	Vind 3 hænder
+944	Vind 6 hænder
+945	Få en Blackjack
+946	Spil 10 runder
+947	Spil et BLACKOUT-spil
+948	Spil et PARTY-spil
+949	Spil et onlinespil
+950	Del 10 slurke ud
+951	Åbn en pakke
+952	Vind en doblet hånd
+953	Udfordr skæbnen: gå bust 2 gange
+954	Vind 200 mønter i blackjack
+955	Vind 1.000 mønter i blackjack
+956	Vind 3 hænder uden alkohol
+957	Vind 6 hænder uden alkohol
+958	Få en Blackjack uden alkohol
+959	Spil et spil uden alkohol
+960	Spil 3 spil uden alkohol
+961	Spil 10 runder uden alkohol
+962	{0} at hente
+963	Dagens udfordringer · {0}/3
+964	{0} 🔥 {1} {1|one:dag|other:dage} i træk
+965	✓ Hentet
+966	Dagens gave hentet. Kom tilbage i morgen for at fortsætte din stime!
+967	Hent dagens gave
+968	Festpakke hentet ✓
+969	En Festpakke i gave, når alle 3 er hentet
+970	Login-gave · 🔥 {0} {0|one:dag|other:dage} i træk
+971	Bonus: alle 3 udfordringer
+972	Udfordringerne skifter hver dag ved midnat. Springer du en dag over, starter din stime forfra på 1.
+973	🔥 Dag {0}: +{1} mønter{2}
+974	🎯 Udfordring klaret: +{0} mønter
+975	🎁 Alle 3 udfordringer klaret: en Festpakke i gave!
+976	Hvordan vil du spille?
+977	Hvordan spiller du?
+978	Du kan altid ændre det i Indstillinger.
+979	Med alkohol
+980	Festspillet: man drikker og deler slurke ud. PARTY, BLACKOUT og Klassisk. Kun for voksne, drik med måde.
+981	Uden alkohol
+982	Blackjack om point, for alle: vind point, tab nogle, klatr op ad ranglisten uden alkohol.
+983	+{0} niveauer under spillet
+984	Ny titel: {0}
+985	{0} Festpakker i gave
+986	Festpakke i gave
+987	Nyt niveau
+988	Spillet er slut · nyt niveau
+989	Niveau {0}
+990	Super
+991	Profil gendannet fra din konto
+992	+100.000.000 mønter og alle samlinger låst op
+993	+100.000 mønter tilføjet
+994	Din score sendes ikke: din adgang til BLACKOUT er skrivebeskyttet. Bed ejeren om bidragyderadgang.
+995	Ranglisten er fuld lige nu.
+996	Din score kunne ikke sendes. Den sendes i næste runde.
+997	De gavmildeste
+998	{0} d {1} t
+999	+ {0} {0|one:pakke|other:pakker}
+1000	🏆 Belønninger til ugens top 3
+1001	Nulstilles mandag · {0} tilbage
+1002	Ugens rangliste · {0}
+1003	Nr. {0} i denne uge!
+1004	+{0} mønter og {1} {1|one:pakke|other:pakker} i gave
+1005	mønt
+1006	Tørstige
+1007	Kun én plads fra podiet
+1008	{0} {1} fra podiet
+1009	Din placering
+1010	Ikke placeret endnu
+1011	Du skal ind i top 100
+1012	· dig
+1013	Niv. {0}{1}
+1014	🌍 Hele verden
+1015	👥 Blandt venner
+1016	Uge
+1017	I alt
+1018	Ranglisten er ikke tilgængelig
+1019	Den online rangliste er ikke tilgængelig her. Åbn BLACKOUT i claude.ai, logget ind på din konto.
+1020	Forbinder til ranglisten…
+1021	Ranglisten svarer ikke lige nu. Prøv igen senere.
+1022	Indlæser ranglisten…
+1023	Ingen er placeret endnu
+1024	Spil en runde for at komme på ranglisten.
+1025	Ranglisten er måske ikke opdateret.
+1026	Drukne slurke siden starten
+1027	Mønter vundet i blackjack, tab fratrukket
+1028	· slutter om {0}
+1029	Se {0}s hånd
+1030	spiller
+1031	Omvendt spillerækkefølge (regel 02)
+1032	Opfundne regler: {0}
+1033	Regel {0}
+1034	KORT
+1035	{0}s tur…
+1036	Din hånd er færdig.
+1037	{0} skal spille
+1038	Alle har spillet
+1039	Runden er slut
+1040	DEALEREN TRÆKKER TIL 17
+1041	De andre spillere
+1042	Til
+1043	Fra
+1044	Musiklydstyrke
+1045	Til
+1046	Fra
+1047	Lyd
+1048	Baggrundsmusik
+1049	Lydeffekter
+1050	Test lyden
+1051	Ingen lyd? Skru op for mobilen. På iPhone skal du også slå lydløs fra (knappen på siden).
+1052	Kan ikke oprette forbindelse. Tjek din internetforbindelse, og prøv igen.
+1053	For at finde din profil, dine mønter og din samling på en anden mobil.
+1054	Ranglisten kræver internetforbindelse. Prøv igen, når du er online.
+1055	ingen kunne få
+1056	en spiller
+1057	3 tilfældige genstande.
+1058	denne pakke
+1059	point pr. hånd
+1060	point pr. hånd
+1061	+ 1 pakke i gave
+1062	og en pakke i gave
+1063	mønter
+1064	tage kort
+1065	stå
+1066	baggrunde
+1067	baggrund
+1068	kort
+1069	genstande
+1070	runder
+1071	runde
+1072	point
+1073	point
+1074	foto
+1075	i går
+1076	Opfundne regler (glemt = 3 slurke)
+1077	Almindelig blackjack, men 34 kort har en kraft: 2 eksemplarer af hvert af de 17 specialkort. Kraften tilhører den spiller, der har kortet på hånden i slutningen af runden. Dealerens specialkort har ingen effekt. En straf = slurke, der kommer fra en kraft. Specialkort lander kun blandt spillernes 2 første kort, aldrig når man trækker og aldrig hos dealeren. Man kan ikke have en Dame (forsvar) og en Knægt (angreb) i samme hånd.
+1078	{0}, specialkort {1}
+1079	VIP-kort
+1080	VIP-genstande
+1081	Kort
+1082	Genstande
+1083	{0} og {1}

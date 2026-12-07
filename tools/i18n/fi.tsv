@@ -1,0 +1,1082 @@
+1	Pelaaja {0}
+2	Kieli
+3	Pelaaja 1
+4	Pelaaja 2
+5	Pelaaja 3
+6	{0} {0|one:piste|other:pistettä}
+7	{0} {0|one:huikka|other:huikkaa}
+8	{0}{1} {1|one:piste|other:pistettä}
+9	Pelataan pisteistä: voitto +panoksesi, Blackjack +tuplasti, häviö −panoksesi. Paras pistemäärä voittaa pelin.
+10	Pelataan huikista: hävitessäsi juot panoksesi, voittaessasi jaat sen.
+11	Pelin versio
+12	🍺 Alkoholin kanssa
+13	🥤 Ilman alkoholia
+14	Ei saa kurkkia
+15	Ensimmäinen korttisi on piilossa sinulta. Muut näkevät sen. Pelaa tietämättä sitä.
+16	Käännös
+17	Pelijärjestys on käänteinen, kunnes tämä sääntö palaa ja kääntää sen takaisin.
+18	Järjestys on nyt käänteinen
+19	Järjestys on taas normaali
+20	Bonuskortti
+21	Yksi pelaaja saa henkilökohtaisen bonuskortin. Hän voi ottaa sen tai kieltäytyä.
+22	Bonuskortti: {0}
+23	Jakaja päättää
+24	Jakaja valitsee Kortti tai Jää satunnaisen pelaajan puolesta. Alle 17:n hän ottaa kortin.
+25	Kyseinen pelaaja: {0}
+26	Yhteinen kortti
+27	Kaikki pelaajat saavat saman toisen kortin.
+28	Vaihto
+29	Kaksi pelaajaa vaihtaa kätensä tietämättä, mitä niissä on.
+30	Vaihto: {0}
+31	Vain yksi kortti
+32	Jokainen pelaaja saa ottaa vain yhden lisäkortin.
+33	Maalitaulu
+34	Jos joku toinen pelaaja voittaa jakajan, maalitaulu juo 5 huikkaa.
+35	Maalitaulu: {0}
+36	Tuplat tai ei mitään
+37	Jokaisen pelaajan on tuplattava panoksensa. Häviö: juo tuplasti. Voitto: jaa tuplasti.
+38	Peili
+39	Jokaisen pelaajan on toistettava edellisen pelaajan ensimmäinen siirto: Kortti tai Jää.
+40	Haaste
+41	Arvotun pelaajan on voitettava jakaja. Jos se ei onnistu: 10 huikkaa.
+42	Haastettu: {0}
+43	Kaksintaistelu
+44	Kaksi pelaajaa kohtaa. Voittaja keksii säännön, joka on voimassa pelin loppuun. Sen unohtaja: 3 huikkaa.
+45	Kaksintaistelu: {0} vastaan {1}
+46	Pöydän kuningas / kuningatar
+47	Kierroksen paras pelaaja on kuningas tai kuningatar: suojassa jaetuilta huikilta, ei rangaistuksilta. Valta kestää, kunnes tämä sääntö palaa.
+48	Nykyinen kuningas/kuningatar: {0}
+49	Ryöstö
+50	Varkaat valitsevat uhrin, katsovat yhden sen korteista ja vaihtavat sen omaansa.
+51	Varkaat
+52	Varas
+53	Yllätys
+54	Arvotaan salainen luku väliltä 5–21. Kahden ensimmäisen korttisi tarkka summa: 8 huikkaa jaettavaksi. Pisteen päässä: 3.
+55	Naapuri
+56	Voitat: vasemmanpuoleinen naapurisi (seuraava pelaaja) juo 3 huikkaa. Häviät: juot 1 huikan. Tasapeli: ei mitään.
+57	Jokeri
+58	Kaksi pelaajaa saa Jokerin: kerran kierroksen aikana he voivat mitätöidä nostetun kortin.
+59	Jokerit: {0}
+60	Liitto
+61	Kaksi pelaajaa liittoutuu. Jos molemmat voittavat jakajan: kumpikin jakaa 4 huikkaa.
+62	Liitto: {0}
+63	Metsästäjä
+64	Metsästäjä valitsee kohteen. Metsästäjä voittaa: kohde juo 3 huikkaa. Metsästäjä häviää: hän itse juo 3 huikkaa.
+65	Metsästäjä: {0}
+66	Viimeinen toivo
+67	Valittu pelaaja voittaa: kaikki kierroksen aikana juodut huikat mitätöidään. Hän häviää: ne tuplataan.
+68	Viimeinen toivo: {0}
+69	Revanssi
+70	Jokainen pelaaja valitsee vastustajan. Tuloksia verrataan: häviäjä juo 3 huikkaa.
+71	Piilopelaaja
+72	Piilopelaajan kortit ovat muille näkymättömiä. Veikatkaa hänen voittoaan tai häviötään. Oikein: 2 jaettavaksi. Väärin: 2 juotavaksi.
+73	Piilopelaaja: {0}
+74	Lähtölaskenta
+75	5 sekuntia aikaa valita Kortti tai Jää. Aika loppui: automaattisesti Jää.
+76	Kilpakumppani
+77	Paras summa ylittämättä 21:tä. Häviäjä juo 4 huikkaa. Tasapeli: ei mitään.
+78	Kilpakumppanit: {0}
+79	Jakajan onni
+80	Jakaja saa ylimääräisen piilokortin, joka paljastetaan kierroksen lopussa ja lisätään hänen summaansa.
+81	Vastapäinen naapuri
+82	Pelaaja valitsee vastustajan. Vain kaksi ensimmäistä korttia lasketaan. Häviäjä juo 3 huikkaa.
+83	Valitsee vastustajan: {0}
+84	{0} ja {1} vaihtoivat kätensä.
+85	Jakajalla on Blackjack.
+86	{0}: tämä käsi on hävitty
+87	Täydellinen käsi!
+88	Tasan 21!
+89	Käsi on valmis
+90	Jatka
+91	ennen seuraavaa pelaajaa
+92	Tuplat tai ei mitään: panos nostettu {0}.
+93	Jokeri käytetty: viimeinen kortti on mitätöity.
+94	Kortti
+95	Jää
+96	Jakaja päätti: {0} ({1}).
+97	(käsi {0})
+98	Voitettu käsi
+99	Hävitty käsi
+100	Blackjack: tuplattu panos{0}
+101	Voitettu käsi{0}
+102	Hävitty käsi{0}
+103	Yli{0}
+104	Haaste epäonnistui
+105	Yllätys: tarkka summa ({0})
+106	Yllätys: pisteen päässä ({0})
+107	Naapuri: {0}
+108	Naapuri: hävitty käsi
+109	Liitto onnistui
+110	Metsästäjä: {0}
+111	Metsästäjä ampui ohi
+112	Hävitty revanssi
+113	Oikea veikkaus piilopelaajasta
+114	Väärä veikkaus piilopelaajasta
+115	Kilpakumppani voitettu
+116	Vastapäinen naapuri
+117	Viimeinen toivo: huikat mitätöity
+118	Viimeinen toivo: huikat tuplattu
+119	Aika loppui: automaattinen päätös.
+120	Piilokortti
+121	BLACKOUT-kortti, arvo 3
+122	, erikoiskortti {0}
+123	{0} · Yli
+124	Voitto
+125	Häviö
+126	Tasapeli
+127	Klassinen
+128	KUNINGAS/KUNINGATAR
+129	Mykistä musiikki
+130	Musiikki takaisin
+131	Lopetetaanko?
+132	Kierros {0}/{1}
+133	Valittu: {0}
+134	Odotetaan valintaa…
+135	Olet metsästäjä, valitse kohde:
+136	{0}, valitse kohde:
+137	{0} valitsee kohteen.
+138	Valitse vastustaja:
+139	{0}, valitse vastustaja:
+140	{0} valitsee vastustajan.
+141	Vastustajasi:
+142	Vastustaja ({0}):
+143	Veikkaat, että {0}:
+144	{0} veikkaa, että {1}:
+145	{0} veikkaa.
+146	Voittaa
+147	Häviää
+148	· 2. ja viimeinen kerta
+149	Selvä
+150	Tehkää valintanne
+151	Uusi sääntö · kierros {0}{1}
+152	Sääntö {0} · arvottu
+153	Käänteinen järjestys
+154	Vähemmän
+155	Enemmän
+156	{0} pelissä · {1} juotu, {2} jaettu alusta asti
+157	Tarvitset vähintään {0} kolikkoa panostaaksesi. Ansaitse niitä päivän haasteista ja tasoista.
+158	Lopeta peli
+159	Pelimerkit loppu: lataa 500
+160	All-in
+161	Tyhjennä
+162	Panos
+163	Panokset huikkina (isäntä päättää)
+164	Panoksesi kolikkoina · kierros {0}/{1}
+165	Asettakaa panokset
+166	Voitto: ×2 · Blackjack: ×2,5 · Tasapeli: palautus · Häviö: panos menetetty. Maksimipanos {0} kolikkoa.
+167	Tehkää säännön valinnat ennen jakoa.
+168	kolikkoa
+169	Panosta vähintään {0} {1}.
+170	Jaa
+171	Käsi {0}
+172	Panos {0}
+173	Yli! Jokerisi voi mitätöidä tämän kortin.
+174	Käytä Jokeri
+175	Hyväksy
+176	Ota
+177	Kieltäydy
+178	Jakaja päättää puolestasi
+179	Tuplat tai ei mitään: panoksesi tuplataan automaattisesti ({0}).
+180	Jokeri: mitätöi viimeinen kortti
+181	Peili: sinun täytyy {0}, kuten edellinen pelaaja.
+182	Vain yksi lisäkortti sallittu.
+183	Tuplaa
+184	Jaa käsi
+185	{0} (yli)
+186	Bonuskorttisi
+187	Sen kanssa kätesi olisi
+188	. Ota se tai kieltäydy.
+189	Sinun vuorosi,
+190	{0} {1} jäljellä
+191	Sinulla on Jokeri tällä kierroksella.
+192	päättää
+193	Ryöstö:
+194	Kätesi
+195	Valitse uhrisi:
+196	Napauta korttia nähdäksesi sen.
+197	Napauta yhtä korteistasi vaihtaaksesi sen tähän.
+198	Käsi: {0}
+199	omat {0}
+200	oman huikkansa
+201	jakoi salaa {0}
+202	{0} jakaa salaa {1}
+203	Anna puhelin pelaajalle {0}. Muut eivät katso!
+204	Jaa salaa
+205	jakoi: {0}
+206	jakaa omat {0}…
+207	: kukaan ei voi saada huikkia.
+208	{0} jäljellä
+209	Kaikki jaettu
+210	Yksi huikka vähemmän: {0}
+211	Yksi huikka lisää: {0}
+212	{0} jakaa {1}
+213	Vahvista jako
+214	{0} on kuningas/kuningatar: ei voi saada jaettuja huikkia.
+215	{0} on Rouvansa suojassa: ei voi saada jaettuja huikkia.
+216	Jaa voittamasi huikat
+217	Salaa saadut huikat
+218	Kukaan ei tiedä, kuka antoi huikat: jokainen näkee vain, montako sai.
+219	Jokainen näkee, kuka antaa huikkia.
+220	Huikkien jako
+221	Näkyvä
+222	Salainen
+223	Lähettäjä: {0}
+224	Haaste
+225	Jos voitat, valittu pelaaja juo 10 huikkaa.
+226	Myrkky
+227	Kävi miten kävi, valittu pelaaja juo 3 huikkaa.
+228	Vampyyri
+229	Jos voitat, valittu pelaaja juo lisäksi panoksesi.
+230	Väijytys
+231	Jos voitat, jokainen kierroksen hävinnyt pelaaja juo 3 huikkaa lisää.
+232	Rouva ♠
+233	Mitätöi hävityn panoksesi ja tämän kierroksen vähintään 10 huikan rangaistuksen.
+234	Rouva ♥
+235	Vähentää 5 huikkaa kierroksen lopussa.
+236	Rouva ♦
+237	Mitätöi hävityn panoksesi ja lähettää kierroksen ensimmäisen rangaistuksen takaisin lähettäjälle.
+238	Rouva ♣
+239	Mitätöi hävityn panoksesi ja kierroksen ensimmäisen rangaistuksen, sitten annat 5 huikkaa pelaajalle.
+240	Kuningas ♠
+241	Häviössä: +10 huikkaa.
+242	Kuningas ♥
+243	Tuplaa huikat, jotka sinun on juotava tällä kierroksella.
+244	Kuningas ♦
+245	Häviössä valittu pelaaja juo 5 huikkaa.
+246	Kuningas ♣
+247	Häviössä: juot 10 huikkaa ja valittu pelaaja 5.
+248	Jos saat Blackjackin ja voitat, kaksi valittua pelaajaa juo kumpikin 10 huikkaa.
+249	Ihme
+250	Jos voitat, et juo yhtään huikkaa tällä kierroksella.
+251	Taulun kuningas
+252	Jos voitat, valittu pelaaja juo 10 huikkaa seuraavassa häviössään.
+253	Kaaos
+254	Jos voitat, kaikki muut pelaajat juovat 5 huikkaa.
+255	Kirottu kortti, arvo 3. Jos häviät: 20 huikkaa.
+256	Jätkä · hyökkäys
+257	Rouva · puolustus
+258	Kuningas · rangaistus
+259	Ässä · legendaarinen
+260	Kirottu kortti
+261	Kirottu: +{0} seuraavassa häviössäsi
+262	{0}: Ässä ♥ (Ihme) mitätöi
+263	{0}: Rouvasi ♦ palautti
+264	{0} (palautti Rouva ♦: {1})
+265	{0}: Rouvasi ♦ mitätöi
+266	{0}: Rouvasi ♣ mitätöi
+267	Rouva ♣ iskee takaisin
+268	{0}: Rouvasi ♠ mitätöi
+269	{0}: suojaa kierroksen seuraavalta rangaistukselta
+270	Ässä ♦:n kirous
+271	Kuningas ♠: häviö
+272	BLACKOUT-kortti: häviö
+273	Kuningas ♣: häviö
+274	Kuningas ♣ ({0})
+275	Kuningas ♦ ({0})
+276	Jätkä ♦:n haaste ({0})
+277	Jätkä ♠:n myrkky ({0})
+278	Jätkä ♥:n vampyyri ({0})
+279	Jätkä ♣:n väijytys ({0})
+280	Ässä ♣:n kaaos ({0})
+281	Ässä ♠:n Blackjack ({0})
+282	Taulun kuningas ({0})
+283	{0}: hävitty panoksesi on mitätöity
+284	Ässä ♥ Ihme: ei huikkia tällä kierroksella
+285	Rouva ♥: 5 huikkaa vähennetty
+286	Kuningas ♥: huikat tuplattu
+287	Kirottu, Ässä ♦ ({0}): +10 seuraavassa häviössäsi
+288	10 huikan kirous
+289	× {0} pelaajaa
+290	valitsee kohteen ({0})…
+291	{0} pelaajaa
+292	{0}: valitse {1}.
+293	Vahvista
+294	Käytettävät voimat
+295	Salainen luku:
+296	on nyt kuningas/kuningatar: suojassa jaetuilta huikilta, kunnes sääntö 13 palaa.
+297	{0} voittaa kaksintaistelun ja keksii säännön loppupeliksi.
+298	Esim.: kiellettyä sanoa ”kortti”
+299	Lisää
+300	Kaksintaistelu tasan: ei uutta sääntöä.
+301	tasoosi
+302	{0} on kuningas/kuningatar: suojassa jaetuilta huikilta. Rangaistukset pätevät.
+303	Jakaja
+304	menee yli
+305	Tulokset
+306	Ei mitään tällä kierroksella
+307	Juo {0}
+308	Jaa {0}
+309	Juo
+310	Mitätöi
+311	Jakaa
+312	· pisteet {0}
+313	· juotu {0} · jaettu {1}
+314	Voitot: {0} · blackjackit: {2} · yli: {4}{6}
+315	Valmis
+316	Jakajalla on Blackjack!
+317	Jakaja saa 21!
+318	Jakaja saa alussa vain yhden kortin ja nostaa toisen pelaajien jälkeen. Tuplaus vain summalla 9, 10 tai 11. Jos jakaja saa Blackjackin, tuplatut panokset menetetään kokonaan.
+319	Jakaja saa 2 korttia, toinen piilossa. Jos hänellä on heti Blackjack, hän näyttää sen ja kierros päättyy. Tuplaus millä tahansa 2 kortilla.
+320	Blackjackin säännöt
+321	Amerikkalaiset
+322	Ranskalaiset
+323	Jako
+324	Kortit ovat pöydällä. Katsokaa jako ja aloittakaa kierros.
+325	Pelaa kierros
+326	Jakajan Blackjack
+327	Jakaja saa 21
+328	Jakaja pelaa…
+329	Tulokset tulossa…
+330	Nostaa vähintään 17:ään asti.
+331	Sulje
+332	Anna puhelin:
+333	Minä tässä, pelaan
+334	Pelaajat
+335	Jakaja
+336	Hänen onnenkorttinsa paljastetaan lopussa.
+337	Nostaa vähintään 17:ään asti.{0}
+338	Katso pelin yhteenveto
+339	Muuta panoksia
+340	Seuraava kierros
+341	+ onnenkortti
+342	Pelaajat pöydässä
+343	Sinun vuorosi varastaa.
+344	Joku
+345	{0} antoi sinulle {1} {1|one:huikan|other:huikkaa}
+346	Salainen jako
+347	Jaetut huikat
+348	Tavallinen
+349	Eeppinen
+350	Legendaarinen
+351	Korttien selkäpuolet
+352	Korttikokoelmat
+353	Sovelluksen tausta
+354	Pinkki neon
+355	Laguuni
+356	Tähtikirkas keskiyö
+357	Shakkiruudut
+358	Kultainen
+359	Neon
+360	Hologrammi
+361	Laava
+362	Aamunkoitto
+363	Obsidiaani
+364	Timantti
+365	Kasinonvihreä
+366	Yönsininen
+367	Viininpunainen
+368	Neonvioletti
+369	Leopardi
+370	Galaksi
+371	Kuninkaansininen
+372	Hiekka
+373	Rubiini
+374	Liuske
+375	Hiilikuitu
+376	Marmori
+377	Aallot
+378	Neonpiiri
+379	Norsunluu
+380	Yö
+381	Minttu
+382	Persikka
+383	Laventeli
+384	Taivas
+385	Grand cru
+386	Juhlat
+387	Neon Club
+388	Casino Royal
+389	Revontulet
+390	Lavatanssit
+391	Trooppinen yö
+392	Hyperavaruus
+393	Ilotulitus
+394	Syvyydet
+395	Tulikärpäset
+396	Kirsikankukat
+397	Neonsydämet
+398	Pokaali
+399	Juhlapaketti
+400	VIP-korttipaketti
+401	5 keräilykorttia, paremmilla mahdollisuuksilla Eeppiseen ja Legendaariseen.
+402	VIP-esinepaketti
+403	5 korttien selkäpuolta tai pöytäliinaa, paremmilla mahdollisuuksilla Eeppiseen ja Legendaariseen.
+404	Kokoelmapaketti
+405	5 yksittäistä keräilykorttia, kunkin pakan 54 kortin joukosta.
+406	Taustapaketti
+407	1 animoitu sovellustausta, joka muuttaa koko pelin ilmeen.
+408	hertta
+409	risti
+410	Ässä
+411	Jätkä
+412	Rouva
+413	Kuningas
+414	Jokeri {0}
+415	{1} {0}
+416	{0} {0|one:uutuus|other:uutuutta}
+417	{0} {0|one:palkinto|other:palkintoa} noudettavana
+418	Uutta kaupassa
+419	nämä {0} pakettia
+420	Sinulta puuttuu {0} kolikkoa: {1}. Pelaa kierroksia ansaitaksesi.
+421	{0}/{1}
+422	Korttipakat
+423	Taustat
+424	Tyylisi
+425	kokoelmasta
+426	{0} / {1} esinettä
+427	Pakka avautuu, kun sinulla on kaikki sen 54 korttia (52 + 2 jokeria). Kerätyt kortit:
+428	Uusi
+429	Käytössä
+430	Ota käyttöön
+431	50 saavutusmitalilla
+432	Taustapaketissa
+433	Vain paketeissa
+434	Paketit tai päivän tarjous
+435	Kokoelma
+436	Avaa paketteja
+437	Vielä
+438	{0|one:kortti|other:korttia} löydettävänä
+439	Piilota kortit
+440	Katso {0} korttia
+441	Peruspakka, aina saatavilla
+442	(väh. {0} pelaajaa)
+443	Joka PARTY-kierroksella arvotaan yksi näistä säännöistä. Se lisätään klassisen blackjackin sääntöihin.
+444	Säännöt
+445	{0} pakettia
+446	Päivän tarjoukset
+447	Vielä {0} h {1}
+448	🎁 Avaa {0} ilmaiseksi
+449	{0} ilmaiseksi
+450	Avaa{0}
+451	Pakettien määrä
+452	animoitu tausta
+453	{0} % Legendaarinen
+454	Pakkojesi täydentämiseen
+455	Selkäpuolet, liinat tai kortit
+456	★ Suositeltu paketti
+457	Mahdollisuudet esinettä kohden
+458	Juhlat / Kokoelma
+459	Tuplakappale kolikoiksi
+460	Kaikki yksityiskohdat
+461	Juhlapaketissa jokainen esine on 1/2 todennäköisyydellä keräilykortti. VIP-kortit antaa vain kortteja, VIP-esineet vain korttien selkäpuolia ja pöytäliinoja. Taustapaketti antaa vain sovellustaustoja (Harvinainen 50 %, Eeppinen 40 %, Legendaarinen 10 %). Kortin pakka arvotaan saman harvinaisuuden kokoelmista: {0}. Tuplakortti: +{1}–+{2} kolikkoa. Esine, joka sinulla jo on, muuttuu kolikoiksi. Kaikki on vain ulkonäköä: ei etua pelissä.
+462	Jo sinun
+463	Selkäpuolet
+464	Uudet tarjoukset {0} h {1} päästä
+465	4 esinettä suoramyynnissä, vaihtuvat päivittäin. Legendaarisia saa vain paketeista.
+466	Vielä {0} {0|one:kortti|other:korttia} pakan avaamiseen
+467	Katso kortit
+468	Jokainen pakka avautuu, kun sinulla on kaikki sen 54 korttia: 52 korttia ja 2 jokeria. Kortit saa yksi kerrallaan paketeista.
+469	Osta · {0}
+470	Pakka valmis!
+471	Tuplakappale · +{0}
+472	Uusi · {0}/{1}
+473	Pakka {0}
+474	Tuplakappale · +{0} kolikkoa
+475	Uusi!
+476	Kokoelma valmis: pakka {0} on avattu!
+477	Paketti aukeaa
+478	Saldo: {0}
+479	← Takaisin
+480	Kauppa
+481	Ansaitse kolikoita nousemalla tasoja: jokainen taso tuo kolikoita, ja joka 5. tasolla saat lahjaksi Juhlapaketin. Virtuaalikolikoita, ei oikeaa rahaa.
+482	Sinulta puuttuu {0} kolikkoa: ”{1}”.
+483	{0}{1} kolikkoa
+484	{0} {0|one:kierros|other:kierrosta} pelattu alkoholittomassa Klassisessa. Saldo: {3} kolikkoa.
+485	🏆 {0} voittaa!
+486	{0} kierrosta pelattu alkoholittomassa Klassisessa, {1} pistettä.
+487	Paras tulos
+488	Onnekkain
+489	Blackjackin kuningas
+490	Yhteenvetosi
+491	Sijoitus (eniten pisteitä ensin)
+492	Kolikot
+493	Pisteet
+494	Pelaa uudelleen
+495	Pelaa uudelleen samoilla pelaajilla
+496	Peli päättyi
+497	{0} kierrosta
+498	Pelaaja
+499	Voitot
+500	Takaisin valikkoon
+501	Kaikki säännöt ovat tulleet 2 kertaa.
+502	Janoisin
+503	juotu huikka
+504	juotua huikkaa
+505	Anteliain
+506	jaettu huikka
+507	jaettua huikkaa
+508	Yli-mestari
+509	Illan yhteenveto
+510	{0} kierrosta pelattu tilassa {1}.{2}
+511	Sijoitus (vähiten juotuja huikkia ensin)
+512	Juotu
+513	Jaettu
+514	Pelaa
+515	Tulostaulu
+516	Profiili
+517	Navigointi
+518	Tavoite
+519	Saada käsi, joka on lähempänä 21:tä kuin jakajan, ylittämättä 21:tä. Jokainen pelaaja pelaa jakajaa vastaan, ei muita pelaajia vastaan.
+520	Korttien arvot
+521	2–10
+522	: niiden arvo.
+523	Jätkä, Rouva, Kuningas
+524	: 11, tai 1, jos 11 veisi yli 21:n. Käsi, jossa näkyy ”7/17”, voi yhä olla kumpaa tahansa.
+525	Kierroksen kulku
+526	Jokainen pelaaja panostaa huikkia.
+527	Jokainen saa 2 avointa korttia. Amerikkalaisissa säännöissä jakaja saa 2, joista toinen on piilossa. Ranskalaisissa hän saa vain yhden ja nostaa toisen pelaajien jälkeen.
+528	Jokainen pelaa vuorollaan. Päätösaikaa on 20 sekuntia, muuten pelaaja jää automaattisesti.
+529	Jakaja kääntää piilokorttinsa ja nostaa, kunnes summa on vähintään 17. 17:ssä tai yli hän lopettaa.
+530	Jokaista kättä verrataan jakajan käteen.
+531	Siirrot
+532	: ota yksi kortti lisää. Voit nostaa niin monta kertaa kuin haluat.
+533	: pidä kätesi ja lopeta vuorosi.
+534	: vain 2 kortilla (ranskalaisissa säännöissä summalla 9, 10 tai 11). Panos tuplaantuu, saat tasan yhden kortin ja vuorosi päättyy.
+535	: 2 samanarvoisella kortilla. Niistä tulee 2 kättä, kumpikin aloituspanoksella. Vain yksi jako kierrosta kohden. Kaksi jaettua ässää saa kumpikin yhden kortin ja jää.
+536	Tulokset
+537	: ässä ja 10:n arvoinen kortti kahtena ensimmäisenä korttina. Voittaa kaiken paitsi jakajan Blackjackin. Jaon jälkeen 21 ei ole Blackjack.
+538	: yli 21:n. Käsi häviää heti, vaikka jakaja menisi myöhemmin yli.
+539	: lähempänä 21:tä kuin jakaja, tai jakaja menee yli 21:n.
+540	: jakaja on lähempänä 21:tä.
+541	: sama summa kuin jakajalla.
+542	Amerikkalaiset säännöt: jos jakajan avoin kortti on ässä tai 10:n arvoinen ja hänellä on Blackjack, hän näyttää sen heti ja kierros päättyy.
+543	Ranskalaiset säännöt: vasta lopussa selviää, onko jakajalla Blackjack. Jos on, tuplatut tai jaetut panokset menetetään kokonaan.
+544	Amerikkalaiset vai ranskalaiset
+545	: jakajan piilokortti, Blackjack-tarkistus, tuplaus millä tahansa 2 kortilla.
+546	: jakajalle vain yksi kortti alussa, tuplaus vain summalla 9, 10 tai 11.
+547	Isäntä valitsee pelin alussa.
+548	Huikat
+549	Häviö tai yli
+550	Juot panoksesi
+551	Jaat panoksesi
+552	Jaat tuplasti
+553	Ei mitään
+554	Tuplattu käsi
+555	Kaikki lasketaan tuplana
+556	Panos 1–{0} huikkaa, isäntä päättää. Kortit tulevat kengästä, jossa on {1} 52 kortin pakkaa ja joka sekoitetaan uudelleen, kun jäljellä on alle neljännes.
+557	BLACKOUT (ainutlaatuinen 3)
+558	(väliaikainen voima)
+559	Jätkät · hyökkäys
+560	Rouvat · puolustus (voimassa kierroksella, jolla ne ovat sinulla)
+561	Kuninkaat · rangaistus
+562	Ässät · legendaariset
+563	huikkaa per käsi
+564	huikka per käsi
+565	Häviö: juot panoksesi. Voitto: jaat sen. Blackjack: jaat tuplasti. Tasapeli: ei mitään.
+566	Päivän haasteet
+567	Ladataan…
+568	🥤 Ilman alkoholia: pelaat yksin oikeilla kolikoillasi ({0}). Valitset panoksesi joka kierroksella ennen jakoa.
+569	🍺 Alkoholiversio: pelataan huikista. Vaihda Asetuksista.
+570	Jokaisen pelaajan panos
+571	Voitto: ×2. Blackjack: ×2,5. Tasapeli: palautus. Häviö: menetät panoksesi.
+572	Kierrosten määrä
+573	Pelaa yksin
+574	Aloita · {0} {0|one:pelaaja|other:pelaajaa}
+575	210 kortin pakka: 4 pakkaa, joissa 32 erikoiskorttia (2 kutakin Jätkää, Rouvaa, Kuningasta ja Ässää) ja 2 kirottua BLACKOUT-korttia, eli 34 erikoiskorttia. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin. Voimat vaikuttavat kierroksen lopussa.
+576	Katso 17 erikoiskorttia (×2)
+577	Satunnainen erikoissääntö joka kierroksella, 26:sta. Kierrokset jatkuvat ilman rajaa.
+578	Katso 26 sääntöä
+579	Klassinen blackjack
+580	Asetukset
+581	Oletuspanos (isäntä päättää)
+582	Maksimipanos: {0} huikkaa. 20 sekuntia päätösaikaa joka vuorolla.
+583	Yksin · {0}
+584	Pelaat kolikoillasi: {0}
+585	{0} {0|one:pelaaja|other:pelaajaa}
+586	Muokkaa
+587	🍺 Vain alkoholin kanssa
+588	🪙 Kolikkosi pelissä
+589	1–6 pelaajaa
+590	🥤 Myös ilman alkoholia
+591	Valitse tila
+592	Pelatuin
+593	Hullu sääntö joka kierroksella. 26 sääntöä löydettävänä.
+594	2–6 pelaajaa
+595	Huikat
+596	Aloittajille
+597	KLASSINEN
+598	Aito blackjack, kierroksia niin monta kuin haluat.
+599	34 voimakorttia sekoitettuna pakkaan. Varo kirottuja kortteja.
+600	Profiilisi, taso {0}
+601	Blackjack kaveri-iltoihin
+602	Missä pelaat
+603	Tällä puhelimella
+604	Verkossa
+605	{0} · vaihda
+606	Virtuaalikolikoita, ei oikeaa rahaa. Liiallinen alkoholin käyttö on haitallista terveydelle, juo kohtuudella.
+607	Sinä
+608	Pelaajan {0} nimi
+609	Poista: {0}
+611	+ Lisää pelaaja
+612	Olet pelaaja 1 profiilisi nimellä. Lisää enintään 5 kaveria: listan järjestys on pöydän pelijärjestys.
+613	PARTY pelataan alkoholin kanssa. Vaihda Asetuksista pelataksesi sitä.
+614	BLACKOUT pelataan alkoholin kanssa. Vaihda Asetuksista pelataksesi sitä.
+615	Käyttöoikeutesi ei salli verkkopeliä. Pyydä BLACKOUTin omistajalta avustajan oikeudet.
+616	Verkkopeli ei ole täällä käytettävissä tälle tilille.
+617	Liian monta huonetta auki tällä sivulla. Yritä hetken päästä uudelleen.
+618	Yhteyttä ei saada juuri nyt. Yritä hetken päästä uudelleen.
+619	Isäntä
+620	Huoneen koodissa on 4 merkkiä.
+621	Kirjoita etunimesi liittyäksesi.
+622	Isäntä sulki huoneen.
+623	Huonetta koodilla {0} ei löytynyt. Tarkista koodi ja että isännällä on BLACKOUT auki.
+624	{0} varastaa korttia…
+625	Vuorossa {0}, omalla puhelimellaan.
+626	Odotetaan isäntää…
+627	Poistu
+628	Verkossa · {0}
+629	Yhteys katkesi
+630	Sinä · taso {0}
+631	Taso {0}
+632	Kutsu kaveri
+633	Kutsu
+634	Vapaa
+635	Hullu sääntö joka kierroksella
+636	Aito blackjack
+637	34 voimakorttia
+638	huikkaa
+639	huikka
+640	Tila
+641	Pelitila
+642	1 sääntö kierrosta kohden
+643	{0} {0|one:kierros|other:kierrosta}
+644	ranskalaiset
+645	amerikkalaiset
+646	Isännän asetukset
+647	{0} {1} per käsi
+648	Säännöt: {0}
+649	↗ Jaa linkki
+650	⧉ Kopioi
+651	🌍 Julkinen huone
+652	🔒 Yksityinen huone
+653	Näkyy julkisissa peleissä
+654	Vain koodilla tai linkillä
+655	Odotetaan pelaajia…
+656	Aloita · {0} pelaajaa
+657	Odotetaan, että isäntä aloittaa pelin
+658	Huone
+659	Huoneen koodi
+660	Koodi {0}
+661	✓ Kutsuttu
+662	Sinulla ei ole vielä kavereita. Lisää heitä Social-välilehdellä tai lähetä heille huoneen linkki.
+663	Lähetä huoneen koodi kavereillesi: he valitsevat ”Verkossa” ja sitten ”Liity”.
+664	Kaverisi
+665	Kutsu kavereita
+666	Tai jaa huone
+667	⧉ Kopioi koodi
+668	Peruuta
+669	Huone {0}
+670	Yhdistetään…
+671	Etsitään huonetta {0}. Pidä tämä sivu auki.
+672	Luo huone
+673	Saat jaettavan koodin
+674	Liity
+675	Isännän koodilla
+676	Jokainen pelaa omalla puhelimellaan · enintään 6 pelaajaa huoneessa
+677	Liity avoimeen peliin
+678	Avaa julkinen peli
+679	{0}/6
+680	Ei avoimia pelejä juuri nyt.
+681	Aloita ”Pikapeli”: muut pelaajat voivat liittyä mukaan.
+682	Pikapeli
+683	{0} verkossa
+684	Julkiset pelit
+685	{0} avoinna
+686	Julkinen huone auki: muut pelaajat voivat liittyä mukaan
+687	Etunimesi
+688	Valitset tilan ja panoksen huoneessa.
+689	Luodaan…
+690	Luo huone
+691	Liity huoneeseen
+692	Verkkopeli ei ole täällä käytettävissä. Avaa BLACKOUT claude.ai:ssa tilillesi kirjautuneena.
+693	Tämä tila pelataan alkoholin kanssa. Vaihda Asetuksista.
+694	Koodi kopioitu
+695	Koodi: {0}
+696	Keltanokka
+697	Vakkari
+698	Bilettäjä
+699	Tunnelmanluoja
+700	Juhlien tukipilari
+701	Pöydän kuningas/kuningatar
+702	21:n mestari
+703	BLACKOUT-legenda
+704	Peli
+705	Pelatut pelit
+706	Pelatut kierrokset
+707	Voittaja
+708	Voitetut kädet
+709	Blackjack!
+710	Liian ahne
+711	Voitetut tuplatut kädet
+712	Janoinen
+713	Juodut huikat
+714	Antelias
+715	Verkkobilettäjä
+716	Verkkopelit
+717	Juhlien kuningas
+718	Pelatut PARTY-pelit
+719	Pelatut BLACKOUT-pelit
+720	Pakettien avaaja
+721	Avatut paketit
+722	Keräilijä
+723	Omistetut selkäpuolet, liinat ja taustat
+724	Valmiit pakat
+725	Valmiit korttipakat
+726	Sisustaja
+727	Omistetut sovellustaustat
+728	Taso
+729	Tilin taso
+730	Pieni ihme
+731	Voita käsi 5 kortilla tai useammalla
+732	Selviytyjä
+733	Voita BLACKOUT-kierros kirottu kortti kädessä
+734	Tupla-Blackjack
+735	Saa 21 kahdella kortilla molempiin käsiin jaon jälkeen
+736	Maailmanympärimatka
+737	Näe kaikki 26 PARTY-sääntöä
+738	Koskematon
+739	Pelaa 10 kierrosta putkeen häviämättä kättä
+740	Kaveriporukka
+741	Pelaa verkkopeli 6 pelaajan kanssa
+742	Hopea
+743	Kulta
+744	Platina
+745	{0} {1} · +{2} kolikkoa{3}
+746	Pokaali-tausta avattu
+747	{0} mitalia: eksklusiivinen tausta on kokoelmassasi
+748	Saavutukset
+749	{0} saavutusta avattu!
+750	Vanhat pelisi lasketaan · +{0} kolikkoa
+751	{0} · +2 000 kolikkoa + 1 lahjapaketti
+752	Erikoissaavutus
+753	Saavutus avattu · {0}
+754	Valitse kuva (valokuva, kuvakaappaus…).
+755	Profiilikuva päivitetty
+756	Tätä kuvaa ei voi tallentaa tähän puhelimeen.
+757	Kuvaa ei voitu lukea. Kokeile toista kuvaa.
+758	Lempinimesi
+759	Muuta lempinimeä
+760	Vaihda kuva
+761	Lisää kuva
+762	Vaihda
+763	Kuva
+764	Poista
+765	Väri {0}
+766	Maksimitaso
+767	+ Juhlapaketti
+768	tasolle {0} ·
+769	🎁 Paketti
+770	👑 Titteli
+771	Hävityt kädet
+772	Voitetut kolikot
+773	Avatarin väri
+774	+{0} XP per kierros · +{1} per voitettu käsi · +{2} per Blackjack
+775	Tilastot
+776	🍺 Kanssa
+777	🥤 Ilman
+778	peliä
+779	voittoa
+780	blackjackia
+781	Tittelit
+782	Olet kirjautumassa ulos. Edistymisesi pysyy tallessa tililläsi: saat sen takaisin kirjautuessasi uudelleen. Tämä puhelin aloittaa uudella profiililla.
+783	Kirjaudu ulos
+784	Kirjautuneena:
+785	Edistymisesi on tallessa tililläsi. Kirjaudu samalla sähköpostilla toisella puhelimella löytääksesi sen.
+786	Nykyinen profiilisi, kolikkosi ja kokoelmasi liitetään tähän tiliin.
+787	Tilille tallennettu edistyminen korvaa tämän puhelimen edistymisen.
+788	Odota…
+789	Luo tilini
+790	Kirjaudu
+791	sina@email.fi
+792	Sähköposti
+793	Salasana (väh. 6 merkkiä)
+794	Salasana
+795	Toistaiseksi edistymisesi on sidottu tähän puhelimeen. Luo tili sähköpostillasi, niin löydät sen millä tahansa puhelimella.
+796	Luo tili
+797	Minulla on jo tili
+798	Oma tili
+799	Väärä sähköposti tai salasana.
+800	Tällä sähköpostilla on jo tili: valitse ”Minulla on jo tili”.
+801	Liian lyhyt salasana: vähintään 6 merkkiä.
+802	Virheellinen sähköpostiosoite.
+803	Palvelin vaatii vahvistuksen sähköpostilla: ”Confirm email” on poistettava käytöstä Supabasessa.
+804	Liian monta yritystä: yritä uudelleen muutaman minuutin päästä.
+805	Yhteyttä ei saada juuri nyt. Tarkista internetyhteys.
+806	Kirjauduttu ulos. Tämä puhelin aloittaa uudella profiililla.
+807	Tili luotu! Edistymisesi on nyt liitetty: {0}.
+808	Kirjauduttu! Tervetuloa takaisin, {0}.
+809	Vajaa koodi: koodin alku on vioittunut.
+810	Vajaa koodi: lopusta puuttuu {0} {0|one:merkki|other:merkkiä}. Kopioi koko koodi uudelleen.
+811	Tässä koodissa ei ole BLACKOUT-tiliä.
+812	Koodi vioittui kopioitaessa. Kopioi se uudelleen kokonaan.
+813	Vanha vajaa koodi. Avaa peli uudelleen toisella laitteella ja tee ”Lähetä tilini” uudelleen saadaksesi uuden, lyhyemmän koodin.
+814	Tämä ei ole BLACKOUT-koodi. Sen pitää alkaa ”BLK2:”.
+815	Jotta löydät profiilisi, kolikkosi ja kokoelmasi toiselta puhelimelta tai sovelluksen ja claude.ai:n välillä.
+816	Lähetä tilini
+817	Palauta tili
+818	Luodaan koodia…
+819	1. Kopioi tämä koodi. 2. Mene toisella laitteella Profiiliin, ”Palauta tili”, ja liitä se. Profiilikuvaa ei siirretä.
+820	Tilisi koodi
+821	Kopioi koodi
+822	Tili löytyi: {0}
+823	Taso {0} · {1} kolikkoa
+824	Se korvaa tämän puhelimen profiilin ({0}).
+825	Korvaa
+826	Palauta
+827	Liitä tähän toiselta laitteelta kopioitu koodi (Profiili, ”Lähetä tilini”).
+828	Liitettävä koodi
+829	Siirrä tilini
+830	Koodia ei voi luoda tällä laitteella.
+831	Koodi kopioitu. Liitä se toiselle laitteelle.
+832	Automaattinen kopiointi ei toimi täällä: paina koodia pitkään, ”Valitse kaikki” ja sitten ”Kopioi”.
+833	Tili palautettu! Tervetuloa takaisin, {0}.
+834	Pokaali-tausta avattu 🏆
+835	Eksklusiivinen ”Pokaali”-tausta {0} mitalilla
+836	{0}/{2} mitalia
+837	Kaikki
+838	Erikoiset
+839	Avattavana
+840	Valmis ✓
+841	+{0} kolikkoa{1}
+842	Avattu ✓
+843	{0} / {1} sääntöä nähty
+844	Ei vielä
+845	Erikoinen
+846	+2 000 kolikkoa + paketti
+847	← Profiili
+848	Kaverikoodi näyttää tältä: ABCD-1234.
+849	Ei pelaajaa tällä koodilla.
+850	Se on oma koodisi 😄
+851	Olette jo kavereita.
+852	Pyyntö on jo lähetetty, odotetaan vastausta.
+853	Tätä pelaajaa ei voi lisätä.
+854	Hiljempaa! Odota hetki ennen kuin lähetät lisää viestejä.
+855	Social ei ole vielä käytössä palvelimella.
+856	Yhteyttä ei saada juuri nyt.
+857	Pelissä {0}
+858	Huoneessa
+859	🎲 {0} kutsuu sinut pelaamaan
+860	Eilen
+861	klo {0}
+862	{0}
+863	Nähty {0}
+864	Offline
+865	Kaverit
+866	Viestit
+867	Luo tilisi
+868	Kavereiden lisäämiseen ja juttelemiseen tarvitset tilin sähköpostillasi: kaverit löytävät sinut millä tahansa puhelimella.
+869	Luo tilini (Profiili)
+870	Social ei ole käytettävissä
+871	Yritä uudelleen
+872	Taso {0} · haluaa lisätä sinut
+873	Saadut pyynnöt · {0}
+874	{0} · Taso {1}
+875	Kirjoita: {0}
+876	Ei vielä kavereita: jaa koodisi tai kirjoita kaverin koodi.
+877	Pyyntö lähetetty
+878	Odottaa · {0}
+879	Estetty
+880	Poista esto
+881	Estetyt · {0}
+882	Kaverikoodisi
+883	Jaa
+884	Kaverin koodi (esim. ABCD-1234)
+885	Kaverikoodi
+886	Kaverit · {0}
+887	Sinä:
+888	🎲 Kutsu · huone {0}
+889	Ei viestejä
+890	Avaa kaverilista ja napauta 💬 kirjoittaaksesi kaverille.
+891	🍺 Janoiset
+892	🎁 Anteliaat
+893	Kuka kavereistasi on juonut eniten
+894	Kuka kavereistasi on jakanut eniten
+895	Parhaat alkoholittomat voitot kavereiden kesken
+896	Ei vielä kavereita
+897	Lisää kavereita Kaverit-välilehdellä vertaillaksenne.
+898	🎲 Kutsu
+899	⋯ Valinnat
+900	voitettua kättä
+901	Hänen tyylinsä
+902	Hänen hienoimmat esineensä
+903	Kokoelma: {0}/{1} esinettä
+904	{0} pitää avata sovellus uudelleen, jotta koko profiili näkyy tässä.
+905	← Kaverit
+906	Taso {0} · {1}
+907	💬 Kirjoita
+908	Kutsuit
+909	{0} kutsuu sinut
+910	· {0}/6 pelaajaa
+911	Liity huoneeseen {0}
+912	🎲 Kutsu pelaamaan
+913	{0} huoneessa {1}{2}
+914	· Luettu
+915	🎲 Kutsu huoneeseeni
+916	Poista kavereista
+917	Estä
+918	Ilmoita
+919	Olette kavereita: sano hei 👋
+920	Lähetä {0}
+921	Takaisin
+922	Valinnat
+923	Kirjoita viesti…
+924	Viesti
+925	Lähetä
+926	Lisää minut BLACKOUTissa 🃏 Kaverikoodini: {0} https://lecureurl-max.github.io/blackout/
+927	Koodi kopioitu: liitä se viestiin kaverillesi.
+928	Koodisi: {0}
+929	Olet nyt kaveri: {0}!
+930	Pyyntö lähetetty: {0}.
+931	Uusi kaveri lisätty!
+932	Napauta ”Poista kavereista” uudelleen vahvistaaksesi.
+933	Napauta ”Estä” uudelleen vahvistaaksesi: hän ei voi enää kirjoittaa sinulle.
+934	Pelaaja estetty.
+935	Ilmoitettu keskustelusta
+936	Kiitos, pelaajasta on ilmoitettu.
+937	Luo ensin verkkohuone ja kutsu sitten kaverisi huoneesta.
+938	Kutsu lähetetty!
+939	Olet jo huoneessa.
+940	Tule mukaan BLACKOUT-peliini 🃏 (huone {0}): {1}
+941	Linkki kopioitu: liitä se viestiin
+942	Huoneen koodi: {0}
+943	Voita 3 kättä
+944	Voita 6 kättä
+945	Saa Blackjack
+946	Pelaa 10 kierrosta
+947	Pelaa BLACKOUT-peli
+948	Pelaa PARTY-peli
+949	Pelaa verkkopeli
+950	Jaa 10 huikkaa
+951	Avaa paketti
+952	Voita tuplattu käsi
+953	Kokeile onneasi: mene yli 2 kertaa
+954	Voita 200 kolikkoa blackjackissa
+955	Voita 1 000 kolikkoa blackjackissa
+956	Voita 3 kättä ilman alkoholia
+957	Voita 6 kättä ilman alkoholia
+958	Saa Blackjack ilman alkoholia
+959	Pelaa alkoholiton peli
+960	Pelaa 3 alkoholitonta peliä
+961	Pelaa 10 kierrosta ilman alkoholia
+962	{0} noudettavana
+963	Päivän haasteet · {0}/3
+964	{0} 🔥 {1} {1|one:päivän|other:päivän} putki
+965	✓ Noudettu
+966	Päivän lahja noudettu. Palaa huomenna jatkaaksesi putkea!
+967	Nouda päivän lahja
+968	Juhlapaketti noudettu ✓
+969	Juhlapaketti lahjaksi, kun kaikki 3 on noudettu
+970	Kirjautumislahja · 🔥 {0} {0|one:päivä|other:päivää} putkeen
+971	Bonus: kaikki 3 haastetta
+972	Haasteet vaihtuvat joka päivä keskiyöllä. Jos missaat päivän, putki alkaa taas 1:stä.
+973	🔥 Päivä {0}: +{1} kolikkoa{2}
+974	🎯 Haaste suoritettu: +{0} kolikkoa
+975	🎁 Kaikki 3 haastetta suoritettu: Juhlapaketti lahjaksi!
+976	Miten haluat pelata?
+977	Miten pelaat?
+978	Voit vaihtaa milloin tahansa Asetuksista.
+979	Alkoholin kanssa
+980	Juhlapeli: juodaan ja jaetaan huikkia. PARTY, BLACKOUT ja Klassinen. Vain aikuisille, juo kohtuudella.
+981	Ilman alkoholia
+982	Pisteblackjack kaikille: voita pisteitä, häviä niitä, kiipeä alkoholittomalla tulostaululla.
+983	+{0} tasoa pelin aikana
+984	Uusi titteli: {0}
+985	{0} Juhlapakettia lahjaksi
+986	Juhlapaketti lahjaksi
+987	Taso nousi
+988	Peli päättyi · taso nousi
+989	Taso {0}
+990	Mahtavaa
+991	Profiili palautettu tililtäsi
+992	+100 000 000 kolikkoa ja kaikki kokoelmat avattu
+993	+100 000 kolikkoa lisätty
+994	Tulostasi ei lähetetä: käyttöoikeutesi BLACKOUTiin on vain luku. Pyydä omistajalta avustajan oikeudet.
+995	Tulostaulu on juuri nyt täynnä.
+996	Tulostasi ei voitu lähettää. Se lähetetään seuraavalla kierroksella.
+997	Anteliaimmat
+998	{0} pv {1} h
+999	+ {0} {0|one:paketti|other:pakettia}
+1000	🏆 Viikon top 3:n palkinnot
+1001	Nollaus maanantaina · vielä {0}
+1002	Viikon tulostaulu · {0}
+1003	Viikon {0}.!
+1004	+{0} kolikkoa ja {1} {1|one:lahjapaketti|other:lahjapakettia}
+1005	kolikko
+1006	Janoiset
+1007	Enää yksi sija palkintokorokkeelle
+1008	{0} {1} palkintokorokkeelle
+1009	Sijoituksesi
+1010	Ei vielä sijoitusta
+1011	Sinun pitää päästä top 100:aan
+1012	· sinä
+1013	Taso {0}{1}
+1014	🌍 Koko maailma
+1015	👥 Kavereiden kesken
+1016	Viikko
+1017	Kaikki ajat
+1018	Tulostaulu ei käytettävissä
+1019	Verkkotulostaulu ei ole täällä käytettävissä. Avaa BLACKOUT claude.ai:ssa tilillesi kirjautuneena.
+1020	Yhdistetään tulostauluun…
+1021	Tulostaulu ei vastaa juuri nyt. Yritä myöhemmin.
+1022	Ladataan tulostaulua…
+1023	Kukaan ei ole vielä tulostaululla
+1024	Pelaa kierros päästäksesi tulostaululle.
+1025	Tulostaulu ei ehkä ole ajan tasalla.
+1026	Juodut huikat alusta asti
+1027	Blackjackissa voitetut kolikot, tappiot vähennettynä
+1028	· päättyy {0} päästä
+1029	Katso käsi: {0}
+1030	pelaa
+1031	Käänteinen pelijärjestys (sääntö 02)
+1032	Keksityt säännöt: {0}
+1033	Sääntö {0}
+1034	KORTTI
+1035	Vuorossa {0}…
+1036	Kätesi on valmis.
+1037	Vuorossa: {0}
+1038	Kaikki ovat pelanneet
+1039	Kierros päättyi
+1040	JAKAJA NOSTAA 17:ÄÄN ASTI
+1041	Muut pelaajat
+1042	Päällä
+1043	Pois
+1044	Musiikin äänenvoimakkuus
+1045	Päällä
+1046	Pois
+1047	Ääni
+1048	Taustamusiikki
+1049	Äänitehosteet
+1050	Testaa ääni
+1051	Ei ääntä? Nosta puhelimen äänenvoimakkuutta. iPhonessa kytke myös äänetön tila pois (sivussa oleva kytkin).
+1052	Yhteyttä ei saada. Tarkista internetyhteys ja yritä uudelleen.
+1053	Jotta löydät profiilisi, kolikkosi ja kokoelmasi toiselta puhelimelta.
+1054	Tulostaulu tarvitsee internetyhteyden. Yritä uudelleen, kun olet verkossa.
+1055	kukaan ei voinut saada
+1056	pelaaja
+1057	3 satunnaista esinettä.
+1058	tämä paketti
+1059	pistettä per käsi
+1060	piste per käsi
+1061	+ 1 lahjapaketti
+1062	ja lahjapaketti
+1063	kolikkoa
+1064	ottaa kortti
+1065	jäädä
+1066	taustat
+1067	tausta
+1068	korttia
+1069	esinettä
+1070	kierrosta
+1071	kierros
+1072	pistettä
+1073	piste
+1074	kuva
+1075	eilen
+1076	Keksityt säännöt (unohdus = 3 huikkaa)
+1077	Tavallinen blackjack, mutta 34 kortilla on voima: 2 kappaletta kutakin 17 erikoiskorttia. Voima kuuluu pelaajalle, jolla kortti on kädessä kierroksen lopussa. Jakajan erikoiskorteilla ei ole vaikutusta. Rangaistus = voimasta tulevat huikat. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin, ei koskaan nostettaessa eikä jakajalle. Samassa kädessä ei voi olla Rouvaa (puolustus) ja Jätkää (hyökkäys).
+1078	{0}, erikoiskortti {1}
+1079	VIP-kortit
+1080	VIP-esineet
+1081	Kortit
+1082	Esineet
+1083	{0} ja {1}
