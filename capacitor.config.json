@@ -1,0 +1,11 @@
+{
+  "appId": "io.github.lecureurlmax.blackout",
+  "appName": "BLACKOUT",
+  "webDir": "www",
+  "backgroundColor": "#0f0a1d",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0f0a1d",
+    "scrollEnabled": false
+  }
+}

@@ -154,6 +154,10 @@
     async stop(){this.mine=null;if(!this.ch)return;try{await this.ch.track({w:1})}catch(e){}}
   };
   window.BLKPUB=PUB;
+  /* suppression du compte (obligatoire sur l'App Store) : efface le compte et ses données sur le serveur */
+  window.BLKDEL=async()=>{const c=client();if(!c)throw {code:'not_granted'};await auth();
+    const {error}=await c.rpc('delete_my_account');if(error)throw error;
+    try{await c.auth.signOut({scope:'local'})}catch(e){}authP=null;try{localStorage.removeItem('blackout.sb.auth')}catch(e){}};
   /* classement de la semaine et récompenses du top 3 */
   window.BLKLB={
     async week(f,wk,lim){if(NO_WEEK)return [];await auth();const col='w'+f;const {data,error}=await client().from('scores').select('uid,name,lvl,color,photo,wk,'+col).eq('wk',wk).gt(col,0).order(col,{ascending:false}).limit(lim||100);

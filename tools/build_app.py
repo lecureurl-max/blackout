@@ -83,6 +83,7 @@ import shutil
 os.makedirs(os.path.join(OUT, 'vendor'), exist_ok=True)
 shutil.copy(os.path.join(ROOT, 'tools', 'vendor', 'supabase.js'), os.path.join(OUT, 'vendor', 'supabase.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'sb-shim.js'), os.path.join(OUT, 'sb-shim.js'))
+shutil.copy(os.path.join(ROOT, 'tools', 'privacy.html'), os.path.join(OUT, 'privacy.html'))
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 
 # 4. manifeste
