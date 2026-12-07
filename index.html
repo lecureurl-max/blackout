@@ -1800,8 +1800,8 @@ const LX=s=>{if(I18N.lang==='fr'||s==null)return s;const t=i18nTr(String(s).repl
 const I18N_SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1},I18N_AT=['aria-label','title','placeholder','alt'],i18nT=new WeakMap(),i18nA=new WeakMap();
 function i18nText(n){const v=n.nodeValue;if(!v||i18nT.get(n)===v)return;const p=n.parentElement;
   if(!p||I18N_SKIP[p.nodeName]||p.closest('.notr')){i18nT.set(n,v);return}
-  const core=v.replace(/\s+/g,' ').trim();let nv=v;
-  if(core&&/[A-Za-zÀ-ÿ]/.test(core)){const t=i18nTr(core,0);if(t!=null&&t!==core)nv=v.match(/^\s*/)[0]+t+v.match(/\s*$/)[0]}
+  const core=v.replace(/\uFE0E/g,'').replace(/\s+/g,' ').trim();let nv=v;
+  if(core&&/[A-Za-zÀ-ÿ]/.test(core)){const t=i18nTr(core,0);if(t!=null&&t!==core)nv=v.match(/^\s*/)[0]+t.replace(/↗(?!\uFE0E)/g,'↗\uFE0E')+v.match(/\s*$/)[0]}
   i18nT.set(n,nv);if(nv!==v)n.nodeValue=nv}
 function i18nAttr(el,a){const v=el.getAttribute(a);if(!v)return;const o=i18nA.get(el)||{};if(o[a]===v)return;
   const t=el.closest('.notr')?null:i18nTr(v.replace(/\s+/g,' ').trim(),0);const nv=t!=null?t:v;o[a]=nv;i18nA.set(el,o);if(nv!==v)el.setAttribute(a,nv)}
@@ -3383,7 +3383,7 @@ function renderLobby(){
     :`<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><div class="lb2-chips"><span class="md-${S.mode}">${MODE_NAME[S.mode]||'PARTY'}</span><span>${S.mode==='party'?'1 règle par manche':`${S.maxRounds} manche${S.maxRounds>1?'s':''}`}</span><span>${S.defBet} ${sober()?(S.defBet>1?'points':'point'):(S.defBet>1?'gorgées':'gorgée')} par main</span><span>Règles ${S.bjRule==='fr'?'françaises':'américaines'}</span></div></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host?'Fermer':'Quitter'}</button><span class="t">Salon</span><span class="lb2-live"><i></i>En ligne</span></div>
   <section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles" aria-label="Code ${esc(NET.code)}">${[...String(NET.code||'')].map(c=>`<span>${esc(c)}</span>`).join('')}</div>
-    ${host?`<div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗ Partager le lien</button>':''}</div>`:''}</section>
+    ${host?`<div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗︎ Partager le lien</button>':''}</div>`:''}</section>
   <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${NET.seats.length}/6</span></div>${seatList()}
   ${window.BLKPUB&&NET.role==='host'?`<button class="pub-sw${S.pub?' on':''}" data-action="pubToggle" aria-pressed="${!!S.pub}"><span><b>${S.pub?'🌍 Salon public':'🔒 Salon privé'}</b><small>${S.pub?'Visible dans les parties publiques':'Seulement avec le code ou le lien'}</small></span><i class="sw"><i></i></i></button>`:''}</section>
   ${settings}
@@ -3399,7 +3399,7 @@ function invSheetHTML(){
     <div class="hm-handle"></div><div class="hm-sheet-head"><h2>Inviter</h2><button class="small-btn" data-action="invClose">Fermer</button></div>
     <div class="hm-sheet-body">${F.length?'<p class="label">Tes amis</p>':''}${list}${S.soc&&S.soc.msg&&F.length?`<p class="xf-msg${S.soc.ok?' ok':''}">${esc(S.soc.msg)}</p>`:''}
       <p class="label">Ou partage le salon</p><div class="inv-share"><div class="code2-tiles sm">${[...String(NET.code||'')].map(c=>`<span>${esc(c)}</span>`).join('')}</div>
-      <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier le code</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗ Partager le lien</button>':''}</div></div></div></div>`;
+      <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier le code</button>${window.BLKSOC?'<button class="c2b pk" data-action="shareRoom">↗︎ Partager le lien</button>':''}</div></div></div></div>`;
 }
 function renderNetWait(){
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">Annuler</button><span class="t">Salon ${esc(NET.code)}</span><span></span></div>
@@ -3864,7 +3864,7 @@ function renderSocial(){
     const side=(p,lbl,act,btn)=>`<div class="fr2-mini">${socAv(p)}<span class="fr2-tx"><b>${esc(p.name)}</b><small>${lbl}</small></span><button class="c2b" data-action="${act}" data-v="${p.uid}">${btn}</button></div>`;
     body=`<section class="fr2-hero"><div class="fr2-glow" aria-hidden="true"></div>
         <span class="fr2-k">Ton code ami</span><div class="fr2-code num">${esc(T.code||'…')}</div>
-        <div class="fr2-btns"><button class="c2b" data-action="socCopy">⧉ Copier</button><button class="c2b pk" data-action="socShare">↗ Partager</button></div>
+        <div class="fr2-btns"><button class="c2b" data-action="socCopy">⧉ Copier</button><button class="c2b pk" data-action="socShare">↗︎ Partager</button></div>
         <form class="fr2-add" data-form="soc-add"><input class="txt" id="soc-code" placeholder="Code d’un ami (ex. ABCD-1234)" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" aria-label="Code ami"><button class="fr2-plus" type="submit" aria-label="Ajouter" ${T.busy?'disabled':''}>＋</button></form></section>${msg}
       ${M.incoming.length?`<section class="fr2-req"><p class="label">Demandes reçues · ${M.incoming.length}</p>${M.incoming.map(p=>`<div class="fr2-reqrow">${socAv(p)}<span class="fr2-tx"><b>${esc(p.name)}</b><small>Niv. ${p.lvl|0} · veut t’ajouter</small></span><button class="fr2-yes" data-action="socAccept" data-v="${p.uid}">Accepter</button><button class="fr2-no" data-action="socRemove" data-v="${p.uid}" aria-label="Refuser">✕</button></div>`).join('')}</section>`:''}
       ${on.length?`<section><p class="label">En ligne maintenant · ${on.length}</p><div class="fr2-strip">${on.map(p=>`<button class="fr2-bub" data-action="socProfile" data-v="${p.uid}">${socAv(p,true)}<span>${esc(p.name)}</span></button>`).join('')}</div></section>`:''}
