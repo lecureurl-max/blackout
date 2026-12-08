@@ -4,10 +4,10 @@
 4	Spelare 2
 5	Spelare 3
 6	{0} {0|one:poäng|other:poäng}
-7	{0} {0|one:klunk|other:klunkar}
+7	{0} {0|one:straffpoäng|other:straffpoäng}
 8	{0}{1} poäng
 9	Vi spelar om poäng: vinst +din insats, Blackjack +dubbelt, förlust −din insats. Bästa poängen vinner partiet.
-10	Vi spelar om klunkar: förlorar du dricker du din insats, vinner du delar du ut den.
+10	Vi spelar om straffpoäng: förlorar du dricker du din insats, vinner du delar du ut den.
 11	Spelversion
 12	🍺 Med alkohol
 13	🥤 Utan alkohol
@@ -31,55 +31,55 @@
 31	Bara ett kort
 32	Varje spelare får bara ta ett extra kort.
 33	Måltavlan
-34	Om en annan spelare slår dealern dricker måltavlan 5 klunkar.
+34	Om en annan spelare slår dealern dricker måltavlan 5 straffpoäng.
 35	Måltavla: {0}
 36	Dubbelt eller inget
 37	Alla spelare måste dubbla sin insats. Förlust: drick dubbelt. Vinst: dela ut dubbelt.
 38	Spegel
 39	Varje spelare måste göra samma första drag som föregående spelare: Ta kort eller Stanna.
 40	Utmaningen
-41	Den lottade spelaren måste slå dealern. Misslyckas hen: 10 klunkar.
+41	Den lottade spelaren måste slå dealern. Misslyckas hen: 10 straffpoäng.
 42	Utmanad: {0}
 43	Duellen
-44	Två spelare möts. Vinnaren hittar på en regel som gäller till partiets slut. Glömmer man den: 3 klunkar.
+44	Två spelare möts. Vinnaren hittar på en regel som gäller till partiets slut. Glömmer man den: 3 straffpoäng.
 45	Duell: {0} mot {1}
 46	Kungen / drottningen vid bordet
-47	Rundans bästa spelare blir kung eller drottning: immun mot utdelade klunkar, men inte mot straff. Styret varar tills den här regeln kommer tillbaka.
+47	Rundans bästa spelare blir kung eller drottning: immun mot utdelade straffpoäng, men inte mot straff. Styret varar tills den här regeln kommer tillbaka.
 48	Nuvarande kung/drottning: {0}
 49	Stölden
 50	Tjuvarna väljer ett offer, tittar på ett av offrets kort och byter det mot ett av sina egna.
 51	Tjuvar
 52	Tjuv
 53	Överraskningen
-54	Ett hemligt tal mellan 5 och 21 lottas. Exakt summa på dina två första kort: 8 klunkar att dela ut. En poäng ifrån: 3.
+54	Ett hemligt tal mellan 5 och 21 lottas. Exakt summa på dina två första kort: 8 straffpoäng att dela ut. En poäng ifrån: 3.
 55	Grannen
-56	Du vinner: din vänstra granne (nästa spelare) dricker 3 klunkar. Du förlorar: du dricker 1 klunk. Oavgjort: inget.
+56	Du vinner: din vänstra granne (nästa spelare) dricker 3 straffpoäng. Du förlorar: du dricker 1 straffpoäng. Oavgjort: inget.
 57	Jokern
 58	Två spelare får en Joker: en gång under rundan kan de stryka ett draget kort.
 59	Jokrar: {0}
 60	Pakten
-61	Två spelare slår sig ihop. Om båda slår dealern: 4 klunkar var att dela ut.
+61	Två spelare slår sig ihop. Om båda slår dealern: 4 straffpoäng var att dela ut.
 62	Pakt: {0}
 63	Jägaren
-64	Jägaren väljer en måltavla. Jägaren vinner: måltavlan dricker 3 klunkar. Jägaren förlorar: jägaren dricker 3 klunkar.
+64	Jägaren väljer en måltavla. Jägaren vinner: måltavlan dricker 3 straffpoäng. Jägaren förlorar: jägaren dricker 3 straffpoäng.
 65	Jägare: {0}
 66	Sista hoppet
-67	Den utsedda spelaren vinner: alla klunkar som druckits under rundan stryks. Hen förlorar: de dubblas.
+67	Den utsedda spelaren vinner: alla straffpoäng som druckits under rundan stryks. Hen förlorar: de dubblas.
 68	Sista hoppet: {0}
 69	Revanschen
-70	Varje spelare väljer en motståndare. Resultaten jämförs: förloraren dricker 3 klunkar.
+70	Varje spelare väljer en motståndare. Resultaten jämförs: förloraren dricker 3 straffpoäng.
 71	Den dolda spelaren
 72	Den dolda spelarens kort syns inte för de andra. Satsa på att hen vinner eller förlorar. Rätt: 2 att dela ut. Fel: 2 att dricka.
 73	Dold spelare: {0}
 74	Nedräkningen
 75	5 sekunder att välja Ta kort eller Stanna. Tiden är ute: automatiskt Stanna.
 76	Rivalen
-77	Bästa summan utan att gå över 21. Förloraren dricker 4 klunkar. Oavgjort: inget.
+77	Bästa summan utan att gå över 21. Förloraren dricker 4 straffpoäng. Oavgjort: inget.
 78	Rivaler: {0}
 79	Dealerns tur
 80	Dealern får ett extra dolt kort, som visas i slutet av rundan och läggs till hens summa.
 81	Grannen mittemot
-82	En spelare väljer en motståndare. Bara de två första korten räknas. Förloraren dricker 3 klunkar.
+82	En spelare väljer en motståndare. Bara de två första korten räknas. Förloraren dricker 3 straffpoäng.
 83	Väljer en motståndare: {0}
 84	{0} och {1} har bytt händer.
 85	Dealern har Blackjack.
@@ -114,8 +114,8 @@
 114	Fel satsning på den dolda spelaren
 115	Rivalen slagen
 116	Granne mittemot
-117	Sista hoppet: klunkar strukna
-118	Sista hoppet: klunkar dubblade
+117	Sista hoppet: straffpoäng strukna
+118	Sista hoppet: straffpoäng dubblade
 119	Tiden är ute: automatiskt val.
 120	Dolt kort
 121	BLACKOUT-kort, värt 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Rensa
 162	Insats
-163	Insatser i klunkar (bestäms av värden)
+163	Insatser i straffpoäng (bestäms av värden)
 164	Din insats i mynt · runda {0}/{1}
 165	Placera era insatser
 166	Vinst: ×2 · Blackjack: ×2,5 · Oavgjort: tillbaka · Förlust: insatsen förlorad. Maxinsats {0} mynt.
@@ -197,62 +197,62 @@
 197	Tryck på ett av dina kort för att byta det mot det här.
 198	{0}s hand
 199	sina {0}
-200	sin klunk
+200	sin straffpoäng
 201	delade i hemlighet ut {0}
 202	{0} delar i hemlighet ut {1}
 203	Ge mobilen till {0}. De andra tittar inte!
 204	Dela ut i hemlighet
 205	delade ut: {0}
 206	delar ut sina {0}…
-207	: ingen kan få klunkar.
+207	: ingen kan få straffpoäng.
 208	{0} kvar
 209	Allt är utdelat
-210	En klunk mindre till {0}
-211	En klunk mer till {0}
+210	En straffpoäng mindre till {0}
+211	En straffpoäng mer till {0}
 212	{0} delar ut {1}
 213	Bekräfta utdelningen
-214	{0} är kung/drottning: kan inte få utdelade klunkar.
-215	{0} skyddas av sin Dam: kan inte få utdelade klunkar.
-216	Dela ut klunkarna du vann
-217	Klunkar fått i hemlighet
-218	Ingen vet vem som gav en klunkarna: alla ser bara hur många de fått.
-219	Alla ser vem som ger dem klunkar.
-220	Utdelning av klunkar
+214	{0} är kung/drottning: kan inte få utdelade straffpoäng.
+215	{0} skyddas av sin Dam: kan inte få utdelade straffpoäng.
+216	Dela ut straffpoängen du vann
+217	Straffpoäng fått i hemlighet
+218	Ingen vet vem som gav en straffpoängen: alla ser bara hur många de fått.
+219	Alla ser vem som ger dem straffpoäng.
+220	Utdelning av straffpoäng
 221	Synlig
 222	Hemlig
 223	Från {0}
 224	Utmaning
-225	Om du vinner dricker en vald spelare 10 klunkar.
+225	Om du vinner dricker en vald spelare 10 straffpoäng.
 226	Gift
-227	Hur det än går dricker en vald spelare 3 klunkar.
+227	Hur det än går dricker en vald spelare 3 straffpoäng.
 228	Vampyr
 229	Om du vinner dricker en vald spelare dessutom din insats.
 230	Bakhåll
-231	Om du vinner dricker varje spelare som förlorade rundan 3 klunkar extra.
+231	Om du vinner dricker varje spelare som förlorade rundan 3 straffpoäng extra.
 232	Dam ♠
-233	Stryker din förlorade insats och ett straff på 10 klunkar eller mer från den här rundan.
+233	Stryker din förlorade insats och ett straff på 10 straffpoäng eller mer från den här rundan.
 234	Dam ♥
-235	Drar av 5 klunkar i slutet av rundan.
+235	Drar av 5 straffpoäng i slutet av rundan.
 236	Dam ♦
 237	Stryker din förlorade insats och skickar rundans första straff tillbaka till avsändaren.
 238	Dam ♣
-239	Stryker din förlorade insats och rundans första straff, sedan ger du 5 klunkar till en spelare.
+239	Stryker din förlorade insats och rundans första straff, sedan ger du 5 straffpoäng till en spelare.
 240	Kung ♠
-241	Vid förlust: +10 klunkar.
+241	Vid förlust: +10 straffpoäng.
 242	Kung ♥
-243	Dubblar klunkarna du måste dricka den här rundan.
+243	Dubblar straffpoängen du måste dricka den här rundan.
 244	Kung ♦
-245	Vid förlust dricker en vald spelare 5 klunkar.
+245	Vid förlust dricker en vald spelare 5 straffpoäng.
 246	Kung ♣
-247	Vid förlust: du dricker 10 klunkar och en vald spelare 5.
-248	Om du får Blackjack och vinner dricker två valda spelare 10 klunkar var.
+247	Vid förlust: du dricker 10 straffpoäng och en vald spelare 5.
+248	Om du får Blackjack och vinner dricker två valda spelare 10 straffpoäng var.
 249	Mirakel
-250	Om du vinner dricker du inga klunkar den här rundan.
+250	Om du vinner dricker du inga straffpoäng den här rundan.
 251	Tavlans kung
-252	Om du vinner dricker en vald spelare 10 klunkar vid sin nästa förlust.
+252	Om du vinner dricker en vald spelare 10 straffpoäng vid sin nästa förlust.
 253	Kaos
-254	Om du vinner dricker alla andra spelare 5 klunkar.
-255	Förbannat kort, värt 3. Om du förlorar: 20 klunkar.
+254	Om du vinner dricker alla andra spelare 5 straffpoäng.
+255	Förbannat kort, värt 3. Om du förlorar: 20 straffpoäng.
 256	Knekt · attack
 257	Dam · försvar
 258	Kung · straff
@@ -281,9 +281,9 @@
 281	{0}s Ess ♠-Blackjack
 282	{0}s Tavlans kung
 283	{0}: din förlorade insats är struken
-284	Ess ♥ Mirakel: inga klunkar den här rundan
-285	Dam ♥: 5 klunkar avdragna
-286	Kung ♥: klunkar dubblade
+284	Ess ♥ Mirakel: inga straffpoäng den här rundan
+285	Dam ♥: 5 straffpoäng avdragna
+286	Kung ♥: straffpoäng dubblade
 287	Förbannad av {0}s Ess ♦: +10 vid din nästa förlust
 288	Förbannelse på 10
 289	× {0} spelare
@@ -293,13 +293,13 @@
 293	Bekräfta
 294	Krafter att använda
 295	Hemligt tal:
-296	blir kung/drottning: immun mot utdelade klunkar tills regel 13 kommer tillbaka.
+296	blir kung/drottning: immun mot utdelade straffpoäng tills regel 13 kommer tillbaka.
 297	{0} vinner duellen och hittar på en regel för resten av partiet.
 298	T.ex.: förbjudet att säga ”kort”
 299	Lägg till
 300	Oavgjord duell: ingen ny regel.
 301	till din nivå
-302	{0} är kung/drottning: immun mot utdelade klunkar. Straff gäller ändå.
+302	{0} är kung/drottning: immun mot utdelade straffpoäng. Straff gäller ändå.
 303	Dealern
 304	blir tjock
 305	Resultat
@@ -342,9 +342,9 @@
 342	Spelare vid bordet
 343	Din tur att stjäla.
 344	Någon
-345	{0} gav dig {1} {1|one:klunk|other:klunkar}
+345	{0} gav dig {1} {1|one:straffpoäng|other:straffpoäng}
 346	Hemlig utdelning
-347	Utdelade klunkar
+347	Utdelade straffpoäng
 348	Vanlig
 349	Episk
 350	Legendarisk
@@ -500,15 +500,15 @@
 500	Tillbaka till menyn
 501	Alla regler har kommit 2 gånger.
 502	Törstigast
-503	klunk drucken
-504	klunkar druckna
+503	straffpoäng drucken
+504	straffpoäng druckna
 505	Generösast
-506	klunk utdelad
-507	klunkar utdelade
+506	straffpoäng utdelad
+507	straffpoäng utdelade
 508	Tjockmästaren
 509	Kvällens sammanfattning
 510	{0} rundor spelade i läget {1}.{2}
-511	Ranking (minst druckna klunkar först)
+511	Ranking (minst druckna straffpoäng först)
 512	Druckna
 513	Utdelade
 514	Spela
@@ -523,7 +523,7 @@
 523	Knekt, Dam, Kung
 524	: 11, eller 1 om 11 skulle ta dig över 21. En hand som visas som ”7/17” kan fortfarande vara värd det ena eller det andra.
 525	Så går en runda till
-526	Varje spelare satsar klunkar.
+526	Varje spelare satsar straffpoäng.
 527	Alla får 2 öppna kort. Med amerikanska regler får dealern 2, varav ett dolt. Med franska regler får hen bara ett och drar det 2:a efter spelarna.
 528	Varje spelare spelar i tur och ordning. Hen har 20 sekunder att bestämma sig, annars stannar hen automatiskt.
 529	Dealern vänder sitt dolda kort och drar tills hen har minst 17. På 17 eller mer slutar hen.
@@ -545,7 +545,7 @@
 545	: dealerns dolda kort, Blackjackkontroll, dubbla på valfria 2 kort.
 546	: bara ett kort till dealern i början, dubbla bara på summan 9, 10 eller 11.
 547	Värden väljer när partiet startas.
-548	Klunkarna
+548	Straffpoängen
 549	Förlust eller tjock
 550	Du dricker din insats
 551	Du delar ut din insats
@@ -553,20 +553,20 @@
 553	Inget
 554	Dubblad hand
 555	Allt räknas dubbelt
-556	Insats från 1 till {0} klunkar, bestäms av värden. Korten kommer från en sko med {1} lekar à 52 kort, som blandas om när mindre än en fjärdedel är kvar.
+556	Insats från 1 till {0} straffpoäng, bestäms av värden. Korten kommer från en sko med {1} lekar à 52 kort, som blandas om när mindre än en fjärdedel är kvar.
 557	BLACKOUT (en unik 3:a)
 558	(tillfällig kraft)
 559	Knektar · attack
 560	Damer · försvar (gäller den runda du har dem)
 561	Kungar · straff
 562	Ess · legendariska
-563	klunkar per hand
-564	klunk per hand
+563	straffpoäng per hand
+564	straffpoäng per hand
 565	Förlust: du dricker din insats. Vinst: du delar ut den. Blackjack: du delar ut dubbelt. Oavgjort: inget.
 566	Dagens utmaningar
 567	Laddar…
 568	🥤 Utan alkohol: du spelar ensam med dina riktiga mynt ({0}). Du väljer din insats varje runda, före utdelningen.
-569	🍺 Version med alkohol: vi spelar om klunkar. Ändra i Inställningar.
+569	🍺 Version med alkohol: vi spelar om straffpoäng. Ändra i Inställningar.
 570	Varje spelares insats
 571	Vinst: ×2. Blackjack: ×2,5. Oavgjort: tillbaka. Förlust: du förlorar din insats.
 572	Antal rundor
@@ -579,7 +579,7 @@
 579	Klassisk blackjack
 580	Inställningar
 581	Standardinsats (bestäms av värden)
-582	Maxinsats: {0} klunkar. 20 sekunder att bestämma sig varje tur.
+582	Maxinsats: {0} straffpoäng. 20 sekunder att bestämma sig varje tur.
 583	Solo · {0}
 584	Du spelar med dina mynt: {0}
 585	{0} spelare
@@ -592,7 +592,7 @@
 592	Mest spelat
 593	En galen regel varje runda. 26 regler att upptäcka.
 594	2 till 6 spelare
-595	Klunkar
+595	Straffpoäng
 596	För att börja
 597	KLASSISKT
 598	Riktig blackjack, valfritt antal rundor.
@@ -634,8 +634,8 @@
 635	En galen regel per runda
 636	Riktig blackjack
 637	34 kraftkort
-638	klunkar
-639	klunk
+638	straffpoäng
+639	straffpoäng
 640	Läge
 641	Spelläge
 642	1 regel per runda
@@ -709,7 +709,7 @@
 710	För girig
 711	Vunna dubblade händer
 712	Törstig
-713	Druckna klunkar
+713	Druckna straffpoäng
 714	Generös
 715	Festprisse online
 716	Onlinepartier
@@ -946,7 +946,7 @@
 947	Spela ett BLACKOUT-parti
 948	Spela ett PARTY-parti
 949	Spela ett onlineparti
-950	Dela ut 10 klunkar
+950	Dela ut 10 straffpoäng
 951	Öppna ett paket
 952	Vinn en dubblad hand
 953	Utmana ödet: bli tjock 2 gånger
@@ -976,7 +976,7 @@
 977	Hur spelar du?
 978	Du kan ändra när som helst i Inställningar.
 979	Med alkohol
-980	Festspelet: man dricker och delar ut klunkar. PARTY, BLACKOUT och Klassiskt. Bara för vuxna, drick med måtta.
+980	Festspelet: man dricker och delar ut straffpoäng. PARTY, BLACKOUT och Klassiskt. Bara för vuxna, drick med måtta.
 981	Utan alkohol
 982	Blackjack om poäng, för alla: vinn poäng, förlora några, klättra på topplistan utan alkohol.
 983	+{0} nivåer under partiet
@@ -1022,7 +1022,7 @@
 1023	Ingen är placerad än
 1024	Spela en runda för att synas på topplistan.
 1025	Topplistan kanske inte är uppdaterad.
-1026	Druckna klunkar sedan starten
+1026	Druckna straffpoäng sedan starten
 1027	Mynt vunna i blackjack, förluster avdragna
 1028	· slutar om {0}
 1029	Se {0}s hand
@@ -1072,8 +1072,8 @@
 1073	poäng
 1074	foto
 1075	igår
-1076	Påhittade regler (glömma = 3 klunkar)
-1077	Vanlig blackjack, men 34 kort har en kraft: 2 exemplar av vart och ett av de 17 specialkorten. Kraften tillhör spelaren som har kortet på hand i slutet av rundan. Dealerns specialkort har ingen effekt. Ett straff = klunkar som kommer från en kraft. Specialkort hamnar bara bland spelarnas 2 första kort, aldrig när man drar och aldrig hos dealern. Man kan inte ha en Dam (försvar) och en Knekt (attack) i samma hand.
+1076	Påhittade regler (glömma = 3 straffpoäng)
+1077	Vanlig blackjack, men 34 kort har en kraft: 2 exemplar av vart och ett av de 17 specialkorten. Kraften tillhör spelaren som har kortet på hand i slutet av rundan. Dealerns specialkort har ingen effekt. Ett straff = straffpoäng som kommer från en kraft. Specialkort hamnar bara bland spelarnas 2 första kort, aldrig när man drar och aldrig hos dealern. Man kan inte ha en Dam (försvar) och en Knekt (attack) i samma hand.
 1078	{0}, specialkort {1}
 1079	VIP-kort
 1080	VIP-föremål

@@ -4,10 +4,10 @@
 4	Imreoir 2
 5	Imreoir 3
 6	{0} {0|one:pointe|two:phointe|few:phointe|many:bpointe|other:pointe}
-7	{0} {0|one:bolgam|two:bholgam|few:bholgam|many:mbolgam|other:bolgam}
+7	{0} {0|one:fíneáil|two:fhíneáil|few:fhíneáil|many:bhfíneáil|other:fíneáil}
 8	{0}{1} {1|one:pointe|two:phointe|few:phointe|many:bpointe|other:pointe}
 9	Imrímid ar phointí: bua +do gheall, Blackjack +a dhúbailt, cailliúint −do gheall. Is é an scór is fearr a bhuann.
-10	Imrímid ar bholgaim: má chailleann tú ólann tú do gheall, má bhuann tú roinneann tú é.
+10	Imrímid ar fhíneálacha: má chailleann tú ólann tú do gheall, má bhuann tú roinneann tú é.
 11	Leagan an chluiche
 12	🍺 Le halcól
 13	🥤 Gan alcól
@@ -31,55 +31,55 @@
 31	Cárta amháin
 32	Ní féidir le haon imreoir ach cárta breise amháin a thógáil.
 33	An sprioc
-34	Má bhuann imreoir eile ar an déileálaí, ólann an sprioc 5 bholgam.
+34	Má bhuann imreoir eile ar an déileálaí, ólann an sprioc 5 fhíneáil.
 35	Sprioc: {0}
 36	Dúbailt nó dada
 37	Caithfidh gach imreoir a gheall a dhúbailt. Cailliúint: ól faoi dhó. Bua: roinn faoi dhó.
 38	Scáthán
 39	Caithfidh gach imreoir an chéad bheart ag an imreoir roimhe a dhéanamh: Cárta nó Fan.
 40	An dúshlán
-41	Caithfidh an t-imreoir a tarraingíodh an déileálaí a bhualadh. Mura n-éiríonn leis: 10 mbolgam.
+41	Caithfidh an t-imreoir a tarraingíodh an déileálaí a bhualadh. Mura n-éiríonn leis: 10 bhfíneáil.
 42	Dúshlán do: {0}
 43	An comhrac
-44	Téann beirt imreoirí in iomaíocht. Ceapann an buaiteoir riail go deireadh an chluiche. An té a dhéanann dearmad uirthi: 3 bholgam.
+44	Téann beirt imreoirí in iomaíocht. Ceapann an buaiteoir riail go deireadh an chluiche. An té a dhéanann dearmad uirthi: 3 fhíneáil.
 45	Comhrac: {0} i gcoinne {1}
 46	Rí / banríon an bhoird
-47	Is é imreoir is fearr an bhabhta an rí nó an bhanríon: saor ó bholgaim roinnte, ach ní ó phionóis. Maireann an réimeas go dtí go dtagann an riail seo ar ais.
+47	Is é imreoir is fearr an bhabhta an rí nó an bhanríon: saor ó fhíneálacha roinnte, ach ní ó phionóis. Maireann an réimeas go dtí go dtagann an riail seo ar ais.
 48	Rí/Banríon anois: {0}
 49	An goid
 50	Roghnaíonn na gadaithe íospartach, féachann siad ar cheann dá chártaí agus malartaíonn siad é ar cheann dá gcuid féin.
 51	Gadaithe
 52	Gadaí
 53	An t-iontas
-54	Tarraingítear uimhir rúnda idir 5 agus 21. Iomlán cruinn do chéad dhá chárta: 8 mbolgam le roinnt. Pointe amháin uaidh: 3.
+54	Tarraingítear uimhir rúnda idir 5 agus 21. Iomlán cruinn do chéad dhá chárta: 8 bhfíneáil le roinnt. Pointe amháin uaidh: 3.
 55	An comharsa
-56	Má bhuann tú: ólann do chomharsa ar chlé (an chéad imreoir eile) 3 bholgam. Má chailleann tú: ólann tú bolgam amháin. Comhscór: dada.
+56	Má bhuann tú: ólann do chomharsa ar chlé (an chéad imreoir eile) 3 fhíneáil. Má chailleann tú: ólann tú fíneáil amháin. Comhscór: dada.
 57	An fear grinn
 58	Faigheann beirt imreoirí Joker: uair amháin sa bhabhta is féidir leo cárta tarraingthe a chealú.
 59	Jokers: {0}
 60	An comhaontú
-61	Téann beirt imreoirí le chéile. Má bhuann an bheirt ar an déileálaí: 4 bholgam le roinnt ag gach duine.
+61	Téann beirt imreoirí le chéile. Má bhuann an bheirt ar an déileálaí: 4 fhíneáil le roinnt ag gach duine.
 62	Comhaontú: {0}
 63	An sealgaire
-64	Roghnaíonn an sealgaire sprioc. Bua don sealgaire: ólann an sprioc 3 bholgam. Cailliúint: ólann an sealgaire 3 bholgam.
+64	Roghnaíonn an sealgaire sprioc. Bua don sealgaire: ólann an sprioc 3 fhíneáil. Cailliúint: ólann an sealgaire 3 fhíneáil.
 65	Sealgaire: {0}
 66	An dóchas deireanach
-67	Buann an t-imreoir roghnaithe: cealaítear gach bolgam a óladh sa bhabhta. Cailleann sé: dúbailtear iad.
+67	Buann an t-imreoir roghnaithe: cealaítear gach fíneáil a óladh sa bhabhta. Cailleann sé: dúbailtear iad.
 68	Dóchas deireanach: {0}
 69	An díoltas
-70	Roghnaíonn gach imreoir céile comhraic. Cuirtear na torthaí i gcomparáid: ólann an cailliúnaí 3 bholgam.
+70	Roghnaíonn gach imreoir céile comhraic. Cuirtear na torthaí i gcomparáid: ólann an cailliúnaí 3 fhíneáil.
 71	An t-imreoir folaithe
 72	Tá cártaí an imreora fholaithe dofheicthe do chách eile. Cuir geall ar a bhua nó a chailliúint. Ceart: 2 le roinnt. Mícheart: 2 le hól.
 73	Imreoir folaithe: {0}
 74	An comhaireamh síos
 75	5 soicind chun Cárta nó Fan a roghnú. Am istigh: Fan go huathoibríoch.
 76	An t-iomaitheoir
-77	An scór is fearr gan dul thar 21. Ólann an cailliúnaí 4 bholgam. Comhscór: dada.
+77	An scór is fearr gan dul thar 21. Ólann an cailliúnaí 4 fhíneáil. Comhscór: dada.
 78	Iomaitheoirí: {0}
 79	Ádh an déileálaí
 80	Faigheann an déileálaí cárta folaithe breise, a nochtar ag deireadh an bhabhta agus a chuirtear lena iomlán.
 81	An comharsa trasna
-82	Roghnaíonn imreoir céile comhraic. Ní chomhairtear ach an chéad dá chárta. Ólann an cailliúnaí 3 bholgam.
+82	Roghnaíonn imreoir céile comhraic. Ní chomhairtear ach an chéad dá chárta. Ólann an cailliúnaí 3 fhíneáil.
 83	Ag roghnú céile comhraic: {0}
 84	Mhalartaigh {0} agus {1} a lámha.
 85	Tá Blackjack ag an déileálaí.
@@ -114,8 +114,8 @@
 114	Geall mícheart ar an imreoir folaithe
 115	Iomaitheoir buailte
 116	Comharsa trasna
-117	Dóchas deireanach: bolgaim cealaithe
-118	Dóchas deireanach: bolgaim dúbailte
+117	Dóchas deireanach: fíneálacha cealaithe
+118	Dóchas deireanach: fíneálacha dúbailte
 119	Am istigh: cinneadh uathoibríoch.
 120	Cárta folaithe
 121	Cárta BLACKOUT, fiú 3
@@ -160,7 +160,7 @@
 160	Gach rud
 161	Glan
 162	Geall
-163	Gill i mbolgaim (socraíonn an t-óstach)
+163	Gill i bhfíneálacha (socraíonn an t-óstach)
 164	Do gheall i mboinn · babhta {0}/{1}
 165	Cuirigí bhur ngill
 166	Bua: ×2 · Blackjack: ×2,5 · Comhscór: aisíoctha · Cailliúint: geall caillte. Uasgheall {0} bonn.
@@ -197,62 +197,62 @@
 197	Tapáil ceann de do chártaí chun é a mhalartú ar an gceann seo.
 198	Lámh {0}
 199	a {0} féin
-200	a bholgam féin
+200	a fhíneáil féin
 201	roinn {0} faoi rún
 202	Roinneann {0} {1} faoi rún
 203	Tabhair an fón do {0}. Ná féachadh na daoine eile!
 204	Roinn faoi rún
 205	roinn: {0}
 206	ag roinnt a {0}…
-207	: ní féidir le duine ar bith bolgaim a fháil.
+207	: ní féidir le duine ar bith fíneálacha a fháil.
 208	Fágtha: {0}
 209	Gach rud roinnte
-210	Bolgam amháin níos lú do {0}
-211	Bolgam amháin níos mó do {0}
+210	Fíneáil amháin níos lú do {0}
+211	Fíneáil amháin níos mó do {0}
 212	Roinneann {0} {1}
 213	Deimhnigh an roinnt
-214	Is rí/banríon é {0}: ní féidir leis bolgaim roinnte a fháil.
-215	Tá {0} faoi chosaint a Banríona: ní féidir leis bolgaim roinnte a fháil.
-216	Roinn na bolgaim a bhuaigh tú
-217	Bolgaim faighte faoi rún
-218	Níl a fhios ag aon duine cé a thug na bolgaim dó: ní fheiceann gach duine ach cé mhéad a fuair sé.
-219	Feiceann gach duine cé a thugann bolgaim dó.
-220	Roinnt bolgam
+214	Is rí/banríon é {0}: ní féidir leis fíneálacha roinnte a fháil.
+215	Tá {0} faoi chosaint a Banríona: ní féidir leis fíneálacha roinnte a fháil.
+216	Roinn na fíneálacha a bhuaigh tú
+217	Fíneálacha faighte faoi rún
+218	Níl a fhios ag aon duine cé a thug na fíneálacha dó: ní fheiceann gach duine ach cé mhéad a fuair sé.
+219	Feiceann gach duine cé a thugann fíneálacha dó.
+220	Roinnt fíneáil
 221	Infheicthe
 222	Rúnda
 223	Ó {0}
 224	Dúshlán
-225	Má bhuann tú, ólann imreoir roghnaithe 10 mbolgam.
+225	Má bhuann tú, ólann imreoir roghnaithe 10 bhfíneáil.
 226	Nimh
-227	Cibé toradh, ólann imreoir roghnaithe 3 bholgam.
+227	Cibé toradh, ólann imreoir roghnaithe 3 fhíneáil.
 228	Vaimpír
 229	Má bhuann tú, ólann imreoir roghnaithe do gheall freisin.
 230	Luíochán
-231	Má bhuann tú, ólann gach imreoir a chaill an babhta 3 bholgam breise.
+231	Má bhuann tú, ólann gach imreoir a chaill an babhta 3 fhíneáil breise.
 232	Banríon ♠
-233	Cealaíonn sí do gheall caillte agus pionós 10 mbolgam nó níos mó sa bhabhta seo.
+233	Cealaíonn sí do gheall caillte agus pionós 10 bhfíneáil nó níos mó sa bhabhta seo.
 234	Banríon ♥
-235	Baineann sí 5 bholgam ag deireadh an bhabhta.
+235	Baineann sí 5 fhíneáil ag deireadh an bhabhta.
 236	Banríon ♦
 237	Cealaíonn sí do gheall caillte agus cuireann sí an chéad phionós sa bhabhta seo ar ais chuig an seoltóir.
 238	Banríon ♣
-239	Cealaíonn sí do gheall caillte agus an chéad phionós sa bhabhta seo, ansin tugann tú 5 bholgam d'imreoir.
+239	Cealaíonn sí do gheall caillte agus an chéad phionós sa bhabhta seo, ansin tugann tú 5 fhíneáil d'imreoir.
 240	Rí ♠
-241	Má chailleann tú: +10 mbolgam.
+241	Má chailleann tú: +10 bhfíneáil.
 242	Rí ♥
-243	Dúbailtear na bolgaim a chaithfidh tú a ól sa bhabhta seo.
+243	Dúbailtear na fíneálacha a chaithfidh tú a ól sa bhabhta seo.
 244	Rí ♦
-245	Má chailleann tú, ólann imreoir roghnaithe 5 bholgam.
+245	Má chailleann tú, ólann imreoir roghnaithe 5 fhíneáil.
 246	Rí ♣
-247	Má chailleann tú: ólann tú 10 mbolgam agus imreoir roghnaithe 5.
-248	Má fhaigheann tú Blackjack agus má bhuann tú, ólann beirt imreoirí roghnaithe 10 mbolgam an duine.
+247	Má chailleann tú: ólann tú 10 bhfíneáil agus imreoir roghnaithe 5.
+248	Má fhaigheann tú Blackjack agus má bhuann tú, ólann beirt imreoirí roghnaithe 10 bhfíneáil an duine.
 249	Míorúilt
-250	Má bhuann tú, ní ólann tú bolgam ar bith sa bhabhta seo.
+250	Má bhuann tú, ní ólann tú fíneáil ar bith sa bhabhta seo.
 251	Rí an chláir
-252	Má bhuann tú, ólfaidh imreoir roghnaithe 10 mbolgam ag a chéad chailliúint eile.
+252	Má bhuann tú, ólfaidh imreoir roghnaithe 10 bhfíneáil ag a chéad chailliúint eile.
 253	Anord
-254	Má bhuann tú, ólann gach imreoir eile 5 bholgam.
-255	Cárta mallaithe, fiú 3. Má chailleann tú: 20 bolgam.
+254	Má bhuann tú, ólann gach imreoir eile 5 fhíneáil.
+255	Cárta mallaithe, fiú 3. Má chailleann tú: 20 fíneáil.
 256	Cuireata · ionsaí
 257	Banríon · cosaint
 258	Rí · pionós
@@ -281,9 +281,9 @@
 281	Blackjack Aoin ♠ {0}
 282	Rí an chláir {0}
 283	{0}: tá do gheall caillte cealaithe
-284	Aon ♥ Míorúilt: bolgam ar bith sa bhabhta seo
-285	Banríon ♥: 5 bholgam bainte
-286	Rí ♥: bolgaim dúbailte
+284	Aon ♥ Míorúilt: fíneáil ar bith sa bhabhta seo
+285	Banríon ♥: 5 fhíneáil bainte
+286	Rí ♥: fíneálacha dúbailte
 287	Mallaithe ag Aon ♦ {0}: +10 ag do chéad chailliúint eile
 288	Mallacht 10
 289	× {0} imreoir
@@ -293,13 +293,13 @@
 293	Deimhnigh
 294	Cumhachtaí le húsáid
 295	Uimhir rúnda:
-296	ina rí/banríon: saor ó bholgaim roinnte go dtí go dtagann riail 13 ar ais.
+296	ina rí/banríon: saor ó fhíneálacha roinnte go dtí go dtagann riail 13 ar ais.
 297	Buann {0} an comhrac agus ceapann sé riail don chuid eile den chluiche.
 298	M.sh.: ná habair «cárta»
 299	Cuir leis
 300	Comhrac cothrom: níl riail nua ann.
 301	do do leibhéal
-302	Is rí/banríon é {0}: saor ó bholgaim roinnte. Bíonn na pionóis i bhfeidhm.
+302	Is rí/banríon é {0}: saor ó fhíneálacha roinnte. Bíonn na pionóis i bhfeidhm.
 303	An déileálaí
 304	— thar 21
 305	Torthaí
@@ -342,9 +342,9 @@
 342	Imreoirí ag an mbord
 343	Do sheal le goid.
 344	Duine éigin
-345	Thug {0} {1} {1|one:bolgam|two:bholgam|few:bholgam|many:mbolgam|other:bolgam} duit
+345	Thug {0} {1} {1|one:fíneáil|two:fhíneáil|few:fhíneáil|many:bhfíneáil|other:fíneáil} duit
 346	Roinnt rúnda
-347	Bolgaim roinnte
+347	Fíneálacha roinnte
 348	Coitianta
 349	Eipiciúil
 350	Finscéalach
@@ -500,15 +500,15 @@
 500	Ar ais go dtí an roghchlár
 501	Tá gach riail tagtha faoi dhó.
 502	An duine is tartmhaire
-503	bolgam ólta
-504	bolgaim ólta
+503	fíneáil ólta
+504	fíneálacha ólta
 505	An duine is flaithiúla
-506	bolgam roinnte
-507	bolgaim roinnte
+506	fíneáil roinnte
+507	fíneálacha roinnte
 508	Curadh thar 21
 509	Achoimre na hoíche
 510	Babhtaí imeartha sa mhód {1}: {0}.{2}
-511	Rangú (an líon is lú bolgam ar barr)
+511	Rangú (an líon is lú fíneáil ar barr)
 512	Ólta
 513	Roinnte
 514	Imir
@@ -523,7 +523,7 @@
 523	Cuireata, Banríon, Rí
 524	: 11, nó 1 má théann tú thar 21 le 11. Is féidir le lámh a thaispeántar mar «7/17» ceachtar acu a bheith fós.
 525	Conas a théann babhta
-526	Cuireann gach imreoir bolgaim i ngeall.
+526	Cuireann gach imreoir fíneálacha i ngeall.
 527	Faigheann gach duine 2 chárta oscailte. Le rialacha Meiriceánacha, faigheann an déileálaí 2, ceann acu folaithe. Le rialacha Francacha, ní fhaigheann sé ach ceann amháin agus tógann sé an dara ceann i ndiaidh na n-imreoirí.
 528	Imríonn gach imreoir ina sheal. Tá 20 soicind aige le cinneadh, nó fanann sé go huathoibríoch.
 529	Iompaíonn an déileálaí a chárta folaithe agus tógann sé cártaí go dtí go bhfuil 17 ar a laghad aige. Ag 17 nó níos mó, stopann sé.
@@ -545,7 +545,7 @@
 545	: cárta folaithe an déileálaí, seiceáil Blackjack, dúbailt ar aon 2 chárta.
 546	: cárta amháin don déileálaí ag an tús, dúbailt ar iomlán 9, 10 nó 11 amháin.
 547	Roghnaíonn an t-óstach agus an cluiche á thosú.
-548	Na bolgaim
+548	Na fíneálacha
 549	Caillte nó thar 21
 550	Ólann tú do gheall
 551	Roinneann tú do gheall
@@ -553,20 +553,20 @@
 553	Dada
 554	Lámh dhúbailte
 555	Comhairtear gach rud faoi dhó
-556	Geall idir 1 agus {0} bolgam, socraithe ag an óstach. Tagann na cártaí as bróg le {1} phaca de 52 chárta, a shuaitear arís nuair is lú ná ceathrú atá fágtha.
+556	Geall idir 1 agus {0} fíneáil, socraithe ag an óstach. Tagann na cártaí as bróg le {1} phaca de 52 chárta, a shuaitear arís nuair is lú ná ceathrú atá fágtha.
 557	BLACKOUT (3 uathúil)
 558	(cumhacht shealadach)
 559	Cuireataí · ionsaí
 560	Banríonacha · cosaint (bailí sa bhabhta ina bhfuil siad agat)
 561	Ríthe · pionós
 562	Aonta · finscéalach
-563	bolgam in aghaidh láimhe
-564	bolgam in aghaidh láimhe
+563	fíneáil in aghaidh láimhe
+564	fíneáil in aghaidh láimhe
 565	Cailliúint: ólann tú do gheall. Bua: roinneann tú é. Blackjack: roinneann tú faoi dhó. Comhscór: dada.
 566	Dúshláin an lae
 567	Ag lódáil…
 568	🥤 Gan alcól: imríonn tú leat féin le do bhoinn féin ({0}). Roghnaíonn tú do gheall gach babhta, roimh an déileáil.
-569	🍺 Leagan le halcól: imrímid ar bholgaim. Athraigh sna Socruithe.
+569	🍺 Leagan le halcól: imrímid ar fhíneálacha. Athraigh sna Socruithe.
 570	Geall gach imreora
 571	Bua: ×2. Blackjack: ×2,5. Comhscór: aisíoctha. Cailliúint: cailleann tú do gheall.
 572	Líon na mbabhtaí
@@ -579,7 +579,7 @@
 579	Blackjack clasaiceach
 580	Socruithe
 581	Geall réamhshocraithe (socraíonn an t-óstach)
-582	Uasgheall: {0} bolgam. 20 soicind le cinneadh gach seal.
+582	Uasgheall: {0} fíneáil. 20 soicind le cinneadh gach seal.
 583	Aonar · {0}
 584	Imríonn tú le do bhoinn: {0}
 585	Imreoirí: {0}
@@ -592,7 +592,7 @@
 592	Is mó a imrítear
 593	Riail ar mire gach babhta. 26 riail le fáil amach.
 594	2 go 6 imreoir
-595	Bolgaim
+595	Fíneálacha
 596	Le tosú
 597	CLASAICEACH
 598	An fíor-blackjack, líon na mbabhtaí de do rogha.
@@ -634,8 +634,8 @@
 635	Riail ar mire gach babhta
 636	An fíor-blackjack
 637	34 chárta cumhachta
-638	bolgaim
-639	bolgam
+638	fíneálacha
+639	fíneáil
 640	Mód
 641	Mód cluiche
 642	1 riail in aghaidh an bhabhta
@@ -709,7 +709,7 @@
 710	Ró-shantach
 711	Lámha dúbailte buaite
 712	Tartmhar
-713	Bolgaim ólta
+713	Fíneálacha ólta
 714	Flaithiúil
 715	Cóisireoir ar líne
 716	Cluichí ar líne
@@ -946,7 +946,7 @@
 947	Imir cluiche BLACKOUT
 948	Imir cluiche PARTY
 949	Imir cluiche ar líne
-950	Roinn 10 mbolgam
+950	Roinn 10 bhfíneáil
 951	Oscail pacáiste
 952	Buaigh lámh dhúbailte
 953	Bain triail as an ádh: téigh thar 21 faoi dhó
@@ -976,7 +976,7 @@
 977	Conas a imríonn tú?
 978	Is féidir leat é a athrú am ar bith sna Socruithe.
 979	Le halcól
-980	Cluiche na cóisire: óltar agus roinntear bolgaim. PARTY, BLACKOUT agus Clasaiceach. Do dhaoine fásta amháin, ól go measartha.
+980	Cluiche na cóisire: óltar agus roinntear fíneálacha. PARTY, BLACKOUT agus Clasaiceach. Do dhaoine fásta amháin, ól go measartha.
 981	Gan alcól
 982	Blackjack ar phointí, do chách: buaigh pointí, caill iad, dreap an clár scóir gan alcól.
 983	+{0} leibhéal le linn an chluiche
@@ -1022,7 +1022,7 @@
 1023	Níl aon duine rangaithe fós
 1024	Imir babhta chun teacht ar an gclár scóir.
 1025	B'fhéidir nach bhfuil an clár scóir cothrom le dáta.
-1026	Bolgaim ólta ón tús
+1026	Fíneálacha ólta ón tús
 1027	Boinn buaite ag blackjack, lúide caillteanais
 1028	· críochnaíonn i gceann {0}
 1029	Féach ar lámh {0}
@@ -1072,8 +1072,8 @@
 1073	pointe
 1074	grianghraf
 1075	inné
-1076	Rialacha ceaptha (dearmad = 3 bholgam)
-1077	Gnáth-blackjack, ach tá cumhacht ag 34 chárta: 2 chóip de gach ceann de na 17 gcárta speisialta. Is leis an imreoir a bhfuil an cárta ina lámh ag deireadh an bhabhta an chumhacht. Níl éifeacht ag cártaí speisialta an déileálaí. Pionós = bolgaim a thagann ó chumhacht. Ní thagann cártaí speisialta ach i measc an chéad 2 chárta ag na himreoirí, riamh agus cártaí á dtógáil ná ag an déileálaí. Ní féidir Banríon (cosaint) agus Cuireata (ionsaí) a bheith sa lámh chéanna.
+1076	Rialacha ceaptha (dearmad = 3 fhíneáil)
+1077	Gnáth-blackjack, ach tá cumhacht ag 34 chárta: 2 chóip de gach ceann de na 17 gcárta speisialta. Is leis an imreoir a bhfuil an cárta ina lámh ag deireadh an bhabhta an chumhacht. Níl éifeacht ag cártaí speisialta an déileálaí. Pionós = fíneálacha a thagann ó chumhacht. Ní thagann cártaí speisialta ach i measc an chéad 2 chárta ag na himreoirí, riamh agus cártaí á dtógáil ná ag an déileálaí. Ní féidir Banríon (cosaint) agus Cuireata (ionsaí) a bheith sa lámh chéanna.
 1078	{0}, cárta speisialta {1}
 1079	VIP Cártaí
 1080	VIP Míreanna

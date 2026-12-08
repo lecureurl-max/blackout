@@ -4,10 +4,10 @@
 4	Igralec 2
 5	Igralec 3
 6	{0} {0|one:točka|two:točki|few:točke|other:točk}
-7	{0} {0|one:požirek|two:požirka|few:požirki|other:požirkov}
+7	{0} {0|one:minus|two:minusa|few:minusi|other:minusov}
 8	{0}{1} {1|one:točka|two:točki|few:točke|other:točk}
 9	Igramo za točke: zmaga +tvoja stava, Blackjack +dvojno, poraz −tvoja stava. Zmaga najboljši rezultat.
-10	Igramo za požirke: če izgubiš, popiješ svojo stavo, če zmagaš, jo razdeliš.
+10	Igramo za minuse: če izgubiš, popiješ svojo stavo, če zmagaš, jo razdeliš.
 11	Različica igre
 12	🍺 Z alkoholom
 13	🥤 Brez alkohola
@@ -31,55 +31,55 @@
 31	Samo ena karta
 32	Vsak igralec lahko vzame samo eno dodatno karto.
 33	Tarča
-34	Če drug igralec premaga delilca, tarča popije 5 požirkov.
+34	Če drug igralec premaga delilca, tarča popije 5 minusov.
 35	Tarča: {0}
 36	Dvojno ali nič
 37	Vsak igralec mora podvojiti stavo. Poraz: pije dvojno. Zmaga: deli dvojno.
 38	Ogledalo
 39	Vsak igralec mora ponoviti prvo potezo prejšnjega igralca: Vzemi ali Stoj.
 40	Izziv
-41	Izžrebani igralec mora premagati delilca. Če mu ne uspe: 10 požirkov.
+41	Izžrebani igralec mora premagati delilca. Če mu ne uspe: 10 minusov.
 42	Izzvan: {0}
 43	Dvoboj
-44	Dva igralca se spopadeta. Zmagovalec si izmisli pravilo, ki velja do konca igre. Kdor ga pozabi: 3 požirki.
+44	Dva igralca se spopadeta. Zmagovalec si izmisli pravilo, ki velja do konca igre. Kdor ga pozabi: 3 minusi.
 45	Dvoboj: {0} proti {1}
 46	Kralj / kraljica mize
-47	Najboljši igralec kroga postane kralj ali kraljica: imun na razdeljene požirke, ne pa na kazni. Vladavina traja, dokler se to pravilo ne vrne.
+47	Najboljši igralec kroga postane kralj ali kraljica: imun na razdeljene minuse, ne pa na kazni. Vladavina traja, dokler se to pravilo ne vrne.
 48	Trenutni kralj/kraljica: {0}
 49	Kraja
 50	Tatovi izberejo žrtev, pogledajo eno njeno karto in jo zamenjajo z eno svojo.
 51	Tatovi
 52	Tat
 53	Presenečenje
-54	Izžreba se skrivno število med 5 in 21. Točen seštevek tvojih prvih dveh kart: 8 požirkov za razdeliti. Točko stran: 3.
+54	Izžreba se skrivno število med 5 in 21. Točen seštevek tvojih prvih dveh kart: 8 minusov za razdeliti. Točko stran: 3.
 55	Sosed
-56	Zmagaš: tvoj sosed na levi (naslednji igralec) popije 3 požirke. Izgubiš: popiješ 1 požirek. Neodločeno: nič.
+56	Zmagaš: tvoj sosed na levi (naslednji igralec) popije 3 minuse. Izgubiš: popiješ 1 minus. Neodločeno: nič.
 57	Joker
 58	Dva igralca dobita Jokerja: enkrat v krogu lahko razveljavita izvlečeno karto.
 59	Jokerji: {0}
 60	Pakt
-61	Dva igralca se povežeta. Če oba premagata delilca: vsak razdeli 4 požirke.
+61	Dva igralca se povežeta. Če oba premagata delilca: vsak razdeli 4 minuse.
 62	Pakt: {0}
 63	Lovec
-64	Lovec izbere tarčo. Lovec zmaga: tarča popije 3 požirke. Lovec izgubi: sam popije 3 požirke.
+64	Lovec izbere tarčo. Lovec zmaga: tarča popije 3 minuse. Lovec izgubi: sam popije 3 minuse.
 65	Lovec: {0}
 66	Zadnje upanje
-67	Izbrani igralec zmaga: vsi požirki, popiti v krogu, se razveljavijo. Izgubi: se podvojijo.
+67	Izbrani igralec zmaga: vsi minusi, popiti v krogu, se razveljavijo. Izgubi: se podvojijo.
 68	Zadnje upanje: {0}
 69	Revanša
-70	Vsak igralec izbere nasprotnika. Rezultati se primerjajo: poraženec popije 3 požirke.
+70	Vsak igralec izbere nasprotnika. Rezultati se primerjajo: poraženec popije 3 minuse.
 71	Skriti igralec
 72	Karte skritega igralca so drugim nevidne. Stavite na njegovo zmago ali poraz. Pravilno: 2 za razdeliti. Napačno: 2 za popiti.
 73	Skriti igralec: {0}
 74	Odštevanje
 75	5 sekund za izbiro Vzemi ali Stoj. Čas je potekel: samodejno Stoj.
 76	Tekmec
-77	Najboljši rezultat brez preseganja 21. Poraženec popije 4 požirke. Neodločeno: nič.
+77	Najboljši rezultat brez preseganja 21. Poraženec popije 4 minuse. Neodločeno: nič.
 78	Tekmeca: {0}
 79	Delilčeva sreča
 80	Delilec dobi dodatno skrito karto, ki se razkrije na koncu kroga in prišteje k njegovemu seštevku.
 81	Sosed nasproti
-82	Igralec izbere nasprotnika. Štejeta samo prvi dve karti. Poraženec popije 3 požirke.
+82	Igralec izbere nasprotnika. Štejeta samo prvi dve karti. Poraženec popije 3 minuse.
 83	Izbira nasprotnika: {0}
 84	{0} in {1} sta zamenjala roki.
 85	Delilec ima Blackjack.
@@ -114,8 +114,8 @@
 114	Napačna stava na skritega igralca
 115	Tekmec premagan
 116	Sosed nasproti
-117	Zadnje upanje: požirki razveljavljeni
-118	Zadnje upanje: požirki podvojeni
+117	Zadnje upanje: minusi razveljavljeni
+118	Zadnje upanje: minusi podvojeni
 119	Čas je potekel: samodejna odločitev.
 120	Skrita karta
 121	Karta BLACKOUT, vredna 3
@@ -160,7 +160,7 @@
 160	Vse
 161	Počisti
 162	Stava
-163	Stave v požirkih (določi gostitelj)
+163	Stave v minusih (določi gostitelj)
 164	Tvoja stava v kovancih · krog {0}/{1}
 165	Stavite
 166	Zmaga: ×2 · Blackjack: ×2,5 · Neodločeno: vračilo · Poraz: stava izgubljena. Največja stava {0} kovancev.
@@ -197,62 +197,62 @@
 197	Dotakni se ene svojih kart, da jo zamenjaš s to.
 198	Roka igralca {0}
 199	svoje {0}
-200	svoj požirek
+200	svoj minus
 201	je skrivaj razdelil {0}
 202	{0} skrivaj deli {1}
 203	Daj telefon igralcu {0}. Drugi ne gledajo!
 204	Deli skrivaj
 205	je razdelil: {0}
 206	deli svoje {0}…
-207	: nihče ne more dobiti požirkov.
+207	: nihče ne more dobiti minusov.
 208	Ostane {0}
 209	Vse je razdeljeno
-210	Požirek manj za: {0}
-211	Požirek več za: {0}
+210	Minus manj za: {0}
+211	Minus več za: {0}
 212	{0} deli {1}
 213	Potrdi deljenje
-214	{0} je kralj/kraljica: ne more dobiti razdeljenih požirkov.
-215	{0} ščiti njegova Dama: ne more dobiti razdeljenih požirkov.
-216	Razdeli dobljene požirke
-217	Skrivaj prejeti požirki
-218	Nihče ne ve, kdo mu je dal požirke: vsak vidi samo, koliko jih je dobil.
-219	Vsak vidi, kdo mu daje požirke.
-220	Deljenje požirkov
+214	{0} je kralj/kraljica: ne more dobiti razdeljenih minusov.
+215	{0} ščiti njegova Dama: ne more dobiti razdeljenih minusov.
+216	Razdeli dobljene minuse
+217	Skrivaj prejeti minusi
+218	Nihče ne ve, kdo mu je dal minuse: vsak vidi samo, koliko jih je dobil.
+219	Vsak vidi, kdo mu daje minuse.
+220	Deljenje minusov
 221	Vidno
 222	Skrito
 223	Od: {0}
 224	Izziv
-225	Če zmagaš, izbrani igralec popije 10 požirkov.
+225	Če zmagaš, izbrani igralec popije 10 minusov.
 226	Strup
-227	Ne glede na izid izbrani igralec popije 3 požirke.
+227	Ne glede na izid izbrani igralec popije 3 minuse.
 228	Vampir
 229	Če zmagaš, izbrani igralec popije še tvojo stavo.
 230	Zaseda
-231	Če zmagaš, vsak igralec, ki je izgubil krog, popije 3 požirke več.
+231	Če zmagaš, vsak igralec, ki je izgubil krog, popije 3 minuse več.
 232	Dama ♠
-233	Razveljavi tvojo izgubljeno stavo in kazen 10 ali več požirkov iz tega kroga.
+233	Razveljavi tvojo izgubljeno stavo in kazen 10 ali več minusov iz tega kroga.
 234	Dama ♥
-235	Na koncu kroga odšteje 5 požirkov.
+235	Na koncu kroga odšteje 5 minusov.
 236	Dama ♦
 237	Razveljavi tvojo izgubljeno stavo in prvo kazen iz tega kroga vrne pošiljatelju.
 238	Dama ♣
-239	Razveljavi tvojo izgubljeno stavo in prvo kazen iz tega kroga, nato daš 5 požirkov igralcu.
+239	Razveljavi tvojo izgubljeno stavo in prvo kazen iz tega kroga, nato daš 5 minusov igralcu.
 240	Kralj ♠
-241	Ob porazu: +10 požirkov.
+241	Ob porazu: +10 minusov.
 242	Kralj ♥
-243	Podvoji požirke, ki jih moraš popiti v tem krogu.
+243	Podvoji minuse, ki jih moraš popiti v tem krogu.
 244	Kralj ♦
-245	Ob porazu izbrani igralec popije 5 požirkov.
+245	Ob porazu izbrani igralec popije 5 minusov.
 246	Kralj ♣
-247	Ob porazu: popiješ 10 požirkov, izbrani igralec pa 5.
-248	Če imaš Blackjack in zmagaš, dva izbrana igralca popijeta po 10 požirkov.
+247	Ob porazu: popiješ 10 minusov, izbrani igralec pa 5.
+248	Če imaš Blackjack in zmagaš, dva izbrana igralca popijeta po 10 minusov.
 249	Čudež
-250	Če zmagaš, v tem krogu ne popiješ nobenega požirka.
+250	Če zmagaš, v tem krogu ne popiješ nobenega minusa.
 251	Kralj lestvice
-252	Če zmagaš, bo izbrani igralec ob svojem naslednjem porazu popil 10 požirkov.
+252	Če zmagaš, bo izbrani igralec ob svojem naslednjem porazu popil 10 minusov.
 253	Kaos
-254	Če zmagaš, vsi drugi igralci popijejo 5 požirkov.
-255	Prekleta karta, vredna 3. Če izgubiš: 20 požirkov.
+254	Če zmagaš, vsi drugi igralci popijejo 5 minusov.
+255	Prekleta karta, vredna 3. Če izgubiš: 20 minusov.
 256	Fant · napad
 257	Dama · obramba
 258	Kralj · kazen
@@ -281,9 +281,9 @@
 281	Blackjack Asa ♠ igralca {0}
 282	Kralj lestvice igralca {0}
 283	{0}: tvoja izgubljena stava je razveljavljena
-284	As ♥ Čudež: noben požirek v tem krogu
-285	Dama ♥: odštetih 5 požirkov
-286	Kralj ♥: požirki podvojeni
+284	As ♥ Čudež: noben minus v tem krogu
+285	Dama ♥: odštetih 5 minusov
+286	Kralj ♥: minusi podvojeni
 287	Preklel te je As ♦ igralca {0}: +10 ob naslednjem porazu
 288	Prekletstvo 10
 289	× {0} igralcev
@@ -293,13 +293,13 @@
 293	Potrdi
 294	Moči za uporabo
 295	Skrivno število:
-296	postane kralj/kraljica: imun na razdeljene požirke, dokler se ne vrne pravilo 13.
+296	postane kralj/kraljica: imun na razdeljene minuse, dokler se ne vrne pravilo 13.
 297	{0} zmaga v dvoboju in si izmisli pravilo za preostanek igre.
 298	Npr.: prepovedano je reči »karta«
 299	Dodaj
 300	Dvoboj neodločen: ni novega pravila.
 301	za tvojo stopnjo
-302	{0} je kralj/kraljica: imun na razdeljene požirke. Kazni veljajo.
+302	{0} je kralj/kraljica: imun na razdeljene minuse. Kazni veljajo.
 303	Delilec
 304	gre čez
 305	Rezultati
@@ -342,9 +342,9 @@
 342	Igralci za mizo
 343	Na vrsti si za krajo.
 344	Nekdo
-345	{0} ti je dal {1} {1|one:požirek|two:požirka|few:požirke|other:požirkov}
+345	{0} ti je dal {1} {1|one:minus|two:minusa|few:minuse|other:minusov}
 346	Skrito deljenje
-347	Razdeljeni požirki
+347	Razdeljeni minusi
 348	Navadno
 349	Epsko
 350	Legendarno
@@ -500,15 +500,15 @@
 500	Nazaj v meni
 501	Vsa pravila so padla po 2-krat.
 502	Najbolj žejen
-503	popit požirek
-504	popitih požirkov
+503	popit minus
+504	popitih minusov
 505	Najbolj radodaren
-506	razdeljen požirek
-507	razdeljenih požirkov
+506	razdeljen minus
+507	razdeljenih minusov
 508	Prvak čez 21
 509	Povzetek večera
 510	Odigrani krogi v načinu {1}: {0}.{2}
-511	Lestvica (najmanj popitih požirkov zgoraj)
+511	Lestvica (najmanj popitih minusov zgoraj)
 512	Popito
 513	Razdeljeno
 514	Igraj
@@ -523,7 +523,7 @@
 523	Fant, Dama, Kralj
 524	: 11, ali 1, če bi z 11 presegel 21. Roka, prikazana kot »7/17«, je lahko še vedno vredna eno ali drugo.
 525	Potek kroga
-526	Vsak igralec stavi požirke.
+526	Vsak igralec stavi minuse.
 527	Vsak dobi 2 odprti karti. Po ameriških pravilih dobi delilec 2, eno skrito. Po francoskih dobi samo eno in drugo vleče po igralcih.
 528	Vsak igralec igra, ko je na vrsti. Za odločitev ima 20 sekund, sicer samodejno obstane.
 529	Delilec obrne skrito karto in vleče, dokler nima vsaj 17. Pri 17 ali več se ustavi.
@@ -545,7 +545,7 @@
 545	: delilčeva skrita karta, preverjanje Blackjacka, podvajanje na kateri koli 2 karti.
 546	: samo ena karta delilcu na začetku, podvajanje samo pri seštevku 9, 10 ali 11.
 547	Gostitelj izbere ob začetku igre.
-548	Požirki
+548	Minusi
 549	Poraz ali čez
 550	Popiješ svojo stavo
 551	Razdeliš svojo stavo
@@ -553,20 +553,20 @@
 553	Nič
 554	Podvojena roka
 555	Vse šteje dvojno
-556	Stava od 1 do {0} požirkov, določi gostitelj. Karte prihajajo iz čevlja s {1} kompleti po 52 kart, ki se znova premeša, ko ostane manj kot četrtina.
+556	Stava od 1 do {0} minusov, določi gostitelj. Karte prihajajo iz čevlja s {1} kompleti po 52 kart, ki se znova premeša, ko ostane manj kot četrtina.
 557	BLACKOUT (edinstvena 3)
 558	(začasna moč)
 559	Fantje · napad
 560	Dame · obramba (veljajo v krogu, ko jih imaš)
 561	Kralji · kazen
 562	Asi · legendarni
-563	požirkov na roko
-564	požirek na roko
+563	minusov na roko
+564	minus na roko
 565	Poraz: popiješ svojo stavo. Zmaga: jo razdeliš. Blackjack: razdeliš dvojno. Neodločeno: nič.
 566	Dnevni izzivi
 567	Nalaganje…
 568	🥤 Brez alkohola: igraš sam s svojimi pravimi kovanci ({0}). Stavo izbereš v vsakem krogu, pred deljenjem.
-569	🍺 Različica z alkoholom: igramo za požirke. Spremeni v Nastavitvah.
+569	🍺 Različica z alkoholom: igramo za minuse. Spremeni v Nastavitvah.
 570	Stava vsakega igralca
 571	Zmaga: ×2. Blackjack: ×2,5. Neodločeno: vračilo. Poraz: izgubiš stavo.
 572	Število krogov
@@ -579,7 +579,7 @@
 579	Klasični blackjack
 580	Nastavitve
 581	Privzeta stava (določi gostitelj)
-582	Največja stava: {0} požirkov. 20 sekund za odločitev v vsaki potezi.
+582	Največja stava: {0} minusov. 20 sekund za odločitev v vsaki potezi.
 583	Sam · {0}
 584	Igraš s svojimi kovanci: {0}
 585	{0} {0|one:igralec|two:igralca|few:igralci|other:igralcev}
@@ -592,7 +592,7 @@
 592	Najbolj igrano
 593	Noro pravilo v vsakem krogu. 26 pravil za odkriti.
 594	Od 2 do 6 igralcev
-595	Požirki
+595	Minusi
 596	Za začetek
 597	KLASIČNO
 598	Pravi blackjack, s poljubnim številom krogov.
@@ -634,8 +634,8 @@
 635	Noro pravilo vsak krog
 636	Pravi blackjack
 637	34 kart z močmi
-638	požirki
-639	požirek
+638	minusi
+639	minus
 640	Način
 641	Način igre
 642	1 pravilo na krog
@@ -709,7 +709,7 @@
 710	Preveč požrešen
 711	Dobljene podvojene roke
 712	Žejen
-713	Popiti požirki
+713	Popiti minusi
 714	Radodaren
 715	Spletni žurer
 716	Spletne igre
@@ -946,7 +946,7 @@
 947	Odigraj igro BLACKOUT
 948	Odigraj igro PARTY
 949	Odigraj spletno igro
-950	Razdeli 10 požirkov
+950	Razdeli 10 minusov
 951	Odpri paket
 952	Dobi podvojeno roko
 953	Preizkusi srečo: pojdi čez 21 dvakrat
@@ -976,7 +976,7 @@
 977	Kako igraš?
 978	Kadar koli lahko spremeniš v Nastavitvah.
 979	Z alkoholom
-980	Igra za žur: pije se in delijo se požirki. PARTY, BLACKOUT in Klasično. Samo za odrasle, pij zmerno.
+980	Igra za žur: pije se in delijo se minusi. PARTY, BLACKOUT in Klasično. Samo za odrasle, pij zmerno.
 981	Brez alkohola
 982	Blackjack za točke, za vse: zbiraj točke, izgubljaj jih, pleži po lestvici brez alkohola.
 983	+{0} stopenj med igro
@@ -1022,7 +1022,7 @@
 1023	Še nihče ni na lestvici
 1024	Odigraj krog, da se pojaviš na lestvici.
 1025	Lestvica morda ni posodobljena.
-1026	Popiti požirki od začetka
+1026	Popiti minusi od začetka
 1027	Kovanci, priigrani v blackjacku, po odštetju izgub
 1028	· konča se čez {0}
 1029	Poglej roko igralca {0}
@@ -1072,8 +1072,8 @@
 1073	točka
 1074	fotografija
 1075	včeraj
-1076	Izmišljena pravila (pozaba = 3 požirki)
-1077	Običajen blackjack, a 34 kart ima moč: po 2 izvoda vsake od 17 posebnih kart. Moč pripada igralcu, ki ima karto v roki na koncu kroga. Delilčeve posebne karte nimajo učinka. Kazen = požirki, ki prihajajo iz moči. Posebne karte padejo samo med prvi 2 karti igralcev, nikoli pri vlečenju in nikoli delilcu. V isti roki ne moreš imeti Dame (obramba) in Fanta (napad).
+1076	Izmišljena pravila (pozaba = 3 minusi)
+1077	Običajen blackjack, a 34 kart ima moč: po 2 izvoda vsake od 17 posebnih kart. Moč pripada igralcu, ki ima karto v roki na koncu kroga. Delilčeve posebne karte nimajo učinka. Kazen = minusi, ki prihajajo iz moči. Posebne karte padejo samo med prvi 2 karti igralcev, nikoli pri vlečenju in nikoli delilcu. V isti roki ne moreš imeti Dame (obramba) in Fanta (napad).
 1078	{0}, posebna karta {1}
 1079	VIP Karte
 1080	VIP Predmeti

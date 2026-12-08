@@ -4,10 +4,10 @@
 4	Giocatore 2
 5	Giocatore 3
 6	{0} {0|one:punto|other:punti}
-7	{0} {0|one:sorso|other:sorsi}
+7	{0} {0|one:castigo|other:castighi}
 8	{0}{1} {1|one:punto|other:punti}
 9	Si gioca a punti: vinci +la tua puntata, Blackjack +il doppio, perdi −la tua puntata. Vince la partita il punteggio migliore.
-10	Si gioca a sorsi: se perdi bevi la tua puntata, se vinci la distribuisci.
+10	Si gioca a castighi: se perdi bevi la tua puntata, se vinci la distribuisci.
 11	Versione del gioco
 12	🍺 Con alcol
 13	🥤 Senza alcol
@@ -31,55 +31,55 @@
 31	Una sola carta
 32	Ogni giocatore può chiedere una sola carta in più.
 33	Il bersaglio
-34	Se un altro giocatore batte il croupier, il bersaglio beve 5 sorsi.
+34	Se un altro giocatore batte il croupier, il bersaglio beve 5 castighi.
 35	Bersaglio: {0}
 36	Doppio o niente
 37	Ogni giocatore deve raddoppiare la puntata. Perde: beve il doppio. Vince: distribuisce il doppio.
 38	Specchio
 39	Ogni giocatore deve ripetere la prima mossa del giocatore precedente: Carta o Stai.
 40	La sfida
-41	Il giocatore estratto deve battere il croupier. Se fallisce: 10 sorsi.
+41	Il giocatore estratto deve battere il croupier. Se fallisce: 10 castighi.
 42	Sfidato: {0}
 43	Il duello
-44	Due giocatori si sfidano. Il vincitore inventa una regola valida fino alla fine della partita. Chi la dimentica: 3 sorsi.
+44	Due giocatori si sfidano. Il vincitore inventa una regola valida fino alla fine della partita. Chi la dimentica: 3 castighi.
 45	Duello: {0} contro {1}
 46	Il re / la regina del tavolo
-47	Il miglior giocatore del round diventa re o regina: immune ai sorsi distribuiti, non alle penalità. Il regno dura finché questa regola non torna.
+47	Il miglior giocatore del round diventa re o regina: immune ai castighi distribuiti, non alle penalità. Il regno dura finché questa regola non torna.
 48	Re/Regina attuale: {0}
 49	Il furto
 50	I ladri scelgono una vittima, guardano una delle sue carte e la scambiano con una delle loro.
 51	Ladri
 52	Ladro
 53	La sorpresa
-54	Viene estratto un numero segreto tra 5 e 21. Totale esatto delle tue prime due carte: 8 sorsi da distribuire. Per un punto: 3.
+54	Viene estratto un numero segreto tra 5 e 21. Totale esatto delle tue prime due carte: 8 castighi da distribuire. Per un punto: 3.
 55	Il vicino
-56	Vinci: il tuo vicino di sinistra (il giocatore successivo) beve 3 sorsi. Perdi: bevi 1 sorso. Pareggio: niente.
+56	Vinci: il tuo vicino di sinistra (il giocatore successivo) beve 3 castighi. Perdi: bevi 1 castigo. Pareggio: niente.
 57	Il jolly
 58	Due giocatori ricevono un Jolly: una volta nel round possono annullare una carta pescata.
 59	Jolly: {0}
 60	Il patto
-61	Due giocatori fanno coppia. Se entrambi battono il croupier: 4 sorsi da distribuire a testa.
+61	Due giocatori fanno coppia. Se entrambi battono il croupier: 4 castighi da distribuire a testa.
 62	Patto: {0}
 63	Il cacciatore
-64	Il cacciatore sceglie un bersaglio. Cacciatore vincente: il bersaglio beve 3 sorsi. Cacciatore perdente: beve lui 3 sorsi.
+64	Il cacciatore sceglie un bersaglio. Cacciatore vincente: il bersaglio beve 3 castighi. Cacciatore perdente: beve lui 3 castighi.
 65	Cacciatore: {0}
 66	L’ultima speranza
-67	Il giocatore designato vince: tutti i sorsi bevuti nel round sono annullati. Perde: vengono raddoppiati.
+67	Il giocatore designato vince: tutti i castighi bevuti nel round sono annullati. Perde: vengono raddoppiati.
 68	Ultima speranza: {0}
 69	La rivincita
-70	Ogni giocatore sceglie un avversario. Si confrontano i risultati: chi perde beve 3 sorsi.
+70	Ogni giocatore sceglie un avversario. Si confrontano i risultati: chi perde beve 3 castighi.
 71	Il giocatore nascosto
 72	Le carte del giocatore nascosto sono invisibili agli altri. Scommettete sulla sua vittoria o sconfitta. Scommessa giusta: 2 da distribuire. Sbagliata: 2 da bere.
 73	Giocatore nascosto: {0}
 74	Il conto alla rovescia
 75	5 secondi per scegliere Carta o Stai. Tempo scaduto: Stai automatico.
 76	Il rivale
-77	Miglior punteggio senza superare 21. Chi perde beve 4 sorsi. Pareggio: niente.
+77	Miglior punteggio senza superare 21. Chi perde beve 4 castighi. Pareggio: niente.
 78	Rivali: {0}
 79	La fortuna del croupier
 80	Il croupier riceve una carta coperta in più, svelata a fine round e aggiunta al suo totale.
 81	Il vicino di fronte
-82	Un giocatore sceglie un avversario. Contano solo le prime due carte. Chi perde beve 3 sorsi.
+82	Un giocatore sceglie un avversario. Contano solo le prime due carte. Chi perde beve 3 castighi.
 83	Sceglie un avversario: {0}
 84	{0} e {1} si sono scambiati le mani.
 85	Il croupier ha Blackjack.
@@ -114,8 +114,8 @@
 114	Scommessa sbagliata sul giocatore nascosto
 115	Rivale battuto
 116	Vicino di fronte
-117	Ultima speranza: sorsi annullati
-118	Ultima speranza: sorsi raddoppiati
+117	Ultima speranza: castighi annullati
+118	Ultima speranza: castighi raddoppiati
 119	Tempo scaduto: decisione automatica.
 120	Carta coperta
 121	Carta BLACKOUT, vale 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Cancella
 162	Puntata
-163	Puntate in sorsi (decise dall’host)
+163	Puntate in castighi (decise dall’host)
 164	La tua puntata in monete · round {0}/{1}
 165	Fate le vostre puntate
 166	Vinci: ×2 · Blackjack: ×2,5 · Pareggio: rimborsata · Perdi: puntata persa. Puntata massima {0} monete.
@@ -197,62 +197,62 @@
 197	Tocca una delle tue carte per scambiarla con questa.
 198	Mano di {0}
 199	i suoi {0}
-200	il suo sorso
+200	il suo castigo
 201	ha distribuito {0} in segreto
 202	{0} distribuisce {1} in segreto
 203	Passa il telefono a {0}. Gli altri non guardano!
 204	Distribuisci in segreto
 205	ha distribuito: {0}
 206	distribuisce i suoi {0}…
-207	: nessuno può ricevere sorsi.
+207	: nessuno può ricevere castighi.
 208	Restano {0}
 209	Tutto distribuito
-210	Un sorso in meno per {0}
-211	Un sorso in più per {0}
+210	Un castigo in meno per {0}
+211	Un castigo in più per {0}
 212	{0} distribuisce {1}
 213	Conferma la distribuzione
-214	{0} è Re/Regina: non può ricevere sorsi distribuiti.
-215	{0} è protetto dalla sua Donna: non può ricevere sorsi distribuiti.
-216	Distribuisci i sorsi vinti
-217	Sorsi ricevuti in segreto
-218	Nessuno sa chi gli ha dato i sorsi: ognuno vede solo quanti ne ha ricevuti.
-219	Ognuno vede chi gli dà i sorsi.
-220	Distribuzione dei sorsi
+214	{0} è Re/Regina: non può ricevere castighi distribuiti.
+215	{0} è protetto dalla sua Donna: non può ricevere castighi distribuiti.
+216	Distribuisci i castighi vinti
+217	Castighi ricevuti in segreto
+218	Nessuno sa chi gli ha dato i castighi: ognuno vede solo quanti ne ha ricevuti.
+219	Ognuno vede chi gli dà i castighi.
+220	Distribuzione dei castighi
 221	Visibile
 222	Segreta
 223	Ricevuto da {0}
 224	Sfida
-225	Se vinci, un giocatore scelto beve 10 sorsi.
+225	Se vinci, un giocatore scelto beve 10 castighi.
 226	Veleno
-227	Comunque vada, un giocatore scelto beve 3 sorsi.
+227	Comunque vada, un giocatore scelto beve 3 castighi.
 228	Vampiro
 229	Se vinci, un giocatore scelto beve anche la tua puntata.
 230	Imboscata
-231	Se vinci, ogni giocatore che ha perso il round beve 3 sorsi in più.
+231	Se vinci, ogni giocatore che ha perso il round beve 3 castighi in più.
 232	Donna ♠
-233	Annulla la tua puntata persa e una penalità di 10 sorsi o più ricevuta in questo round.
+233	Annulla la tua puntata persa e una penalità di 10 castighi o più ricevuta in questo round.
 234	Donna ♥
-235	Toglie 5 sorsi a fine round.
+235	Toglie 5 castighi a fine round.
 236	Donna ♦
 237	Annulla la tua puntata persa e rimanda la prima penalità ricevuta in questo round a chi l’ha mandata.
 238	Donna ♣
-239	Annulla la tua puntata persa e la prima penalità ricevuta in questo round, poi imponi 5 sorsi a un giocatore.
+239	Annulla la tua puntata persa e la prima penalità ricevuta in questo round, poi imponi 5 castighi a un giocatore.
 240	Re ♠
-241	In caso di sconfitta: +10 sorsi.
+241	In caso di sconfitta: +10 castighi.
 242	Re ♥
-243	Raddoppia i sorsi che devi bere in questo round.
+243	Raddoppia i castighi che devi bere in questo round.
 244	Re ♦
-245	In caso di sconfitta, un giocatore scelto beve 5 sorsi.
+245	In caso di sconfitta, un giocatore scelto beve 5 castighi.
 246	Re ♣
-247	In caso di sconfitta: bevi 10 sorsi e un giocatore scelto ne beve 5.
-248	Se fai Blackjack e vinci, due giocatori scelti bevono 10 sorsi a testa.
+247	In caso di sconfitta: bevi 10 castighi e un giocatore scelto ne beve 5.
+248	Se fai Blackjack e vinci, due giocatori scelti bevono 10 castighi a testa.
 249	Miracolo
-250	Se vinci, non bevi nessun sorso nel round.
+250	Se vinci, non bevi nessun castigo nel round.
 251	Re della classifica
-252	Se vinci, un giocatore scelto berrà 10 sorsi alla sua prossima sconfitta.
+252	Se vinci, un giocatore scelto berrà 10 castighi alla sua prossima sconfitta.
 253	Caos
-254	Se vinci, tutti gli altri giocatori bevono 5 sorsi.
-255	Carta maledetta, vale 3. Se perdi: 20 sorsi.
+254	Se vinci, tutti gli altri giocatori bevono 5 castighi.
+255	Carta maledetta, vale 3. Se perdi: 20 castighi.
 256	Fante · attacco
 257	Donna · difesa
 258	Re · malus
@@ -281,9 +281,9 @@
 281	Blackjack dell’Asso ♠ di {0}
 282	Re della classifica di {0}
 283	{0}: la tua puntata persa è annullata
-284	Asso ♥ Miracolo: nessun sorso in questo round
-285	Donna ♥: 5 sorsi tolti
-286	Re ♥: sorsi raddoppiati
+284	Asso ♥ Miracolo: nessun castigo in questo round
+285	Donna ♥: 5 castighi tolti
+286	Re ♥: castighi raddoppiati
 287	Maledetto dall’Asso ♦ di {0}: +10 alla tua prossima sconfitta
 288	Maledizione da 10
 289	× {0} giocatori
@@ -293,13 +293,13 @@
 293	Conferma
 294	Poteri da usare
 295	Numero segreto:
-296	diventa Re/Regina: immune ai sorsi distribuiti finché non torna la regola 13.
+296	diventa Re/Regina: immune ai castighi distribuiti finché non torna la regola 13.
 297	{0} vince il duello e inventa una regola per il resto della partita.
 298	Es.: vietato dire «carta»
 299	Aggiungi
 300	Duello in pareggio: nessuna nuova regola.
 301	per il tuo livello
-302	{0} è Re/Regina: immune ai sorsi distribuiti. Le penalità valgono comunque.
+302	{0} è Re/Regina: immune ai castighi distribuiti. Le penalità valgono comunque.
 303	Il croupier
 304	sballa
 305	Risultati
@@ -342,9 +342,9 @@
 342	Giocatori al tavolo
 343	Tocca a te rubare.
 344	Qualcuno
-345	{0} ti ha dato {1} {1|one:sorso|other:sorsi}
+345	{0} ti ha dato {1} {1|one:castigo|other:castighi}
 346	Distribuzione segreta
-347	Sorsi distribuiti
+347	Castighi distribuiti
 348	Comune
 349	Epico
 350	Leggendario
@@ -500,15 +500,15 @@
 500	Torna al menu
 501	Tutte le regole sono uscite 2 volte.
 502	Il più assetato
-503	sorso bevuto
-504	sorsi bevuti
+503	castigo bevuto
+504	castighi bevuti
 505	Il più generoso
-506	sorso distribuito
-507	sorsi distribuiti
+506	castigo distribuito
+507	castighi distribuiti
 508	Campione dello sballo
 509	Bilancio della serata
 510	{0} round giocati in modalità {1}.{2}
-511	Classifica (meno sorsi bevuti in testa)
+511	Classifica (meno castighi bevuti in testa)
 512	Bevuti
 513	Distrib.
 514	Gioca
@@ -523,7 +523,7 @@
 523	Fante, Donna, Re
 524	: 11, oppure 1 se con 11 superi 21. Una mano che mostra «7/17» può ancora valere l’uno o l’altro.
 525	Come si svolge un round
-526	Ogni giocatore punta dei sorsi.
+526	Ogni giocatore punta dei castighi.
 527	Ognuno riceve 2 carte scoperte. Con le regole americane, il croupier ne riceve 2, una coperta. Con le regole francesi, ne riceve solo una e pesca la 2ª dopo i giocatori.
 528	Ogni giocatore gioca al suo turno. Ha 20 secondi per decidere, altrimenti sta automaticamente.
 529	Il croupier gira la carta coperta e pesca finché non ha almeno 17. A 17 o più si ferma.
@@ -545,7 +545,7 @@
 545	: carta coperta del croupier, controllo del Blackjack, raddoppio su qualsiasi coppia di carte.
 546	: una sola carta al croupier all’inizio, raddoppio solo su un totale di 9, 10 o 11.
 547	L’host sceglie quando avvia la partita.
-548	I sorsi
+548	I castighi
 549	Perso o sballato
 550	Bevi la tua puntata
 551	Distribuisci la tua puntata
@@ -553,20 +553,20 @@
 553	Niente
 554	Mano raddoppiata
 555	Tutto conta doppio
-556	Puntata da 1 a {0} sorsi, decisa dall’host. Le carte escono da uno sabot di {1} mazzi da 52 carte, rimescolato quando ne resta meno di un quarto.
+556	Puntata da 1 a {0} castighi, decisa dall’host. Le carte escono da uno sabot di {1} mazzi da 52 carte, rimescolato quando ne resta meno di un quarto.
 557	BLACKOUT (un 3 unico)
 558	(potere temporaneo)
 559	Fanti · attacco
 560	Donne · difesa (valide nel round in cui le hai)
 561	Re · malus
 562	Assi · leggendari
-563	sorsi per mano
-564	sorso per mano
+563	castighi per mano
+564	castigo per mano
 565	Perdi: bevi la tua puntata. Vinci: la distribuisci. Blackjack: distribuisci il doppio. Pareggio: niente.
 566	Sfide del giorno
 567	Caricamento…
 568	🥤 Senza alcol: giochi da solo con le tue vere monete ({0}). Scegli la puntata a ogni round, prima della distribuzione.
-569	🍺 Versione con alcol: si gioca a sorsi. Cambialo nelle Impostazioni.
+569	🍺 Versione con alcol: si gioca a castighi. Cambialo nelle Impostazioni.
 570	Puntata di ogni giocatore
 571	Vinci: ×2. Blackjack: ×2,5. Pareggio: rimborsata. Perdi: perdi la puntata.
 572	Numero di round
@@ -579,7 +579,7 @@
 579	Blackjack classico
 580	Impostazioni
 581	Puntata predefinita (decisa dall’host)
-582	Puntata massima: {0} sorsi. 20 secondi per decidere a ogni turno.
+582	Puntata massima: {0} castighi. 20 secondi per decidere a ogni turno.
 583	Da solo · {0}
 584	Giochi con le tue monete: {0}
 585	{0} {0|one:giocatore|other:giocatori}
@@ -592,7 +592,7 @@
 592	La più giocata
 593	Una regola folle a ogni round. 26 regole da scoprire.
 594	Da 2 a 6 giocatori
-595	Sorsi
+595	Castighi
 596	Per iniziare
 597	CLASSICO
 598	Il vero blackjack, con il numero di round che vuoi.
@@ -634,8 +634,8 @@
 635	Una regola folle a round
 636	Il vero blackjack
 637	34 carte con poteri
-638	sorsi
-639	sorso
+638	castighi
+639	castigo
 640	Modalità
 641	Modalità di gioco
 642	1 regola per round
@@ -709,7 +709,7 @@
 710	Troppo goloso
 711	Mani raddoppiate vinte
 712	Assetato
-713	Sorsi bevuti
+713	Castighi bevuti
 714	Generoso
 715	Festaiolo online
 716	Partite online
@@ -946,7 +946,7 @@
 947	Gioca una partita BLACKOUT
 948	Gioca una partita PARTY
 949	Gioca una partita online
-950	Distribuisci 10 sorsi
+950	Distribuisci 10 castighi
 951	Apri un pack
 952	Vinci una mano raddoppiata
 953	Tenta la sorte: sballa 2 volte
@@ -976,7 +976,7 @@
 977	Come giochi?
 978	Potrai cambiare quando vuoi nelle Impostazioni.
 979	Con alcol
-980	Il gioco da serata: si beve e si distribuiscono sorsi. PARTY, BLACKOUT e Classico. Riservato agli adulti, bevi responsabilmente.
+980	Il gioco da serata: si beve e si distribuiscono castighi. PARTY, BLACKOUT e Classico. Riservato agli adulti, bevi responsabilmente.
 981	Senza alcol
 982	Il blackjack a punti, per tutti: vinci punti, perdine, scala la classifica senza alcol.
 983	+{0} livelli durante la partita
@@ -1022,7 +1022,7 @@
 1023	Nessuno è ancora in classifica
 1024	Gioca un round per comparire in classifica.
 1025	La classifica potrebbe non essere aggiornata.
-1026	Sorsi bevuti dall’inizio
+1026	Castighi bevuti dall’inizio
 1027	Monete vinte a blackjack, perdite dedotte
 1028	· fine tra {0}
 1029	Vedi la mano di {0}
@@ -1072,8 +1072,8 @@
 1073	punto
 1074	foto
 1075	ieri
-1076	Regole inventate (dimenticanza = 3 sorsi)
-1077	Blackjack normale, ma 34 carte hanno un potere: 2 copie di ciascuna delle 17 carte speciali. Il potere appartiene al giocatore che ha la carta in mano a fine round. Le carte speciali del croupier non hanno effetto. Una penalità = sorsi che vengono da un potere. Le carte speciali escono solo tra le prime 2 carte dei giocatori, mai pescando né al croupier. Non si può avere una Donna (difesa) e un Fante (attacco) nella stessa mano.
+1076	Regole inventate (dimenticanza = 3 castighi)
+1077	Blackjack normale, ma 34 carte hanno un potere: 2 copie di ciascuna delle 17 carte speciali. Il potere appartiene al giocatore che ha la carta in mano a fine round. Le carte speciali del croupier non hanno effetto. Una penalità = castighi che vengono da un potere. Le carte speciali escono solo tra le prime 2 carte dei giocatori, mai pescando né al croupier. Non si può avere una Donna (difesa) e un Fante (attacco) nella stessa mano.
 1078	{0}, carta speciale {1}
 1079	VIP Carte
 1080	VIP Oggetti

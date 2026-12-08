@@ -4,10 +4,10 @@
 4	Jucătorul 2
 5	Jucătorul 3
 6	{0} {0|one:punct|few:puncte|other:de puncte}
-7	{0} {0|one:gură|few:guri|other:de guri}
+7	{0} {0|one:pedeapsă|few:pedepse|other:de pedepse}
 8	{0}{1} {1|one:punct|few:puncte|other:de puncte}
 9	Jucăm pe puncte: câștigi +miza ta, Blackjack +dublul, pierzi −miza ta. Cel mai bun scor câștigă partida.
-10	Jucăm pe guri: dacă pierzi, îți bei miza, dacă câștigi, o împarți.
+10	Jucăm pe pedepse: dacă pierzi, îți bei miza, dacă câștigi, o împarți.
 11	Versiunea jocului
 12	🍺 Cu alcool
 13	🥤 Fără alcool
@@ -31,55 +31,55 @@
 31	O singură carte
 32	Fiecare jucător poate cere o singură carte în plus.
 33	Ținta
-34	Dacă alt jucător îl bate pe crupier, ținta bea 5 guri.
+34	Dacă alt jucător îl bate pe crupier, ținta bea 5 pedepse.
 35	Ținta: {0}
 36	Dublu sau nimic
 37	Fiecare jucător e obligat să-și dubleze miza. Pierde: bea dublu. Câștigă: împarte dublu.
 38	Oglinda
 39	Fiecare jucător trebuie să repete prima mutare a jucătorului dinainte: Carte sau Stai.
 40	Provocarea
-41	Jucătorul tras la sorți trebuie să-l bată pe crupier. Dacă nu reușește: 10 guri.
+41	Jucătorul tras la sorți trebuie să-l bată pe crupier. Dacă nu reușește: 10 pedepse.
 42	Provocat: {0}
 43	Duelul
-44	Doi jucători se înfruntă. Câștigătorul inventează o regulă valabilă până la sfârșitul partidei. Cine o uită: 3 guri.
+44	Doi jucători se înfruntă. Câștigătorul inventează o regulă valabilă până la sfârșitul partidei. Cine o uită: 3 pedepse.
 45	Duel: {0} contra {1}
 46	Regele / regina mesei
-47	Cel mai bun jucător al rundei devine rege sau regină: imun la gurile împărțite, nu și la penalizări. Domnia durează până revine regula asta.
+47	Cel mai bun jucător al rundei devine rege sau regină: imun la pedepsele împărțite, nu și la penalizări. Domnia durează până revine regula asta.
 48	Rege/Regină acum: {0}
 49	Furtul
 50	Hoții aleg o victimă, se uită la una dintre cărțile ei și o schimbă cu una de-a lor.
 51	Hoți
 52	Hoț
 53	Surpriza
-54	Se trage un număr secret între 5 și 21. Totalul exact al primelor tale două cărți: 8 guri de împărțit. La un punct: 3.
+54	Se trage un număr secret între 5 și 21. Totalul exact al primelor tale două cărți: 8 pedepse de împărțit. La un punct: 3.
 55	Vecinul
-56	Câștigi: vecinul tău din stânga (jucătorul următor) bea 3 guri. Pierzi: bei 1 gură. Egalitate: nimic.
+56	Câștigi: vecinul tău din stânga (jucătorul următor) bea 3 pedepse. Pierzi: bei 1 pedeapsă. Egalitate: nimic.
 57	Jokerul
 58	Doi jucători primesc un Joker: o dată pe rundă pot anula o carte trasă.
 59	Jokeri: {0}
 60	Pactul
-61	Doi jucători fac echipă. Dacă amândoi îl bat pe crupier: câte 4 guri de împărțit fiecare.
+61	Doi jucători fac echipă. Dacă amândoi îl bat pe crupier: câte 4 pedepse de împărțit fiecare.
 62	Pact: {0}
 63	Vânătorul
-64	Vânătorul alege o țintă. Vânătorul câștigă: ținta bea 3 guri. Vânătorul pierde: bea el 3 guri.
+64	Vânătorul alege o țintă. Vânătorul câștigă: ținta bea 3 pedepse. Vânătorul pierde: bea el 3 pedepse.
 65	Vânător: {0}
 66	Ultima speranță
-67	Jucătorul desemnat câștigă: toate gurile băute în rundă se anulează. Pierde: se dublează.
+67	Jucătorul desemnat câștigă: toate pedepsele băute în rundă se anulează. Pierde: se dublează.
 68	Ultima speranță: {0}
 69	Revanșa
-70	Fiecare jucător alege un adversar. Se compară rezultatele: cine pierde bea 3 guri.
+70	Fiecare jucător alege un adversar. Se compară rezultatele: cine pierde bea 3 pedepse.
 71	Jucătorul ascuns
 72	Cărțile jucătorului ascuns sunt invizibile pentru ceilalți. Pariați pe victoria sau înfrângerea lui. Pariu bun: 2 de împărțit. Greșit: 2 de băut.
 73	Jucător ascuns: {0}
 74	Numărătoarea inversă
 75	5 secunde ca să alegi Carte sau Stai. Timp expirat: Stai automat.
 76	Rivalul
-77	Cel mai bun scor fără să treci de 21. Cine pierde bea 4 guri. Egalitate: nimic.
+77	Cel mai bun scor fără să treci de 21. Cine pierde bea 4 pedepse. Egalitate: nimic.
 78	Rivali: {0}
 79	Norocul crupierului
 80	Crupierul primește o carte ascunsă în plus, dezvăluită la final de rundă și adăugată la totalul lui.
 81	Vecinul din față
-82	Un jucător alege un adversar. Contează doar primele două cărți. Cine pierde bea 3 guri.
+82	Un jucător alege un adversar. Contează doar primele două cărți. Cine pierde bea 3 pedepse.
 83	Alege un adversar: {0}
 84	{0} și {1} și-au schimbat mâinile.
 85	Crupierul are Blackjack.
@@ -114,8 +114,8 @@
 114	Pariu greșit pe jucătorul ascuns
 115	Rival învins
 116	Vecinul din față
-117	Ultima speranță: guri anulate
-118	Ultima speranță: guri dublate
+117	Ultima speranță: pedepse anulate
+118	Ultima speranță: pedepse dublate
 119	Timp expirat: decizie automată.
 120	Carte ascunsă
 121	Carte BLACKOUT, valorează 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Șterge
 162	Miză
-163	Mize în guri (stabilite de gazdă)
+163	Mize în pedepse (stabilite de gazdă)
 164	Miza ta în monede · runda {0}/{1}
 165	Faceți-vă mizele
 166	Câștig: ×2 · Blackjack: ×2,5 · Egalitate: returnată · Pierdere: miză pierdută. Miză maximă {0} monede.
@@ -197,62 +197,62 @@
 197	Atinge una dintre cărțile tale ca s-o schimbi cu asta.
 198	Mâna lui {0}
 199	cele {0} ale sale
-200	gura sa
+200	pedeapsa sa
 201	a împărțit în secret {0}
 202	{0} împarte în secret {1}
 203	Dă telefonul lui {0}. Ceilalți nu se uită!
 204	Împarte în secret
 205	a împărțit: {0}
 206	își împarte {0}…
-207	: nimeni nu poate primi guri.
+207	: nimeni nu poate primi pedepse.
 208	Mai sunt {0}
 209	Totul e împărțit
-210	O gură în minus pentru {0}
-211	O gură în plus pentru {0}
+210	O pedeapsă în minus pentru {0}
+211	O pedeapsă în plus pentru {0}
 212	{0} împarte {1}
 213	Confirmă împărțirea
-214	{0} e rege/regină: nu poate primi guri împărțite.
-215	{0} e protejat de Damă: nu poate primi guri împărțite.
-216	Împarte gurile câștigate
-217	Guri primite în secret
-218	Nimeni nu știe cine i-a dat gurile: fiecare vede doar câte a primit.
-219	Fiecare vede cine îi dă guri.
-220	Împărțirea gurilor
+214	{0} e rege/regină: nu poate primi pedepse împărțite.
+215	{0} e protejat de Damă: nu poate primi pedepse împărțite.
+216	Împarte pedepsele câștigate
+217	Pedepse primite în secret
+218	Nimeni nu știe cine i-a dat pedepsele: fiecare vede doar câte a primit.
+219	Fiecare vede cine îi dă pedepse.
+220	Împărțirea pedepselor
 221	Vizibilă
 222	Secretă
 223	De la {0}
 224	Provocare
-225	Dacă câștigi, un jucător ales bea 10 guri.
+225	Dacă câștigi, un jucător ales bea 10 pedepse.
 226	Otravă
-227	Orice s-ar întâmpla, un jucător ales bea 3 guri.
+227	Orice s-ar întâmpla, un jucător ales bea 3 pedepse.
 228	Vampir
 229	Dacă câștigi, un jucător ales îți bea și miza.
 230	Ambuscadă
-231	Dacă câștigi, fiecare jucător care a pierdut runda bea 3 guri în plus.
+231	Dacă câștigi, fiecare jucător care a pierdut runda bea 3 pedepse în plus.
 232	Damă ♠
-233	Anulează miza ta pierdută și o penalizare de 10 guri sau mai mult primită în runda asta.
+233	Anulează miza ta pierdută și o penalizare de 10 pedepse sau mai mult primită în runda asta.
 234	Damă ♥
-235	Scade 5 guri la finalul rundei.
+235	Scade 5 pedepse la finalul rundei.
 236	Damă ♦
 237	Anulează miza ta pierdută și trimite prima penalizare primită în runda asta înapoi la cel care a trimis-o.
 238	Damă ♣
-239	Anulează miza ta pierdută și prima penalizare primită în runda asta, apoi dai 5 guri unui jucător.
+239	Anulează miza ta pierdută și prima penalizare primită în runda asta, apoi dai 5 pedepse unui jucător.
 240	Rege ♠
-241	Dacă pierzi: +10 guri.
+241	Dacă pierzi: +10 pedepse.
 242	Rege ♥
-243	Dublează gurile pe care trebuie să le bei în runda asta.
+243	Dublează pedepsele pe care trebuie să le bei în runda asta.
 244	Rege ♦
-245	Dacă pierzi, un jucător ales bea 5 guri.
+245	Dacă pierzi, un jucător ales bea 5 pedepse.
 246	Rege ♣
-247	Dacă pierzi: bei 10 guri și un jucător ales bea 5.
-248	Dacă faci Blackjack și câștigi, doi jucători aleși beau câte 10 guri.
+247	Dacă pierzi: bei 10 pedepse și un jucător ales bea 5.
+248	Dacă faci Blackjack și câștigi, doi jucători aleși beau câte 10 pedepse.
 249	Miracol
-250	Dacă câștigi, nu bei nicio gură în runda asta.
+250	Dacă câștigi, nu bei nicio pedeapsă în runda asta.
 251	Regele tabelei
-252	Dacă câștigi, un jucător ales va bea 10 guri la următoarea lui înfrângere.
+252	Dacă câștigi, un jucător ales va bea 10 pedepse la următoarea lui înfrângere.
 253	Haos
-254	Dacă câștigi, toți ceilalți jucători beau 5 guri.
-255	Carte blestemată, valorează 3. Dacă pierzi: 20 de guri.
+254	Dacă câștigi, toți ceilalți jucători beau 5 pedepse.
+255	Carte blestemată, valorează 3. Dacă pierzi: 20 de pedepse.
 256	Valet · atac
 257	Damă · apărare
 258	Rege · penalizare
@@ -281,9 +281,9 @@
 281	Blackjackul Asului ♠ al lui {0}
 282	Regele tabelei al lui {0}
 283	{0}: miza ta pierdută e anulată
-284	As ♥ Miracol: nicio gură în runda asta
-285	Damă ♥: 5 guri scăzute
-286	Rege ♥: guri dublate
+284	As ♥ Miracol: nicio pedeapsă în runda asta
+285	Damă ♥: 5 pedepse scăzute
+286	Rege ♥: pedepse dublate
 287	Blestemat de Asul ♦ al lui {0}: +10 la următoarea înfrângere
 288	Blestem de 10
 289	× {0} jucători
@@ -293,13 +293,13 @@
 293	Confirmă
 294	Puteri de folosit
 295	Număr secret:
-296	devine rege/regină: imun la gurile împărțite până revine regula 13.
+296	devine rege/regină: imun la pedepsele împărțite până revine regula 13.
 297	{0} câștigă duelul și inventează o regulă pentru restul partidei.
 298	Ex.: interzis să spui „carte”
 299	Adaugă
 300	Duel la egalitate: nicio regulă nouă.
 301	pentru nivelul tău
-302	{0} e rege/regină: imun la gurile împărțite. Penalizările se aplică.
+302	{0} e rege/regină: imun la pedepsele împărțite. Penalizările se aplică.
 303	Crupierul
 304	trece de 21
 305	Rezultate
@@ -342,9 +342,9 @@
 342	Jucători la masă
 343	E rândul tău să furi.
 344	Cineva
-345	{0} ți-a dat {1} {1|one:gură|few:guri|other:de guri}
+345	{0} ți-a dat {1} {1|one:pedeapsă|few:pedepse|other:de pedepse}
 346	Împărțire secretă
-347	Guri împărțite
+347	Pedepse împărțite
 348	Comun
 349	Epic
 350	Legendar
@@ -500,15 +500,15 @@
 500	Înapoi la meniu
 501	Toate regulile au ieșit de 2 ori.
 502	Cel mai însetat
-503	gură băută
-504	guri băute
+503	pedeapsă băută
+504	pedepse băute
 505	Cel mai generos
-506	gură împărțită
-507	guri împărțite
+506	pedeapsă împărțită
+507	pedepse împărțite
 508	Campionul lui „peste 21”
 509	Bilanțul serii
 510	{0} runde jucate în modul {1}.{2}
-511	Clasament (cele mai puține guri băute în frunte)
+511	Clasament (cele mai puține pedepse băute în frunte)
 512	Băute
 513	Împărț.
 514	Joacă
@@ -523,7 +523,7 @@
 523	Valet, Damă, Rege
 524	: 11, sau 1 dacă 11 te-ar duce peste 21. O mână afișată „7/17” poate încă valora una sau alta.
 525	Desfășurarea unei runde
-526	Fiecare jucător pariază guri.
+526	Fiecare jucător pariază pedepse.
 527	Fiecare primește 2 cărți la vedere. Cu reguli americane, crupierul primește 2, dintre care una ascunsă. Cu reguli franțuzești, primește doar una și o trage pe a 2-a după jucători.
 528	Fiecare jucător joacă pe rând. Are 20 de secunde să decidă, altfel stă automat.
 529	Crupierul își întoarce cartea ascunsă și trage până are cel puțin 17. La 17 sau mai mult se oprește.
@@ -545,7 +545,7 @@
 545	: carte ascunsă a crupierului, verificarea Blackjackului, dublare pe orice 2 cărți.
 546	: o singură carte pentru crupier la început, dublare doar la un total de 9, 10 sau 11.
 547	Gazda alege când pornește partida.
-548	Gurile
+548	Pedepsele
 549	Pierdut sau peste 21
 550	Îți bei miza
 551	Îți împarți miza
@@ -553,20 +553,20 @@
 553	Nimic
 554	Mână dublată
 555	Totul contează dublu
-556	Miză de la 1 la {0} guri, stabilită de gazdă. Cărțile vin dintr-un sabot de {1} pachete de 52 de cărți, reamestecat când rămâne mai puțin de un sfert.
+556	Miză de la 1 la {0} pedepse, stabilită de gazdă. Cărțile vin dintr-un sabot de {1} pachete de 52 de cărți, reamestecat când rămâne mai puțin de un sfert.
 557	BLACKOUT (un 3 unic)
 558	(putere temporară)
 559	Valeți · atac
 560	Dame · apărare (valabile în runda în care le ai)
 561	Regi · penalizare
 562	Ași · legendari
-563	guri pe mână
-564	gură pe mână
+563	pedepse pe mână
+564	pedeapsă pe mână
 565	Pierzi: îți bei miza. Câștigi: o împarți. Blackjack: împarți dublul. Egalitate: nimic.
 566	Provocările zilei
 567	Se încarcă…
 568	🥤 Fără alcool: joci singur cu monedele tale reale ({0}). Îți alegi miza la fiecare rundă, înainte de împărțire.
-569	🍺 Versiunea cu alcool: jucăm pe guri. Schimbă în Setări.
+569	🍺 Versiunea cu alcool: jucăm pe pedepse. Schimbă în Setări.
 570	Miza fiecărui jucător
 571	Câștig: ×2. Blackjack: ×2,5. Egalitate: returnată. Pierdere: îți pierzi miza.
 572	Număr de runde
@@ -579,7 +579,7 @@
 579	Blackjack clasic
 580	Setări
 581	Miză implicită (stabilită de gazdă)
-582	Miză maximă: {0} guri. 20 de secunde pentru decizie la fiecare tură.
+582	Miză maximă: {0} pedepse. 20 de secunde pentru decizie la fiecare tură.
 583	Solo · {0}
 584	Joci cu monedele tale: {0}
 585	{0} {0|one:jucător|few:jucători|other:de jucători}
@@ -592,7 +592,7 @@
 592	Cel mai jucat
 593	O regulă nebună în fiecare rundă. 26 de reguli de descoperit.
 594	2–6 jucători
-595	Guri
+595	Pedepse
 596	Pentru început
 597	CLASIC
 598	Blackjackul adevărat, cu câte runde vrei.
@@ -634,8 +634,8 @@
 635	O regulă nebună pe rundă
 636	Blackjackul adevărat
 637	34 de cărți cu puteri
-638	guri
-639	gură
+638	pedepse
+639	pedeapsă
 640	Mod
 641	Mod de joc
 642	1 regulă pe rundă
@@ -709,7 +709,7 @@
 710	Prea lacom
 711	Mâini dublate câștigate
 712	Însetat
-713	Guri băute
+713	Pedepse băute
 714	Generos
 715	Petrecăreț online
 716	Partide online
@@ -946,7 +946,7 @@
 947	Joacă o partidă BLACKOUT
 948	Joacă o partidă PARTY
 949	Joacă o partidă online
-950	Împarte 10 guri
+950	Împarte 10 pedepse
 951	Deschide un pachet
 952	Câștigă o mână dublată
 953	Încearcă-ți norocul: treci de 21 de 2 ori
@@ -976,7 +976,7 @@
 977	Cum joci?
 978	Poți schimba oricând în Setări.
 979	Cu alcool
-980	Jocul de petrecere: se bea și se împart guri. PARTY, BLACKOUT și Clasic. Doar pentru adulți, bea cu moderație.
+980	Jocul de petrecere: se bea și se împart pedepse. PARTY, BLACKOUT și Clasic. Doar pentru adulți, bea cu moderație.
 981	Fără alcool
 982	Blackjack pe puncte, pentru toată lumea: câștigă puncte, pierde-le, urcă în clasament fără alcool.
 983	+{0} niveluri în timpul partidei
@@ -1022,7 +1022,7 @@
 1023	Nimeni nu e încă clasat
 1024	Joacă o rundă ca să apari în clasament.
 1025	Se poate ca clasamentul să nu fie la zi.
-1026	Guri băute de la început
+1026	Pedepse băute de la început
 1027	Monede câștigate la blackjack, minus pierderile
 1028	· se termină în {0}
 1029	Vezi mâna lui {0}
@@ -1072,8 +1072,8 @@
 1073	punct
 1074	poză
 1075	ieri
-1076	Reguli inventate (uitare = 3 guri)
-1077	Blackjack normal, dar 34 de cărți au o putere: câte 2 exemplare din fiecare dintre cele 17 cărți speciale. Puterea aparține jucătorului care are cartea în mână la finalul rundei. Cărțile speciale ale crupierului nu au efect. O penalizare = guri care vin de la o putere. Cărțile speciale cad doar în primele 2 cărți ale jucătorilor, niciodată la tras și niciodată la crupier. Nu poți avea o Damă (apărare) și un Valet (atac) în aceeași mână.
+1076	Reguli inventate (uitare = 3 pedepse)
+1077	Blackjack normal, dar 34 de cărți au o putere: câte 2 exemplare din fiecare dintre cele 17 cărți speciale. Puterea aparține jucătorului care are cartea în mână la finalul rundei. Cărțile speciale ale crupierului nu au efect. O penalizare = pedepse care vin de la o putere. Cărțile speciale cad doar în primele 2 cărți ale jucătorilor, niciodată la tras și niciodată la crupier. Nu poți avea o Damă (apărare) și un Valet (atac) în aceeași mână.
 1078	{0}, carte specială {1}
 1079	VIP Cărți
 1080	VIP Obiecte

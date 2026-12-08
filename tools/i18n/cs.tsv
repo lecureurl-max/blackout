@@ -4,10 +4,10 @@
 4	Hráč 2
 5	Hráč 3
 6	{0} {0|one:bod|few:body|many:bodu|other:bodů}
-7	{0} {0|one:lok|few:loky|many:loku|other:loků}
+7	{0} {0|one:minus|few:minusy|many:minusu|other:minusů}
 8	{0}{1} {1|one:bod|few:body|many:bodu|other:bodů}
 9	Hrajeme o body: výhra +tvoje sázka, Blackjack +dvojnásobek, prohra −tvoje sázka. Vyhrává nejlepší skóre.
-10	Hrajeme o loky: když prohraješ, vypiješ svou sázku, když vyhraješ, rozdáš ji.
+10	Hrajeme o minusy: když prohraješ, vypiješ svou sázku, když vyhraješ, rozdáš ji.
 11	Verze hry
 12	🍺 S alkoholem
 13	🥤 Bez alkoholu
@@ -31,55 +31,55 @@
 31	Jen jedna karta
 32	Každý hráč si může líznout jen jednu kartu navíc.
 33	Terč
-34	Když jiný hráč porazí krupiéra, terč vypije 5 loků.
+34	Když jiný hráč porazí krupiéra, terč vypije 5 minusů.
 35	Terč: {0}
 36	Dvojnásobek nebo nic
 37	Každý hráč musí zdvojit sázku. Prohra: pije dvojnásobek. Výhra: rozdává dvojnásobek.
 38	Zrcadlo
 39	Každý hráč musí zopakovat první tah předchozího hráče: Táhnout, nebo Stát.
 40	Výzva
-41	Vylosovaný hráč musí porazit krupiéra. Když se mu to nepovede: 10 loků.
+41	Vylosovaný hráč musí porazit krupiéra. Když se mu to nepovede: 10 minusů.
 42	Vyzvaný: {0}
 43	Souboj
-44	Dva hráči se utkají. Vítěz vymyslí pravidlo, které platí do konce hry. Kdo ho zapomene: 3 loky.
+44	Dva hráči se utkají. Vítěz vymyslí pravidlo, které platí do konce hry. Kdo ho zapomene: 3 minusy.
 45	Souboj: {0} proti {1}
 46	Král / královna stolu
-47	Nejlepší hráč kola se stane králem nebo královnou: imunní vůči rozdaným lokům, ne vůči trestům. Vláda trvá, dokud se toto pravidlo nevrátí.
+47	Nejlepší hráč kola se stane králem nebo královnou: imunní vůči rozdaným minusům, ne vůči trestům. Vláda trvá, dokud se toto pravidlo nevrátí.
 48	Současný král/královna: {0}
 49	Krádež
 50	Zloději si vyberou oběť, podívají se na jednu z jejích karet a vymění ji za jednu svou.
 51	Zloději
 52	Zloděj
 53	Překvapení
-54	Losuje se tajné číslo od 5 do 21. Přesný součet tvých prvních dvou karet: 8 loků k rozdání. O jeden bod vedle: 3.
+54	Losuje se tajné číslo od 5 do 21. Přesný součet tvých prvních dvou karet: 8 minusů k rozdání. O jeden bod vedle: 3.
 55	Soused
-56	Vyhraješ: tvůj levý soused (další hráč) vypije 3 loky. Prohraješ: vypiješ 1 lok. Remíza: nic.
+56	Vyhraješ: tvůj levý soused (další hráč) vypije 3 minusy. Prohraješ: vypiješ 1 minus. Remíza: nic.
 57	Žolík
 58	Dva hráči dostanou Žolíka: jednou za kolo můžou zrušit taženou kartu.
 59	Žolíci: {0}
 60	Pakt
-61	Dva hráči utvoří tým. Když oba porazí krupiéra: každý rozdá 4 loky.
+61	Dva hráči utvoří tým. Když oba porazí krupiéra: každý rozdá 4 minusy.
 62	Pakt: {0}
 63	Lovec
-64	Lovec si vybere terč. Lovec vyhraje: terč vypije 3 loky. Lovec prohraje: sám vypije 3 loky.
+64	Lovec si vybere terč. Lovec vyhraje: terč vypije 3 minusy. Lovec prohraje: sám vypije 3 minusy.
 65	Lovec: {0}
 66	Poslední naděje
-67	Vybraný hráč vyhraje: všechny loky vypité v kole se ruší. Prohraje: zdvojnásobí se.
+67	Vybraný hráč vyhraje: všechny minusy vypité v kole se ruší. Prohraje: zdvojnásobí se.
 68	Poslední naděje: {0}
 69	Odveta
-70	Každý hráč si vybere soupeře. Porovnají se výsledky: poražený vypije 3 loky.
+70	Každý hráč si vybere soupeře. Porovnají se výsledky: poražený vypije 3 minusy.
 71	Skrytý hráč
 72	Karty skrytého hráče jsou pro ostatní neviditelné. Vsaďte na jeho výhru, nebo prohru. Dobrá sázka: 2 k rozdání. Špatná: 2 k vypití.
 73	Skrytý hráč: {0}
 74	Odpočet
 75	5 sekund na volbu Táhnout, nebo Stát. Čas vypršel: automaticky Stát.
 76	Rival
-77	Nejlepší skóre bez překročení 21. Poražený vypije 4 loky. Remíza: nic.
+77	Nejlepší skóre bez překročení 21. Poražený vypije 4 minusy. Remíza: nic.
 78	Rivalové: {0}
 79	Krupiérovo štěstí
 80	Krupiér dostane jednu skrytou kartu navíc, která se odkryje na konci kola a přičte se k jeho součtu.
 81	Protější soused
-82	Hráč si vybere soupeře. Počítají se jen první dvě karty. Poražený vypije 3 loky.
+82	Hráč si vybere soupeře. Počítají se jen první dvě karty. Poražený vypije 3 minusy.
 83	Vybírá soupeře: {0}
 84	{0} a {1} si vyměnili ruce.
 85	Krupiér má Blackjack.
@@ -114,8 +114,8 @@
 114	Špatná sázka na skrytého hráče
 115	Rival poražen
 116	Protější soused
-117	Poslední naděje: loky zrušeny
-118	Poslední naděje: loky zdvojnásobeny
+117	Poslední naděje: minusy zrušeny
+118	Poslední naděje: minusy zdvojnásobeny
 119	Čas vypršel: automatické rozhodnutí.
 120	Skrytá karta
 121	Karta BLACKOUT, má hodnotu 3
@@ -160,7 +160,7 @@
 160	Vše
 161	Smazat
 162	Sázka
-163	Sázky v lokách (určuje hostitel)
+163	Sázky v minusech (určuje hostitel)
 164	Tvoje sázka v mincích · kolo {0}/{1}
 165	Vsaďte si
 166	Výhra: ×2 · Blackjack: ×2,5 · Remíza: vráceno · Prohra: sázka propadá. Maximální sázka {0} mincí.
@@ -197,62 +197,62 @@
 197	Klepni na jednu ze svých karet a vyměň ji za tuhle.
 198	Ruka hráče {0}
 199	svoje {0}
-200	svůj lok
+200	svůj minus
 201	tajně rozdal {0}
 202	{0} tajně rozdává {1}
 203	Podej telefon hráči {0}. Ostatní se nedívají!
 204	Rozdat tajně
 205	rozdal: {0}
 206	rozdává svoje {0}…
-207	: nikdo nemůže dostat loky.
+207	: nikdo nemůže dostat minusy.
 208	Zbývá {0}
 209	Vše rozdáno
-210	O lok méně pro: {0}
-211	O lok více pro: {0}
+210	O minus méně pro: {0}
+211	O minus více pro: {0}
 212	{0} rozdává {1}
 213	Potvrdit rozdání
-214	{0} je král/královna: nemůže dostat rozdané loky.
-215	{0} je chráněn Dámou: nemůže dostat rozdané loky.
-216	Rozdej vyhrané loky
-217	Tajně obdržené loky
-218	Nikdo neví, kdo mu dal loky: každý vidí jen, kolik jich dostal.
-219	Každý vidí, kdo mu dává loky.
-220	Rozdávání loků
+214	{0} je král/královna: nemůže dostat rozdané minusy.
+215	{0} je chráněn Dámou: nemůže dostat rozdané minusy.
+216	Rozdej vyhrané minusy
+217	Tajně obdržené minusy
+218	Nikdo neví, kdo mu dal minusy: každý vidí jen, kolik jich dostal.
+219	Každý vidí, kdo mu dává minusy.
+220	Rozdávání minusů
 221	Viditelné
 222	Tajné
 223	Od: {0}
 224	Výzva
-225	Když vyhraješ, vybraný hráč vypije 10 loků.
+225	Když vyhraješ, vybraný hráč vypije 10 minusů.
 226	Jed
-227	Ať to dopadne jakkoli, vybraný hráč vypije 3 loky.
+227	Ať to dopadne jakkoli, vybraný hráč vypije 3 minusy.
 228	Upír
 229	Když vyhraješ, vybraný hráč vypije navíc tvou sázku.
 230	Přepadení
-231	Když vyhraješ, každý hráč, který kolo prohrál, vypije 3 loky navíc.
+231	Když vyhraješ, každý hráč, který kolo prohrál, vypije 3 minusy navíc.
 232	Dáma ♠
-233	Zruší tvou prohranou sázku a trest 10 a více loků z tohoto kola.
+233	Zruší tvou prohranou sázku a trest 10 a více minusů z tohoto kola.
 234	Dáma ♥
-235	Na konci kola odečte 5 loků.
+235	Na konci kola odečte 5 minusů.
 236	Dáma ♦
 237	Zruší tvou prohranou sázku a pošle první trest z tohoto kola zpátky odesílateli.
 238	Dáma ♣
-239	Zruší tvou prohranou sázku a první trest z tohoto kola, pak dáš 5 loků jednomu hráči.
+239	Zruší tvou prohranou sázku a první trest z tohoto kola, pak dáš 5 minusů jednomu hráči.
 240	Král ♠
-241	Při prohře: +10 loků.
+241	Při prohře: +10 minusů.
 242	Král ♥
-243	Zdvojnásobí loky, které musíš v tomhle kole vypít.
+243	Zdvojnásobí minusy, které musíš v tomhle kole vypít.
 244	Král ♦
-245	Při prohře vybraný hráč vypije 5 loků.
+245	Při prohře vybraný hráč vypije 5 minusů.
 246	Král ♣
-247	Při prohře: vypiješ 10 loků a vybraný hráč 5.
+247	Při prohře: vypiješ 10 minusů a vybraný hráč 5.
 248	Když máš Blackjack a vyhraješ, dva vybraní hráči vypijí po 10 locích.
 249	Zázrak
-250	Když vyhraješ, v tomhle kole nepiješ ani lok.
+250	Když vyhraješ, v tomhle kole nepiješ ani minus.
 251	Král tabulky
-252	Když vyhraješ, vybraný hráč vypije 10 loků při své další prohře.
+252	Když vyhraješ, vybraný hráč vypije 10 minusů při své další prohře.
 253	Chaos
-254	Když vyhraješ, všichni ostatní hráči vypijí 5 loků.
-255	Prokletá karta, má hodnotu 3. Když prohraješ: 20 loků.
+254	Když vyhraješ, všichni ostatní hráči vypijí 5 minusů.
+255	Prokletá karta, má hodnotu 3. Když prohraješ: 20 minusů.
 256	Kluk · útok
 257	Dáma · obrana
 258	Král · trest
@@ -281,9 +281,9 @@
 281	Blackjack Esa ♠ hráče {0}
 282	Král tabulky hráče {0}
 283	{0}: tvoje prohraná sázka je zrušena
-284	Eso ♥ Zázrak: v tomhle kole žádný lok
-285	Dáma ♥: odečteno 5 loků
-286	Král ♥: loky zdvojnásobeny
+284	Eso ♥ Zázrak: v tomhle kole žádný minus
+285	Dáma ♥: odečteno 5 minusů
+286	Král ♥: minusy zdvojnásobeny
 287	Proklet Esem ♦ hráče {0}: +10 při další prohře
 288	Kletba 10
 289	× {0} hráčů
@@ -293,13 +293,13 @@
 293	Potvrdit
 294	Síly k použití
 295	Tajné číslo:
-296	se stává králem/královnou: imunní vůči rozdaným lokům, dokud se nevrátí pravidlo 13.
+296	se stává králem/královnou: imunní vůči rozdaným minusům, dokud se nevrátí pravidlo 13.
 297	{0} vyhrává souboj a vymýšlí pravidlo na zbytek hry.
 298	Např.: zakázáno říkat „karta“
 299	Přidat
 300	Souboj nerozhodně: žádné nové pravidlo.
 301	pro tvou úroveň
-302	{0} je král/královna: imunní vůči rozdaným lokům. Tresty platí.
+302	{0} je král/královna: imunní vůči rozdaným minusům. Tresty platí.
 303	Krupiér
 304	přetáhl
 305	Výsledky
@@ -342,9 +342,9 @@
 342	Hráči u stolu
 343	Jsi na řadě s krádeží.
 344	Někdo
-345	{0} ti dal {1} {1|one:lok|few:loky|many:loku|other:loků}
+345	{0} ti dal {1} {1|one:minus|few:minusy|many:minusu|other:minusů}
 346	Tajné rozdávání
-347	Rozdané loky
+347	Rozdané minusy
 348	Běžné
 349	Epické
 350	Legendární
@@ -500,15 +500,15 @@
 500	Zpět do menu
 501	Všechna pravidla už padla 2krát.
 502	Největší žízeň
-503	vypitý lok
-504	vypité loky
+503	vypitý minus
+504	vypité minusy
 505	Nejštědřejší
-506	rozdaný lok
-507	rozdané loky
+506	rozdaný minus
+507	rozdané minusy
 508	Šampion přetažení
 509	Bilance večera
 510	Odehraná kola v režimu {1}: {0}.{2}
-511	Pořadí (nejméně vypitých loků nahoře)
+511	Pořadí (nejméně vypitých minusů nahoře)
 512	Vypito
 513	Rozdáno
 514	Hrát
@@ -523,7 +523,7 @@
 523	Kluk, Dáma, Král
 524	: 11, nebo 1, pokud by 11 přesáhlo 21. Ruka zobrazená jako „7/17“ může ještě platit tak i tak.
 525	Průběh kola
-526	Každý hráč vsadí loky.
+526	Každý hráč vsadí minusy.
 527	Každý dostane 2 odkryté karty. Podle amerických pravidel dostane krupiér 2, z toho jednu skrytou. Podle francouzských jen jednu a druhou si lízne po hráčích.
 528	Každý hráč hraje, až je na řadě. Má 20 sekund na rozhodnutí, jinak automaticky stojí.
 529	Krupiér otočí skrytou kartu a táhne, dokud nemá aspoň 17. Na 17 a víc přestane.
@@ -545,7 +545,7 @@
 545	: skrytá karta krupiéra, kontrola Blackjacku, zdvojení na libovolné 2 karty.
 546	: jen jedna karta pro krupiéra na začátku, zdvojení jen při součtu 9, 10 nebo 11.
 547	Hostitel vybírá při spuštění hry.
-548	Loky
+548	Minusy
 549	Prohra nebo přetažení
 550	Vypiješ svou sázku
 551	Rozdáš svou sázku
@@ -553,20 +553,20 @@
 553	Nic
 554	Zdvojená ruka
 555	Všechno se počítá dvakrát
-556	Sázka od 1 do {0} loků, určuje hostitel. Karty jdou z boxu s {1} sadami po 52 kartách, znovu zamíchaného, když zbývá méně než čtvrtina.
+556	Sázka od 1 do {0} minusů, určuje hostitel. Karty jdou z boxu s {1} sadami po 52 kartách, znovu zamíchaného, když zbývá méně než čtvrtina.
 557	BLACKOUT (jedinečná 3)
 558	(dočasná síla)
 559	Kluci · útok
 560	Dámy · obrana (platí v kole, kdy je máš)
 561	Králové · trest
 562	Esa · legendární
-563	loky na ruku
-564	lok na ruku
+563	minusy na ruku
+564	minus na ruku
 565	Prohra: vypiješ svou sázku. Výhra: rozdáš ji. Blackjack: rozdáš dvojnásobek. Remíza: nic.
 566	Denní výzvy
 567	Načítání…
 568	🥤 Bez alkoholu: hraješ sám se svými skutečnými mincemi ({0}). Sázku volíš v každém kole před rozdáním.
-569	🍺 Verze s alkoholem: hrajeme o loky. Změň to v Nastavení.
+569	🍺 Verze s alkoholem: hrajeme o minusy. Změň to v Nastavení.
 570	Sázka každého hráče
 571	Výhra: ×2. Blackjack: ×2,5. Remíza: vráceno. Prohra: přijdeš o sázku.
 572	Počet kol
@@ -579,7 +579,7 @@
 579	Klasický blackjack
 580	Nastavení
 581	Výchozí sázka (určuje hostitel)
-582	Maximální sázka: {0} loků. 20 sekund na rozhodnutí v každém tahu.
+582	Maximální sázka: {0} minusů. 20 sekund na rozhodnutí v každém tahu.
 583	Sólo · {0}
 584	Hraješ se svými mincemi: {0}
 585	{0} {0|one:hráč|few:hráči|many:hráče|other:hráčů}
@@ -592,7 +592,7 @@
 592	Nejhranější
 593	Šílené pravidlo každé kolo. 26 pravidel k objevení.
 594	2 až 6 hráčů
-595	Loky
+595	Minusy
 596	Pro začátek
 597	KLASIKA
 598	Skutečný blackjack, počet kol podle chuti.
@@ -634,8 +634,8 @@
 635	Šílené pravidlo každé kolo
 636	Skutečný blackjack
 637	34 karet se silami
-638	loky
-639	lok
+638	minusy
+639	minus
 640	Režim
 641	Herní režim
 642	1 pravidlo na kolo
@@ -709,7 +709,7 @@
 710	Moc chamtivý
 711	Vyhrané zdvojené ruce
 712	Žíznivec
-713	Vypité loky
+713	Vypité minusy
 714	Štědrý
 715	Online pařmen
 716	Online hry
@@ -946,7 +946,7 @@
 947	Odehraj hru BLACKOUT
 948	Odehraj hru PARTY
 949	Odehraj online hru
-950	Rozdej 10 loků
+950	Rozdej 10 minusů
 951	Otevři balíček
 952	Vyhraj zdvojenou ruku
 953	Pokoušej štěstí: přetáhni 2krát
@@ -976,7 +976,7 @@
 977	Jak hraješ?
 978	Kdykoli to můžeš změnit v Nastavení.
 979	S alkoholem
-980	Párty hra: pije se a rozdávají se loky. PARTY, BLACKOUT a Klasika. Jen pro dospělé, pij s mírou.
+980	Párty hra: pije se a rozdávají se minusy. PARTY, BLACKOUT a Klasika. Jen pro dospělé, pij s mírou.
 981	Bez alkoholu
 982	Blackjack o body pro každého: vyhrávej body, prohrávej je, šplhej v žebříčku bez alkoholu.
 983	+{0} úrovní během hry
@@ -1022,7 +1022,7 @@
 1023	Zatím nikdo není zařazen
 1024	Odehraj kolo a objevíš se v žebříčku.
 1025	Žebříček nemusí být aktuální.
-1026	Loky vypité od začátku
+1026	Minusy vypité od začátku
 1027	Mince vyhrané v blackjacku, po odečtení ztrát
 1028	· konec za {0}
 1029	Zobrazit ruku hráče {0}
@@ -1072,8 +1072,8 @@
 1073	bod
 1074	fotka
 1075	včera
-1076	Vymyšlená pravidla (zapomenutí = 3 loky)
-1077	Normální blackjack, ale 34 karet má sílu: po 2 kusech od každé ze 17 speciálních karet. Síla patří hráči, který má kartu v ruce na konci kola. Speciální karty krupiéra nemají účinek. Trest = loky, které pochází ze síly. Speciální karty padají jen mezi první 2 karty hráčů, nikdy při tažení ani krupiérovi. Nejde mít v jedné ruce Dámu (obrana) a Kluka (útok).
+1076	Vymyšlená pravidla (zapomenutí = 3 minusy)
+1077	Normální blackjack, ale 34 karet má sílu: po 2 kusech od každé ze 17 speciálních karet. Síla patří hráči, který má kartu v ruce na konci kola. Speciální karty krupiéra nemají účinek. Trest = minusy, které pochází ze síly. Speciální karty padají jen mezi první 2 karty hráčů, nikdy při tažení ani krupiérovi. Nejde mít v jedné ruce Dámu (obrana) a Kluka (útok).
 1078	{0}, speciální karta {1}
 1079	VIP Karty
 1080	VIP Předměty

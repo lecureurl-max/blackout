@@ -4,10 +4,10 @@
 4	Player 2
 5	Player 3
 6	{0} point{1}
-7	{0} sip{1}
+7	{0} penalty{1}
 8	{0}{1} point{2}
 9	We play for points: win +your bet, Blackjack +double, lose −your bet. Best score wins the game.
-10	We play for sips: lose and you drink your bet, win and you hand it out.
+10	We play for penalties: lose and you drink your bet, win and you hand it out.
 11	Game version
 12	🍺 With alcohol
 13	🥤 Alcohol-free
@@ -31,55 +31,55 @@
 31	One card only
 32	Each player can only draw one extra card.
 33	The target
-34	If another player beats the dealer, the target takes 5 sips.
+34	If another player beats the dealer, the target takes 5 penalties.
 35	Target: {0}
 36	Double or nothing
 37	Every player must double their bet. Lose: drink double. Win: hand out double.
 38	Mirror
 39	Each player must copy the first move of the previous player: Hit or Stand.
 40	The challenge
-41	The randomly picked player must beat the dealer. If they fail: 10 sips.
+41	The randomly picked player must beat the dealer. If they fail: 10 penalties.
 42	Challenged: {0}
 43	The duel
-44	Two players face off. The winner invents a rule that lasts until the end of the game. Forget it: 3 sips.
+44	Two players face off. The winner invents a rule that lasts until the end of the game. Forget it: 3 penalties.
 45	Duel: {0} vs {1}
 46	King / Queen of the table
-47	The round's best player becomes king or queen: immune to handed-out sips, not to penalties. Their reign lasts until this rule comes back.
+47	The round's best player becomes king or queen: immune to handed-out penalties, not to attacks. Their reign lasts until this rule comes back.
 48	Current King/Queen: {0}
 49	The heist
 50	The thieves pick a victim, look at one of their cards and swap it for one of their own.
 51	Thieves
 52	Thief
 53	The surprise
-54	A secret number between 5 and 21 is drawn. Exact total of your first two cards: 8 sips to hand out. One point off: 3.
+54	A secret number between 5 and 21 is drawn. Exact total of your first two cards: 8 penalties to hand out. One point off: 3.
 55	The neighbour
-56	You win: your left neighbour (the next player) takes 3 sips. You lose: you take 1 sip. Tie: nothing.
+56	You win: your left neighbour (the next player) takes 3 penalties. You lose: you take 1 penalty. Tie: nothing.
 57	The joker
 58	Two players get a Joker: once during the round, they can cancel a drawn card.
 59	Jokers: {0}
 60	The pact
-61	Two players team up. If both beat the dealer: 4 sips each to hand out.
+61	Two players team up. If both beat the dealer: 4 penalties each to hand out.
 62	Pact: {0}
 63	The hunter
-64	The hunter picks a target. Hunter wins: the target takes 3 sips. Hunter loses: the hunter takes 3 sips.
+64	The hunter picks a target. Hunter wins: the target takes 3 penalties. Hunter loses: the hunter takes 3 penalties.
 65	Hunter: {0}
 66	Last hope
-67	The chosen player wins: all sips drunk this round are cancelled. They lose: they're doubled.
+67	The chosen player wins: all penalties drunk this round are cancelled. They lose: they're doubled.
 68	Last hope: {0}
 69	The rematch
-70	Each player picks an opponent. Results are compared: the loser takes 3 sips.
+70	Each player picks an opponent. Results are compared: the loser takes 3 penalties.
 71	The hidden player
 72	The hidden player's cards are invisible to the others. Bet on their win or loss. Good bet: 2 to hand out. Bad: 2 to drink.
 73	Hidden player: {0}
 74	The countdown
 75	5 seconds to choose Hit or Stand. Time's up: automatic Stand.
 76	The rival
-77	Best score without going over 21. The loser takes 4 sips. Tie: nothing.
+77	Best score without going over 21. The loser takes 4 penalties. Tie: nothing.
 78	Rivals: {0}
 79	Dealer's luck
 80	The dealer gets an extra hidden card, revealed at the end of the round and added to their total.
 81	Face-off
-82	A player picks an opponent. Only the first two cards count. The loser takes 3 sips.
+82	A player picks an opponent. Only the first two cards count. The loser takes 3 penalties.
 83	Picks an opponent: {0}
 84	{0} and {1} swapped hands.
 85	The dealer has Blackjack.
@@ -114,8 +114,8 @@
 114	Bad bet on the hidden player
 115	Rival beaten
 116	Face-off
-117	Last hope: sips cancelled
-118	Last hope: sips doubled
+117	Last hope: penalties cancelled
+118	Last hope: penalties doubled
 119	Time's up: automatic decision.
 120	Hidden card
 121	BLACKOUT card, worth 3
@@ -160,7 +160,7 @@
 160	All in
 161	Clear
 162	Bet
-163	Bets in sips (set by the host)
+163	Bets in penalties (set by the host)
 164	Your bet in coins · round {0}/{1}
 165	Place your bets
 166	Win: ×2 · Blackjack: ×2.5 · Tie: refunded · Lose: bet lost. Max bet {0} coins.
@@ -197,62 +197,62 @@
 197	Tap one of your cards to swap it for this one.
 198	{0}'s hand
 199	their {0}
-200	their sip
+200	their penalty
 201	secretly handed out {0}
 202	{0} hands out {1} in secret
 203	Pass the phone to {0}. No peeking, everyone else!
 204	Hand out in secret
 205	handed out: {0}
 206	is handing out their {0}…
-207	: nobody can receive sips.
+207	: nobody can receive penalties.
 208	{0} left
 209	All handed out
-210	One sip less for {0}
-211	One sip more for {0}
+210	One penalty less for {0}
+211	One penalty more for {0}
 212	{0} hands out {1}
 213	Confirm
-214	{0} is King/Queen: can't receive handed-out sips.
-215	{0} is protected by their Queen: can't receive handed-out sips.
-216	Hand out the sips you won
-217	Sips received in secret
-218	Nobody knows who gave them their sips: everyone only sees how many they got.
-219	Everyone sees who gives them sips.
-220	Handing out sips
+214	{0} is King/Queen: can't receive handed-out penalties.
+215	{0} is protected by their Queen: can't receive handed-out penalties.
+216	Hand out the penalties you won
+217	Penalties received in secret
+218	Nobody knows who gave them their penalties: everyone only sees how many they got.
+219	Everyone sees who gives them penalties.
+220	Handing out penalties
 221	Visible
 222	Secret
 223	From {0}
 224	Challenge
-225	If you win, a chosen player takes 10 sips.
+225	If you win, a chosen player takes 10 penalties.
 226	Poison
-227	Whatever happens, a chosen player takes 3 sips.
+227	Whatever happens, a chosen player takes 3 penalties.
 228	Vampire
 229	If you win, a chosen player also drinks your bet.
 230	Ambush
-231	If you win, every player who lost the round takes 3 extra sips.
+231	If you win, every player who lost the round takes 3 extra penalties.
 232	Queen ♠
-233	Cancels your lost bet and one penalty of 10 sips or more received this round.
+233	Cancels your lost bet and one attack of 10 penalties or more received this round.
 234	Queen ♥
-235	Removes 5 sips at the end of the round.
+235	Removes 5 penalties at the end of the round.
 236	Queen ♦
-237	Cancels your lost bet and sends the first penalty received this round back to its sender.
+237	Cancels your lost bet and sends the first attack received this round back to its sender.
 238	Queen ♣
-239	Cancels your lost bet and the first penalty received this round, then you give 5 sips to a player.
+239	Cancels your lost bet and the first attack received this round, then you give 5 penalties to a player.
 240	King ♠
-241	If you lose: +10 sips.
+241	If you lose: +10 penalties.
 242	King ♥
-243	Doubles the sips you have to drink this round.
+243	Doubles the penalties you have to drink this round.
 244	King ♦
-245	If you lose, a chosen player takes 5 sips.
+245	If you lose, a chosen player takes 5 penalties.
 246	King ♣
-247	If you lose: you take 10 sips and a chosen player takes 5.
-248	If you get Blackjack and win, two chosen players take 10 sips each.
+247	If you lose: you take 10 penalties and a chosen player takes 5.
+248	If you get Blackjack and win, two chosen players take 10 penalties each.
 249	Miracle
-250	If you win, you drink no sips this round.
+250	If you win, you drink no penalties this round.
 251	Top of the board
-252	If you win, a chosen player will take 10 sips on their next loss.
+252	If you win, a chosen player will take 10 penalties on their next loss.
 253	Chaos
-254	If you win, all the other players take 5 sips.
-255	Cursed card, worth 3. If you lose: 20 sips.
+254	If you win, all the other players take 5 penalties.
+255	Cursed card, worth 3. If you lose: 20 penalties.
 256	Jack · attack
 257	Queen · defence
 258	King · penalty
@@ -266,7 +266,7 @@
 266	{0}: cancelled by your Queen ♣
 267	Queen ♣ counter-attack
 268	{0}: cancelled by your Queen ♠
-269	{0}: protects against the next penalty this round
+269	{0}: protects against the next attack this round
 270	Ace ♦ curse
 271	King ♠: loss
 272	BLACKOUT card: loss
@@ -281,9 +281,9 @@
 281	{0}'s Ace ♠ Blackjack
 282	{0}'s Top of the board
 283	{0}: your lost bet is cancelled
-284	Ace ♥ Miracle: no sips this round
-285	Queen ♥: 5 sips removed
-286	King ♥: sips doubled
+284	Ace ♥ Miracle: no penalties this round
+285	Queen ♥: 5 penalties removed
+286	King ♥: penalties doubled
 287	Cursed by {0}'s Ace ♦: +10 on your next loss
 288	Curse of 10
 289	× {0} players
@@ -293,13 +293,13 @@
 293	Confirm
 294	Powers to use
 295	Secret number:
-296	becomes King/Queen: immune to handed-out sips until rule 13 comes back.
+296	becomes King/Queen: immune to handed-out penalties until rule 13 comes back.
 297	{0} wins the duel and invents a rule for the rest of the game.
 298	E.g.: you can't say "card"
 299	Add
 300	Duel tied: no new rule.
 301	towards your level
-302	{0} is King/Queen: immune to handed-out sips. Penalties still apply.
+302	{0} is King/Queen: immune to handed-out penalties. Attacks still apply.
 303	The dealer
 304	busts
 305	Results
@@ -342,9 +342,9 @@
 342	Players at the table
 343	Your turn to steal.
 344	Someone
-345	{0} gave you {1} sip{2}
+345	{0} gave you {1} penalty{2}
 346	Secret hand-out
-347	Sips handed out
+347	Penalties handed out
 348	Common
 349	Epic
 350	Legendary
@@ -500,15 +500,15 @@
 500	Back to menu
 501	All the rules have come up twice.
 502	Thirstiest
-503	sip drunk
-504	sips drunk
+503	penalty drunk
+504	penalties drunk
 505	Most generous
-506	sip handed out
-507	sips handed out
+506	penalty handed out
+507	penalties handed out
 508	Bust champion
 509	Party summary
 510	{0} rounds played in {1} mode.{2}
-511	Ranking (fewest sips drunk first)
+511	Ranking (fewest penalties drunk first)
 512	Drunk
 513	Given
 514	Play
@@ -523,7 +523,7 @@
 523	Jack, Queen, King
 524	: 11, or 1 if 11 would take you over 21. A hand shown as "7/17" can still be worth either.
 525	How a round works
-526	Each player bets sips.
+526	Each player bets penalties.
 527	Everyone gets 2 face-up cards. With American rules, the dealer gets 2, one face down. With French rules, they get only one and draw the 2nd after the players.
 528	Each player plays in turn. They have 20 seconds to decide, otherwise they stand automatically.
 529	The dealer flips their hidden card and draws until they have at least 17. At 17 or more, they stop.
@@ -545,7 +545,7 @@
 545	: dealer's hidden card, Blackjack check, double on any 2 cards.
 546	: only one card for the dealer at the start, double only on a total of 9, 10 or 11.
 547	The host chooses when starting the game.
-548	Sips
+548	Penalties
 549	Lost or bust
 550	You drink your bet
 551	You hand out your bet
@@ -553,20 +553,20 @@
 553	Nothing
 554	Doubled hand
 555	Everything counts double
-556	Bet from 1 to {0} sips, set by the host. Cards come from a shoe of {1} 52-card decks, reshuffled when less than a quarter is left.
+556	Bet from 1 to {0} penalties, set by the host. Cards come from a shoe of {1} 52-card decks, reshuffled when less than a quarter is left.
 557	BLACKOUT (a unique 3)
 558	(temporary power)
 559	Jacks · attack
 560	Queens · defence (valid during the round you hold them)
 561	Kings · penalties
 562	Aces · legendary
-563	sips per hand
-564	sip per hand
+563	penalties per hand
+564	penalty per hand
 565	Lose: you drink your bet. Win: you hand it out. Blackjack: you hand out double. Tie: nothing.
 566	Daily challenges
 567	Loading…
 568	🥤 Alcohol-free: you play solo with your real coins ({0}). You choose your bet each round, before the deal.
-569	🍺 Alcohol version: we play for sips. Change it in Settings.
+569	🍺 Alcohol version: we play for penalties. Change it in Settings.
 570	Each player's bet
 571	Win: ×2. Blackjack: ×2.5. Tie: refunded. Lose: you lose your bet.
 572	Number of rounds
@@ -579,7 +579,7 @@
 579	Classic blackjack
 580	Settings
 581	Default bet (set by the host)
-582	Max bet: {0} sips. 20 seconds to decide each turn.
+582	Max bet: {0} penalties. 20 seconds to decide each turn.
 583	Solo · {0}
 584	You play with your coins: {0}
 585	{0} player{1}
@@ -592,7 +592,7 @@
 592	Most played
 593	A crazy rule drawn every round. 26 rules to discover.
 594	2 to 6 players
-595	Sips
+595	Penalties
 596	To get started
 597	CLASSIC
 598	Real blackjack, choose the number of rounds.
@@ -634,8 +634,8 @@
 635	A crazy rule every round
 636	Real blackjack
 637	34 power cards
-638	sips
-639	sip
+638	penalties
+639	penalty
 640	Mode
 641	Game mode
 642	1 rule per round
@@ -709,7 +709,7 @@
 710	Too greedy
 711	Doubled hands won
 712	Thirsty
-713	Sips drunk
+713	Penalties drunk
 714	Generous
 715	Online party animal
 716	Online games
@@ -946,7 +946,7 @@
 947	Play a BLACKOUT game
 948	Play a PARTY game
 949	Play an online game
-950	Hand out 10 sips
+950	Hand out 10 penalties
 951	Open a pack
 952	Win a doubled hand
 953	Push your luck: bust twice
@@ -976,7 +976,7 @@
 977	How do you play?
 978	You can change this anytime in Settings.
 979	With alcohol
-980	The party game: drink and hand out sips. PARTY, BLACKOUT and Classic. Adults only, please drink responsibly.
+980	The party game: drink and hand out penalties. PARTY, BLACKOUT and Classic. Adults only, please drink responsibly.
 981	Alcohol-free
 982	Blackjack for points, for everyone: win points, lose some, climb the alcohol-free leaderboard.
 983	+{0} levels during the game
@@ -1022,7 +1022,7 @@
 1023	Nobody is ranked yet
 1024	Play a round to appear on the leaderboard.
 1025	The leaderboard may not be up to date.
-1026	Sips drunk since the start
+1026	Penalties drunk since the start
 1027	Coins won at blackjack, losses deducted
 1028	· ends in {0}
 1029	See {0}'s hand
@@ -1072,8 +1072,8 @@
 1073	point
 1074	photo
 1075	yesterday
-1076	Invented rules (forget = 3 sips)
-1077	Normal blackjack, but 34 cards have a power: 2 copies of each of the 17 special cards. The power belongs to the player holding the card at the end of the round. The dealer's special cards have no effect. A penalty = sips coming from a power. Special cards only show up in the players' first 2 cards, never when hitting nor for the dealer. You can't have a Queen (defence) and a Jack (attack) in the same hand.
+1076	Invented rules (forget = 3 penalties)
+1077	Normal blackjack, but 34 cards have a power: 2 copies of each of the 17 special cards. The power belongs to the player holding the card at the end of the round. The dealer's special cards have no effect. An attack = penalties coming from a power. Special cards only show up in the players' first 2 cards, never when hitting nor for the dealer. You can't have a Queen (defence) and a Jack (attack) in the same hand.
 1078	{0}, special card {1}
 1079	VIP Cards
 1080	VIP Items

@@ -4,10 +4,10 @@
 4	Spieler 2
 5	Spieler 3
 6	{0} {0|one:Punkt|other:Punkte}
-7	{0} {0|one:Schluck|other:Schlucke}
+7	{0} {0|one:Strafpunkt|other:Strafpunkte}
 8	{0}{1} {1|one:Punkt|other:Punkte}
 9	Wir spielen um Punkte: Sieg +dein Einsatz, Blackjack +das Doppelte, Niederlage −dein Einsatz. Der beste Punktestand gewinnt.
-10	Wir spielen um Schlucke: Verlierst du, trinkst du deinen Einsatz, gewinnst du, verteilst du ihn.
+10	Wir spielen um Strafpunkte: Verlierst du, trinkst du deinen Einsatz, gewinnst du, verteilst du ihn.
 11	Spielversion
 12	🍺 Mit Alkohol
 13	🥤 Ohne Alkohol
@@ -31,55 +31,55 @@
 31	Nur eine Karte
 32	Jeder Spieler darf nur eine zusätzliche Karte ziehen.
 33	Das Ziel
-34	Schlägt ein anderer Spieler den Dealer, trinkt das Ziel 5 Schlucke.
+34	Schlägt ein anderer Spieler den Dealer, trinkt das Ziel 5 Strafpunkte.
 35	Ziel: {0}
 36	Doppelt oder nichts
 37	Jeder Spieler muss seinen Einsatz verdoppeln. Verloren: doppelt trinken. Gewonnen: doppelt verteilen.
 38	Spiegel
 39	Jeder Spieler muss die erste Aktion des vorherigen Spielers nachmachen: Ziehen oder Bleiben.
 40	Die Herausforderung
-41	Der ausgeloste Spieler muss den Dealer schlagen. Schafft er es nicht: 10 Schlucke.
+41	Der ausgeloste Spieler muss den Dealer schlagen. Schafft er es nicht: 10 Strafpunkte.
 42	Herausgefordert: {0}
 43	Das Duell
-44	Zwei Spieler treten gegeneinander an. Der Gewinner erfindet eine Regel bis zum Spielende. Wer sie vergisst: 3 Schlucke.
+44	Zwei Spieler treten gegeneinander an. Der Gewinner erfindet eine Regel bis zum Spielende. Wer sie vergisst: 3 Strafpunkte.
 45	Duell: {0} gegen {1}
 46	König / Königin des Tisches
-47	Der beste Spieler der Runde wird König oder Königin: immun gegen verteilte Schlucke, nicht gegen Strafen. Die Herrschaft dauert, bis diese Regel wiederkommt.
+47	Der beste Spieler der Runde wird König oder Königin: immun gegen verteilte Strafpunkte, nicht gegen Strafen. Die Herrschaft dauert, bis diese Regel wiederkommt.
 48	Aktuelle(r) König/Königin: {0}
 49	Der Raub
 50	Die Diebe wählen ein Opfer, schauen sich eine seiner Karten an und tauschen sie gegen eine eigene.
 51	Diebe
 52	Dieb
 53	Die Überraschung
-54	Eine geheime Zahl zwischen 5 und 21 wird gezogen. Genaue Summe deiner ersten zwei Karten: 8 Schlucke zum Verteilen. Einen Punkt daneben: 3.
+54	Eine geheime Zahl zwischen 5 und 21 wird gezogen. Genaue Summe deiner ersten zwei Karten: 8 Strafpunkte zum Verteilen. Einen Punkt daneben: 3.
 55	Der Nachbar
-56	Du gewinnst: dein linker Nachbar (der nächste Spieler) trinkt 3 Schlucke. Du verlierst: du trinkst 1 Schluck. Unentschieden: nichts.
+56	Du gewinnst: dein linker Nachbar (der nächste Spieler) trinkt 3 Strafpunkte. Du verlierst: du trinkst 1 Strafpunkt. Unentschieden: nichts.
 57	Der Joker
 58	Zwei Spieler bekommen einen Joker: Einmal pro Runde können sie eine gezogene Karte annullieren.
 59	Joker: {0}
 60	Der Pakt
-61	Zwei Spieler werden Partner. Schlagen beide den Dealer: je 4 Schlucke zum Verteilen.
+61	Zwei Spieler werden Partner. Schlagen beide den Dealer: je 4 Strafpunkte zum Verteilen.
 62	Pakt: {0}
 63	Der Jäger
-64	Der Jäger wählt ein Ziel. Jäger gewinnt: das Ziel trinkt 3 Schlucke. Jäger verliert: er trinkt 3 Schlucke.
+64	Der Jäger wählt ein Ziel. Jäger gewinnt: das Ziel trinkt 3 Strafpunkte. Jäger verliert: er trinkt 3 Strafpunkte.
 65	Jäger: {0}
 66	Die letzte Hoffnung
-67	Der gewählte Spieler gewinnt: alle in der Runde getrunkenen Schlucke werden gestrichen. Er verliert: sie werden verdoppelt.
+67	Der gewählte Spieler gewinnt: alle in der Runde getrunkenen Strafpunkte werden gestrichen. Er verliert: sie werden verdoppelt.
 68	Letzte Hoffnung: {0}
 69	Die Revanche
-70	Jeder Spieler wählt einen Gegner. Die Ergebnisse werden verglichen: der Verlierer trinkt 3 Schlucke.
+70	Jeder Spieler wählt einen Gegner. Die Ergebnisse werden verglichen: der Verlierer trinkt 3 Strafpunkte.
 71	Der versteckte Spieler
 72	Die Karten des versteckten Spielers sind für die anderen unsichtbar. Wettet auf seinen Sieg oder seine Niederlage. Richtig: 2 zum Verteilen. Falsch: 2 zum Trinken.
 73	Versteckter Spieler: {0}
 74	Der Countdown
 75	5 Sekunden, um Ziehen oder Bleiben zu wählen. Zeit abgelaufen: automatisch Bleiben.
 76	Der Rivale
-77	Beste Punktzahl ohne über 21 zu kommen. Der Verlierer trinkt 4 Schlucke. Unentschieden: nichts.
+77	Beste Punktzahl ohne über 21 zu kommen. Der Verlierer trinkt 4 Strafpunkte. Unentschieden: nichts.
 78	Rivalen: {0}
 79	Glück des Dealers
 80	Der Dealer bekommt eine zusätzliche verdeckte Karte, die am Rundenende aufgedeckt und zu seiner Summe addiert wird.
 81	Das Gegenüber
-82	Ein Spieler wählt einen Gegner. Nur die ersten zwei Karten zählen. Der Verlierer trinkt 3 Schlucke.
+82	Ein Spieler wählt einen Gegner. Nur die ersten zwei Karten zählen. Der Verlierer trinkt 3 Strafpunkte.
 83	Wählt einen Gegner: {0}
 84	{0} und {1} haben ihre Hände getauscht.
 85	Der Dealer hat Blackjack.
@@ -114,8 +114,8 @@
 114	Falsche Wette auf den versteckten Spieler
 115	Rivale geschlagen
 116	Gegenüber
-117	Letzte Hoffnung: Schlucke gestrichen
-118	Letzte Hoffnung: Schlucke verdoppelt
+117	Letzte Hoffnung: Strafpunkte gestrichen
+118	Letzte Hoffnung: Strafpunkte verdoppelt
 119	Zeit abgelaufen: automatische Entscheidung.
 120	Verdeckte Karte
 121	BLACKOUT-Karte, zählt 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Löschen
 162	Einsatz
-163	Einsätze in Schlucken (vom Host festgelegt)
+163	Einsätze in Strafpunkten (vom Host festgelegt)
 164	Dein Einsatz in Münzen · Runde {0}/{1}
 165	Macht eure Einsätze
 166	Sieg: ×2 · Blackjack: ×2,5 · Unentschieden: zurück · Niederlage: Einsatz weg. Höchsteinsatz {0} Münzen.
@@ -197,62 +197,62 @@
 197	Tippe auf eine deiner Karten, um sie gegen diese zu tauschen.
 198	Hand von {0}
 199	seine {0}
-200	seinen Schluck
+200	seinen Strafpunkt
 201	hat {0} geheim verteilt
 202	{0} verteilt {1} geheim
 203	Gib das Handy an {0}. Die anderen schauen nicht hin!
 204	Geheim verteilen
 205	hat verteilt: {0}
 206	verteilt seine {0}…
-207	: niemand kann Schlucke bekommen.
+207	: niemand kann Strafpunkte bekommen.
 208	Noch {0}
 209	Alles verteilt
-210	Ein Schluck weniger für {0}
-211	Ein Schluck mehr für {0}
+210	Ein Strafpunkt weniger für {0}
+211	Ein Strafpunkt mehr für {0}
 212	{0} verteilt {1}
 213	Verteilung bestätigen
-214	{0} ist König/Königin: kann keine verteilten Schlucke bekommen.
-215	{0} ist durch die Dame geschützt: kann keine verteilten Schlucke bekommen.
-216	Gewonnene Schlucke verteilen
-217	Geheim erhaltene Schlucke
-218	Niemand weiß, wer ihm die Schlucke gegeben hat: jeder sieht nur, wie viele er bekommen hat.
-219	Jeder sieht, wer ihm Schlucke gibt.
-220	Verteilung der Schlucke
+214	{0} ist König/Königin: kann keine verteilten Strafpunkte bekommen.
+215	{0} ist durch die Dame geschützt: kann keine verteilten Strafpunkte bekommen.
+216	Gewonnene Strafpunkte verteilen
+217	Geheim erhaltene Strafpunkte
+218	Niemand weiß, wer ihm die Strafpunkte gegeben hat: jeder sieht nur, wie viele er bekommen hat.
+219	Jeder sieht, wer ihm Strafpunkte gibt.
+220	Verteilung der Strafpunkte
 221	Sichtbar
 222	Geheim
 223	Von {0}
 224	Herausforderung
-225	Wenn du gewinnst, trinkt ein gewählter Spieler 10 Schlucke.
+225	Wenn du gewinnst, trinkt ein gewählter Spieler 10 Strafpunkte.
 226	Gift
-227	Egal wie es ausgeht, ein gewählter Spieler trinkt 3 Schlucke.
+227	Egal wie es ausgeht, ein gewählter Spieler trinkt 3 Strafpunkte.
 228	Vampir
 229	Wenn du gewinnst, trinkt ein gewählter Spieler zusätzlich deinen Einsatz.
 230	Hinterhalt
-231	Wenn du gewinnst, trinkt jeder Spieler, der die Runde verloren hat, 3 Schlucke extra.
+231	Wenn du gewinnst, trinkt jeder Spieler, der die Runde verloren hat, 3 Strafpunkte extra.
 232	Dame ♠
-233	Streicht deinen verlorenen Einsatz und eine Strafe von 10 oder mehr Schlucken aus dieser Runde.
+233	Streicht deinen verlorenen Einsatz und eine Strafe von 10 oder mehr Strafpunkten aus dieser Runde.
 234	Dame ♥
-235	Zieht am Rundenende 5 Schlucke ab.
+235	Zieht am Rundenende 5 Strafpunkte ab.
 236	Dame ♦
 237	Streicht deinen verlorenen Einsatz und schickt die erste Strafe dieser Runde an den Absender zurück.
 238	Dame ♣
-239	Streicht deinen verlorenen Einsatz und die erste Strafe dieser Runde, dann verteilst du 5 Schlucke an einen Spieler.
+239	Streicht deinen verlorenen Einsatz und die erste Strafe dieser Runde, dann verteilst du 5 Strafpunkte an einen Spieler.
 240	König ♠
-241	Bei Niederlage: +10 Schlucke.
+241	Bei Niederlage: +10 Strafpunkte.
 242	König ♥
-243	Verdoppelt die Schlucke, die du in dieser Runde trinken musst.
+243	Verdoppelt die Strafpunkte, die du in dieser Runde trinken musst.
 244	König ♦
-245	Bei Niederlage trinkt ein gewählter Spieler 5 Schlucke.
+245	Bei Niederlage trinkt ein gewählter Spieler 5 Strafpunkte.
 246	König ♣
-247	Bei Niederlage: du trinkst 10 Schlucke und ein gewählter Spieler 5.
-248	Mit Blackjack und Sieg trinken zwei gewählte Spieler je 10 Schlucke.
+247	Bei Niederlage: du trinkst 10 Strafpunkte und ein gewählter Spieler 5.
+248	Mit Blackjack und Sieg trinken zwei gewählte Spieler je 10 Strafpunkte.
 249	Wunder
-250	Wenn du gewinnst, trinkst du in dieser Runde keinen Schluck.
+250	Wenn du gewinnst, trinkst du in dieser Runde keinen Strafpunkt.
 251	Ehrentafel
-252	Wenn du gewinnst, trinkt ein gewählter Spieler bei seiner nächsten Niederlage 10 Schlucke.
+252	Wenn du gewinnst, trinkt ein gewählter Spieler bei seiner nächsten Niederlage 10 Strafpunkte.
 253	Chaos
-254	Wenn du gewinnst, trinken alle anderen Spieler 5 Schlucke.
-255	Verfluchte Karte, zählt 3. Wenn du verlierst: 20 Schlucke.
+254	Wenn du gewinnst, trinken alle anderen Spieler 5 Strafpunkte.
+255	Verfluchte Karte, zählt 3. Wenn du verlierst: 20 Strafpunkte.
 256	Bube · Angriff
 257	Dame · Verteidigung
 258	König · Strafe
@@ -281,9 +281,9 @@
 281	Blackjack des Ass ♠ von {0}
 282	Ehrentafel von {0}
 283	{0}: dein verlorener Einsatz ist gestrichen
-284	Ass ♥ Wunder: kein Schluck in dieser Runde
-285	Dame ♥: 5 Schlucke abgezogen
-286	König ♥: Schlucke verdoppelt
+284	Ass ♥ Wunder: kein Strafpunkt in dieser Runde
+285	Dame ♥: 5 Strafpunkte abgezogen
+286	König ♥: Strafpunkte verdoppelt
 287	Verflucht durch das Ass ♦ von {0}: +10 bei deiner nächsten Niederlage
 288	Fluch von 10
 289	× {0} Spieler
@@ -293,13 +293,13 @@
 293	Bestätigen
 294	Einzusetzende Kräfte
 295	Geheime Zahl:
-296	wird König/Königin: immun gegen verteilte Schlucke, bis Regel 13 wiederkommt.
+296	wird König/Königin: immun gegen verteilte Strafpunkte, bis Regel 13 wiederkommt.
 297	{0} gewinnt das Duell und erfindet eine Regel für den Rest des Spiels.
 298	z. B.: „Karte“ sagen ist verboten
 299	Hinzufügen
 300	Duell unentschieden: keine neue Regel.
 301	für dein Level
-302	{0} ist König/Königin: immun gegen verteilte Schlucke. Strafen gelten trotzdem.
+302	{0} ist König/Königin: immun gegen verteilte Strafpunkte. Strafen gelten trotzdem.
 303	Der Dealer
 304	überkauft sich
 305	Ergebnisse
@@ -342,9 +342,9 @@
 342	Spieler am Tisch
 343	Du bist dran mit Stehlen.
 344	Jemand
-345	{0} hat dir {1} {1|one:Schluck|other:Schlucke} gegeben
+345	{0} hat dir {1} {1|one:Strafpunkt|other:Strafpunkte} gegeben
 346	Geheime Verteilung
-347	Verteilte Schlucke
+347	Verteilte Strafpunkte
 348	Gewöhnlich
 349	Episch
 350	Legendär
@@ -500,15 +500,15 @@
 500	Zurück zum Menü
 501	Alle Regeln sind 2-mal gekommen.
 502	Der Durstigste
-503	Schluck getrunken
-504	Schlucke getrunken
+503	Strafpunkt getrunken
+504	Strafpunkte getrunken
 505	Der Großzügigste
-506	Schluck verteilt
-507	Schlucke verteilt
+506	Strafpunkt verteilt
+507	Strafpunkte verteilt
 508	Bust-Champion
 509	Bilanz des Abends
 510	{0} Runden im Modus {1} gespielt.{2}
-511	Rangliste (wenigste getrunkene Schlucke zuerst)
+511	Rangliste (wenigste getrunkene Strafpunkte zuerst)
 512	Getrunken
 513	Verteilt
 514	Spielen
@@ -523,7 +523,7 @@
 523	Bube, Dame, König
 524	: 11, oder 1, wenn 11 über 21 führen würde. Eine Hand mit „7/17“ kann noch beides wert sein.
 525	Ablauf einer Runde
-526	Jeder Spieler setzt Schlucke.
+526	Jeder Spieler setzt Strafpunkte.
 527	Jeder bekommt 2 offene Karten. Nach amerikanischen Regeln bekommt der Dealer 2, eine davon verdeckt. Nach französischen Regeln bekommt er nur eine und zieht die 2. nach den Spielern.
 528	Jeder Spieler ist der Reihe nach dran. Er hat 20 Sekunden zum Entscheiden, sonst bleibt er automatisch.
 529	Der Dealer deckt seine verdeckte Karte auf und zieht, bis er mindestens 17 hat. Bei 17 oder mehr hört er auf.
@@ -545,7 +545,7 @@
 545	: verdeckte Karte des Dealers, Blackjack-Prüfung, Verdoppeln bei beliebigen 2 Karten.
 546	: anfangs nur eine Karte für den Dealer, Verdoppeln nur bei einer Summe von 9, 10 oder 11.
 547	Der Host wählt beim Spielstart.
-548	Die Schlucke
+548	Die Strafpunkte
 549	Verloren oder Bust
 550	Du trinkst deinen Einsatz
 551	Du verteilst deinen Einsatz
@@ -553,20 +553,20 @@
 553	Nichts
 554	Verdoppelte Hand
 555	Alles zählt doppelt
-556	Einsatz von 1 bis {0} Schlucken, vom Host festgelegt. Die Karten kommen aus einem Schlitten mit {1} Decks à 52 Karten, neu gemischt, wenn weniger als ein Viertel übrig ist.
+556	Einsatz von 1 bis {0} Strafpunkten, vom Host festgelegt. Die Karten kommen aus einem Schlitten mit {1} Decks à 52 Karten, neu gemischt, wenn weniger als ein Viertel übrig ist.
 557	BLACKOUT (eine einzigartige 3)
 558	(vorübergehende Kraft)
 559	Buben · Angriff
 560	Damen · Verteidigung (gültig in der Runde, in der du sie hast)
 561	Könige · Strafen
 562	Asse · legendär
-563	Schlucke pro Hand
-564	Schluck pro Hand
+563	Strafpunkte pro Hand
+564	Strafpunkt pro Hand
 565	Verloren: du trinkst deinen Einsatz. Gewonnen: du verteilst ihn. Blackjack: du verteilst das Doppelte. Unentschieden: nichts.
 566	Tagesaufgaben
 567	Lädt…
 568	🥤 Ohne Alkohol: du spielst allein mit deinen echten Münzen ({0}). Du wählst deinen Einsatz in jeder Runde vor dem Austeilen.
-569	🍺 Version mit Alkohol: wir spielen um Schlucke. Änderbar in den Einstellungen.
+569	🍺 Version mit Alkohol: wir spielen um Strafpunkte. Änderbar in den Einstellungen.
 570	Einsatz pro Spieler
 571	Sieg: ×2. Blackjack: ×2,5. Unentschieden: zurück. Niederlage: Einsatz verloren.
 572	Anzahl der Runden
@@ -579,7 +579,7 @@
 579	Klassisches Blackjack
 580	Einstellungen
 581	Standardeinsatz (vom Host festgelegt)
-582	Höchsteinsatz: {0} Schlucke. 20 Sekunden Bedenkzeit pro Zug.
+582	Höchsteinsatz: {0} Strafpunkte. 20 Sekunden Bedenkzeit pro Zug.
 583	Solo · {0}
 584	Du spielst mit deinen Münzen: {0}
 585	{0} Spieler
@@ -592,7 +592,7 @@
 592	Am meisten gespielt
 593	Eine verrückte Regel jede Runde. 26 Regeln zu entdecken.
 594	2 bis 6 Spieler
-595	Schlucke
+595	Strafpunkte
 596	Zum Einstieg
 597	KLASSISCH
 598	Echtes Blackjack, Anzahl der Runden frei wählbar.
@@ -634,8 +634,8 @@
 635	Eine verrückte Regel pro Runde
 636	Echtes Blackjack
 637	34 Kraftkarten
-638	Schlucke
-639	Schluck
+638	Strafpunkte
+639	Strafpunkt
 640	Modus
 641	Spielmodus
 642	1 Regel pro Runde
@@ -709,7 +709,7 @@
 710	Zu gierig
 711	Gewonnene verdoppelte Hände
 712	Durstig
-713	Getrunkene Schlucke
+713	Getrunkene Strafpunkte
 714	Großzügig
 715	Online-Partygänger
 716	Online-Spiele
@@ -946,7 +946,7 @@
 947	Spiele ein BLACKOUT-Spiel
 948	Spiele ein PARTY-Spiel
 949	Spiele ein Online-Spiel
-950	Verteile 10 Schlucke
+950	Verteile 10 Strafpunkte
 951	Öffne ein Pack
 952	Gewinne eine verdoppelte Hand
 953	Fordere dein Glück heraus: 2 Busts
@@ -976,7 +976,7 @@
 977	Wie spielst du?
 978	Du kannst das jederzeit in den Einstellungen ändern.
 979	Mit Alkohol
-980	Das Partyspiel: man trinkt und verteilt Schlucke. PARTY, BLACKOUT und Klassisch. Nur für Erwachsene, bitte verantwortungsvoll genießen.
+980	Das Partyspiel: man trinkt und verteilt Strafpunkte. PARTY, BLACKOUT und Klassisch. Nur für Erwachsene, bitte verantwortungsvoll genießen.
 981	Ohne Alkohol
 982	Blackjack um Punkte, für alle: gewinne Punkte, verliere welche, steig in der Rangliste ohne Alkohol auf.
 983	+{0} Level während des Spiels
@@ -1022,7 +1022,7 @@
 1023	Noch niemand platziert
 1024	Spiel eine Runde, um in der Rangliste zu erscheinen.
 1025	Die Rangliste ist eventuell nicht aktuell.
-1026	Getrunkene Schlucke seit Beginn
+1026	Getrunkene Strafpunkte seit Beginn
 1027	Beim Blackjack gewonnene Münzen, abzüglich Verluste
 1028	· endet in {0}
 1029	Hand von {0} ansehen
@@ -1072,8 +1072,8 @@
 1073	Punkt
 1074	Foto
 1075	gestern
-1076	Erfundene Regeln (vergessen = 3 Schlucke)
-1077	Normales Blackjack, aber 34 Karten haben eine Kraft: je 2 Exemplare der 17 Spezialkarten. Die Kraft gehört dem Spieler, der die Karte am Rundenende auf der Hand hat. Spezialkarten des Dealers haben keine Wirkung. Eine Strafe = Schlucke aus einer Kraft. Spezialkarten kommen nur bei den ersten 2 Karten der Spieler, nie beim Ziehen und nie beim Dealer. Man kann nicht gleichzeitig eine Dame (Verteidigung) und einen Buben (Angriff) auf der Hand haben.
+1076	Erfundene Regeln (vergessen = 3 Strafpunkte)
+1077	Normales Blackjack, aber 34 Karten haben eine Kraft: je 2 Exemplare der 17 Spezialkarten. Die Kraft gehört dem Spieler, der die Karte am Rundenende auf der Hand hat. Spezialkarten des Dealers haben keine Wirkung. Eine Strafe = Strafpunkte aus einer Kraft. Spezialkarten kommen nur bei den ersten 2 Karten der Spieler, nie beim Ziehen und nie beim Dealer. Man kann nicht gleichzeitig eine Dame (Verteidigung) und einen Buben (Angriff) auf der Hand haben.
 1078	{0}, Spezialkarte {1}
 1079	VIP-Karten
 1080	VIP-Objekte

@@ -4,10 +4,10 @@
 4	Spēlētājs 2
 5	Spēlētājs 3
 6	{0} {0|one:punkts|other:punkti}
-7	{0} {0|one:malks|other:malki}
+7	{0} {0|one:mīnuss|other:mīnusi}
 8	{0}{1} {1|one:punkts|other:punkti}
 9	Spēlējam uz punktiem: uzvara +tava likme, Blackjack +divkārši, zaudējums −tava likme. Uzvar labākais rezultāts.
-10	Spēlējam uz malkiem: zaudējot izdzer savu likmi, uzvarot to izdali.
+10	Spēlējam uz mīnusiem: zaudējot izdzer savu likmi, uzvarot to izdali.
 11	Spēles versija
 12	🍺 Ar alkoholu
 13	🥤 Bez alkohola
@@ -31,55 +31,55 @@
 31	Tikai viena kārts
 32	Katrs spēlētājs drīkst paņemt tikai vienu papildu kārti.
 33	Mērķis
-34	Ja cits spēlētājs uzvar dīleri, mērķis izdzer 5 malkus.
+34	Ja cits spēlētājs uzvar dīleri, mērķis izdzer 5 mīnusus.
 35	Mērķis: {0}
 36	Divkārši vai nekas
 37	Katram spēlētājam jādubulto likme. Zaudējums: dzer divkārši. Uzvara: dala divkārši.
 38	Spogulis
 39	Katram spēlētājam jāatkārto iepriekšējā spēlētāja pirmais gājiens: Ņemt vai Stāt.
 40	Izaicinājums
-41	Izlozētajam spēlētājam jāuzvar dīleris. Ja neizdodas: 10 malku.
+41	Izlozētajam spēlētājam jāuzvar dīleris. Ja neizdodas: 10 mīnusu.
 42	Izaicināts: {0}
 43	Duelis
-44	Divi spēlētāji stājas viens pret otru. Uzvarētājs izdomā noteikumu, kas darbojas līdz spēles beigām. Kas to aizmirst: 3 malki.
+44	Divi spēlētāji stājas viens pret otru. Uzvarētājs izdomā noteikumu, kas darbojas līdz spēles beigām. Kas to aizmirst: 3 mīnusi.
 45	Duelis: {0} pret {1}
 46	Galda karalis / karaliene
-47	Raunda labākais spēlētājs kļūst par karali vai karalieni: neaizskarams izdalītajiem malkiem, bet ne sodiem. Valdīšana ilgst, līdz šis noteikums atgriežas.
+47	Raunda labākais spēlētājs kļūst par karali vai karalieni: neaizskarams izdalītajiem mīnusiem, bet ne sodiem. Valdīšana ilgst, līdz šis noteikums atgriežas.
 48	Pašreizējais karalis/karaliene: {0}
 49	Zādzība
 50	Zagļi izvēlas upuri, apskata vienu tā kārti un apmaina to pret savu.
 51	Zagļi
 52	Zaglis
 53	Pārsteigums
-54	Tiek izlozēts slepens skaitlis no 5 līdz 21. Precīza tavu pirmo divu kāršu summa: 8 malki izdalīšanai. Viena punkta atšķirība: 3.
+54	Tiek izlozēts slepens skaitlis no 5 līdz 21. Precīza tavu pirmo divu kāršu summa: 8 mīnusi izdalīšanai. Viena punkta atšķirība: 3.
 55	Kaimiņš
-56	Uzvari: tavs kaimiņš pa kreisi (nākamais spēlētājs) izdzer 3 malkus. Zaudē: izdzer 1 malku. Neizšķirts: nekas.
+56	Uzvari: tavs kaimiņš pa kreisi (nākamais spēlētājs) izdzer 3 mīnusus. Zaudē: izdzer 1 mīnusu. Neizšķirts: nekas.
 57	Džokers
 58	Divi spēlētāji saņem Džokeru: reizi raundā viņi var anulēt paņemtu kārti.
 59	Džokeri: {0}
 60	Pakts
-61	Divi spēlētāji apvienojas. Ja abi uzvar dīleri: katrs izdala 4 malkus.
+61	Divi spēlētāji apvienojas. Ja abi uzvar dīleri: katrs izdala 4 mīnusus.
 62	Pakts: {0}
 63	Mednieks
-64	Mednieks izvēlas mērķi. Mednieks uzvar: mērķis izdzer 3 malkus. Mednieks zaudē: pats izdzer 3 malkus.
+64	Mednieks izvēlas mērķi. Mednieks uzvar: mērķis izdzer 3 mīnusus. Mednieks zaudē: pats izdzer 3 mīnusus.
 65	Mednieks: {0}
 66	Pēdējā cerība
-67	Izvēlētais spēlētājs uzvar: visi raunda laikā izdzertie malki tiek anulēti. Zaudē: tie tiek dubultoti.
+67	Izvēlētais spēlētājs uzvar: visi raunda laikā izdzertie mīnusi tiek anulēti. Zaudē: tie tiek dubultoti.
 68	Pēdējā cerība: {0}
 69	Revanšs
-70	Katrs spēlētājs izvēlas pretinieku. Rezultātus salīdzina: zaudētājs izdzer 3 malkus.
+70	Katrs spēlētājs izvēlas pretinieku. Rezultātus salīdzina: zaudētājs izdzer 3 mīnusus.
 71	Slēptais spēlētājs
 72	Slēptā spēlētāja kārtis citiem nav redzamas. Derējiet uz viņa uzvaru vai zaudējumu. Pareizi: 2 izdalīšanai. Nepareizi: 2 izdzeršanai.
 73	Slēptais spēlētājs: {0}
 74	Atpakaļskaitīšana
 75	5 sekundes, lai izvēlētos Ņemt vai Stāt. Laiks beidzies: automātiski Stāt.
 76	Sāncensis
-77	Labākais rezultāts, nepārsniedzot 21. Zaudētājs izdzer 4 malkus. Neizšķirts: nekas.
+77	Labākais rezultāts, nepārsniedzot 21. Zaudētājs izdzer 4 mīnusus. Neizšķirts: nekas.
 78	Sāncenši: {0}
 79	Dīlera veiksme
 80	Dīleris saņem papildu slēptu kārti, ko atklāj raunda beigās un pieskaita viņa summai.
 81	Kaimiņš pretī
-82	Spēlētājs izvēlas pretinieku. Skaitās tikai pirmās divas kārtis. Zaudētājs izdzer 3 malkus.
+82	Spēlētājs izvēlas pretinieku. Skaitās tikai pirmās divas kārtis. Zaudētājs izdzer 3 mīnusus.
 83	Izvēlas pretinieku: {0}
 84	{0} un {1} samainīja rokas.
 85	Dīlerim ir Blackjack.
@@ -114,8 +114,8 @@
 114	Nepareiza derība par slēpto spēlētāju
 115	Sāncensis uzvarēts
 116	Kaimiņš pretī
-117	Pēdējā cerība: malki anulēti
-118	Pēdējā cerība: malki dubultoti
+117	Pēdējā cerība: mīnusi anulēti
+118	Pēdējā cerība: mīnusi dubultoti
 119	Laiks beidzies: automātisks lēmums.
 120	Slēpta kārts
 121	BLACKOUT kārts, vērtība 3
@@ -160,7 +160,7 @@
 160	Viss
 161	Notīrīt
 162	Likme
-163	Likmes malkos (nosaka saimnieks)
+163	Likmes mīnusos (nosaka saimnieks)
 164	Tava likme monētās · raunds {0}/{1}
 165	Lieciet likmes
 166	Uzvara: ×2 · Blackjack: ×2,5 · Neizšķirts: atmaksāts · Zaudējums: likme zaudēta. Maksimālā likme {0} monētas.
@@ -197,62 +197,62 @@
 197	Pieskaries kādai no savām kārtīm, lai to samainītu pret šo.
 198	Roka: {0}
 199	savus {0}
-200	savu malku
+200	savu mīnusu
 201	slepeni izdalīja {0}
 202	{0} slepeni dala {1}
 203	Iedod telefonu: {0}. Pārējie neskatās!
 204	Dalīt slepeni
 205	izdalīja: {0}
 206	dala savus {0}…
-207	: neviens nevar saņemt malkus.
+207	: neviens nevar saņemt mīnusus.
 208	Atlikuši {0}
 209	Viss izdalīts
-210	Par vienu malku mazāk: {0}
-211	Par vienu malku vairāk: {0}
+210	Par vienu mīnusu mazāk: {0}
+211	Par vienu mīnusu vairāk: {0}
 212	{0} dala {1}
 213	Apstiprināt dalīšanu
-214	{0} ir karalis/karaliene: nevar saņemt izdalītus malkus.
-215	{0} sargā Dāma: nevar saņemt izdalītus malkus.
-216	Izdali uzvarētos malkus
-217	Slepeni saņemtie malki
-218	Neviens nezina, kas viņam iedeva malkus: katrs redz tikai, cik saņēma.
-219	Katrs redz, kas viņam dod malkus.
-220	Malku dalīšana
+214	{0} ir karalis/karaliene: nevar saņemt izdalītus mīnusus.
+215	{0} sargā Dāma: nevar saņemt izdalītus mīnusus.
+216	Izdali uzvarētos mīnusus
+217	Slepeni saņemtie mīnusi
+218	Neviens nezina, kas viņam iedeva mīnusus: katrs redz tikai, cik saņēma.
+219	Katrs redz, kas viņam dod mīnusus.
+220	Mīnusu dalīšana
 221	Redzama
 222	Slepena
 223	No: {0}
 224	Izaicinājums
-225	Ja uzvari, izvēlēts spēlētājs izdzer 10 malku.
+225	Ja uzvari, izvēlēts spēlētājs izdzer 10 mīnusu.
 226	Inde
-227	Lai kā beigtos, izvēlēts spēlētājs izdzer 3 malkus.
+227	Lai kā beigtos, izvēlēts spēlētājs izdzer 3 mīnusus.
 228	Vampīrs
 229	Ja uzvari, izvēlēts spēlētājs papildus izdzer tavu likmi.
 230	Slēpnis
-231	Ja uzvari, katrs raundu zaudējušais spēlētājs izdzer vēl 3 malkus.
+231	Ja uzvari, katrs raundu zaudējušais spēlētājs izdzer vēl 3 mīnusus.
 232	Dāma ♠
-233	Anulē tavu zaudēto likmi un šī raunda 10 vai vairāk malku sodu.
+233	Anulē tavu zaudēto likmi un šī raunda 10 vai vairāk mīnusu sodu.
 234	Dāma ♥
-235	Raunda beigās noņem 5 malkus.
+235	Raunda beigās noņem 5 mīnusus.
 236	Dāma ♦
 237	Anulē tavu zaudēto likmi un pirmo šī raunda sodu nosūta atpakaļ sūtītājam.
 238	Dāma ♣
-239	Anulē tavu zaudēto likmi un pirmo šī raunda sodu, pēc tam tu iedod 5 malkus spēlētājam.
+239	Anulē tavu zaudēto likmi un pirmo šī raunda sodu, pēc tam tu iedod 5 mīnusus spēlētājam.
 240	Karalis ♠
-241	Zaudējot: +10 malku.
+241	Zaudējot: +10 mīnusu.
 242	Karalis ♥
-243	Dubulto malkus, kas tev jāizdzer šajā raundā.
+243	Dubulto mīnusus, kas tev jāizdzer šajā raundā.
 244	Karalis ♦
-245	Zaudējot izvēlēts spēlētājs izdzer 5 malkus.
+245	Zaudējot izvēlēts spēlētājs izdzer 5 mīnusus.
 246	Karalis ♣
-247	Zaudējot: tu izdzer 10 malku, bet izvēlēts spēlētājs 5.
-248	Ja tev ir Blackjack un tu uzvari, divi izvēlēti spēlētāji izdzer pa 10 malkiem.
+247	Zaudējot: tu izdzer 10 mīnusu, bet izvēlēts spēlētājs 5.
+248	Ja tev ir Blackjack un tu uzvari, divi izvēlēti spēlētāji izdzer pa 10 mīnusiem.
 249	Brīnums
-250	Ja uzvari, šajā raundā nedzer neviena malka.
+250	Ja uzvari, šajā raundā nedzer neviena mīnusa.
 251	Tabulas karalis
-252	Ja uzvari, izvēlēts spēlētājs izdzers 10 malku nākamajā zaudējumā.
+252	Ja uzvari, izvēlēts spēlētājs izdzers 10 mīnusu nākamajā zaudējumā.
 253	Haoss
-254	Ja uzvari, visi pārējie spēlētāji izdzer 5 malkus.
-255	Nolādēta kārts, vērtība 3. Ja zaudē: 20 malku.
+254	Ja uzvari, visi pārējie spēlētāji izdzer 5 mīnusus.
+255	Nolādēta kārts, vērtība 3. Ja zaudē: 20 mīnusu.
 256	Kalps · uzbrukums
 257	Dāma · aizsardzība
 258	Karalis · sods
@@ -281,9 +281,9 @@
 281	Dūža ♠ Blackjack ({0})
 282	Tabulas karalis ({0})
 283	{0}: tava zaudētā likme anulēta
-284	Dūzis ♥ Brīnums: šajā raundā neviena malka
-285	Dāma ♥: noņemti 5 malki
-286	Karalis ♥: malki dubultoti
+284	Dūzis ♥ Brīnums: šajā raundā neviena mīnusa
+285	Dāma ♥: noņemti 5 mīnusi
+286	Karalis ♥: mīnusi dubultoti
 287	Nolādēja Dūzis ♦ ({0}): +10 nākamajā zaudējumā
 288	10 lāsts
 289	× {0} spēlētāji
@@ -293,13 +293,13 @@
 293	Apstiprināt
 294	Izmantojamās spējas
 295	Slepenais skaitlis:
-296	kļūst par karali/karalieni: neaizskarams izdalītajiem malkiem, līdz atgriezīsies 13. noteikums.
+296	kļūst par karali/karalieni: neaizskarams izdalītajiem mīnusiem, līdz atgriezīsies 13. noteikums.
 297	{0} uzvar dueli un izdomā noteikumu atlikušajai spēlei.
 298	Piem.: aizliegts teikt “kārts”
 299	Pievienot
 300	Duelis neizšķirts: jauna noteikuma nav.
 301	tavam līmenim
-302	{0} ir karalis/karaliene: neaizskarams izdalītajiem malkiem. Sodi ir spēkā.
+302	{0} ir karalis/karaliene: neaizskarams izdalītajiem mīnusiem. Sodi ir spēkā.
 303	Dīleris
 304	pārsniedz 21
 305	Rezultāti
@@ -342,9 +342,9 @@
 342	Spēlētāji pie galda
 343	Tava kārta zagt.
 344	Kāds
-345	{0} tev iedeva {1} {1|one:malku|other:malkus}
+345	{0} tev iedeva {1} {1|one:mīnusu|other:mīnusus}
 346	Slepena dalīšana
-347	Izdalītie malki
+347	Izdalītie mīnusi
 348	Parasts
 349	Episks
 350	Leģendārs
@@ -500,15 +500,15 @@
 500	Atpakaļ uz izvēlni
 501	Visi noteikumi izkrituši pa 2 reizēm.
 502	Izslāpušākais
-503	izdzerts malks
-504	izdzerti malki
+503	izdzerts mīnuss
+504	izdzerti mīnusi
 505	Dāsnākais
-506	izdalīts malks
-507	izdalīti malki
+506	izdalīts mīnuss
+507	izdalīti mīnusi
 508	Pārsniegšanas čempions
 509	Vakara kopsavilkums
 510	Nospēlēti raundi režīmā {1}: {0}.{2}
-511	Reitings (vismazāk izdzerto malku augšā)
+511	Reitings (vismazāk izdzerto mīnusu augšā)
 512	Izdzerti
 513	Izdalīti
 514	Spēlēt
@@ -523,7 +523,7 @@
 523	Kalps, Dāma, Karalis
 524	: 11 vai 1, ja ar 11 pārsniegtu 21. Roka, kas rādīta kā “7/17”, vēl var būt vērta vienu vai otru.
 525	Kā notiek raunds
-526	Katrs spēlētājs liek malkus.
+526	Katrs spēlētājs liek mīnusus.
 527	Katrs saņem 2 atvērtas kārtis. Pēc amerikāņu noteikumiem dīleris saņem 2, viena slēpta. Pēc franču – tikai vienu, un otro ņem pēc spēlētājiem.
 528	Katrs spēlētājs spēlē savā kārtā. Viņam ir 20 sekundes izlemt, citādi viņš automātiski stāj.
 529	Dīleris apgriež slēpto kārti un ņem, līdz ir vismaz 17. Pie 17 vai vairāk viņš apstājas.
@@ -545,7 +545,7 @@
 545	: dīlera slēptā kārts, Blackjack pārbaude, dubultošana ar jebkurām 2 kārtīm.
 546	: sākumā tikai viena kārts dīlerim, dubultošana tikai pie summas 9, 10 vai 11.
 547	Saimnieks izvēlas, sākot spēli.
-548	Malki
+548	Mīnusi
 549	Zaudējums vai pārsniegts
 550	Tu izdzer savu likmi
 551	Tu izdali savu likmi
@@ -553,20 +553,20 @@
 553	Nekas
 554	Dubultota roka
 555	Viss skaitās divkārši
-556	Likme no 1 līdz {0} malkiem, nosaka saimnieks. Kārtis nāk no kurpes ar {1} kavām pa 52 kārtīm, ko pārjauc, kad paliek mazāk par ceturtdaļu.
+556	Likme no 1 līdz {0} mīnusiem, nosaka saimnieks. Kārtis nāk no kurpes ar {1} kavām pa 52 kārtīm, ko pārjauc, kad paliek mazāk par ceturtdaļu.
 557	BLACKOUT (unikāls 3)
 558	(īslaicīga spēja)
 559	Kalpi · uzbrukums
 560	Dāmas · aizsardzība (derīgas raundā, kurā tās tev ir)
 561	Karaļi · sods
 562	Dūži · leģendāri
-563	malki uz roku
-564	malks uz roku
+563	mīnusi uz roku
+564	mīnuss uz roku
 565	Zaudējums: tu izdzer savu likmi. Uzvara: tu to izdali. Blackjack: tu izdali divkārši. Neizšķirts: nekas.
 566	Dienas izaicinājumi
 567	Ielādē…
 568	🥤 Bez alkohola: tu spēlē viens ar savām īstajām monētām ({0}). Likmi izvēlies katrā raundā pirms dalīšanas.
-569	🍺 Versija ar alkoholu: spēlējam uz malkiem. Maini Iestatījumos.
+569	🍺 Versija ar alkoholu: spēlējam uz mīnusiem. Maini Iestatījumos.
 570	Katra spēlētāja likme
 571	Uzvara: ×2. Blackjack: ×2,5. Neizšķirts: atmaksāts. Zaudējums: zaudē likmi.
 572	Raundu skaits
@@ -579,7 +579,7 @@
 579	Klasiskais blackjack
 580	Iestatījumi
 581	Noklusējuma likme (nosaka saimnieks)
-582	Maksimālā likme: {0} malki. 20 sekundes lēmumam katrā gājienā.
+582	Maksimālā likme: {0} mīnusi. 20 sekundes lēmumam katrā gājienā.
 583	Solo · {0}
 584	Tu spēlē ar savām monētām: {0}
 585	{0} {0|one:spēlētājs|other:spēlētāji}
@@ -592,7 +592,7 @@
 592	Populārākais
 593	Traks noteikums katrā raundā. 26 noteikumi atklāšanai.
 594	No 2 līdz 6 spēlētājiem
-595	Malki
+595	Mīnusi
 596	Iesākumam
 597	KLASISKĀ
 598	Īsts blackjack, raundu skaits pēc izvēles.
@@ -634,8 +634,8 @@
 635	Traks noteikums katru raundu
 636	Īsts blackjack
 637	34 kārtis ar spējām
-638	malki
-639	malks
+638	mīnusi
+639	mīnuss
 640	Režīms
 641	Spēles režīms
 642	1 noteikums raundā
@@ -709,7 +709,7 @@
 710	Pārāk alkatīgs
 711	Uzvarētās dubultotās rokas
 712	Izslāpis
-713	Izdzertie malki
+713	Izdzertie mīnusi
 714	Dāsns
 715	Tiešsaistes ballētājs
 716	Tiešsaistes spēles
@@ -946,7 +946,7 @@
 947	Nospēlē BLACKOUT spēli
 948	Nospēlē PARTY spēli
 949	Nospēlē tiešsaistes spēli
-950	Izdali 10 malkus
+950	Izdali 10 mīnusus
 951	Atver paku
 952	Uzvari dubultotu roku
 953	Pārbaudi veiksmi: pārsniedz 21 divreiz
@@ -976,7 +976,7 @@
 977	Kā tu spēlē?
 978	Jebkurā brīdī vari mainīt Iestatījumos.
 979	Ar alkoholu
-980	Ballītes spēle: dzer un dala malkus. PARTY, BLACKOUT un Klasiskā. Tikai pieaugušajiem, dzer ar mēru.
+980	Ballītes spēle: dzer un dala mīnusus. PARTY, BLACKOUT un Klasiskā. Tikai pieaugušajiem, dzer ar mēru.
 981	Bez alkohola
 982	Blackjack uz punktiem, visiem: laimē punktus, zaudē tos, kāp reitingā bez alkohola.
 983	+{0} līmeņi spēles laikā
@@ -1022,7 +1022,7 @@
 1023	Reitingā vēl neviena nav
 1024	Nospēlē raundu, lai parādītos reitingā.
 1025	Reitings var nebūt aktuāls.
-1026	Izdzertie malki kopš sākuma
+1026	Izdzertie mīnusi kopš sākuma
 1027	Blackjack laimētās monētas, atņemot zaudējumus
 1028	· beidzas pēc {0}
 1029	Skatīt roku: {0}
@@ -1072,8 +1072,8 @@
 1073	punkts
 1074	foto
 1075	vakar
-1076	Izdomātie noteikumi (aizmirsts = 3 malki)
-1077	Parasts blackjack, bet 34 kārtīm ir spēja: pa 2 eksemplāriem no katras no 17 īpašajām kārtīm. Spēja pieder spēlētājam, kuram kārts ir rokā raunda beigās. Dīlera īpašajām kārtīm nav ietekmes. Sods = malki, kas nāk no spējas. Īpašās kārtis nonāk tikai starp spēlētāju pirmajām 2 kārtīm, nekad ņemot un nekad pie dīlera. Vienā rokā nevar būt Dāma (aizsardzība) un Kalps (uzbrukums).
+1076	Izdomātie noteikumi (aizmirsts = 3 mīnusi)
+1077	Parasts blackjack, bet 34 kārtīm ir spēja: pa 2 eksemplāriem no katras no 17 īpašajām kārtīm. Spēja pieder spēlētājam, kuram kārts ir rokā raunda beigās. Dīlera īpašajām kārtīm nav ietekmes. Sods = mīnusi, kas nāk no spējas. Īpašās kārtis nonāk tikai starp spēlētāju pirmajām 2 kārtīm, nekad ņemot un nekad pie dīlera. Vienā rokā nevar būt Dāma (aizsardzība) un Kalps (uzbrukums).
 1078	{0}, īpašā kārts {1}
 1079	VIP kārtis
 1080	VIP priekšmeti

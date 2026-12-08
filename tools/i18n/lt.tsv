@@ -4,10 +4,10 @@
 4	Žaidėjas 2
 5	Žaidėjas 3
 6	{0} {0|one:taškas|few:taškai|other:taškų}
-7	{0} {0|one:gurkšnis|few:gurkšniai|other:gurkšnių}
+7	{0} {0|one:minusas|few:minusai|other:minusų}
 8	{0}{1} {1|one:taškas|few:taškai|other:taškų}
 9	Žaidžiame dėl taškų: laimėjus +tavo statymas, Blackjack +dvigubai, pralaimėjus −tavo statymas. Laimi geriausias rezultatas.
-10	Žaidžiame dėl gurkšnių: pralaimėjęs išgeri savo statymą, laimėjęs jį išdalini.
+10	Žaidžiame dėl minusų: pralaimėjęs išgeri savo statymą, laimėjęs jį išdalini.
 11	Žaidimo versija
 12	🍺 Su alkoholiu
 13	🥤 Be alkoholio
@@ -31,55 +31,55 @@
 31	Tik viena korta
 32	Kiekvienas žaidėjas gali paimti tik vieną papildomą kortą.
 33	Taikinys
-34	Jei kitas žaidėjas nugali dalintoją, taikinys išgeria 5 gurkšnius.
+34	Jei kitas žaidėjas nugali dalintoją, taikinys išgeria 5 minusus.
 35	Taikinys: {0}
 36	Dvigubai arba nieko
 37	Kiekvienas žaidėjas privalo padvigubinti statymą. Pralaimėjus: geria dvigubai. Laimėjus: dalija dvigubai.
 38	Veidrodis
 39	Kiekvienas žaidėjas turi pakartoti pirmąjį ankstesnio žaidėjo ėjimą: Imti arba Stoti.
 40	Iššūkis
-41	Ištrauktas žaidėjas turi nugalėti dalintoją. Jei nepavyksta: 10 gurkšnių.
+41	Ištrauktas žaidėjas turi nugalėti dalintoją. Jei nepavyksta: 10 minusų.
 42	Iššauktas: {0}
 43	Dvikova
-44	Du žaidėjai susiremia. Laimėtojas sugalvoja taisyklę, galiojančią iki žaidimo pabaigos. Kas ją pamiršta: 3 gurkšniai.
+44	Du žaidėjai susiremia. Laimėtojas sugalvoja taisyklę, galiojančią iki žaidimo pabaigos. Kas ją pamiršta: 3 minusai.
 45	Dvikova: {0} prieš {1}
 46	Stalo karalius / karalienė
-47	Geriausias raundo žaidėjas tampa karaliumi ar karaliene: neliečiamas išdalytiems gurkšniams, bet ne baudoms. Valdžia trunka, kol ši taisyklė sugrįš.
+47	Geriausias raundo žaidėjas tampa karaliumi ar karaliene: neliečiamas išdalytiems minusams, bet ne baudoms. Valdžia trunka, kol ši taisyklė sugrįš.
 48	Dabartinis karalius / karalienė: {0}
 49	Vagystė
 50	Vagys pasirenka auką, pažiūri vieną jos kortą ir iškeičia ją į savo.
 51	Vagys
 52	Vagis
 53	Staigmena
-54	Traukiamas slaptas skaičius nuo 5 iki 21. Tiksli tavo pirmų dviejų kortų suma: 8 gurkšniai išdalyti. Per vieną tašką: 3.
+54	Traukiamas slaptas skaičius nuo 5 iki 21. Tiksli tavo pirmų dviejų kortų suma: 8 minusai išdalyti. Per vieną tašką: 3.
 55	Kaimynas
-56	Laimi: tavo kaimynas iš kairės (kitas žaidėjas) išgeria 3 gurkšnius. Pralaimi: išgeri 1 gurkšnį. Lygiosios: nieko.
+56	Laimi: tavo kaimynas iš kairės (kitas žaidėjas) išgeria 3 minusus. Pralaimi: išgeri 1 minusą. Lygiosios: nieko.
 57	Džokeris
 58	Du žaidėjai gauna Džokerį: kartą per raundą gali anuliuoti paimtą kortą.
 59	Džokeriai: {0}
 60	Paktas
-61	Du žaidėjai susivienija. Jei abu nugali dalintoją: kiekvienas išdalija po 4 gurkšnius.
+61	Du žaidėjai susivienija. Jei abu nugali dalintoją: kiekvienas išdalija po 4 minusus.
 62	Paktas: {0}
 63	Medžiotojas
-64	Medžiotojas pasirenka taikinį. Medžiotojas laimi: taikinys išgeria 3 gurkšnius. Pralaimi: pats išgeria 3 gurkšnius.
+64	Medžiotojas pasirenka taikinį. Medžiotojas laimi: taikinys išgeria 3 minusus. Pralaimi: pats išgeria 3 minusus.
 65	Medžiotojas: {0}
 66	Paskutinė viltis
-67	Paskirtas žaidėjas laimi: visi raundo gurkšniai anuliuojami. Pralaimi: jie padvigubinami.
+67	Paskirtas žaidėjas laimi: visi raundo minusai anuliuojami. Pralaimi: jie padvigubinami.
 68	Paskutinė viltis: {0}
 69	Revanšas
-70	Kiekvienas žaidėjas pasirenka priešininką. Rezultatai palyginami: pralaimėjęs išgeria 3 gurkšnius.
+70	Kiekvienas žaidėjas pasirenka priešininką. Rezultatai palyginami: pralaimėjęs išgeria 3 minusus.
 71	Paslėptas žaidėjas
 72	Paslėpto žaidėjo kortos kitiems nematomos. Statykite už jo pergalę ar pralaimėjimą. Atspėjote: 2 išdalyti. Neatspėjote: 2 išgerti.
 73	Paslėptas žaidėjas: {0}
 74	Atgalinis skaičiavimas
 75	5 sekundės pasirinkti Imti arba Stoti. Laikas baigėsi: automatiškai Stoti.
 76	Varžovas
-77	Geriausias rezultatas neviršijant 21. Pralaimėjęs išgeria 4 gurkšnius. Lygiosios: nieko.
+77	Geriausias rezultatas neviršijant 21. Pralaimėjęs išgeria 4 minusus. Lygiosios: nieko.
 78	Varžovai: {0}
 79	Dalintojo sėkmė
 80	Dalintojas gauna papildomą paslėptą kortą, kuri atskleidžiama raundo pabaigoje ir pridedama prie jo sumos.
 81	Kaimynas priešais
-82	Žaidėjas pasirenka priešininką. Skaičiuojamos tik pirmos dvi kortos. Pralaimėjęs išgeria 3 gurkšnius.
+82	Žaidėjas pasirenka priešininką. Skaičiuojamos tik pirmos dvi kortos. Pralaimėjęs išgeria 3 minusus.
 83	Renkasi priešininką: {0}
 84	{0} ir {1} apsikeitė rankomis.
 85	Dalintojas turi Blackjack.
@@ -114,8 +114,8 @@
 114	Neatspėta apie paslėptą žaidėją
 115	Varžovas nugalėtas
 116	Kaimynas priešais
-117	Paskutinė viltis: gurkšniai anuliuoti
-118	Paskutinė viltis: gurkšniai padvigubinti
+117	Paskutinė viltis: minusai anuliuoti
+118	Paskutinė viltis: minusai padvigubinti
 119	Laikas baigėsi: automatinis sprendimas.
 120	Paslėpta korta
 121	BLACKOUT korta, verta 3
@@ -160,7 +160,7 @@
 160	Viskas
 161	Išvalyti
 162	Statymas
-163	Statymai gurkšniais (nustato šeimininkas)
+163	Statymai minusais (nustato šeimininkas)
 164	Tavo statymas monetomis · raundas {0}/{1}
 165	Statykite
 166	Laimėjus: ×2 · Blackjack: ×2,5 · Lygiosios: grąžinama · Pralaimėjus: statymas prarastas. Didžiausias statymas {0} monetų.
@@ -197,62 +197,62 @@
 197	Paliesk vieną savo kortų, kad iškeistum ją į šią.
 198	Ranka: {0}
 199	savo {0}
-200	savo gurkšnį
+200	savo minusą
 201	slapta išdalijo {0}
 202	{0} slapta dalija {1}
 203	Paduok telefoną: {0}. Kiti nežiūri!
 204	Dalinti slapta
 205	išdalijo: {0}
 206	dalija savo {0}…
-207	: niekas negali gauti gurkšnių.
+207	: niekas negali gauti minusų.
 208	Liko {0}
 209	Viskas išdalyta
-210	Vienu gurkšniu mažiau: {0}
-211	Vienu gurkšniu daugiau: {0}
+210	Vienu minusu mažiau: {0}
+211	Vienu minusu daugiau: {0}
 212	{0} dalija {1}
 213	Patvirtinti dalijimą
-214	{0} yra karalius / karalienė: negali gauti išdalytų gurkšnių.
-215	{0} saugo Dama: negali gauti išdalytų gurkšnių.
-216	Išdalyk laimėtus gurkšnius
-217	Slapta gauti gurkšniai
-218	Niekas nežino, kas davė gurkšnius: kiekvienas mato tik, kiek gavo.
-219	Kiekvienas mato, kas jam duoda gurkšnių.
-220	Gurkšnių dalijimas
+214	{0} yra karalius / karalienė: negali gauti išdalytų minusų.
+215	{0} saugo Dama: negali gauti išdalytų minusų.
+216	Išdalyk laimėtus minusus
+217	Slapta gauti minusai
+218	Niekas nežino, kas davė minusus: kiekvienas mato tik, kiek gavo.
+219	Kiekvienas mato, kas jam duoda minusų.
+220	Minusų dalijimas
 221	Matomas
 222	Slaptas
 223	Nuo: {0}
 224	Iššūkis
-225	Jei laimi, pasirinktas žaidėjas išgeria 10 gurkšnių.
+225	Jei laimi, pasirinktas žaidėjas išgeria 10 minusų.
 226	Nuodai
-227	Kad ir kas nutiktų, pasirinktas žaidėjas išgeria 3 gurkšnius.
+227	Kad ir kas nutiktų, pasirinktas žaidėjas išgeria 3 minusus.
 228	Vampyras
 229	Jei laimi, pasirinktas žaidėjas papildomai išgeria tavo statymą.
 230	Pasala
-231	Jei laimi, kiekvienas raundą pralaimėjęs žaidėjas išgeria 3 gurkšnius daugiau.
+231	Jei laimi, kiekvienas raundą pralaimėjęs žaidėjas išgeria 3 minusus daugiau.
 232	Dama ♠
-233	Anuliuoja tavo pralaimėtą statymą ir šio raundo 10 ar daugiau gurkšnių baudą.
+233	Anuliuoja tavo pralaimėtą statymą ir šio raundo 10 ar daugiau minusų baudą.
 234	Dama ♥
-235	Raundo pabaigoje nuima 5 gurkšnius.
+235	Raundo pabaigoje nuima 5 minusus.
 236	Dama ♦
 237	Anuliuoja tavo pralaimėtą statymą ir pirmą šio raundo baudą grąžina siuntėjui.
 238	Dama ♣
-239	Anuliuoja tavo pralaimėtą statymą ir pirmą šio raundo baudą, tada duodi 5 gurkšnius žaidėjui.
+239	Anuliuoja tavo pralaimėtą statymą ir pirmą šio raundo baudą, tada duodi 5 minusus žaidėjui.
 240	Karalius ♠
-241	Pralaimėjus: +10 gurkšnių.
+241	Pralaimėjus: +10 minusų.
 242	Karalius ♥
-243	Padvigubina gurkšnius, kuriuos turi išgerti šiame raunde.
+243	Padvigubina minusus, kuriuos turi išgerti šiame raunde.
 244	Karalius ♦
-245	Pralaimėjus pasirinktas žaidėjas išgeria 5 gurkšnius.
+245	Pralaimėjus pasirinktas žaidėjas išgeria 5 minusus.
 246	Karalius ♣
-247	Pralaimėjus: išgeri 10 gurkšnių, o pasirinktas žaidėjas – 5.
-248	Jei surenki Blackjack ir laimi, du pasirinkti žaidėjai išgeria po 10 gurkšnių.
+247	Pralaimėjus: išgeri 10 minusų, o pasirinktas žaidėjas – 5.
+248	Jei surenki Blackjack ir laimi, du pasirinkti žaidėjai išgeria po 10 minusų.
 249	Stebuklas
-250	Jei laimi, šiame raunde negeri nė gurkšnio.
+250	Jei laimi, šiame raunde negeri nė minuso.
 251	Lentelės karalius
-252	Jei laimi, pasirinktas žaidėjas išgers 10 gurkšnių per kitą savo pralaimėjimą.
+252	Jei laimi, pasirinktas žaidėjas išgers 10 minusų per kitą savo pralaimėjimą.
 253	Chaosas
-254	Jei laimi, visi kiti žaidėjai išgeria 5 gurkšnius.
-255	Prakeikta korta, verta 3. Jei pralaimi: 20 gurkšnių.
+254	Jei laimi, visi kiti žaidėjai išgeria 5 minusus.
+255	Prakeikta korta, verta 3. Jei pralaimi: 20 minusų.
 256	Valetas · ataka
 257	Dama · gynyba
 258	Karalius · bauda
@@ -281,9 +281,9 @@
 281	Tūzo ♠ Blackjack ({0})
 282	Lentelės karalius ({0})
 283	{0}: tavo pralaimėtas statymas anuliuotas
-284	Tūzas ♥ Stebuklas: šiame raunde jokio gurkšnio
-285	Dama ♥: nuimti 5 gurkšniai
-286	Karalius ♥: gurkšniai padvigubinti
+284	Tūzas ♥ Stebuklas: šiame raunde jokio minuso
+285	Dama ♥: nuimti 5 minusai
+286	Karalius ♥: minusai padvigubinti
 287	Prakeikė Tūzas ♦ ({0}): +10 per kitą pralaimėjimą
 288	10 prakeiksmas
 289	× {0} žaid.
@@ -293,13 +293,13 @@
 293	Patvirtinti
 294	Galios panaudojimui
 295	Slaptas skaičius:
-296	tampa karaliumi / karaliene: neliečiamas išdalytiems gurkšniams, kol sugrįš 13 taisyklė.
+296	tampa karaliumi / karaliene: neliečiamas išdalytiems minusams, kol sugrįš 13 taisyklė.
 297	{0} laimi dvikovą ir sugalvoja taisyklę likusiam žaidimui.
 298	Pvz.: draudžiama sakyti „korta“
 299	Pridėti
 300	Dvikova lygiosiomis: naujos taisyklės nėra.
 301	tavo lygiui
-302	{0} yra karalius / karalienė: neliečiamas išdalytiems gurkšniams. Baudos galioja.
+302	{0} yra karalius / karalienė: neliečiamas išdalytiems minusams. Baudos galioja.
 303	Dalintojas
 304	viršija 21
 305	Rezultatai
@@ -342,9 +342,9 @@
 342	Žaidėjai prie stalo
 343	Tavo eilė vogti.
 344	Kažkas
-345	{0} tau davė {1} {1|one:gurkšnį|few:gurkšnius|other:gurkšnių}
+345	{0} tau davė {1} {1|one:minusą|few:minusus|other:minusų}
 346	Slaptas dalijimas
-347	Išdalyti gurkšniai
+347	Išdalyti minusai
 348	Įprastas
 349	Epinis
 350	Legendinis
@@ -500,11 +500,11 @@
 500	Atgal į meniu
 501	Visos taisyklės iškrito po 2 kartus.
 502	Labiausiai ištroškęs
-503	išgertas gurkšnis
-504	išgerti gurkšniai
+503	išgertas minusas
+504	išgerti minusai
 505	Dosniausias
-506	išdalytas gurkšnis
-507	išdalyti gurkšniai
+506	išdalytas minusas
+507	išdalyti minusai
 508	Pertekliaus čempionas
 509	Vakaro suvestinė
 510	Sužaista raundų režimu {1}: {0}.{2}
@@ -523,7 +523,7 @@
 523	Valetas, Dama, Karalius
 524	: 11 arba 1, jei su 11 viršytum 21. Ranka, rodoma kaip „7/17“, dar gali būti verta vieno ar kito.
 525	Kaip vyksta raundas
-526	Kiekvienas žaidėjas stato gurkšnius.
+526	Kiekvienas žaidėjas stato minusus.
 527	Kiekvienas gauna 2 atverstas kortas. Pagal amerikietiškas taisykles dalintojas gauna 2, viena paslėpta. Pagal prancūziškas – tik vieną, o antrą ima po žaidėjų.
 528	Kiekvienas žaidėjas žaidžia savo eile. Turi 20 sekundžių apsispręsti, kitaip automatiškai stoja.
 529	Dalintojas atverčia paslėptą kortą ir ima, kol turi bent 17. Esant 17 ar daugiau sustoja.
@@ -545,7 +545,7 @@
 545	: paslėpta dalintojo korta, Blackjack patikra, dvigubinimas su bet kuriomis 2 kortomis.
 546	: pradžioje tik viena korta dalintojui, dvigubinimas tik esant 9, 10 ar 11 sumai.
 547	Šeimininkas renkasi pradedant žaidimą.
-548	Gurkšniai
+548	Minusai
 549	Pralaimėta ar perteklius
 550	Išgeri savo statymą
 551	Išdalini savo statymą
@@ -553,20 +553,20 @@
 553	Nieko
 554	Dvigubinta ranka
 555	Viskas skaičiuojama dvigubai
-556	Statymas nuo 1 iki {0} gurkšnių, nustato šeimininkas. Kortos imamos iš dėžės su {1} kaladėmis po 52 kortas, permaišomos, kai lieka mažiau nei ketvirtis.
+556	Statymas nuo 1 iki {0} minusų, nustato šeimininkas. Kortos imamos iš dėžės su {1} kaladėmis po 52 kortas, permaišomos, kai lieka mažiau nei ketvirtis.
 557	BLACKOUT (unikalus 3)
 558	(laikina galia)
 559	Valetai · ataka
 560	Damos · gynyba (galioja tame raunde, kai jas turi)
 561	Karaliai · bauda
 562	Tūzai · legendiniai
-563	gurkšniai rankai
-564	gurkšnis rankai
+563	minusai rankai
+564	minusas rankai
 565	Pralaimėjus: išgeri savo statymą. Laimėjus: jį išdalini. Blackjack: išdalini dvigubai. Lygiosios: nieko.
 566	Dienos iššūkiai
 567	Įkeliama…
 568	🥤 Be alkoholio: žaidi vienas su savo tikromis monetomis ({0}). Statymą renkiesi kiekvieną raundą prieš dalijimą.
-569	🍺 Versija su alkoholiu: žaidžiame dėl gurkšnių. Pakeisk Nustatymuose.
+569	🍺 Versija su alkoholiu: žaidžiame dėl minusų. Pakeisk Nustatymuose.
 570	Kiekvieno žaidėjo statymas
 571	Laimėjus: ×2. Blackjack: ×2,5. Lygiosios: grąžinama. Pralaimėjus: prarandi statymą.
 572	Raundų skaičius
@@ -579,7 +579,7 @@
 579	Klasikinis blackjack
 580	Nustatymai
 581	Numatytasis statymas (nustato šeimininkas)
-582	Didžiausias statymas: {0} gurkšnių. 20 sekundžių sprendimui kiekvieną ėjimą.
+582	Didžiausias statymas: {0} minusų. 20 sekundžių sprendimui kiekvieną ėjimą.
 583	Vienas · {0}
 584	Žaidi savo monetomis: {0}
 585	{0} {0|one:žaidėjas|few:žaidėjai|other:žaidėjų}
@@ -592,7 +592,7 @@
 592	Populiariausias
 593	Beprotiška taisyklė kas raundą. 26 taisyklės atrasti.
 594	Nuo 2 iki 6 žaidėjų
-595	Gurkšniai
+595	Minusai
 596	Pradžiai
 597	KLASIKINIS
 598	Tikras blackjack, raundų skaičius pasirinktinai.
@@ -634,8 +634,8 @@
 635	Beprotiška taisyklė kas raundą
 636	Tikras blackjack
 637	34 kortos su galiomis
-638	gurkšniai
-639	gurkšnis
+638	minusai
+639	minusas
 640	Režimas
 641	Žaidimo režimas
 642	1 taisyklė per raundą
@@ -709,7 +709,7 @@
 710	Per godus
 711	Laimėtos dvigubintos rankos
 712	Ištroškęs
-713	Išgerti gurkšniai
+713	Išgerti minusai
 714	Dosnus
 715	Vakarėlių liūtas internete
 716	Žaidimai internetu
@@ -946,7 +946,7 @@
 947	Sužaisk BLACKOUT žaidimą
 948	Sužaisk PARTY žaidimą
 949	Sužaisk žaidimą internetu
-950	Išdalink 10 gurkšnių
+950	Išdalink 10 minusų
 951	Atidaryk paketą
 952	Laimėk dvigubintą ranką
 953	Išbandyk sėkmę: viršyk 21 du kartus
@@ -976,7 +976,7 @@
 977	Kaip žaidi?
 978	Bet kada gali pakeisti Nustatymuose.
 979	Su alkoholiu
-980	Vakarėlio žaidimas: geriama ir dalijami gurkšniai. PARTY, BLACKOUT ir Klasikinis. Tik suaugusiems, gerk saikingai.
+980	Vakarėlio žaidimas: geriama ir dalijami minusai. PARTY, BLACKOUT ir Klasikinis. Tik suaugusiems, gerk saikingai.
 981	Be alkoholio
 982	Blackjack dėl taškų, visiems: laimėk taškų, pralaimėk, kilk reitinge be alkoholio.
 983	+{0} lygiai per žaidimą
@@ -1022,7 +1022,7 @@
 1023	Dar niekas nėra reitinge
 1024	Sužaisk raundą, kad patektum į reitingą.
 1025	Reitingas gali būti neatnaujintas.
-1026	Išgerti gurkšniai nuo pradžios
+1026	Išgerti minusai nuo pradžios
 1027	Blackjack laimėtos monetos, atėmus nuostolius
 1028	· baigiasi po {0}
 1029	Žiūrėti ranką: {0}
@@ -1072,8 +1072,8 @@
 1073	taškas
 1074	nuotrauka
 1075	vakar
-1076	Sugalvotos taisyklės (pamiršus = 3 gurkšniai)
-1077	Įprastas blackjack, bet 34 kortos turi galią: po 2 kiekvienos iš 17 specialių kortų. Galia priklauso žaidėjui, kuris raundo pabaigoje laiko kortą rankoje. Dalintojo specialios kortos neveikia. Bauda = gurkšniai, kilę iš galios. Specialios kortos patenka tik tarp pirmų 2 žaidėjų kortų, niekada imant ir niekada dalintojui. Vienoje rankoje negali būti Damos (gynyba) ir Valeto (ataka).
+1076	Sugalvotos taisyklės (pamiršus = 3 minusai)
+1077	Įprastas blackjack, bet 34 kortos turi galią: po 2 kiekvienos iš 17 specialių kortų. Galia priklauso žaidėjui, kuris raundo pabaigoje laiko kortą rankoje. Dalintojo specialios kortos neveikia. Bauda = minusai, kilę iš galios. Specialios kortos patenka tik tarp pirmų 2 žaidėjų kortų, niekada imant ir niekada dalintojui. Vienoje rankoje negali būti Damos (gynyba) ir Valeto (ataka).
 1078	{0}, speciali korta {1}
 1079	VIP kortos
 1080	VIP daiktai

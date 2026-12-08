@@ -4,10 +4,10 @@
 4	Plejer 2
 5	Plejer 3
 6	{0} {0|one:punt|two:punti|few:punti|other:punt}
-7	{0} {0|one:sorsa|two:sorsi|few:sorsi|other:sorsa}
+7	{0} {0|one:multa|two:multi|few:multi|other:multa}
 8	{0}{1} {1|one:punt|two:punti|few:punti|other:punt}
 9	Nilagħbu għall-punti: tirbaħ +il-mħatra tiegħek, Blackjack +id-doppju, titlef −il-mħatra tiegħek. L-aħjar punteġġ jirbaħ.
-10	Nilagħbu għas-sorsi: jekk titlef tixrob il-mħatra tiegħek, jekk tirbaħ taqsamha.
+10	Nilagħbu għas-multi: jekk titlef tixrob il-mħatra tiegħek, jekk tirbaħ taqsamha.
 11	Verżjoni tal-logħba
 12	🍺 Bl-alkoħol
 13	🥤 Mingħajr alkoħol
@@ -31,55 +31,55 @@
 31	Karta waħda biss
 32	Kull plejer jista' jieħu karta żejda waħda biss.
 33	Il-mira
-34	Jekk plejer ieħor jegħleb lid-dealer, il-mira tixrob 5 sorsi.
+34	Jekk plejer ieħor jegħleb lid-dealer, il-mira tixrob 5 multi.
 35	Mira: {0}
 36	Doppju jew xejn
 37	Kull plejer irid jirdoppja l-mħatra tiegħu. Jitlef: jixrob doppju. Jirbaħ: jaqsam doppju.
 38	Mera
 39	Kull plejer irid jirrepeti l-ewwel mossa tal-plejer ta' qablu: Karta jew Ieqaf.
 40	L-isfida
-41	Il-plejer magħżul irid jegħleb lid-dealer. Jekk ma jirnexxilux: 10 sorsi.
+41	Il-plejer magħżul irid jegħleb lid-dealer. Jekk ma jirnexxilux: 10 multi.
 42	Sfidat: {0}
 43	Id-duell
-44	Żewġ plejers jiffaċċjaw lil xulxin. Ir-rebbieħ jivvinta regola li tibqa' sal-aħħar tal-logħba. Min jinsieha: 3 sorsi.
+44	Żewġ plejers jiffaċċjaw lil xulxin. Ir-rebbieħ jivvinta regola li tibqa' sal-aħħar tal-logħba. Min jinsieha: 3 multi.
 45	Duell: {0} kontra {1}
 46	Is-sultan / is-sultana tal-mejda
-47	L-aħjar plejer tar-rawnd isir sultan jew sultana: immuni mis-sorsi mqassma, iżda mhux mill-pieni. Ir-renju jibqa' sakemm din ir-regola terġa' toħroġ.
+47	L-aħjar plejer tar-rawnd isir sultan jew sultana: immuni mis-multi mqassma, iżda mhux mill-pieni. Ir-renju jibqa' sakemm din ir-regola terġa' toħroġ.
 48	Sultan/Sultana attwali: {0}
 49	Is-serqa
 50	Il-ħallelin jagħżlu vittma, iħarsu lejn waħda mill-karti tagħha u jibdluha ma' waħda tagħhom.
 51	Ħallelin
 52	Ħalliel
 53	Is-sorpriża
-54	Jinħareġ numru sigriet bejn 5 u 21. Is-somma eżatta tal-ewwel żewġ karti tiegħek: 8 sorsi biex taqsam. B'punt wieħed differenza: 3.
+54	Jinħareġ numru sigriet bejn 5 u 21. Is-somma eżatta tal-ewwel żewġ karti tiegħek: 8 multi biex taqsam. B'punt wieħed differenza: 3.
 55	Il-ġar
-56	Tirbaħ: il-ġar tax-xellug (il-plejer li jmiss) jixrob 3 sorsi. Titlef: tixrob sorsa waħda. Draw: xejn.
+56	Tirbaħ: il-ġar tax-xellug (il-plejer li jmiss) jixrob 3 multi. Titlef: tixrob multa waħda. Draw: xejn.
 57	Il-joker
 58	Żewġ plejers jieħdu Joker: darba fir-rawnd jistgħu jħassru karta li ħadu.
 59	Jokers: {0}
 60	Il-patt
-61	Żewġ plejers jingħaqdu. Jekk it-tnejn jegħlbu lid-dealer: kull wieħed jaqsam 4 sorsi.
+61	Żewġ plejers jingħaqdu. Jekk it-tnejn jegħlbu lid-dealer: kull wieħed jaqsam 4 multi.
 62	Patt: {0}
 63	Il-kaċċatur
-64	Il-kaċċatur jagħżel mira. Il-kaċċatur jirbaħ: il-mira tixrob 3 sorsi. Il-kaċċatur jitlef: hu jixrob 3 sorsi.
+64	Il-kaċċatur jagħżel mira. Il-kaċċatur jirbaħ: il-mira tixrob 3 multi. Il-kaċċatur jitlef: hu jixrob 3 multi.
 65	Kaċċatur: {0}
 66	L-aħħar tama
-67	Il-plejer magħżul jirbaħ: is-sorsi kollha mixruba fir-rawnd jitħassru. Jitlef: jirdoppjaw.
+67	Il-plejer magħżul jirbaħ: is-multi kollha mixruba fir-rawnd jitħassru. Jitlef: jirdoppjaw.
 68	L-aħħar tama: {0}
 69	Ir-rivinċita
-70	Kull plejer jagħżel avversarju. Ir-riżultati jitqabblu: min jitlef jixrob 3 sorsi.
+70	Kull plejer jagħżel avversarju. Ir-riżultati jitqabblu: min jitlef jixrob 3 multi.
 71	Il-plejer moħbi
 72	Il-karti tal-plejer moħbi huma inviżibbli għall-oħrajn. Imħatru fuq ir-rebħa jew it-telfa tiegħu. Mħatra tajba: 2 biex taqsam. Ħażina: 2 biex tixrob.
 73	Plejer moħbi: {0}
 74	L-għadd lura
 75	5 sekondi biex tagħżel Karta jew Ieqaf. Spiċċa l-ħin: Ieqaf awtomatiku.
 76	Ir-rivali
-77	L-aħjar punteġġ mingħajr ma taqbeż il-21. Min jitlef jixrob 4 sorsi. Draw: xejn.
+77	L-aħjar punteġġ mingħajr ma taqbeż il-21. Min jitlef jixrob 4 multi. Draw: xejn.
 78	Rivali: {0}
 79	Ix-xorti tad-dealer
 80	Id-dealer jieħu karta moħbija żejda, li tinkixef fl-aħħar tar-rawnd u tiżdied mat-total tiegħu.
 81	Il-ġar ta' quddiem
-82	Plejer jagħżel avversarju. L-ewwel żewġ karti biss jgħoddu. Min jitlef jixrob 3 sorsi.
+82	Plejer jagħżel avversarju. L-ewwel żewġ karti biss jgħoddu. Min jitlef jixrob 3 multi.
 83	Jagħżel avversarju: {0}
 84	{0} u {1} bidlu l-idejn.
 85	Id-dealer għandu Blackjack.
@@ -114,8 +114,8 @@
 114	Mħatra ħażina fuq il-plejer moħbi
 115	Rivali megħlub
 116	Ġar ta' quddiem
-117	L-aħħar tama: sorsi mħassra
-118	L-aħħar tama: sorsi rdoppjati
+117	L-aħħar tama: multi mħassra
+118	L-aħħar tama: multi rdoppjati
 119	Spiċċa l-ħin: deċiżjoni awtomatika.
 120	Karta moħbija
 121	Karta BLACKOUT, tiswa 3
@@ -160,7 +160,7 @@
 160	Kollox
 161	Ħassar
 162	Mħatra
-163	Imħatri f'sorsi (jiddeċiedihom l-ospitant)
+163	Imħatri f'multi (jiddeċiedihom l-ospitant)
 164	Il-mħatra tiegħek f'muniti · rawnd {0}/{1}
 165	Agħmlu l-imħatri
 166	Rebħ: ×2 · Blackjack: ×2,5 · Draw: rimborż · Telf: mħatra mitlufa. Mħatra massima {0} muniti.
@@ -197,62 +197,62 @@
 197	Mess waħda mill-karti tiegħek biex tibdilha ma' din.
 198	L-id ta' {0}
 199	is-{0} tiegħu
-200	is-sorsa tiegħu
+200	is-multa tiegħu
 201	qasam {0} bil-moħbi
 202	{0} qed jaqsam {1} bil-moħbi
 203	Agħti t-telefon lil {0}. Il-oħrajn ma jħarsux!
 204	Aqsam bil-moħbi
 205	qasam: {0}
 206	qed jaqsam is-{0} tiegħu…
-207	: ħadd ma jista' jieħu sorsi.
+207	: ħadd ma jista' jieħu multi.
 208	Fadal {0}
 209	Kollox maqsum
-210	Sorsa inqas għal {0}
-211	Sorsa aktar għal {0}
+210	Multa inqas għal {0}
+211	Multa aktar għal {0}
 212	{0} qed jaqsam {1}
 213	Ikkonferma l-qsim
-214	{0} huwa sultan/sultana: ma jistax jieħu sorsi maqsuma.
-215	{0} protett mis-Sultana tiegħu: ma jistax jieħu sorsi maqsuma.
-216	Aqsam is-sorsi li rbaħt
-217	Sorsi riċevuti bil-moħbi
-218	Ħadd ma jaf min tah is-sorsi: kulħadd jara biss kemm ħa.
-219	Kulħadd jara min jagħtih is-sorsi.
-220	Qsim tas-sorsi
+214	{0} huwa sultan/sultana: ma jistax jieħu multi maqsuma.
+215	{0} protett mis-Sultana tiegħu: ma jistax jieħu multi maqsuma.
+216	Aqsam is-multi li rbaħt
+217	Multi riċevuti bil-moħbi
+218	Ħadd ma jaf min tah is-multi: kulħadd jara biss kemm ħa.
+219	Kulħadd jara min jagħtih is-multi.
+220	Qsim tas-multi
 221	Viżibbli
 222	Sigriet
 223	Mingħand {0}
 224	Sfida
-225	Jekk tirbaħ, plejer magħżul jixrob 10 sorsi.
+225	Jekk tirbaħ, plejer magħżul jixrob 10 multi.
 226	Velenu
-227	Tkun xi tkun ir-riżultat, plejer magħżul jixrob 3 sorsi.
+227	Tkun xi tkun ir-riżultat, plejer magħżul jixrob 3 multi.
 228	Vampir
 229	Jekk tirbaħ, plejer magħżul jixrob ukoll il-mħatra tiegħek.
 230	Imbuskata
-231	Jekk tirbaħ, kull plejer li tilef ir-rawnd jixrob 3 sorsi żejda.
+231	Jekk tirbaħ, kull plejer li tilef ir-rawnd jixrob 3 multi żejda.
 232	Sultana ♠
-233	Tħassar il-mħatra mitlufa tiegħek u piena ta' 10 sorsi jew aktar f'dan ir-rawnd.
+233	Tħassar il-mħatra mitlufa tiegħek u piena ta' 10 multi jew aktar f'dan ir-rawnd.
 234	Sultana ♥
-235	Tneħħi 5 sorsi fl-aħħar tar-rawnd.
+235	Tneħħi 5 multi fl-aħħar tar-rawnd.
 236	Sultana ♦
 237	Tħassar il-mħatra mitlufa tiegħek u tibgħat l-ewwel piena ta' dan ir-rawnd lura lil min bagħatha.
 238	Sultana ♣
-239	Tħassar il-mħatra mitlufa tiegħek u l-ewwel piena ta' dan ir-rawnd, imbagħad tagħti 5 sorsi lil plejer.
+239	Tħassar il-mħatra mitlufa tiegħek u l-ewwel piena ta' dan ir-rawnd, imbagħad tagħti 5 multi lil plejer.
 240	Re ♠
-241	Jekk titlef: +10 sorsi.
+241	Jekk titlef: +10 multi.
 242	Re ♥
-243	Jirdoppja s-sorsi li trid tixrob f'dan ir-rawnd.
+243	Jirdoppja s-multi li trid tixrob f'dan ir-rawnd.
 244	Re ♦
-245	Jekk titlef, plejer magħżul jixrob 5 sorsi.
+245	Jekk titlef, plejer magħżul jixrob 5 multi.
 246	Re ♣
-247	Jekk titlef: tixrob 10 sorsi u plejer magħżul jixrob 5.
-248	Jekk tagħmel Blackjack u tirbaħ, żewġ plejers magħżula jixorbu 10 sorsi kull wieħed.
+247	Jekk titlef: tixrob 10 multi u plejer magħżul jixrob 5.
+248	Jekk tagħmel Blackjack u tirbaħ, żewġ plejers magħżula jixorbu 10 multi kull wieħed.
 249	Miraklu
-250	Jekk tirbaħ, ma tixrob l-ebda sorsa f'dan ir-rawnd.
+250	Jekk tirbaħ, ma tixrob l-ebda multa f'dan ir-rawnd.
 251	Re tat-tabella
-252	Jekk tirbaħ, plejer magħżul jixrob 10 sorsi fit-telfa li jmiss tiegħu.
+252	Jekk tirbaħ, plejer magħżul jixrob 10 multi fit-telfa li jmiss tiegħu.
 253	Kaos
-254	Jekk tirbaħ, il-plejers l-oħra kollha jixorbu 5 sorsi.
-255	Karta misħuta, tiswa 3. Jekk titlef: 20 sorsa.
+254	Jekk tirbaħ, il-plejers l-oħra kollha jixorbu 5 multi.
+255	Karta misħuta, tiswa 3. Jekk titlef: 20 multa.
 256	Fanti · attakk
 257	Sultana · difiża
 258	Re · piena
@@ -281,9 +281,9 @@
 281	Il-Blackjack tal-Assi ♠ ta' {0}
 282	Ir-Re tat-tabella ta' {0}
 283	{0}: il-mħatra mitlufa tiegħek tħassret
-284	Assi ♥ Miraklu: l-ebda sorsa f'dan ir-rawnd
-285	Sultana ♥: 5 sorsi mneħħija
-286	Re ♥: sorsi rdoppjati
+284	Assi ♥ Miraklu: l-ebda multa f'dan ir-rawnd
+285	Sultana ♥: 5 multi mneħħija
+286	Re ♥: multi rdoppjati
 287	Misħut mill-Assi ♦ ta' {0}: +10 fit-telfa li jmiss
 288	Saħta ta' 10
 289	× {0} plejers
@@ -293,13 +293,13 @@
 293	Ikkonferma
 294	Poteri x'tuża
 295	Numru sigriet:
-296	isir sultan/sultana: immuni mis-sorsi maqsuma sakemm terġa' toħroġ ir-regola 13.
+296	isir sultan/sultana: immuni mis-multi maqsuma sakemm terġa' toħroġ ir-regola 13.
 297	{0} jirbaħ id-duell u jivvinta regola għall-bqija tal-logħba.
 298	Eż.: ipprojbit tgħid «karta»
 299	Żid
 300	Duell draw: l-ebda regola ġdida.
 301	għal-livell tiegħek
-302	{0} huwa sultan/sultana: immuni mis-sorsi maqsuma. Il-pieni japplikaw.
+302	{0} huwa sultan/sultana: immuni mis-multi maqsuma. Il-pieni japplikaw.
 303	Id-dealer
 304	qabeż
 305	Riżultati
@@ -342,9 +342,9 @@
 342	Plejers mal-mejda
 343	Imissek tisraq.
 344	Xi ħadd
-345	{0} tak {1} {1|one:sorsa|two:sorsi|few:sorsi|other:sorsa}
+345	{0} tak {1} {1|one:multa|two:multi|few:multi|other:multa}
 346	Qsim sigriet
-347	Sorsi maqsuma
+347	Multi maqsuma
 348	Komuni
 349	Epiku
 350	Leġġendarju
@@ -500,15 +500,15 @@
 500	Lura għall-menu
 501	Ir-regoli kollha ħarġu darbtejn.
 502	L-iktar bil-għatx
-503	sorsa mixruba
-504	sorsi mixruba
+503	multa mixruba
+504	multi mixruba
 505	L-iktar ġeneruż
-506	sorsa maqsuma
-507	sorsi maqsuma
+506	multa maqsuma
+507	multi maqsuma
 508	Ċampjin tal-qbiż
 509	Sommarju tal-lejla
 510	Rawnds milgħuba fil-mod {1}: {0}.{2}
-511	Klassifika (l-inqas sorsi mixruba fuq)
+511	Klassifika (l-inqas multi mixruba fuq)
 512	Mixruba
 513	Maqsuma
 514	Ilgħab
@@ -523,7 +523,7 @@
 523	Fanti, Sultana, Re
 524	: 11, jew 1 jekk bil-11 taqbeż il-21. Id murija bħala «7/17» għadha tista' tiswa waħda jew l-oħra.
 525	Kif jgħaddi rawnd
-526	Kull plejer iħatri sorsi.
+526	Kull plejer iħatri multi.
 527	Kulħadd jieħu 2 karti miftuħa. Bir-regoli Amerikani, id-dealer jieħu 2, waħda moħbija. Bir-regoli Franċiżi, jieħu waħda biss u jieħu t-tieni wara l-plejers.
 528	Kull plejer jilgħab meta jmissu. Għandu 20 sekonda biex jiddeċiedi, inkella jieqaf awtomatikament.
 529	Id-dealer jaqleb il-karta moħbija u jieħu karti sakemm ikollu mill-inqas 17. Fuq 17 jew aktar, jieqaf.
@@ -545,7 +545,7 @@
 545	: karta moħbija tad-dealer, kontroll tal-Blackjack, irdoppjar fuq kwalunkwe 2 karti.
 546	: karta waħda biss lid-dealer fil-bidu, irdoppjar biss fuq total ta' 9, 10 jew 11.
 547	L-ospitant jagħżel meta jibda l-logħba.
-548	Is-sorsi
+548	Is-multi
 549	Tlift jew qbiżt
 550	Tixrob il-mħatra tiegħek
 551	Taqsam il-mħatra tiegħek
@@ -553,20 +553,20 @@
 553	Xejn
 554	Id irdoppjata
 555	Kollox jgħodd doppju
-556	Mħatra minn 1 sa {0} sorsi, jiddeċidiha l-ospitant. Il-karti ġejjin minn żarbun b'{1} mazzi ta' 52 karta, imħallat mill-ġdid meta jibqa' inqas minn kwart.
+556	Mħatra minn 1 sa {0} multi, jiddeċidiha l-ospitant. Il-karti ġejjin minn żarbun b'{1} mazzi ta' 52 karta, imħallat mill-ġdid meta jibqa' inqas minn kwart.
 557	BLACKOUT (3 uniku)
 558	(poter temporanju)
 559	Fanti · attakk
 560	Sultani · difiża (validi fir-rawnd li jkollok)
 561	Rejiet · piena
 562	Assi · leġġendarji
-563	sorsi għal kull id
-564	sorsa għal kull id
+563	multi għal kull id
+564	multa għal kull id
 565	Titlef: tixrob il-mħatra tiegħek. Tirbaħ: taqsamha. Blackjack: taqsam id-doppju. Draw: xejn.
 566	Sfidi tal-jum
 567	Qed jillowdja…
 568	🥤 Mingħajr alkoħol: tilgħab waħdek bil-muniti veri tiegħek ({0}). Tagħżel il-mħatra kull rawnd, qabel il-qsim.
-569	🍺 Verżjoni bl-alkoħol: nilagħbu għas-sorsi. Ibdel fis-Settings.
+569	🍺 Verżjoni bl-alkoħol: nilagħbu għas-multi. Ibdel fis-Settings.
 570	Il-mħatra ta' kull plejer
 571	Rebħ: ×2. Blackjack: ×2,5. Draw: rimborż. Telf: titlef il-mħatra.
 572	Numru ta' rawnds
@@ -579,7 +579,7 @@
 579	Blackjack klassiku
 580	Settings
 581	Mħatra prestabbilita (jiddeċidiha l-ospitant)
-582	Mħatra massima: {0} sorsi. 20 sekonda biex tiddeċiedi kull dawra.
+582	Mħatra massima: {0} multi. 20 sekonda biex tiddeċiedi kull dawra.
 583	Waħdek · {0}
 584	Qed tilgħab bil-muniti tiegħek: {0}
 585	Plejers: {0}
@@ -592,7 +592,7 @@
 592	L-aktar milgħub
 593	Regola miġnuna kull rawnd. 26 regola x'tiskopri.
 594	Minn 2 sa 6 plejers
-595	Sorsi
+595	Multi
 596	Biex tibda
 597	KLASSIKU
 598	Il-blackjack veru, bin-numru ta' rawnds li trid.
@@ -634,8 +634,8 @@
 635	Regola miġnuna kull rawnd
 636	Il-blackjack veru
 637	34 karta b'poteri
-638	sorsi
-639	sorsa
+638	multi
+639	multa
 640	Mod
 641	Mod tal-logħba
 642	Regola waħda kull rawnd
@@ -709,7 +709,7 @@
 710	Regħib wisq
 711	Idejn irdoppjati mirbuħa
 712	Bil-għatx
-713	Sorsi mixruba
+713	Multi mixruba
 714	Ġeneruż
 715	Festaruol online
 716	Logħbiet online
@@ -946,7 +946,7 @@
 947	Ilgħab logħba BLACKOUT
 948	Ilgħab logħba PARTY
 949	Ilgħab logħba online
-950	Aqsam 10 sorsi
+950	Aqsam 10 multi
 951	Iftaħ pakkett
 952	Irbaħ id irdoppjata
 953	Ipprova xortik: aqbeż il-21 darbtejn
@@ -976,7 +976,7 @@
 977	Kif tilgħab?
 978	Tista' tibdel meta trid fis-Settings.
 979	Bl-alkoħol
-980	Il-logħba tal-festi: tixrob u taqsam is-sorsi. PARTY, BLACKOUT u Klassiku. Għall-adulti biss, ixrob bil-moderazzjoni.
+980	Il-logħba tal-festi: tixrob u taqsam is-multi. PARTY, BLACKOUT u Klassiku. Għall-adulti biss, ixrob bil-moderazzjoni.
 981	Mingħajr alkoħol
 982	Blackjack għall-punti, għal kulħadd: irbaħ punti, itlef xi wħud, itla' fil-klassifika mingħajr alkoħol.
 983	+{0} livelli matul il-logħba
@@ -1022,7 +1022,7 @@
 1023	Għad ħadd mhu kklassifikat
 1024	Ilgħab rawnd biex tidher fil-klassifika.
 1025	Il-klassifika tista' ma tkunx aġġornata.
-1026	Sorsi mixruba mill-bidu
+1026	Multi mixruba mill-bidu
 1027	Muniti mirbuħa fil-blackjack, wara li jitnaqqsu t-telfiet
 1028	· tispiċċa fi {0}
 1029	Ara l-id ta' {0}
@@ -1072,8 +1072,8 @@
 1073	punt
 1074	ritratt
 1075	ilbieraħ
-1076	Regoli vvintati (min jinsa = 3 sorsi)
-1077	Blackjack normali, iżda 34 karta għandhom poter: 2 kopji ta' kull waħda mis-17-il karta speċjali. Il-poter huwa tal-plejer li jkollu l-karta f'idu fl-aħħar tar-rawnd. Il-karti speċjali tad-dealer m'għandhom l-ebda effett. Piena = sorsi li ġejjin minn poter. Il-karti speċjali joħorġu biss fl-ewwel 2 karti tal-plejers, qatt meta tieħu karta u qatt għand id-dealer. Ma tistax ikollok Sultana (difiża) u Fanti (attakk) fl-istess id.
+1076	Regoli vvintati (min jinsa = 3 multi)
+1077	Blackjack normali, iżda 34 karta għandhom poter: 2 kopji ta' kull waħda mis-17-il karta speċjali. Il-poter huwa tal-plejer li jkollu l-karta f'idu fl-aħħar tar-rawnd. Il-karti speċjali tad-dealer m'għandhom l-ebda effett. Piena = multi li ġejjin minn poter. Il-karti speċjali joħorġu biss fl-ewwel 2 karti tal-plejers, qatt meta tieħu karta u qatt għand id-dealer. Ma tistax ikollok Sultana (difiża) u Fanti (attakk) fl-istess id.
 1078	{0}, karta speċjali {1}
 1079	VIP Karti
 1080	VIP Oġġetti

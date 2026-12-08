@@ -4,10 +4,10 @@
 4	Speler 2
 5	Speler 3
 6	{0} {0|one:punt|other:punten}
-7	{0} {0|one:slok|other:slokken}
+7	{0} {0|one:strafpunt|other:strafpunten}
 8	{0}{1} {1|one:punt|other:punten}
 9	We spelen om punten: winst +je inzet, Blackjack +het dubbele, verlies −je inzet. De hoogste score wint het spel.
-10	We spelen om slokken: verlies je, dan drink je je inzet, win je, dan deel je hem uit.
+10	We spelen om strafpunten: verlies je, dan drink je je inzet, win je, dan deel je hem uit.
 11	Spelversie
 12	🍺 Met alcohol
 13	🥤 Zonder alcohol
@@ -31,55 +31,55 @@
 31	Maar één kaart
 32	Elke speler mag maar één extra kaart nemen.
 33	Het doelwit
-34	Als een andere speler de dealer verslaat, drinkt het doelwit 5 slokken.
+34	Als een andere speler de dealer verslaat, drinkt het doelwit 5 strafpunten.
 35	Doelwit: {0}
 36	Dubbel of niets
 37	Elke speler moet zijn inzet verdubbelen. Verloren: dubbel drinken. Gewonnen: dubbel uitdelen.
 38	Spiegel
 39	Elke speler moet de eerste actie van de vorige speler nadoen: Kaart of Passen.
 40	De uitdaging
-41	De gelote speler moet de dealer verslaan. Lukt het niet: 10 slokken.
+41	De gelote speler moet de dealer verslaan. Lukt het niet: 10 strafpunten.
 42	Uitgedaagd: {0}
 43	Het duel
-44	Twee spelers nemen het tegen elkaar op. De winnaar verzint een regel die geldt tot het einde van het spel. Wie hem vergeet: 3 slokken.
+44	Twee spelers nemen het tegen elkaar op. De winnaar verzint een regel die geldt tot het einde van het spel. Wie hem vergeet: 3 strafpunten.
 45	Duel: {0} tegen {1}
 46	De koning / koningin van de tafel
-47	De beste speler van de ronde wordt koning of koningin: immuun voor uitgedeelde slokken, niet voor straffen. De heerschappij duurt tot deze regel terugkomt.
+47	De beste speler van de ronde wordt koning of koningin: immuun voor uitgedeelde strafpunten, niet voor straffen. De heerschappij duurt tot deze regel terugkomt.
 48	Huidige koning/koningin: {0}
 49	De diefstal
 50	De dieven kiezen een slachtoffer, bekijken een van zijn kaarten en ruilen die met een van de hunne.
 51	Dieven
 52	Dief
 53	De verrassing
-54	Er wordt een geheim getal tussen 5 en 21 getrokken. Exact totaal van je eerste twee kaarten: 8 slokken om uit te delen. Eén punt ernaast: 3.
+54	Er wordt een geheim getal tussen 5 en 21 getrokken. Exact totaal van je eerste twee kaarten: 8 strafpunten om uit te delen. Eén punt ernaast: 3.
 55	De buurman
-56	Je wint: je linkerbuur (de volgende speler) drinkt 3 slokken. Je verliest: je drinkt 1 slok. Gelijkspel: niets.
+56	Je wint: je linkerbuur (de volgende speler) drinkt 3 strafpunten. Je verliest: je drinkt 1 strafpunt. Gelijkspel: niets.
 57	De joker
 58	Twee spelers krijgen een Joker: één keer per ronde mogen ze een getrokken kaart schrappen.
 59	Jokers: {0}
 60	Het pact
-61	Twee spelers vormen een team. Als ze allebei de dealer verslaan: elk 4 slokken om uit te delen.
+61	Twee spelers vormen een team. Als ze allebei de dealer verslaan: elk 4 strafpunten om uit te delen.
 62	Pact: {0}
 63	De jager
-64	De jager kiest een doelwit. Jager wint: het doelwit drinkt 3 slokken. Jager verliest: hij drinkt zelf 3 slokken.
+64	De jager kiest een doelwit. Jager wint: het doelwit drinkt 3 strafpunten. Jager verliest: hij drinkt zelf 3 strafpunten.
 65	Jager: {0}
 66	De laatste hoop
-67	De aangewezen speler wint: alle slokken van de ronde vervallen. Hij verliest: ze worden verdubbeld.
+67	De aangewezen speler wint: alle strafpunten van de ronde vervallen. Hij verliest: ze worden verdubbeld.
 68	Laatste hoop: {0}
 69	De revanche
-70	Elke speler kiest een tegenstander. De resultaten worden vergeleken: de verliezer drinkt 3 slokken.
+70	Elke speler kiest een tegenstander. De resultaten worden vergeleken: de verliezer drinkt 3 strafpunten.
 71	De verborgen speler
 72	De kaarten van de verborgen speler zijn onzichtbaar voor de anderen. Wed op zijn winst of verlies. Goed gewed: 2 om uit te delen. Fout: 2 om te drinken.
 73	Verborgen speler: {0}
 74	Het aftellen
 75	5 seconden om Kaart of Passen te kiezen. Tijd voorbij: automatisch Passen.
 76	De rivaal
-77	Hoogste score zonder over 21 te gaan. De verliezer drinkt 4 slokken. Gelijkspel: niets.
+77	Hoogste score zonder over 21 te gaan. De verliezer drinkt 4 strafpunten. Gelijkspel: niets.
 78	Rivalen: {0}
 79	Het geluk van de dealer
 80	De dealer krijgt een extra verborgen kaart, die aan het einde van de ronde wordt onthuld en bij zijn totaal wordt opgeteld.
 81	De overbuur
-82	Een speler kiest een tegenstander. Alleen de eerste twee kaarten tellen. De verliezer drinkt 3 slokken.
+82	Een speler kiest een tegenstander. Alleen de eerste twee kaarten tellen. De verliezer drinkt 3 strafpunten.
 83	Kiest een tegenstander: {0}
 84	{0} en {1} hebben hun handen geruild.
 85	De dealer heeft Blackjack.
@@ -114,8 +114,8 @@
 114	Fout gewed op de verborgen speler
 115	Rivaal verslagen
 116	Overbuur
-117	Laatste hoop: slokken vervallen
-118	Laatste hoop: slokken verdubbeld
+117	Laatste hoop: strafpunten vervallen
+118	Laatste hoop: strafpunten verdubbeld
 119	Tijd voorbij: automatische keuze.
 120	Verborgen kaart
 121	BLACKOUT-kaart, telt als 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Wissen
 162	Inzet
-163	Inzetten in slokken (bepaald door de host)
+163	Inzetten in strafpunten (bepaald door de host)
 164	Je inzet in munten · ronde {0}/{1}
 165	Plaats jullie inzetten
 166	Winst: ×2 · Blackjack: ×2,5 · Gelijkspel: terug · Verlies: inzet kwijt. Maximale inzet {0} munten.
@@ -197,62 +197,62 @@
 197	Tik op een van je kaarten om hem met deze te ruilen.
 198	Hand van {0}
 199	zijn {0}
-200	zijn slok
+200	zijn strafpunt
 201	heeft {0} in het geheim uitgedeeld
 202	{0} deelt {1} in het geheim uit
 203	Geef de telefoon aan {0}. De anderen kijken niet!
 204	In het geheim uitdelen
 205	heeft uitgedeeld: {0}
 206	deelt zijn {0} uit…
-207	: niemand kan slokken krijgen.
+207	: niemand kan strafpunten krijgen.
 208	Nog {0}
 209	Alles verdeeld
-210	Eén slok minder voor {0}
-211	Eén slok meer voor {0}
+210	Eén strafpunt minder voor {0}
+211	Eén strafpunt meer voor {0}
 212	{0} deelt {1} uit
 213	Verdeling bevestigen
-214	{0} is koning/koningin: kan geen uitgedeelde slokken krijgen.
-215	{0} wordt beschermd door de vrouw: kan geen uitgedeelde slokken krijgen.
-216	Gewonnen slokken uitdelen
-217	In het geheim gekregen slokken
-218	Niemand weet wie hem zijn slokken gaf: iedereen ziet alleen hoeveel hij er kreeg.
-219	Iedereen ziet wie hem slokken geeft.
-220	Verdeling van de slokken
+214	{0} is koning/koningin: kan geen uitgedeelde strafpunten krijgen.
+215	{0} wordt beschermd door de vrouw: kan geen uitgedeelde strafpunten krijgen.
+216	Gewonnen strafpunten uitdelen
+217	In het geheim gekregen strafpunten
+218	Niemand weet wie hem zijn strafpunten gaf: iedereen ziet alleen hoeveel hij er kreeg.
+219	Iedereen ziet wie hem strafpunten geeft.
+220	Verdeling van de strafpunten
 221	Zichtbaar
 222	Geheim
 223	Van {0}
 224	Uitdaging
-225	Als je wint, drinkt een gekozen speler 10 slokken.
+225	Als je wint, drinkt een gekozen speler 10 strafpunten.
 226	Gif
-227	Hoe het ook afloopt, een gekozen speler drinkt 3 slokken.
+227	Hoe het ook afloopt, een gekozen speler drinkt 3 strafpunten.
 228	Vampier
 229	Als je wint, drinkt een gekozen speler ook jouw inzet.
 230	Hinderlaag
-231	Als je wint, drinkt elke speler die de ronde verloor 3 slokken extra.
+231	Als je wint, drinkt elke speler die de ronde verloor 3 strafpunten extra.
 232	Vrouw ♠
-233	Schrapt je verloren inzet en een straf van 10 slokken of meer van deze ronde.
+233	Schrapt je verloren inzet en een straf van 10 strafpunten of meer van deze ronde.
 234	Vrouw ♥
-235	Haalt aan het einde van de ronde 5 slokken weg.
+235	Haalt aan het einde van de ronde 5 strafpunten weg.
 236	Vrouw ♦
 237	Schrapt je verloren inzet en stuurt de eerste straf van deze ronde terug naar de afzender.
 238	Vrouw ♣
-239	Schrapt je verloren inzet en de eerste straf van deze ronde, daarna geef je een speler 5 slokken.
+239	Schrapt je verloren inzet en de eerste straf van deze ronde, daarna geef je een speler 5 strafpunten.
 240	Heer ♠
-241	Bij verlies: +10 slokken.
+241	Bij verlies: +10 strafpunten.
 242	Heer ♥
-243	Verdubbelt de slokken die je deze ronde moet drinken.
+243	Verdubbelt de strafpunten die je deze ronde moet drinken.
 244	Heer ♦
-245	Bij verlies drinkt een gekozen speler 5 slokken.
+245	Bij verlies drinkt een gekozen speler 5 strafpunten.
 246	Heer ♣
-247	Bij verlies: jij drinkt 10 slokken en een gekozen speler 5.
-248	Als je Blackjack hebt en wint, drinken twee gekozen spelers elk 10 slokken.
+247	Bij verlies: jij drinkt 10 strafpunten en een gekozen speler 5.
+248	Als je Blackjack hebt en wint, drinken twee gekozen spelers elk 10 strafpunten.
 249	Wonder
-250	Als je wint, drink je deze ronde geen enkele slok.
+250	Als je wint, drink je deze ronde geen enkele strafpunt.
 251	Koning van het bord
-252	Als je wint, drinkt een gekozen speler 10 slokken bij zijn volgende verlies.
+252	Als je wint, drinkt een gekozen speler 10 strafpunten bij zijn volgende verlies.
 253	Chaos
-254	Als je wint, drinken alle andere spelers 5 slokken.
-255	Vervloekte kaart, telt als 3. Als je verliest: 20 slokken.
+254	Als je wint, drinken alle andere spelers 5 strafpunten.
+255	Vervloekte kaart, telt als 3. Als je verliest: 20 strafpunten.
 256	Boer · aanval
 257	Vrouw · verdediging
 258	Heer · straf
@@ -281,9 +281,9 @@
 281	Blackjack van de Aas ♠ van {0}
 282	Koning van het bord van {0}
 283	{0}: je verloren inzet is geschrapt
-284	Aas ♥ Wonder: geen slok deze ronde
-285	Vrouw ♥: 5 slokken eraf
-286	Heer ♥: slokken verdubbeld
+284	Aas ♥ Wonder: geen strafpunt deze ronde
+285	Vrouw ♥: 5 strafpunten eraf
+286	Heer ♥: strafpunten verdubbeld
 287	Vervloekt door de Aas ♦ van {0}: +10 bij je volgende verlies
 288	Vloek van 10
 289	× {0} spelers
@@ -293,13 +293,13 @@
 293	Bevestigen
 294	Te gebruiken krachten
 295	Geheim getal:
-296	wordt koning/koningin: immuun voor uitgedeelde slokken tot regel 13 terugkomt.
+296	wordt koning/koningin: immuun voor uitgedeelde strafpunten tot regel 13 terugkomt.
 297	{0} wint het duel en verzint een regel voor de rest van het spel.
 298	Bijv.: verboden om „kaart” te zeggen
 299	Toevoegen
 300	Duel gelijk: geen nieuwe regel.
 301	voor je level
-302	{0} is koning/koningin: immuun voor uitgedeelde slokken. Straffen gelden wel.
+302	{0} is koning/koningin: immuun voor uitgedeelde strafpunten. Straffen gelden wel.
 303	De dealer
 304	gaat bust
 305	Resultaten
@@ -342,9 +342,9 @@
 342	Spelers aan tafel
 343	Jij mag stelen.
 344	Iemand
-345	{0} gaf je {1} {1|one:slok|other:slokken}
+345	{0} gaf je {1} {1|one:strafpunt|other:strafpunten}
 346	Geheime verdeling
-347	Uitgedeelde slokken
+347	Uitgedeelde strafpunten
 348	Gewoon
 349	Episch
 350	Legendarisch
@@ -500,15 +500,15 @@
 500	Terug naar het menu
 501	Alle regels zijn 2 keer voorbijgekomen.
 502	De dorstigste
-503	slok gedronken
-504	slokken gedronken
+503	strafpunt gedronken
+504	strafpunten gedronken
 505	De gulste
-506	slok uitgedeeld
-507	slokken uitgedeeld
+506	strafpunt uitgedeeld
+507	strafpunten uitgedeeld
 508	Bustkampioen
 509	Overzicht van de avond
 510	{0} rondes gespeeld in modus {1}.{2}
-511	Klassement (minst gedronken slokken eerst)
+511	Klassement (minst gedronken strafpunten eerst)
 512	Gedronken
 513	Uitged.
 514	Spelen
@@ -523,7 +523,7 @@
 523	Boer, Vrouw, Heer
 524	: 11, of 1 als je met 11 over 21 zou gaan. Een hand met „7/17” kan nog allebei waard zijn.
 525	Het verloop van een ronde
-526	Elke speler zet slokken in.
+526	Elke speler zet strafpunten in.
 527	Iedereen krijgt 2 open kaarten. Met Amerikaanse regels krijgt de dealer er 2, waarvan één gesloten. Met Franse regels krijgt hij er maar één en trekt hij de 2e na de spelers.
 528	Elke speler is om de beurt aan zet. Hij heeft 20 seconden om te beslissen, anders past hij automatisch.
 529	De dealer draait zijn gesloten kaart om en trekt tot hij minstens 17 heeft. Bij 17 of meer stopt hij.
@@ -545,7 +545,7 @@
 545	: gesloten kaart van de dealer, Blackjack-controle, verdubbelen op elke 2 kaarten.
 546	: maar één kaart voor de dealer in het begin, verdubbelen alleen bij een totaal van 9, 10 of 11.
 547	De host kiest bij het starten van het spel.
-548	De slokken
+548	De strafpunten
 549	Verloren of bust
 550	Je drinkt je inzet
 551	Je deelt je inzet uit
@@ -553,20 +553,20 @@
 553	Niets
 554	Verdubbelde hand
 555	Alles telt dubbel
-556	Inzet van 1 tot {0} slokken, bepaald door de host. De kaarten komen uit een schoen van {1} spellen van 52 kaarten, opnieuw geschud als er minder dan een kwart over is.
+556	Inzet van 1 tot {0} strafpunten, bepaald door de host. De kaarten komen uit een schoen van {1} spellen van 52 kaarten, opnieuw geschud als er minder dan een kwart over is.
 557	BLACKOUT (een unieke 3)
 558	(tijdelijke kracht)
 559	Boeren · aanval
 560	Vrouwen · verdediging (geldig in de ronde waarin je ze hebt)
 561	Heren · straf
 562	Azen · legendarisch
-563	slokken per hand
-564	slok per hand
+563	strafpunten per hand
+564	strafpunt per hand
 565	Verloren: je drinkt je inzet. Gewonnen: je deelt hem uit. Blackjack: je deelt het dubbele uit. Gelijkspel: niets.
 566	Dagelijkse uitdagingen
 567	Laden…
 568	🥤 Zonder alcohol: je speelt alleen met je echte munten ({0}). Je kiest je inzet elke ronde, vóór het delen.
-569	🍺 Versie met alcohol: we spelen om slokken. Wijzig dit in de Instellingen.
+569	🍺 Versie met alcohol: we spelen om strafpunten. Wijzig dit in de Instellingen.
 570	Inzet van elke speler
 571	Winst: ×2. Blackjack: ×2,5. Gelijkspel: terug. Verlies: je inzet is weg.
 572	Aantal rondes
@@ -579,7 +579,7 @@
 579	Klassiek blackjack
 580	Instellingen
 581	Standaardinzet (bepaald door de host)
-582	Maximale inzet: {0} slokken. 20 seconden bedenktijd per beurt.
+582	Maximale inzet: {0} strafpunten. 20 seconden bedenktijd per beurt.
 583	Solo · {0}
 584	Je speelt met je munten: {0}
 585	{0} {0|one:speler|other:spelers}
@@ -592,7 +592,7 @@
 592	Meest gespeeld
 593	Elke ronde een gekke regel. 26 regels om te ontdekken.
 594	2 tot 6 spelers
-595	Slokken
+595	Strafpunten
 596	Om te beginnen
 597	KLASSIEK
 598	Echt blackjack, aantal rondes naar keuze.
@@ -634,8 +634,8 @@
 635	Elke ronde een gekke regel
 636	Echt blackjack
 637	34 krachtkaarten
-638	slokken
-639	slok
+638	strafpunten
+639	strafpunt
 640	Modus
 641	Spelmodus
 642	1 regel per ronde
@@ -709,7 +709,7 @@
 710	Te gulzig
 711	Gewonnen verdubbelde handen
 712	Dorstig
-713	Gedronken slokken
+713	Gedronken strafpunten
 714	Gul
 715	Online feestbeest
 716	Online spellen
@@ -946,7 +946,7 @@
 947	Speel een BLACKOUT-spel
 948	Speel een PARTY-spel
 949	Speel een online spel
-950	Deel 10 slokken uit
+950	Deel 10 strafpunten uit
 951	Open een pack
 952	Win een verdubbelde hand
 953	Waag een gokje: ga 2 keer bust
@@ -976,7 +976,7 @@
 977	Hoe speel jij?
 978	Je kunt dit altijd wijzigen in de Instellingen.
 979	Met alcohol
-980	Het feestspel: je drinkt en deelt slokken uit. PARTY, BLACKOUT en Klassiek. Alleen voor volwassenen, drink met mate.
+980	Het feestspel: je drinkt en deelt strafpunten uit. PARTY, BLACKOUT en Klassiek. Alleen voor volwassenen, drink met mate.
 981	Zonder alcohol
 982	Blackjack om punten, voor iedereen: win punten, verlies ze, klim in het klassement zonder alcohol.
 983	+{0} levels tijdens het spel
@@ -1022,7 +1022,7 @@
 1023	Nog niemand geklasseerd
 1024	Speel een ronde om in het klassement te komen.
 1025	Het klassement is misschien niet actueel.
-1026	Gedronken slokken sinds het begin
+1026	Gedronken strafpunten sinds het begin
 1027	Met blackjack gewonnen munten, verliezen afgetrokken
 1028	· eindigt over {0}
 1029	Hand van {0} bekijken
@@ -1072,8 +1072,8 @@
 1073	punt
 1074	foto
 1075	gisteren
-1076	Verzonnen regels (vergeten = 3 slokken)
-1077	Gewoon blackjack, maar 34 kaarten hebben een kracht: 2 exemplaren van elk van de 17 speciale kaarten. De kracht hoort bij de speler die de kaart aan het einde van de ronde in zijn hand heeft. Speciale kaarten van de dealer hebben geen effect. Een straf = slokken die uit een kracht komen. Speciale kaarten vallen alleen bij de eerste 2 kaarten van de spelers, nooit bij het trekken en nooit bij de dealer. Je kunt niet tegelijk een Vrouw (verdediging) en een Boer (aanval) in dezelfde hand hebben.
+1076	Verzonnen regels (vergeten = 3 strafpunten)
+1077	Gewoon blackjack, maar 34 kaarten hebben een kracht: 2 exemplaren van elk van de 17 speciale kaarten. De kracht hoort bij de speler die de kaart aan het einde van de ronde in zijn hand heeft. Speciale kaarten van de dealer hebben geen effect. Een straf = strafpunten die uit een kracht komen. Speciale kaarten vallen alleen bij de eerste 2 kaarten van de spelers, nooit bij het trekken en nooit bij de dealer. Je kunt niet tegelijk een Vrouw (verdediging) en een Boer (aanval) in dezelfde hand hebben.
 1078	{0}, speciale kaart {1}
 1079	VIP-kaarten
 1080	VIP-objecten

@@ -4,10 +4,10 @@
 4	Pelaaja 2
 5	Pelaaja 3
 6	{0} {0|one:piste|other:pistettä}
-7	{0} {0|one:huikka|other:huikkaa}
+7	{0} {0|one:sakko|other:sakkoa}
 8	{0}{1} {1|one:piste|other:pistettä}
 9	Pelataan pisteistä: voitto +panoksesi, Blackjack +tuplasti, häviö −panoksesi. Paras pistemäärä voittaa pelin.
-10	Pelataan huikista: hävitessäsi juot panoksesi, voittaessasi jaat sen.
+10	Pelataan sakoista: hävitessäsi juot panoksesi, voittaessasi jaat sen.
 11	Pelin versio
 12	🍺 Alkoholin kanssa
 13	🥤 Ilman alkoholia
@@ -31,55 +31,55 @@
 31	Vain yksi kortti
 32	Jokainen pelaaja saa ottaa vain yhden lisäkortin.
 33	Maalitaulu
-34	Jos joku toinen pelaaja voittaa jakajan, maalitaulu juo 5 huikkaa.
+34	Jos joku toinen pelaaja voittaa jakajan, maalitaulu juo 5 sakkoa.
 35	Maalitaulu: {0}
 36	Tuplat tai ei mitään
 37	Jokaisen pelaajan on tuplattava panoksensa. Häviö: juo tuplasti. Voitto: jaa tuplasti.
 38	Peili
 39	Jokaisen pelaajan on toistettava edellisen pelaajan ensimmäinen siirto: Kortti tai Jää.
 40	Haaste
-41	Arvotun pelaajan on voitettava jakaja. Jos se ei onnistu: 10 huikkaa.
+41	Arvotun pelaajan on voitettava jakaja. Jos se ei onnistu: 10 sakkoa.
 42	Haastettu: {0}
 43	Kaksintaistelu
-44	Kaksi pelaajaa kohtaa. Voittaja keksii säännön, joka on voimassa pelin loppuun. Sen unohtaja: 3 huikkaa.
+44	Kaksi pelaajaa kohtaa. Voittaja keksii säännön, joka on voimassa pelin loppuun. Sen unohtaja: 3 sakkoa.
 45	Kaksintaistelu: {0} vastaan {1}
 46	Pöydän kuningas / kuningatar
-47	Kierroksen paras pelaaja on kuningas tai kuningatar: suojassa jaetuilta huikilta, ei rangaistuksilta. Valta kestää, kunnes tämä sääntö palaa.
+47	Kierroksen paras pelaaja on kuningas tai kuningatar: suojassa jaetuilta sakoilta, ei rangaistuksilta. Valta kestää, kunnes tämä sääntö palaa.
 48	Nykyinen kuningas/kuningatar: {0}
 49	Ryöstö
 50	Varkaat valitsevat uhrin, katsovat yhden sen korteista ja vaihtavat sen omaansa.
 51	Varkaat
 52	Varas
 53	Yllätys
-54	Arvotaan salainen luku väliltä 5–21. Kahden ensimmäisen korttisi tarkka summa: 8 huikkaa jaettavaksi. Pisteen päässä: 3.
+54	Arvotaan salainen luku väliltä 5–21. Kahden ensimmäisen korttisi tarkka summa: 8 sakkoa jaettavaksi. Pisteen päässä: 3.
 55	Naapuri
-56	Voitat: vasemmanpuoleinen naapurisi (seuraava pelaaja) juo 3 huikkaa. Häviät: juot 1 huikan. Tasapeli: ei mitään.
+56	Voitat: vasemmanpuoleinen naapurisi (seuraava pelaaja) juo 3 sakkoa. Häviät: juot 1 sakon. Tasapeli: ei mitään.
 57	Jokeri
 58	Kaksi pelaajaa saa Jokerin: kerran kierroksen aikana he voivat mitätöidä nostetun kortin.
 59	Jokerit: {0}
 60	Liitto
-61	Kaksi pelaajaa liittoutuu. Jos molemmat voittavat jakajan: kumpikin jakaa 4 huikkaa.
+61	Kaksi pelaajaa liittoutuu. Jos molemmat voittavat jakajan: kumpikin jakaa 4 sakkoa.
 62	Liitto: {0}
 63	Metsästäjä
-64	Metsästäjä valitsee kohteen. Metsästäjä voittaa: kohde juo 3 huikkaa. Metsästäjä häviää: hän itse juo 3 huikkaa.
+64	Metsästäjä valitsee kohteen. Metsästäjä voittaa: kohde juo 3 sakkoa. Metsästäjä häviää: hän itse juo 3 sakkoa.
 65	Metsästäjä: {0}
 66	Viimeinen toivo
-67	Valittu pelaaja voittaa: kaikki kierroksen aikana juodut huikat mitätöidään. Hän häviää: ne tuplataan.
+67	Valittu pelaaja voittaa: kaikki kierroksen aikana juodut sakot mitätöidään. Hän häviää: ne tuplataan.
 68	Viimeinen toivo: {0}
 69	Revanssi
-70	Jokainen pelaaja valitsee vastustajan. Tuloksia verrataan: häviäjä juo 3 huikkaa.
+70	Jokainen pelaaja valitsee vastustajan. Tuloksia verrataan: häviäjä juo 3 sakkoa.
 71	Piilopelaaja
 72	Piilopelaajan kortit ovat muille näkymättömiä. Veikatkaa hänen voittoaan tai häviötään. Oikein: 2 jaettavaksi. Väärin: 2 juotavaksi.
 73	Piilopelaaja: {0}
 74	Lähtölaskenta
 75	5 sekuntia aikaa valita Kortti tai Jää. Aika loppui: automaattisesti Jää.
 76	Kilpakumppani
-77	Paras summa ylittämättä 21:tä. Häviäjä juo 4 huikkaa. Tasapeli: ei mitään.
+77	Paras summa ylittämättä 21:tä. Häviäjä juo 4 sakkoa. Tasapeli: ei mitään.
 78	Kilpakumppanit: {0}
 79	Jakajan onni
 80	Jakaja saa ylimääräisen piilokortin, joka paljastetaan kierroksen lopussa ja lisätään hänen summaansa.
 81	Vastapäinen naapuri
-82	Pelaaja valitsee vastustajan. Vain kaksi ensimmäistä korttia lasketaan. Häviäjä juo 3 huikkaa.
+82	Pelaaja valitsee vastustajan. Vain kaksi ensimmäistä korttia lasketaan. Häviäjä juo 3 sakkoa.
 83	Valitsee vastustajan: {0}
 84	{0} ja {1} vaihtoivat kätensä.
 85	Jakajalla on Blackjack.
@@ -114,8 +114,8 @@
 114	Väärä veikkaus piilopelaajasta
 115	Kilpakumppani voitettu
 116	Vastapäinen naapuri
-117	Viimeinen toivo: huikat mitätöity
-118	Viimeinen toivo: huikat tuplattu
+117	Viimeinen toivo: sakot mitätöity
+118	Viimeinen toivo: sakot tuplattu
 119	Aika loppui: automaattinen päätös.
 120	Piilokortti
 121	BLACKOUT-kortti, arvo 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Tyhjennä
 162	Panos
-163	Panokset huikkina (isäntä päättää)
+163	Panokset sakkoina (isäntä päättää)
 164	Panoksesi kolikkoina · kierros {0}/{1}
 165	Asettakaa panokset
 166	Voitto: ×2 · Blackjack: ×2,5 · Tasapeli: palautus · Häviö: panos menetetty. Maksimipanos {0} kolikkoa.
@@ -197,62 +197,62 @@
 197	Napauta yhtä korteistasi vaihtaaksesi sen tähän.
 198	Käsi: {0}
 199	omat {0}
-200	oman huikkansa
+200	oman sakkonsa
 201	jakoi salaa {0}
 202	{0} jakaa salaa {1}
 203	Anna puhelin pelaajalle {0}. Muut eivät katso!
 204	Jaa salaa
 205	jakoi: {0}
 206	jakaa omat {0}…
-207	: kukaan ei voi saada huikkia.
+207	: kukaan ei voi saada sakkoja.
 208	{0} jäljellä
 209	Kaikki jaettu
-210	Yksi huikka vähemmän: {0}
-211	Yksi huikka lisää: {0}
+210	Yksi sakko vähemmän: {0}
+211	Yksi sakko lisää: {0}
 212	{0} jakaa {1}
 213	Vahvista jako
-214	{0} on kuningas/kuningatar: ei voi saada jaettuja huikkia.
-215	{0} on Rouvansa suojassa: ei voi saada jaettuja huikkia.
-216	Jaa voittamasi huikat
-217	Salaa saadut huikat
-218	Kukaan ei tiedä, kuka antoi huikat: jokainen näkee vain, montako sai.
-219	Jokainen näkee, kuka antaa huikkia.
-220	Huikkien jako
+214	{0} on kuningas/kuningatar: ei voi saada jaettuja sakkoja.
+215	{0} on Rouvansa suojassa: ei voi saada jaettuja sakkoja.
+216	Jaa voittamasi sakot
+217	Salaa saadut sakot
+218	Kukaan ei tiedä, kuka antoi sakot: jokainen näkee vain, montako sai.
+219	Jokainen näkee, kuka antaa sakkoja.
+220	Sakkojen jako
 221	Näkyvä
 222	Salainen
 223	Lähettäjä: {0}
 224	Haaste
-225	Jos voitat, valittu pelaaja juo 10 huikkaa.
+225	Jos voitat, valittu pelaaja juo 10 sakkoa.
 226	Myrkky
-227	Kävi miten kävi, valittu pelaaja juo 3 huikkaa.
+227	Kävi miten kävi, valittu pelaaja juo 3 sakkoa.
 228	Vampyyri
 229	Jos voitat, valittu pelaaja juo lisäksi panoksesi.
 230	Väijytys
-231	Jos voitat, jokainen kierroksen hävinnyt pelaaja juo 3 huikkaa lisää.
+231	Jos voitat, jokainen kierroksen hävinnyt pelaaja juo 3 sakkoa lisää.
 232	Rouva ♠
-233	Mitätöi hävityn panoksesi ja tämän kierroksen vähintään 10 huikan rangaistuksen.
+233	Mitätöi hävityn panoksesi ja tämän kierroksen vähintään 10 sakon rangaistuksen.
 234	Rouva ♥
-235	Vähentää 5 huikkaa kierroksen lopussa.
+235	Vähentää 5 sakkoa kierroksen lopussa.
 236	Rouva ♦
 237	Mitätöi hävityn panoksesi ja lähettää kierroksen ensimmäisen rangaistuksen takaisin lähettäjälle.
 238	Rouva ♣
-239	Mitätöi hävityn panoksesi ja kierroksen ensimmäisen rangaistuksen, sitten annat 5 huikkaa pelaajalle.
+239	Mitätöi hävityn panoksesi ja kierroksen ensimmäisen rangaistuksen, sitten annat 5 sakkoa pelaajalle.
 240	Kuningas ♠
-241	Häviössä: +10 huikkaa.
+241	Häviössä: +10 sakkoa.
 242	Kuningas ♥
-243	Tuplaa huikat, jotka sinun on juotava tällä kierroksella.
+243	Tuplaa sakot, jotka sinun on juotava tällä kierroksella.
 244	Kuningas ♦
-245	Häviössä valittu pelaaja juo 5 huikkaa.
+245	Häviössä valittu pelaaja juo 5 sakkoa.
 246	Kuningas ♣
-247	Häviössä: juot 10 huikkaa ja valittu pelaaja 5.
-248	Jos saat Blackjackin ja voitat, kaksi valittua pelaajaa juo kumpikin 10 huikkaa.
+247	Häviössä: juot 10 sakkoa ja valittu pelaaja 5.
+248	Jos saat Blackjackin ja voitat, kaksi valittua pelaajaa juo kumpikin 10 sakkoa.
 249	Ihme
-250	Jos voitat, et juo yhtään huikkaa tällä kierroksella.
+250	Jos voitat, et juo yhtään sakkoa tällä kierroksella.
 251	Taulun kuningas
-252	Jos voitat, valittu pelaaja juo 10 huikkaa seuraavassa häviössään.
+252	Jos voitat, valittu pelaaja juo 10 sakkoa seuraavassa häviössään.
 253	Kaaos
-254	Jos voitat, kaikki muut pelaajat juovat 5 huikkaa.
-255	Kirottu kortti, arvo 3. Jos häviät: 20 huikkaa.
+254	Jos voitat, kaikki muut pelaajat juovat 5 sakkoa.
+255	Kirottu kortti, arvo 3. Jos häviät: 20 sakkoa.
 256	Jätkä · hyökkäys
 257	Rouva · puolustus
 258	Kuningas · rangaistus
@@ -281,11 +281,11 @@
 281	Ässä ♠:n Blackjack ({0})
 282	Taulun kuningas ({0})
 283	{0}: hävitty panoksesi on mitätöity
-284	Ässä ♥ Ihme: ei huikkia tällä kierroksella
-285	Rouva ♥: 5 huikkaa vähennetty
-286	Kuningas ♥: huikat tuplattu
+284	Ässä ♥ Ihme: ei sakkoja tällä kierroksella
+285	Rouva ♥: 5 sakkoa vähennetty
+286	Kuningas ♥: sakot tuplattu
 287	Kirottu, Ässä ♦ ({0}): +10 seuraavassa häviössäsi
-288	10 huikan kirous
+288	10 sakon kirous
 289	× {0} pelaajaa
 290	valitsee kohteen ({0})…
 291	{0} pelaajaa
@@ -293,13 +293,13 @@
 293	Vahvista
 294	Käytettävät voimat
 295	Salainen luku:
-296	on nyt kuningas/kuningatar: suojassa jaetuilta huikilta, kunnes sääntö 13 palaa.
+296	on nyt kuningas/kuningatar: suojassa jaetuilta sakoilta, kunnes sääntö 13 palaa.
 297	{0} voittaa kaksintaistelun ja keksii säännön loppupeliksi.
 298	Esim.: kiellettyä sanoa ”kortti”
 299	Lisää
 300	Kaksintaistelu tasan: ei uutta sääntöä.
 301	tasoosi
-302	{0} on kuningas/kuningatar: suojassa jaetuilta huikilta. Rangaistukset pätevät.
+302	{0} on kuningas/kuningatar: suojassa jaetuilta sakoilta. Rangaistukset pätevät.
 303	Jakaja
 304	menee yli
 305	Tulokset
@@ -342,9 +342,9 @@
 342	Pelaajat pöydässä
 343	Sinun vuorosi varastaa.
 344	Joku
-345	{0} antoi sinulle {1} {1|one:huikan|other:huikkaa}
+345	{0} antoi sinulle {1} {1|one:sakon|other:sakkoa}
 346	Salainen jako
-347	Jaetut huikat
+347	Jaetut sakot
 348	Tavallinen
 349	Eeppinen
 350	Legendaarinen
@@ -500,15 +500,15 @@
 500	Takaisin valikkoon
 501	Kaikki säännöt ovat tulleet 2 kertaa.
 502	Janoisin
-503	juotu huikka
-504	juotua huikkaa
+503	juotu sakko
+504	juotua sakkoa
 505	Anteliain
-506	jaettu huikka
-507	jaettua huikkaa
+506	jaettu sakko
+507	jaettua sakkoa
 508	Yli-mestari
 509	Illan yhteenveto
 510	{0} kierrosta pelattu tilassa {1}.{2}
-511	Sijoitus (vähiten juotuja huikkia ensin)
+511	Sijoitus (vähiten juotuja sakkoja ensin)
 512	Juotu
 513	Jaettu
 514	Pelaa
@@ -523,7 +523,7 @@
 523	Jätkä, Rouva, Kuningas
 524	: 11, tai 1, jos 11 veisi yli 21:n. Käsi, jossa näkyy ”7/17”, voi yhä olla kumpaa tahansa.
 525	Kierroksen kulku
-526	Jokainen pelaaja panostaa huikkia.
+526	Jokainen pelaaja panostaa sakkoja.
 527	Jokainen saa 2 avointa korttia. Amerikkalaisissa säännöissä jakaja saa 2, joista toinen on piilossa. Ranskalaisissa hän saa vain yhden ja nostaa toisen pelaajien jälkeen.
 528	Jokainen pelaa vuorollaan. Päätösaikaa on 20 sekuntia, muuten pelaaja jää automaattisesti.
 529	Jakaja kääntää piilokorttinsa ja nostaa, kunnes summa on vähintään 17. 17:ssä tai yli hän lopettaa.
@@ -545,7 +545,7 @@
 545	: jakajan piilokortti, Blackjack-tarkistus, tuplaus millä tahansa 2 kortilla.
 546	: jakajalle vain yksi kortti alussa, tuplaus vain summalla 9, 10 tai 11.
 547	Isäntä valitsee pelin alussa.
-548	Huikat
+548	Sakot
 549	Häviö tai yli
 550	Juot panoksesi
 551	Jaat panoksesi
@@ -553,20 +553,20 @@
 553	Ei mitään
 554	Tuplattu käsi
 555	Kaikki lasketaan tuplana
-556	Panos 1–{0} huikkaa, isäntä päättää. Kortit tulevat kengästä, jossa on {1} 52 kortin pakkaa ja joka sekoitetaan uudelleen, kun jäljellä on alle neljännes.
+556	Panos 1–{0} sakkoa, isäntä päättää. Kortit tulevat kengästä, jossa on {1} 52 kortin pakkaa ja joka sekoitetaan uudelleen, kun jäljellä on alle neljännes.
 557	BLACKOUT (ainutlaatuinen 3)
 558	(väliaikainen voima)
 559	Jätkät · hyökkäys
 560	Rouvat · puolustus (voimassa kierroksella, jolla ne ovat sinulla)
 561	Kuninkaat · rangaistus
 562	Ässät · legendaariset
-563	huikkaa per käsi
-564	huikka per käsi
+563	sakkoa per käsi
+564	sakko per käsi
 565	Häviö: juot panoksesi. Voitto: jaat sen. Blackjack: jaat tuplasti. Tasapeli: ei mitään.
 566	Päivän haasteet
 567	Ladataan…
 568	🥤 Ilman alkoholia: pelaat yksin oikeilla kolikoillasi ({0}). Valitset panoksesi joka kierroksella ennen jakoa.
-569	🍺 Alkoholiversio: pelataan huikista. Vaihda Asetuksista.
+569	🍺 Alkoholiversio: pelataan sakoista. Vaihda Asetuksista.
 570	Jokaisen pelaajan panos
 571	Voitto: ×2. Blackjack: ×2,5. Tasapeli: palautus. Häviö: menetät panoksesi.
 572	Kierrosten määrä
@@ -579,7 +579,7 @@
 579	Klassinen blackjack
 580	Asetukset
 581	Oletuspanos (isäntä päättää)
-582	Maksimipanos: {0} huikkaa. 20 sekuntia päätösaikaa joka vuorolla.
+582	Maksimipanos: {0} sakkoa. 20 sekuntia päätösaikaa joka vuorolla.
 583	Yksin · {0}
 584	Pelaat kolikoillasi: {0}
 585	{0} {0|one:pelaaja|other:pelaajaa}
@@ -592,7 +592,7 @@
 592	Pelatuin
 593	Hullu sääntö joka kierroksella. 26 sääntöä löydettävänä.
 594	2–6 pelaajaa
-595	Huikat
+595	Sakot
 596	Aloittajille
 597	KLASSINEN
 598	Aito blackjack, kierroksia niin monta kuin haluat.
@@ -634,8 +634,8 @@
 635	Hullu sääntö joka kierroksella
 636	Aito blackjack
 637	34 voimakorttia
-638	huikkaa
-639	huikka
+638	sakkoa
+639	sakko
 640	Tila
 641	Pelitila
 642	1 sääntö kierrosta kohden
@@ -709,7 +709,7 @@
 710	Liian ahne
 711	Voitetut tuplatut kädet
 712	Janoinen
-713	Juodut huikat
+713	Juodut sakot
 714	Antelias
 715	Verkkobilettäjä
 716	Verkkopelit
@@ -946,7 +946,7 @@
 947	Pelaa BLACKOUT-peli
 948	Pelaa PARTY-peli
 949	Pelaa verkkopeli
-950	Jaa 10 huikkaa
+950	Jaa 10 sakkoa
 951	Avaa paketti
 952	Voita tuplattu käsi
 953	Kokeile onneasi: mene yli 2 kertaa
@@ -976,7 +976,7 @@
 977	Miten pelaat?
 978	Voit vaihtaa milloin tahansa Asetuksista.
 979	Alkoholin kanssa
-980	Juhlapeli: juodaan ja jaetaan huikkia. PARTY, BLACKOUT ja Klassinen. Vain aikuisille, juo kohtuudella.
+980	Juhlapeli: juodaan ja jaetaan sakkoja. PARTY, BLACKOUT ja Klassinen. Vain aikuisille, juo kohtuudella.
 981	Ilman alkoholia
 982	Pisteblackjack kaikille: voita pisteitä, häviä niitä, kiipeä alkoholittomalla tulostaululla.
 983	+{0} tasoa pelin aikana
@@ -1022,7 +1022,7 @@
 1023	Kukaan ei ole vielä tulostaululla
 1024	Pelaa kierros päästäksesi tulostaululle.
 1025	Tulostaulu ei ehkä ole ajan tasalla.
-1026	Juodut huikat alusta asti
+1026	Juodut sakot alusta asti
 1027	Blackjackissa voitetut kolikot, tappiot vähennettynä
 1028	· päättyy {0} päästä
 1029	Katso käsi: {0}
@@ -1072,8 +1072,8 @@
 1073	piste
 1074	kuva
 1075	eilen
-1076	Keksityt säännöt (unohdus = 3 huikkaa)
-1077	Tavallinen blackjack, mutta 34 kortilla on voima: 2 kappaletta kutakin 17 erikoiskorttia. Voima kuuluu pelaajalle, jolla kortti on kädessä kierroksen lopussa. Jakajan erikoiskorteilla ei ole vaikutusta. Rangaistus = voimasta tulevat huikat. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin, ei koskaan nostettaessa eikä jakajalle. Samassa kädessä ei voi olla Rouvaa (puolustus) ja Jätkää (hyökkäys).
+1076	Keksityt säännöt (unohdus = 3 sakkoa)
+1077	Tavallinen blackjack, mutta 34 kortilla on voima: 2 kappaletta kutakin 17 erikoiskorttia. Voima kuuluu pelaajalle, jolla kortti on kädessä kierroksen lopussa. Jakajan erikoiskorteilla ei ole vaikutusta. Rangaistus = voimasta tulevat sakot. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin, ei koskaan nostettaessa eikä jakajalle. Samassa kädessä ei voi olla Rouvaa (puolustus) ja Jätkää (hyökkäys).
 1078	{0}, erikoiskortti {1}
 1079	VIP-kortit
 1080	VIP-esineet

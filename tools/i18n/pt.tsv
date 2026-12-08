@@ -4,10 +4,10 @@
 4	Jogador 2
 5	Jogador 3
 6	{0} {0|one:ponto|other:pontos}
-7	{0} {0|one:gole|other:goles}
+7	{0} {0|one:castigo|other:castigos}
 8	{0}{1} {1|one:ponto|other:pontos}
 9	Joga-se a pontos: ganhas +a tua aposta, Blackjack +o dobro, perdes −a tua aposta. Ganha a partida a melhor pontuação.
-10	Joga-se a goles: se perderes bebes a tua aposta, se ganhares distribui-la.
+10	Joga-se a castigos: se perderes bebes a tua aposta, se ganhares distribui-la.
 11	Versão do jogo
 12	🍺 Com álcool
 13	🥤 Sem álcool
@@ -31,55 +31,55 @@
 31	Só uma carta
 32	Cada jogador só pode pedir uma carta extra.
 33	O alvo
-34	Se outro jogador vencer o croupier, o alvo bebe 5 goles.
+34	Se outro jogador vencer o croupier, o alvo bebe 5 castigos.
 35	Alvo: {0}
 36	Dobro ou nada
 37	Cada jogador é obrigado a dobrar a aposta. Perde: bebe o dobro. Ganha: distribui o dobro.
 38	Espelho
 39	Cada jogador tem de repetir a primeira ação do jogador anterior: Pedir ou Ficar.
 40	O desafio
-41	O jogador sorteado tem de vencer o croupier. Se falhar: 10 goles.
+41	O jogador sorteado tem de vencer o croupier. Se falhar: 10 castigos.
 42	Desafiado: {0}
 43	O duelo
-44	Dois jogadores enfrentam-se. O vencedor inventa uma regra que dura até ao fim da partida. Quem a esquecer: 3 goles.
+44	Dois jogadores enfrentam-se. O vencedor inventa uma regra que dura até ao fim da partida. Quem a esquecer: 3 castigos.
 45	Duelo: {0} contra {1}
 46	O rei / a rainha da mesa
-47	O melhor jogador da ronda torna-se rei ou rainha: imune aos goles distribuídos, não às penalizações. O reinado dura até esta regra voltar.
+47	O melhor jogador da ronda torna-se rei ou rainha: imune aos castigos distribuídos, não às penalizações. O reinado dura até esta regra voltar.
 48	Rei/Rainha atual: {0}
 49	O roubo
 50	Os ladrões escolhem uma vítima, olham para uma das cartas dela e trocam-na por uma das suas.
 51	Ladrões
 52	Ladrão
 53	A surpresa
-54	É sorteado um número secreto entre 5 e 21. Total exato das tuas duas primeiras cartas: 8 goles para distribuir. A um ponto: 3.
+54	É sorteado um número secreto entre 5 e 21. Total exato das tuas duas primeiras cartas: 8 castigos para distribuir. A um ponto: 3.
 55	O vizinho
-56	Ganhas: o teu vizinho da esquerda (o jogador seguinte) bebe 3 goles. Perdes: bebes 1 gole. Empate: nada.
+56	Ganhas: o teu vizinho da esquerda (o jogador seguinte) bebe 3 castigos. Perdes: bebes 1 castigo. Empate: nada.
 57	O joker
 58	Dois jogadores recebem um Joker: uma vez na ronda, podem anular uma carta pedida.
 59	Jokers: {0}
 60	O pacto
-61	Dois jogadores fazem equipa. Se os dois vencerem o croupier: 4 goles para distribuir cada um.
+61	Dois jogadores fazem equipa. Se os dois vencerem o croupier: 4 castigos para distribuir cada um.
 62	Pacto: {0}
 63	O caçador
-64	O caçador escolhe um alvo. Caçador ganha: o alvo bebe 3 goles. Caçador perde: bebe ele 3 goles.
+64	O caçador escolhe um alvo. Caçador ganha: o alvo bebe 3 castigos. Caçador perde: bebe ele 3 castigos.
 65	Caçador: {0}
 66	A última esperança
-67	O jogador designado ganha: todos os goles bebidos na ronda são anulados. Perde: são dobrados.
+67	O jogador designado ganha: todos os castigos bebidos na ronda são anulados. Perde: são dobrados.
 68	Última esperança: {0}
 69	A desforra
-70	Cada jogador escolhe um adversário. Comparam-se os resultados: quem perder bebe 3 goles.
+70	Cada jogador escolhe um adversário. Comparam-se os resultados: quem perder bebe 3 castigos.
 71	O jogador escondido
 72	As cartas do jogador escondido são invisíveis para os outros. Apostem na vitória ou na derrota dele. Aposta certa: 2 para distribuir. Errada: 2 para beber.
 73	Jogador escondido: {0}
 74	A contagem
 75	5 segundos para escolher Pedir ou Ficar. Tempo esgotado: Ficar automático.
 76	O rival
-77	Melhor pontuação sem passar de 21. Quem perder bebe 4 goles. Empate: nada.
+77	Melhor pontuação sem passar de 21. Quem perder bebe 4 castigos. Empate: nada.
 78	Rivais: {0}
 79	A sorte do croupier
 80	O croupier recebe uma carta escondida extra, revelada no fim da ronda e somada ao total dele.
 81	O vizinho da frente
-82	Um jogador escolhe um adversário. Só contam as duas primeiras cartas. Quem perder bebe 3 goles.
+82	Um jogador escolhe um adversário. Só contam as duas primeiras cartas. Quem perder bebe 3 castigos.
 83	Escolhe um adversário: {0}
 84	{0} e {1} trocaram de mão.
 85	O croupier tem Blackjack.
@@ -114,8 +114,8 @@
 114	Aposta errada no jogador escondido
 115	Rival vencido
 116	Vizinho da frente
-117	Última esperança: goles anulados
-118	Última esperança: goles dobrados
+117	Última esperança: castigos anulados
+118	Última esperança: castigos dobrados
 119	Tempo esgotado: decisão automática.
 120	Carta escondida
 121	Carta BLACKOUT, vale 3
@@ -160,7 +160,7 @@
 160	Tudo
 161	Apagar
 162	Aposta
-163	Apostas em goles (definidas pelo anfitrião)
+163	Apostas em castigos (definidas pelo anfitrião)
 164	A tua aposta em moedas · ronda {0}/{1}
 165	Façam as vossas apostas
 166	Ganhas: ×2 · Blackjack: ×2,5 · Empate: devolvida · Perdes: aposta perdida. Aposta máxima {0} moedas.
@@ -197,62 +197,62 @@
 197	Toca numa das tuas cartas para a trocar por esta.
 198	Mão de {0}
 199	os seus {0}
-200	o seu gole
+200	o seu castigo
 201	distribuiu {0} em segredo
 202	{0} distribui {1} em segredo
 203	Passa o telemóvel a {0}. Os outros não espreitam!
 204	Distribuir em segredo
 205	distribuiu: {0}
 206	distribui os seus {0}…
-207	: ninguém pode receber goles.
+207	: ninguém pode receber castigos.
 208	Faltam {0}
 209	Tudo distribuído
-210	Menos um gole para {0}
-211	Mais um gole para {0}
+210	Menos um castigo para {0}
+211	Mais um castigo para {0}
 212	{0} distribui {1}
 213	Confirmar a distribuição
-214	{0} é Rei/Rainha: não pode receber goles distribuídos.
-215	{0} está protegido pela Dama: não pode receber goles distribuídos.
-216	Distribuir os goles ganhos
-217	Goles recebidos em segredo
-218	Ninguém sabe quem lhe deu os goles: cada um só vê quantos recebeu.
-219	Cada um vê quem lhe dá os goles.
-220	Distribuição dos goles
+214	{0} é Rei/Rainha: não pode receber castigos distribuídos.
+215	{0} está protegido pela Dama: não pode receber castigos distribuídos.
+216	Distribuir os castigos ganhos
+217	Castigos recebidos em segredo
+218	Ninguém sabe quem lhe deu os castigos: cada um só vê quantos recebeu.
+219	Cada um vê quem lhe dá os castigos.
+220	Distribuição dos castigos
 221	Visível
 222	Secreta
 223	Recebido de {0}
 224	Desafio
-225	Se ganhares, um jogador escolhido bebe 10 goles.
+225	Se ganhares, um jogador escolhido bebe 10 castigos.
 226	Veneno
-227	Aconteça o que acontecer, um jogador escolhido bebe 3 goles.
+227	Aconteça o que acontecer, um jogador escolhido bebe 3 castigos.
 228	Vampiro
 229	Se ganhares, um jogador escolhido bebe também a tua aposta.
 230	Emboscada
-231	Se ganhares, cada jogador que perdeu a ronda bebe mais 3 goles.
+231	Se ganhares, cada jogador que perdeu a ronda bebe mais 3 castigos.
 232	Dama ♠
-233	Anula a tua aposta perdida e uma penalização de 10 goles ou mais recebida nesta ronda.
+233	Anula a tua aposta perdida e uma penalização de 10 castigos ou mais recebida nesta ronda.
 234	Dama ♥
-235	Tira 5 goles no fim da ronda.
+235	Tira 5 castigos no fim da ronda.
 236	Dama ♦
 237	Anula a tua aposta perdida e devolve a primeira penalização recebida nesta ronda a quem a enviou.
 238	Dama ♣
-239	Anula a tua aposta perdida e a primeira penalização recebida nesta ronda, e depois impões 5 goles a um jogador.
+239	Anula a tua aposta perdida e a primeira penalização recebida nesta ronda, e depois impões 5 castigos a um jogador.
 240	Rei ♠
-241	Em caso de derrota: +10 goles.
+241	Em caso de derrota: +10 castigos.
 242	Rei ♥
-243	Dobra os goles que tens de beber nesta ronda.
+243	Dobra os castigos que tens de beber nesta ronda.
 244	Rei ♦
-245	Em caso de derrota, um jogador escolhido bebe 5 goles.
+245	Em caso de derrota, um jogador escolhido bebe 5 castigos.
 246	Rei ♣
-247	Em caso de derrota: bebes 10 goles e um jogador escolhido bebe 5.
-248	Se fizeres Blackjack e ganhares, dois jogadores escolhidos bebem 10 goles cada.
+247	Em caso de derrota: bebes 10 castigos e um jogador escolhido bebe 5.
+248	Se fizeres Blackjack e ganhares, dois jogadores escolhidos bebem 10 castigos cada.
 249	Milagre
-250	Se ganhares, não bebes nenhum gole na ronda.
+250	Se ganhares, não bebes nenhum castigo na ronda.
 251	Rei do quadro
-252	Se ganhares, um jogador escolhido vai beber 10 goles na próxima derrota.
+252	Se ganhares, um jogador escolhido vai beber 10 castigos na próxima derrota.
 253	Caos
-254	Se ganhares, todos os outros jogadores bebem 5 goles.
-255	Carta amaldiçoada, vale 3. Se perderes: 20 goles.
+254	Se ganhares, todos os outros jogadores bebem 5 castigos.
+255	Carta amaldiçoada, vale 3. Se perderes: 20 castigos.
 256	Valete · ataque
 257	Dama · defesa
 258	Rei · castigo
@@ -281,9 +281,9 @@
 281	Blackjack do Ás ♠ de {0}
 282	Rei do quadro de {0}
 283	{0}: a tua aposta perdida foi anulada
-284	Ás ♥ Milagre: nenhum gole nesta ronda
-285	Dama ♥: 5 goles retirados
-286	Rei ♥: goles dobrados
+284	Ás ♥ Milagre: nenhum castigo nesta ronda
+285	Dama ♥: 5 castigos retirados
+286	Rei ♥: castigos dobrados
 287	Amaldiçoado pelo Ás ♦ de {0}: +10 na tua próxima derrota
 288	Maldição de 10
 289	× {0} jogadores
@@ -293,13 +293,13 @@
 293	Confirmar
 294	Poderes a usar
 295	Número secreto:
-296	torna-se Rei/Rainha: imune aos goles distribuídos até a regra 13 voltar.
+296	torna-se Rei/Rainha: imune aos castigos distribuídos até a regra 13 voltar.
 297	{0} ganha o duelo e inventa uma regra para o resto da partida.
 298	Ex.: proibido dizer «carta»
 299	Adicionar
 300	Duelo empatado: sem regra nova.
 301	para o teu nível
-302	{0} é Rei/Rainha: imune aos goles distribuídos. As penalizações aplicam-se.
+302	{0} é Rei/Rainha: imune aos castigos distribuídos. As penalizações aplicam-se.
 303	O croupier
 304	rebenta
 305	Resultados
@@ -342,9 +342,9 @@
 342	Jogadores na mesa
 343	É a tua vez de roubar.
 344	Alguém
-345	{0} deu-te {1} {1|one:gole|other:goles}
+345	{0} deu-te {1} {1|one:castigo|other:castigos}
 346	Distribuição secreta
-347	Goles distribuídos
+347	Castigos distribuídos
 348	Comum
 349	Épico
 350	Lendário
@@ -500,15 +500,15 @@
 500	Voltar ao menu
 501	Todas as regras já saíram 2 vezes.
 502	O mais sedento
-503	gole bebido
-504	goles bebidos
+503	castigo bebido
+504	castigos bebidos
 505	O mais generoso
-506	gole distribuído
-507	goles distribuídos
+506	castigo distribuído
+507	castigos distribuídos
 508	Campeão do rebentanço
 509	Balanço da noite
 510	{0} rondas jogadas no modo {1}.{2}
-511	Classificação (menos goles bebidos primeiro)
+511	Classificação (menos castigos bebidos primeiro)
 512	Bebidos
 513	Distrib.
 514	Jogar
@@ -523,7 +523,7 @@
 523	Valete, Dama, Rei
 524	: 11, ou 1 se com 11 passares de 21. Uma mão que mostra «7/17» ainda pode valer uma coisa ou outra.
 525	Como decorre uma ronda
-526	Cada jogador aposta goles.
+526	Cada jogador aposta castigos.
 527	Todos recebem 2 cartas viradas para cima. Com regras americanas, o croupier recebe 2, uma escondida. Com regras francesas, recebe só uma e pede a 2.ª depois dos jogadores.
 528	Cada jogador joga na sua vez. Tem 20 segundos para decidir; senão, fica automaticamente.
 529	O croupier vira a carta escondida e pede até ter pelo menos 17. Com 17 ou mais, para.
@@ -545,7 +545,7 @@
 545	: carta escondida do croupier, verificação do Blackjack, dobrar com quaisquer 2 cartas.
 546	: só uma carta para o croupier no início, dobrar só com um total de 9, 10 ou 11.
 547	O anfitrião escolhe ao lançar a partida.
-548	Os goles
+548	Os castigos
 549	Perdeu ou rebentou
 550	Bebes a tua aposta
 551	Distribuis a tua aposta
@@ -553,20 +553,20 @@
 553	Nada
 554	Mão dobrada
 555	Tudo conta a dobrar
-556	Aposta de 1 a {0} goles, definida pelo anfitrião. As cartas vêm de um sapato de {1} baralhos de 52 cartas, rebaralhado quando resta menos de um quarto.
+556	Aposta de 1 a {0} castigos, definida pelo anfitrião. As cartas vêm de um sapato de {1} baralhos de 52 cartas, rebaralhado quando resta menos de um quarto.
 557	BLACKOUT (um 3 único)
 558	(poder temporário)
 559	Valetes · ataque
 560	Damas · defesa (válidas na ronda em que as tens)
 561	Reis · castigo
 562	Ases · lendários
-563	goles por mão
-564	gole por mão
+563	castigos por mão
+564	castigo por mão
 565	Perdes: bebes a tua aposta. Ganhas: distribui-la. Blackjack: distribuis o dobro. Empate: nada.
 566	Desafios do dia
 567	A carregar…
 568	🥤 Sem álcool: jogas sozinho com as tuas moedas reais ({0}). Escolhes a aposta em cada ronda, antes da distribuição.
-569	🍺 Versão com álcool: joga-se a goles. Muda nas Definições.
+569	🍺 Versão com álcool: joga-se a castigos. Muda nas Definições.
 570	Aposta de cada jogador
 571	Ganhas: ×2. Blackjack: ×2,5. Empate: devolvida. Perdes: perdes a aposta.
 572	Número de rondas
@@ -579,7 +579,7 @@
 579	Blackjack clássico
 580	Definições
 581	Aposta por defeito (definida pelo anfitrião)
-582	Aposta máxima: {0} goles. 20 segundos para decidir em cada vez.
+582	Aposta máxima: {0} castigos. 20 segundos para decidir em cada vez.
 583	Solo · {0}
 584	Jogas com as tuas moedas: {0}
 585	{0} {0|one:jogador|other:jogadores}
@@ -592,7 +592,7 @@
 592	O mais jogado
 593	Uma regra maluca em cada ronda. 26 regras para descobrir.
 594	De 2 a 6 jogadores
-595	Goles
+595	Castigos
 596	Para começar
 597	CLÁSSICO
 598	O verdadeiro blackjack, com o número de rondas à escolha.
@@ -634,8 +634,8 @@
 635	Uma regra maluca por ronda
 636	O verdadeiro blackjack
 637	34 cartas com poderes
-638	goles
-639	gole
+638	castigos
+639	castigo
 640	Modo
 641	Modo de jogo
 642	1 regra por ronda
@@ -709,7 +709,7 @@
 710	Guloso demais
 711	Mãos dobradas ganhas
 712	Sedento
-713	Goles bebidos
+713	Castigos bebidos
 714	Generoso
 715	Festeiro online
 716	Partidas online
@@ -946,7 +946,7 @@
 947	Joga uma partida BLACKOUT
 948	Joga uma partida PARTY
 949	Joga uma partida online
-950	Distribui 10 goles
+950	Distribui 10 castigos
 951	Abre um pack
 952	Ganha uma mão dobrada
 953	Tenta a sorte: rebenta 2 vezes
@@ -976,7 +976,7 @@
 977	Como jogas?
 978	Podes mudar a qualquer momento nas Definições.
 979	Com álcool
-980	O jogo de festa: bebe-se e distribuem-se goles. PARTY, BLACKOUT e Clássico. Só para adultos, bebe com moderação.
+980	O jogo de festa: bebe-se e distribuem-se castigos. PARTY, BLACKOUT e Clássico. Só para adultos, bebe com moderação.
 981	Sem álcool
 982	O blackjack a pontos, para todos: ganha pontos, perde-os, sobe na classificação sem álcool.
 983	+{0} níveis durante a partida
@@ -1022,7 +1022,7 @@
 1023	Ainda ninguém está classificado
 1024	Joga uma ronda para apareceres na classificação.
 1025	A classificação pode não estar atualizada.
-1026	Goles bebidos desde o início
+1026	Castigos bebidos desde o início
 1027	Moedas ganhas no blackjack, descontadas as perdas
 1028	· termina em {0}
 1029	Ver a mão de {0}
@@ -1072,8 +1072,8 @@
 1073	ponto
 1074	foto
 1075	ontem
-1076	Regras inventadas (esquecer = 3 goles)
-1077	Blackjack normal, mas 34 cartas têm um poder: 2 exemplares de cada uma das 17 cartas especiais. O poder pertence ao jogador que tem a carta na mão no fim da ronda. As cartas especiais do croupier não têm efeito. Uma penalização = goles que vêm de um poder. As cartas especiais só saem nas 2 primeiras cartas dos jogadores, nunca ao pedir nem no croupier. Não se pode ter uma Dama (defesa) e um Valete (ataque) na mesma mão.
+1076	Regras inventadas (esquecer = 3 castigos)
+1077	Blackjack normal, mas 34 cartas têm um poder: 2 exemplares de cada uma das 17 cartas especiais. O poder pertence ao jogador que tem a carta na mão no fim da ronda. As cartas especiais do croupier não têm efeito. Uma penalização = castigos que vêm de um poder. As cartas especiais só saem nas 2 primeiras cartas dos jogadores, nunca ao pedir nem no croupier. Não se pode ter uma Dama (defesa) e um Valete (ataque) na mesma mão.
 1078	{0}, carta especial {1}
 1079	VIP Cartas
 1080	VIP Objetos

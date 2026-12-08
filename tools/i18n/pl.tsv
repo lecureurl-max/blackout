@@ -4,10 +4,10 @@
 4	Gracz 2
 5	Gracz 3
 6	{0} {0|one:punkt|few:punkty|many:punktów|other:punktu}
-7	{0} {0|one:łyk|few:łyki|many:łyków|other:łyka}
+7	{0} {0|one:minus|few:minusy|many:minusów|other:minusa}
 8	{0}{1} {1|one:punkt|few:punkty|many:punktów|other:punktu}
 9	Gramy o punkty: wygrana +twoja stawka, Blackjack +podwójnie, przegrana −twoja stawka. Wygrywa najlepszy wynik.
-10	Gramy o łyki: przegrasz, to pijesz swoją stawkę, wygrasz, to ją rozdajesz.
+10	Gramy o minusy: przegrasz, to pijesz swoją stawkę, wygrasz, to ją rozdajesz.
 11	Wersja gry
 12	🍺 Z alkoholem
 13	🥤 Bez alkoholu
@@ -31,55 +31,55 @@
 31	Tylko jedna karta
 32	Każdy gracz może dobrać tylko jedną dodatkową kartę.
 33	Cel
-34	Jeśli inny gracz pokona krupiera, cel pije 5 łyków.
+34	Jeśli inny gracz pokona krupiera, cel pije 5 minusów.
 35	Cel: {0}
 36	Podwójnie albo nic
 37	Każdy gracz musi podwoić stawkę. Przegrana: pije podwójnie. Wygrana: rozdaje podwójnie.
 38	Lustro
 39	Każdy gracz musi powtórzyć pierwszy ruch poprzedniego gracza: Dobierz albo Stój.
 40	Wyzwanie
-41	Wylosowany gracz musi pokonać krupiera. Jeśli mu się nie uda: 10 łyków.
+41	Wylosowany gracz musi pokonać krupiera. Jeśli mu się nie uda: 10 minusów.
 42	Wyzwany: {0}
 43	Pojedynek
-44	Dwóch graczy staje do pojedynku. Zwycięzca wymyśla zasadę obowiązującą do końca gry. Kto o niej zapomni: 3 łyki.
+44	Dwóch graczy staje do pojedynku. Zwycięzca wymyśla zasadę obowiązującą do końca gry. Kto o niej zapomni: 3 minusy.
 45	Pojedynek: {0} kontra {1}
 46	Król / królowa stołu
-47	Najlepszy gracz rundy zostaje królem lub królową: odporny na rozdane łyki, ale nie na kary. Panowanie trwa, dopóki ta zasada nie wróci.
+47	Najlepszy gracz rundy zostaje królem lub królową: odporny na rozdane minusy, ale nie na kary. Panowanie trwa, dopóki ta zasada nie wróci.
 48	Obecny król/królowa: {0}
 49	Kradzież
 50	Złodzieje wybierają ofiarę, oglądają jedną z jej kart i wymieniają ją na jedną ze swoich.
 51	Złodzieje
 52	Złodziej
 53	Niespodzianka
-54	Losowana jest tajna liczba od 5 do 21. Dokładna suma twoich dwóch pierwszych kart: 8 łyków do rozdania. O jeden punkt: 3.
+54	Losowana jest tajna liczba od 5 do 21. Dokładna suma twoich dwóch pierwszych kart: 8 minusów do rozdania. O jeden punkt: 3.
 55	Sąsiad
-56	Wygrywasz: twój sąsiad z lewej (następny gracz) pije 3 łyki. Przegrywasz: pijesz 1 łyk. Remis: nic.
+56	Wygrywasz: twój sąsiad z lewej (następny gracz) pije 3 minusy. Przegrywasz: pijesz 1 minus. Remis: nic.
 57	Joker
 58	Dwóch graczy dostaje Jokera: raz w rundzie mogą anulować dobraną kartę.
 59	Jokery: {0}
 60	Pakt
-61	Dwóch graczy łączy siły. Jeśli obaj pokonają krupiera: każdy rozdaje 4 łyki.
+61	Dwóch graczy łączy siły. Jeśli obaj pokonają krupiera: każdy rozdaje 4 minusy.
 62	Pakt: {0}
 63	Łowca
-64	Łowca wybiera cel. Łowca wygrywa: cel pije 3 łyki. Łowca przegrywa: sam pije 3 łyki.
+64	Łowca wybiera cel. Łowca wygrywa: cel pije 3 minusy. Łowca przegrywa: sam pije 3 minusy.
 65	Łowca: {0}
 66	Ostatnia nadzieja
-67	Wskazany gracz wygrywa: wszystkie łyki wypite w rundzie są anulowane. Przegrywa: są podwojone.
+67	Wskazany gracz wygrywa: wszystkie minusy wypite w rundzie są anulowane. Przegrywa: są podwojone.
 68	Ostatnia nadzieja: {0}
 69	Rewanż
-70	Każdy gracz wybiera przeciwnika. Porównuje się wyniki: przegrany pije 3 łyki.
+70	Każdy gracz wybiera przeciwnika. Porównuje się wyniki: przegrany pije 3 minusy.
 71	Ukryty gracz
 72	Karty ukrytego gracza są niewidoczne dla innych. Obstawcie jego wygraną albo przegraną. Dobry zakład: 2 do rozdania. Zły: 2 do wypicia.
 73	Ukryty gracz: {0}
 74	Odliczanie
 75	5 sekund na wybór Dobierz albo Stój. Czas minął: automatycznie Stój.
 76	Rywal
-77	Najlepszy wynik bez przekroczenia 21. Przegrany pije 4 łyki. Remis: nic.
+77	Najlepszy wynik bez przekroczenia 21. Przegrany pije 4 minusy. Remis: nic.
 78	Rywale: {0}
 79	Szczęście krupiera
 80	Krupier dostaje dodatkową zakrytą kartę, odkrywaną na końcu rundy i doliczaną do jego sumy.
 81	Sąsiad naprzeciwko
-82	Gracz wybiera przeciwnika. Liczą się tylko dwie pierwsze karty. Przegrany pije 3 łyki.
+82	Gracz wybiera przeciwnika. Liczą się tylko dwie pierwsze karty. Przegrany pije 3 minusy.
 83	Wybiera przeciwnika: {0}
 84	{0} i {1} wymienili się rękami.
 85	Krupier ma Blackjacka.
@@ -114,8 +114,8 @@
 114	Zły zakład na ukrytego gracza
 115	Rywal pokonany
 116	Sąsiad naprzeciwko
-117	Ostatnia nadzieja: łyki anulowane
-118	Ostatnia nadzieja: łyki podwojone
+117	Ostatnia nadzieja: minusy anulowane
+118	Ostatnia nadzieja: minusy podwojone
 119	Czas minął: decyzja automatyczna.
 120	Zakryta karta
 121	Karta BLACKOUT, warta 3
@@ -160,7 +160,7 @@
 160	Va banque
 161	Wyczyść
 162	Stawka
-163	Stawki w łykach (ustala gospodarz)
+163	Stawki w minusach (ustala gospodarz)
 164	Twoja stawka w monetach · runda {0}/{1}
 165	Obstawiajcie
 166	Wygrana: ×2 · Blackjack: ×2,5 · Remis: zwrot · Przegrana: stawka stracona. Maksymalna stawka {0} monet.
@@ -197,62 +197,62 @@
 197	Dotknij jednej ze swoich kart, żeby wymienić ją na tę.
 198	Ręka gracza {0}
 199	swoje {0}
-200	swój łyk
+200	swój minus
 201	rozdał(a) w tajemnicy {0}
 202	{0} rozdaje w tajemnicy {1}
 203	Podaj telefon graczowi {0}. Inni nie patrzą!
 204	Rozdaj w tajemnicy
 205	rozdał(a): {0}
 206	rozdaje swoje {0}…
-207	: nikt nie może dostać łyków.
+207	: nikt nie może dostać minusów.
 208	Zostało {0}
 209	Wszystko rozdane
-210	Jeden łyk mniej dla: {0}
-211	Jeden łyk więcej dla: {0}
+210	Jeden minus mniej dla: {0}
+211	Jeden minus więcej dla: {0}
 212	{0} rozdaje {1}
 213	Zatwierdź rozdanie
-214	{0} jest królem/królową: nie może dostać rozdanych łyków.
-215	{0} jest chroniony przez Damę: nie może dostać rozdanych łyków.
-216	Rozdaj wygrane łyki
-217	Łyki otrzymane w tajemnicy
-218	Nikt nie wie, kto dał mu łyki: każdy widzi tylko, ile ich dostał.
-219	Każdy widzi, kto daje mu łyki.
-220	Rozdawanie łyków
+214	{0} jest królem/królową: nie może dostać rozdanych minusów.
+215	{0} jest chroniony przez Damę: nie może dostać rozdanych minusów.
+216	Rozdaj wygrane minusy
+217	Minusy otrzymane w tajemnicy
+218	Nikt nie wie, kto dał mu minusy: każdy widzi tylko, ile ich dostał.
+219	Każdy widzi, kto daje mu minusy.
+220	Rozdawanie minusów
 221	Jawne
 222	Tajne
 223	Od: {0}
 224	Wyzwanie
-225	Jeśli wygrasz, wybrany gracz pije 10 łyków.
+225	Jeśli wygrasz, wybrany gracz pije 10 minusów.
 226	Trucizna
-227	Bez względu na wynik wybrany gracz pije 3 łyki.
+227	Bez względu na wynik wybrany gracz pije 3 minusy.
 228	Wampir
 229	Jeśli wygrasz, wybrany gracz pije dodatkowo twoją stawkę.
 230	Zasadzka
-231	Jeśli wygrasz, każdy gracz, który przegrał rundę, pije 3 łyki więcej.
+231	Jeśli wygrasz, każdy gracz, który przegrał rundę, pije 3 minusy więcej.
 232	Dama ♠
-233	Anuluje twoją przegraną stawkę i karę 10 łyków lub więcej otrzymaną w tej rundzie.
+233	Anuluje twoją przegraną stawkę i karę 10 minusów lub więcej otrzymaną w tej rundzie.
 234	Dama ♥
-235	Odejmuje 5 łyków na koniec rundy.
+235	Odejmuje 5 minusów na koniec rundy.
 236	Dama ♦
 237	Anuluje twoją przegraną stawkę i odsyła pierwszą karę z tej rundy do nadawcy.
 238	Dama ♣
-239	Anuluje twoją przegraną stawkę i pierwszą karę z tej rundy, a potem dajesz 5 łyków wybranemu graczowi.
+239	Anuluje twoją przegraną stawkę i pierwszą karę z tej rundy, a potem dajesz 5 minusów wybranemu graczowi.
 240	Król ♠
-241	Przy przegranej: +10 łyków.
+241	Przy przegranej: +10 minusów.
 242	Król ♥
-243	Podwaja łyki, które musisz wypić w tej rundzie.
+243	Podwaja minusy, które musisz wypić w tej rundzie.
 244	Król ♦
-245	Przy przegranej wybrany gracz pije 5 łyków.
+245	Przy przegranej wybrany gracz pije 5 minusów.
 246	Król ♣
-247	Przy przegranej: pijesz 10 łyków, a wybrany gracz 5.
-248	Jeśli masz Blackjacka i wygrasz, dwóch wybranych graczy pije po 10 łyków.
+247	Przy przegranej: pijesz 10 minusów, a wybrany gracz 5.
+248	Jeśli masz Blackjacka i wygrasz, dwóch wybranych graczy pije po 10 minusów.
 249	Cud
-250	Jeśli wygrasz, nie pijesz w tej rundzie ani łyka.
+250	Jeśli wygrasz, nie pijesz w tej rundzie ani minusa.
 251	Król tablicy
-252	Jeśli wygrasz, wybrany gracz wypije 10 łyków przy swojej następnej przegranej.
+252	Jeśli wygrasz, wybrany gracz wypije 10 minusów przy swojej następnej przegranej.
 253	Chaos
-254	Jeśli wygrasz, wszyscy pozostali gracze piją 5 łyków.
-255	Przeklęta karta, warta 3. Jeśli przegrasz: 20 łyków.
+254	Jeśli wygrasz, wszyscy pozostali gracze piją 5 minusów.
+255	Przeklęta karta, warta 3. Jeśli przegrasz: 20 minusów.
 256	Walet · atak
 257	Dama · obrona
 258	Król · kara
@@ -281,9 +281,9 @@
 281	Blackjack Asa ♠ gracza {0}
 282	Król tablicy gracza {0}
 283	{0}: twoja przegrana stawka anulowana
-284	As ♥ Cud: zero łyków w tej rundzie
-285	Dama ♥: 5 łyków mniej
-286	Król ♥: łyki podwojone
+284	As ♥ Cud: zero minusów w tej rundzie
+285	Dama ♥: 5 minusów mniej
+286	Król ♥: minusy podwojone
 287	Przeklęty przez Asa ♦ gracza {0}: +10 przy następnej przegranej
 288	Klątwa 10
 289	× {0} graczy
@@ -293,13 +293,13 @@
 293	Zatwierdź
 294	Moce do użycia
 295	Tajna liczba:
-296	zostaje królem/królową: odporny na rozdane łyki, dopóki nie wróci zasada 13.
+296	zostaje królem/królową: odporny na rozdane minusy, dopóki nie wróci zasada 13.
 297	{0} wygrywa pojedynek i wymyśla zasadę na resztę gry.
 298	Np.: nie wolno mówić „karta”
 299	Dodaj
 300	Pojedynek nierozstrzygnięty: brak nowej zasady.
 301	do twojego poziomu
-302	{0} jest królem/królową: odporny na rozdane łyki. Kary nadal obowiązują.
+302	{0} jest królem/królową: odporny na rozdane minusy. Kary nadal obowiązują.
 303	Krupier
 304	ma furę
 305	Wyniki
@@ -342,9 +342,9 @@
 342	Gracze przy stole
 343	Twoja kolej, żeby kraść.
 344	Ktoś
-345	{0} dał(a) ci {1} {1|one:łyk|few:łyki|many:łyków|other:łyka}
+345	{0} dał(a) ci {1} {1|one:minus|few:minusy|many:minusów|other:minusa}
 346	Tajne rozdanie
-347	Rozdane łyki
+347	Rozdane minusy
 348	Zwykły
 349	Epicki
 350	Legendarny
@@ -500,15 +500,15 @@
 500	Wróć do menu
 501	Wszystkie zasady wypadły już 2 razy.
 502	Największy pijak
-503	wypity łyk
-504	wypite łyki
+503	wypity minus
+504	wypite minusy
 505	Najhojniejszy
-506	rozdany łyk
-507	rozdane łyki
+506	rozdany minus
+507	rozdane minusy
 508	Mistrz fury
 509	Bilans wieczoru
 510	Rozegrane rundy w trybie {1}: {0}.{2}
-511	Ranking (najmniej wypitych łyków na górze)
+511	Ranking (najmniej wypitych minusów na górze)
 512	Wypite
 513	Rozdane
 514	Graj
@@ -523,7 +523,7 @@
 523	Walet, Dama, Król
 524	: 11 albo 1, jeśli 11 dałoby ponad 21. Ręka pokazana jako „7/17” może być warta jedno albo drugie.
 525	Przebieg rundy
-526	Każdy gracz stawia łyki.
+526	Każdy gracz stawia minusy.
 527	Każdy dostaje 2 odkryte karty. Według zasad amerykańskich krupier dostaje 2, w tym jedną zakrytą. Według zasad francuskich dostaje tylko jedną i dobiera 2. po graczach.
 528	Każdy gracz gra po kolei. Ma 20 sekund na decyzję, inaczej automatycznie staje.
 529	Krupier odkrywa zakrytą kartę i dobiera, aż ma co najmniej 17. Przy 17 lub więcej przestaje.
@@ -545,7 +545,7 @@
 545	: zakryta karta krupiera, sprawdzanie Blackjacka, podwajanie przy dowolnych 2 kartach.
 546	: tylko jedna karta dla krupiera na początku, podwajanie tylko przy sumie 9, 10 lub 11.
 547	Gospodarz wybiera przy starcie gry.
-548	Łyki
+548	Minusy
 549	Przegrana lub fura
 550	Pijesz swoją stawkę
 551	Rozdajesz swoją stawkę
@@ -553,20 +553,20 @@
 553	Nic
 554	Podwojona ręka
 555	Wszystko liczy się podwójnie
-556	Stawka od 1 do {0} łyków, ustala ją gospodarz. Karty pochodzą z sabotu {1} talii po 52 karty, tasowanego ponownie, gdy zostaje mniej niż ćwierć.
+556	Stawka od 1 do {0} minusów, ustala ją gospodarz. Karty pochodzą z sabotu {1} talii po 52 karty, tasowanego ponownie, gdy zostaje mniej niż ćwierć.
 557	BLACKOUT (wyjątkowa 3)
 558	(chwilowa moc)
 559	Walety · atak
 560	Damy · obrona (działają w rundzie, w której je masz)
 561	Królowie · kara
 562	Asy · legendarne
-563	łyki na rękę
-564	łyk na rękę
+563	minusy na rękę
+564	minus na rękę
 565	Przegrana: pijesz swoją stawkę. Wygrana: rozdajesz ją. Blackjack: rozdajesz podwójnie. Remis: nic.
 566	Wyzwania dnia
 567	Ładowanie…
 568	🥤 Bez alkoholu: grasz sam swoimi prawdziwymi monetami ({0}). Stawkę wybierasz w każdej rundzie, przed rozdaniem.
-569	🍺 Wersja z alkoholem: gramy o łyki. Zmień to w Ustawieniach.
+569	🍺 Wersja z alkoholem: gramy o minusy. Zmień to w Ustawieniach.
 570	Stawka każdego gracza
 571	Wygrana: ×2. Blackjack: ×2,5. Remis: zwrot. Przegrana: tracisz stawkę.
 572	Liczba rund
@@ -579,7 +579,7 @@
 579	Klasyczny blackjack
 580	Ustawienia
 581	Domyślna stawka (ustala gospodarz)
-582	Maksymalna stawka: {0} łyków. 20 sekund na decyzję w każdej turze.
+582	Maksymalna stawka: {0} minusów. 20 sekund na decyzję w każdej turze.
 583	Solo · {0}
 584	Grasz swoimi monetami: {0}
 585	{0} {0|one:gracz|few:graczy|many:graczy|other:gracza}
@@ -592,7 +592,7 @@
 592	Najczęściej grany
 593	Szalona zasada w każdej rundzie. 26 zasad do odkrycia.
 594	Od 2 do 6 graczy
-595	Łyki
+595	Minusy
 596	Na początek
 597	KLASYCZNY
 598	Prawdziwy blackjack, liczba rund do wyboru.
@@ -634,8 +634,8 @@
 635	Szalona zasada w każdej rundzie
 636	Prawdziwy blackjack
 637	34 karty z mocami
-638	łyki
-639	łyk
+638	minusy
+639	minus
 640	Tryb
 641	Tryb gry
 642	1 zasada na rundę
@@ -709,7 +709,7 @@
 710	Zbyt chciwy
 711	Wygrane podwojone ręce
 712	Spragniony
-713	Wypite łyki
+713	Wypite minusy
 714	Hojny
 715	Imprezowicz online
 716	Gry online
@@ -946,7 +946,7 @@
 947	Zagraj w BLACKOUT
 948	Zagraj w PARTY
 949	Zagraj grę online
-950	Rozdaj 10 łyków
+950	Rozdaj 10 minusów
 951	Otwórz pakiet
 952	Wygraj podwojoną rękę
 953	Kuś los: złap 2 fury
@@ -976,7 +976,7 @@
 977	Jak grasz?
 978	Możesz to zmienić w każdej chwili w Ustawieniach.
 979	Z alkoholem
-980	Gra imprezowa: pije się i rozdaje łyki. PARTY, BLACKOUT i Klasyczny. Tylko dla dorosłych, pij z umiarem.
+980	Gra imprezowa: pije się i rozdaje minusy. PARTY, BLACKOUT i Klasyczny. Tylko dla dorosłych, pij z umiarem.
 981	Bez alkoholu
 982	Blackjack na punkty, dla każdego: zdobywaj punkty, trać je, wspinaj się w rankingu bez alkoholu.
 983	+{0} poziomów w trakcie gry
@@ -1022,7 +1022,7 @@
 1023	Nikt jeszcze nie jest sklasyfikowany
 1024	Zagraj rundę, żeby pojawić się w rankingu.
 1025	Ranking może nie być aktualny.
-1026	Łyki wypite od początku
+1026	Minusy wypite od początku
 1027	Monety wygrane w blackjacku, po odjęciu strat
 1028	· koniec za {0}
 1029	Zobacz rękę gracza {0}
@@ -1072,8 +1072,8 @@
 1073	punkt
 1074	zdjęcie
 1075	wczoraj
-1076	Wymyślone zasady (zapomnienie = 3 łyki)
-1077	Zwykły blackjack, ale 34 karty mają moc: po 2 egzemplarze każdej z 17 kart specjalnych. Moc należy do gracza, który ma kartę w ręce na koniec rundy. Karty specjalne krupiera nie działają. Kara = łyki pochodzące z mocy. Karty specjalne trafiają tylko do 2 pierwszych kart graczy, nigdy przy dobieraniu ani do krupiera. Nie można mieć w jednej ręce Damy (obrona) i Waleta (atak).
+1076	Wymyślone zasady (zapomnienie = 3 minusy)
+1077	Zwykły blackjack, ale 34 karty mają moc: po 2 egzemplarze każdej z 17 kart specjalnych. Moc należy do gracza, który ma kartę w ręce na koniec rundy. Karty specjalne krupiera nie działają. Kara = minusy pochodzące z mocy. Karty specjalne trafiają tylko do 2 pierwszych kart graczy, nigdy przy dobieraniu ani do krupiera. Nie można mieć w jednej ręce Damy (obrona) i Waleta (atak).
 1078	{0}, karta specjalna {1}
 1079	VIP Karty
 1080	VIP Przedmioty

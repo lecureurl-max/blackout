@@ -4,10 +4,10 @@
 4	2. játékos
 5	3. játékos
 6	{0} pont
-7	{0} korty
+7	{0} büntetőpont
 8	{0}{1} pont
 9	Pontokra játszunk: nyerés +a téted, Blackjack +a dupla, vesztés −a téted. A legjobb pontszám nyer.
-10	Kortyokra játszunk: ha veszítesz, megiszod a tétedet, ha nyersz, kiosztod.
+10	Büntetőpontokra játszunk: ha veszítesz, megiszod a tétedet, ha nyersz, kiosztod.
 11	Játékverzió
 12	🍺 Alkohollal
 13	🥤 Alkohol nélkül
@@ -31,55 +31,55 @@
 31	Csak egy lap
 32	Minden játékos csak egy plusz lapot kérhet.
 33	A célpont
-34	Ha egy másik játékos legyőzi az osztót, a célpont iszik 5 kortyot.
+34	Ha egy másik játékos legyőzi az osztót, a célpont iszik 5 büntetőpontot.
 35	Célpont: {0}
 36	Dupla vagy semmi
 37	Minden játékos köteles duplázni a tétjét. Vesztés: duplát iszik. Nyerés: duplát oszt ki.
 38	Tükör
 39	Minden játékosnak meg kell ismételnie az előző játékos első lépését: Lap vagy Megállás.
 40	A kihívás
-41	A kisorsolt játékosnak le kell győznie az osztót. Ha nem sikerül: 10 korty.
+41	A kisorsolt játékosnak le kell győznie az osztót. Ha nem sikerül: 10 büntetőpont.
 42	Kihívott: {0}
 43	A párbaj
-44	Két játékos megmérkőzik. A győztes kitalál egy szabályt, ami a játék végéig él. Aki elfelejti: 3 korty.
+44	Két játékos megmérkőzik. A győztes kitalál egy szabályt, ami a játék végéig él. Aki elfelejti: 3 büntetőpont.
 45	Párbaj: {0} – {1}
 46	Az asztal királya / királynője
-47	A kör legjobb játékosa király vagy királynő lesz: védett a kiosztott kortyok ellen, a büntetések ellen nem. Uralkodása addig tart, amíg ez a szabály vissza nem tér.
+47	A kör legjobb játékosa király vagy királynő lesz: védett a kiosztott büntetőpontok ellen, a büntetések ellen nem. Uralkodása addig tart, amíg ez a szabály vissza nem tér.
 48	Jelenlegi király/királynő: {0}
 49	A lopás
 50	A tolvajok kiválasztanak egy áldozatot, megnézik az egyik lapját, és kicserélik a sajátjukra.
 51	Tolvajok
 52	Tolvaj
 53	A meglepetés
-54	Kisorsolnak egy titkos számot 5 és 21 között. Az első két lapod pontos összege: 8 korty kiosztásra. Egy pont eltérés: 3.
+54	Kisorsolnak egy titkos számot 5 és 21 között. Az első két lapod pontos összege: 8 büntetőpont kiosztásra. Egy pont eltérés: 3.
 55	A szomszéd
-56	Nyersz: a bal oldali szomszédod (a következő játékos) iszik 3 kortyot. Veszítesz: iszol 1 kortyot. Döntetlen: semmi.
+56	Nyersz: a bal oldali szomszédod (a következő játékos) iszik 3 büntetőpontot. Veszítesz: iszol 1 büntetőpontot. Döntetlen: semmi.
 57	A dzsóker
 58	Két játékos Dzsókert kap: körönként egyszer érvényteleníthetnek egy húzott lapot.
 59	Dzsókerek: {0}
 60	A paktum
-61	Két játékos szövetkezik. Ha mindketten legyőzik az osztót: fejenként 4 kortyot oszthatnak ki.
+61	Két játékos szövetkezik. Ha mindketten legyőzik az osztót: fejenként 4 büntetőpontot oszthatnak ki.
 62	Paktum: {0}
 63	A vadász
-64	A vadász kiválaszt egy célpontot. Ha a vadász nyer: a célpont iszik 3 kortyot. Ha veszít: ő iszik 3 kortyot.
+64	A vadász kiválaszt egy célpontot. Ha a vadász nyer: a célpont iszik 3 büntetőpontot. Ha veszít: ő iszik 3 büntetőpontot.
 65	Vadász: {0}
 66	Az utolsó remény
-67	A kijelölt játékos nyer: a körben megivott összes korty törlődik. Veszít: duplázódnak.
+67	A kijelölt játékos nyer: a körben megivott összes büntetőpont törlődik. Veszít: duplázódnak.
 68	Utolsó remény: {0}
 69	A visszavágó
-70	Minden játékos választ egy ellenfelet. Összevetik az eredményeket: a vesztes iszik 3 kortyot.
+70	Minden játékos választ egy ellenfelet. Összevetik az eredményeket: a vesztes iszik 3 büntetőpontot.
 71	A rejtett játékos
 72	A rejtett játékos lapjai a többiek számára láthatatlanok. Fogadjatok a győzelmére vagy a vereségére. Jó tipp: 2 kiosztásra. Rossz: 2 meginni.
 73	Rejtett játékos: {0}
 74	A visszaszámlálás
 75	5 másodperc, hogy válassz Lap vagy Megállás között. Lejárt az idő: automatikus Megállás.
 76	A rivális
-77	Legjobb pontszám 21 túllépése nélkül. A vesztes iszik 4 kortyot. Döntetlen: semmi.
+77	Legjobb pontszám 21 túllépése nélkül. A vesztes iszik 4 büntetőpontot. Döntetlen: semmi.
 78	Rivális: {0}
 79	Az osztó szerencséje
 80	Az osztó kap egy plusz rejtett lapot, amit a kör végén felfednek és hozzáadnak az összegéhez.
 81	A szemközti szomszéd
-82	Egy játékos választ egy ellenfelet. Csak az első két lap számít. A vesztes iszik 3 kortyot.
+82	Egy játékos választ egy ellenfelet. Csak az első két lap számít. A vesztes iszik 3 büntetőpontot.
 83	Ellenfelet választ: {0}
 84	{0} és {1} kezet cseréltek.
 85	Az osztónak Blackjackje van.
@@ -114,8 +114,8 @@
 114	Rossz tipp a rejtett játékosra
 115	Rivális legyőzve
 116	Szemközti szomszéd
-117	Utolsó remény: kortyok törölve
-118	Utolsó remény: kortyok duplázva
+117	Utolsó remény: büntetőpontok törölve
+118	Utolsó remény: büntetőpontok duplázva
 119	Lejárt az idő: automatikus döntés.
 120	Rejtett lap
 121	BLACKOUT lap, 3-at ér
@@ -160,7 +160,7 @@
 160	All-in
 161	Törlés
 162	Tét
-163	Tétek kortyban (a házigazda állítja be)
+163	Tétek büntetőpontban (a házigazda állítja be)
 164	A téted érmében · {0}/{1}. kör
 165	Tegyétek meg a téteket
 166	Nyerés: ×2 · Blackjack: ×2,5 · Döntetlen: visszajár · Vesztés: a tét elveszik. Maximális tét {0} érme.
@@ -197,62 +197,62 @@
 197	Koppints az egyik lapodra, hogy kicseréld erre.
 198	{0} keze
 199	a saját {0}
-200	a saját kortyát
+200	a saját büntetőpontját
 201	titokban kiosztott {0}
 202	{0} titokban kioszt: {1}
 203	Add a telefont neki: {0}. A többiek ne nézzenek!
 204	Kiosztás titokban
 205	kiosztott: {0}
 206	kiosztja a saját {0}…
-207	: senki nem kaphat kortyot.
+207	: senki nem kaphat büntetőpontot.
 208	Még {0}
 209	Minden kiosztva
-210	Eggyel kevesebb korty neki: {0}
-211	Eggyel több korty neki: {0}
+210	Eggyel kevesebb büntetőpont neki: {0}
+211	Eggyel több büntetőpont neki: {0}
 212	{0} kioszt: {1}
 213	Kiosztás megerősítése
-214	{0} király/királynő: nem kaphat kiosztott kortyot.
-215	{0}-t védi a Dámája: nem kaphat kiosztott kortyot.
-216	A nyert kortyok kiosztása
-217	Titokban kapott kortyok
-218	Senki sem tudja, ki adta neki a kortyokat: mindenki csak azt látja, mennyit kapott.
-219	Mindenki látja, ki ad neki kortyot.
-220	Kortyok kiosztása
+214	{0} király/királynő: nem kaphat kiosztott büntetőpontot.
+215	{0}-t védi a Dámája: nem kaphat kiosztott büntetőpontot.
+216	A nyert büntetőpontok kiosztása
+217	Titokban kapott büntetőpontok
+218	Senki sem tudja, ki adta neki a büntetőpontokat: mindenki csak azt látja, mennyit kapott.
+219	Mindenki látja, ki ad neki büntetőpontot.
+220	Büntetőpontok kiosztása
 221	Látható
 222	Titkos
 223	Tőle: {0}
 224	Kihívás
-225	Ha nyersz, egy kiválasztott játékos iszik 10 kortyot.
+225	Ha nyersz, egy kiválasztott játékos iszik 10 büntetőpontot.
 226	Méreg
-227	Bármi is lesz, egy kiválasztott játékos iszik 3 kortyot.
+227	Bármi is lesz, egy kiválasztott játékos iszik 3 büntetőpontot.
 228	Vámpír
 229	Ha nyersz, egy kiválasztott játékos a tétedet is megissza.
 230	Csapda
-231	Ha nyersz, minden játékos, aki elvesztette a kört, iszik még 3 kortyot.
+231	Ha nyersz, minden játékos, aki elvesztette a kört, iszik még 3 büntetőpontot.
 232	Dáma ♠
-233	Törli az elvesztett tétedet és egy ebben a körben kapott, legalább 10 kortyos büntetést.
+233	Törli az elvesztett tétedet és egy ebben a körben kapott, legalább 10 büntetőpontos büntetést.
 234	Dáma ♥
-235	A kör végén levon 5 kortyot.
+235	A kör végén levon 5 büntetőpontot.
 236	Dáma ♦
 237	Törli az elvesztett tétedet, és az első ebben a körben kapott büntetést visszaküldi a küldőjének.
 238	Dáma ♣
-239	Törli az elvesztett tétedet és az első ebben a körben kapott büntetést, aztán 5 kortyot adsz egy játékosnak.
+239	Törli az elvesztett tétedet és az első ebben a körben kapott büntetést, aztán 5 büntetőpontot adsz egy játékosnak.
 240	Király ♠
-241	Vereség esetén: +10 korty.
+241	Vereség esetén: +10 büntetőpont.
 242	Király ♥
-243	Megduplázza a kortyokat, amiket ebben a körben meg kell innod.
+243	Megduplázza a büntetőpontokat, amiket ebben a körben meg kell innod.
 244	Király ♦
-245	Vereség esetén egy kiválasztott játékos iszik 5 kortyot.
+245	Vereség esetén egy kiválasztott játékos iszik 5 büntetőpontot.
 246	Király ♣
-247	Vereség esetén: iszol 10 kortyot, és egy kiválasztott játékos 5-öt.
-248	Ha Blackjacked van és nyersz, két kiválasztott játékos iszik fejenként 10 kortyot.
+247	Vereség esetén: iszol 10 büntetőpontot, és egy kiválasztott játékos 5-öt.
+248	Ha Blackjacked van és nyersz, két kiválasztott játékos iszik fejenként 10 büntetőpontot.
 249	Csoda
-250	Ha nyersz, ebben a körben egy kortyot sem iszol.
+250	Ha nyersz, ebben a körben egy büntetőpontot sem iszol.
 251	A tabella királya
-252	Ha nyersz, egy kiválasztott játékos a következő vereségénél iszik 10 kortyot.
+252	Ha nyersz, egy kiválasztott játékos a következő vereségénél iszik 10 büntetőpontot.
 253	Káosz
-254	Ha nyersz, az összes többi játékos iszik 5 kortyot.
-255	Átkozott lap, 3-at ér. Ha veszítesz: 20 korty.
+254	Ha nyersz, az összes többi játékos iszik 5 büntetőpontot.
+255	Átkozott lap, 3-at ér. Ha veszítesz: 20 büntetőpont.
 256	Bubi · támadás
 257	Dáma · védekezés
 258	Király · büntetés
@@ -281,9 +281,9 @@
 281	{0} ♠ Ászának Blackjackje
 282	{0}: a tabella királya
 283	{0}: az elvesztett téted törölve
-284	♥ Ász Csoda: ebben a körben egy korty sem
-285	♥ Dáma: 5 korty levonva
-286	♥ Király: kortyok duplázva
+284	♥ Ász Csoda: ebben a körben egy büntetőpont sem
+285	♥ Dáma: 5 büntetőpont levonva
+286	♥ Király: büntetőpontok duplázva
 287	{0} ♦ Ásza megátkozott: +10 a következő vereségednél
 288	10-es átok
 289	× {0} játékos
@@ -293,13 +293,13 @@
 293	Megerősítés
 294	Felhasználható erők
 295	Titkos szám:
-296	király/királynő lesz: védett a kiosztott kortyok ellen, amíg a 13. szabály vissza nem tér.
+296	király/királynő lesz: védett a kiosztott büntetőpontok ellen, amíg a 13. szabály vissza nem tér.
 297	{0} megnyeri a párbajt, és kitalál egy szabályt a játék hátralevő részére.
 298	Pl.: tilos azt mondani, hogy „lap”
 299	Hozzáadás
 300	Döntetlen párbaj: nincs új szabály.
 301	a szintedhez
-302	{0} király/királynő: védett a kiosztott kortyok ellen. A büntetések érvényesek.
+302	{0} király/királynő: védett a kiosztott büntetőpontok ellen. A büntetések érvényesek.
 303	Az osztó
 304	besokall
 305	Eredmények
@@ -342,9 +342,9 @@
 342	Játékosok az asztalnál
 343	Te lopsz.
 344	Valaki
-345	{0} adott neked {1} kortyot
+345	{0} adott neked {1} büntetőpontot
 346	Titkos kiosztás
-347	Kiosztott kortyok
+347	Kiosztott büntetőpontok
 348	Gyakori
 349	Epikus
 350	Legendás
@@ -500,15 +500,15 @@
 500	Vissza a menübe
 501	Minden szabály kétszer kijött már.
 502	A legszomjasabb
-503	megivott korty
-504	megivott korty
+503	megivott büntetőpont
+504	megivott büntetőpont
 505	A legbőkezűbb
-506	kiosztott korty
-507	kiosztott korty
+506	kiosztott büntetőpont
+507	kiosztott büntetőpont
 508	A besokallás bajnoka
 509	Az este mérlege
 510	{0} kör {1} módban.{2}
-511	Rangsor (legkevesebb megivott korty elöl)
+511	Rangsor (legkevesebb megivott büntetőpont elöl)
 512	Megivott
 513	Kiosztott
 514	Játék
@@ -523,7 +523,7 @@
 523	Bubi, Dáma, Király
 524	: 11, vagy 1, ha a 11-gyel túllépnéd a 21-et. A „7/17”-ként mutatott kéz még bármelyiket érheti.
 525	Egy kör menete
-526	Minden játékos kortyokat tesz fel.
+526	Minden játékos büntetőpontokat tesz fel.
 527	Mindenki 2 nyitott lapot kap. Amerikai szabállyal az osztó 2-t kap, az egyik rejtett. Francia szabállyal csak egyet, és a 2.-at a játékosok után húzza.
 528	Mindenki sorban játszik. 20 másodperce van dönteni, különben automatikusan megáll.
 529	Az osztó felfordítja a rejtett lapját, és addig húz, amíg legalább 17-e nincs. 17-nél vagy többnél megáll.
@@ -545,7 +545,7 @@
 545	: az osztó rejtett lapja, Blackjack-ellenőrzés, duplázás bármely 2 lapra.
 546	: az elején csak egy lap az osztónak, duplázás csak 9, 10 vagy 11 összegnél.
 547	A házigazda választ a játék indításakor.
-548	A kortyok
+548	A büntetőpontok
 549	Vesztés vagy besokallás
 550	Megiszod a tétedet
 551	Kiosztod a tétedet
@@ -553,20 +553,20 @@
 553	Semmi
 554	Duplázott kéz
 555	Minden duplán számít
-556	Tét 1-től {0} kortyig, a házigazda állítja be. A lapok {1} darab 52 lapos pakliból álló sabotból jönnek, amit újrakevernek, ha kevesebb mint negyede marad.
+556	Tét 1-től {0} büntetőpontig, a házigazda állítja be. A lapok {1} darab 52 lapos pakliból álló sabotból jönnek, amit újrakevernek, ha kevesebb mint negyede marad.
 557	BLACKOUT (egy egyedi 3-as)
 558	(ideiglenes erő)
 559	Bubik · támadás
 560	Dámák · védekezés (abban a körben érvényesek, amikor nálad vannak)
 561	Királyok · büntetés
 562	Ászok · legendás
-563	korty kezenként
-564	korty kezenként
+563	büntetőpont kezenként
+564	büntetőpont kezenként
 565	Vesztés: megiszod a tétedet. Nyerés: kiosztod. Blackjack: a duplát osztod ki. Döntetlen: semmi.
 566	Napi kihívások
 567	Betöltés…
 568	🥤 Alkohol nélkül: egyedül játszol a valódi érméiddel ({0}). Minden körben osztás előtt választod a tétedet.
-569	🍺 Alkoholos változat: kortyokra játszunk. A Beállításokban módosíthatod.
+569	🍺 Alkoholos változat: büntetőpontokra játszunk. A Beállításokban módosíthatod.
 570	Minden játékos tétje
 571	Nyerés: ×2. Blackjack: ×2,5. Döntetlen: visszajár. Vesztés: elveszíted a tétedet.
 572	Körök száma
@@ -579,7 +579,7 @@
 579	Klasszikus blackjack
 580	Beállítások
 581	Alapértelmezett tét (a házigazda állítja be)
-582	Maximális tét: {0} korty. Minden körben 20 másodperc a döntésre.
+582	Maximális tét: {0} büntetőpont. Minden körben 20 másodperc a döntésre.
 583	Egyedül · {0}
 584	Az érméiddel játszol: {0}
 585	{0} játékos
@@ -592,7 +592,7 @@
 592	A legnépszerűbb
 593	Minden körben egy őrült szabály. 26 felfedezendő szabály.
 594	2–6 játékos
-595	Kortyok
+595	Büntetőpontok
 596	Kezdésnek
 597	KLASSZIKUS
 598	Az igazi blackjack, tetszőleges számú körrel.
@@ -634,8 +634,8 @@
 635	Körönként egy őrült szabály
 636	Az igazi blackjack
 637	34 erővel bíró lap
-638	korty
-639	korty
+638	büntetőpont
+639	büntetőpont
 640	Mód
 641	Játékmód
 642	1 szabály körönként
@@ -709,7 +709,7 @@
 710	Túl mohó
 711	Nyert duplázott kezek
 712	Szomjas
-713	Megivott kortyok
+713	Megivott büntetőpontok
 714	Bőkezű
 715	Online bulizós
 716	Online játékok
@@ -946,7 +946,7 @@
 947	Játssz egy BLACKOUT játékot
 948	Játssz egy PARTY játékot
 949	Játssz egy online játékot
-950	Ossz ki 10 kortyot
+950	Ossz ki 10 büntetőpontot
 951	Nyiss ki egy csomagot
 952	Nyerj egy duplázott kezet
 953	Tedd próbára a szerencséd: sokallj be kétszer
@@ -976,7 +976,7 @@
 977	Hogyan játszol?
 978	Bármikor módosíthatod a Beállításokban.
 979	Alkohollal
-980	A bulijáték: iszunk és kortyokat osztunk. PARTY, BLACKOUT és Klasszikus. Csak felnőtteknek, mértékkel igyál.
+980	A bulijáték: iszunk és büntetőpontokat osztunk. PARTY, BLACKOUT és Klasszikus. Csak felnőtteknek, mértékkel igyál.
 981	Alkohol nélkül
 982	Pontokra menő blackjack mindenkinek: nyerj pontokat, veszíts, mássz feljebb az alkohol nélküli rangsorban.
 983	+{0} szint a játék alatt
@@ -1022,7 +1022,7 @@
 1023	Még senki sincs a rangsorban
 1024	Játssz egy kört, hogy megjelenj a rangsorban.
 1025	A rangsor lehet, hogy nem friss.
-1026	Megivott kortyok a kezdetektől
+1026	Megivott büntetőpontok a kezdetektől
 1027	Blackjacken nyert érmék, a veszteségek levonásával
 1028	· vége: {0}
 1029	{0} kezének megnézése
@@ -1072,8 +1072,8 @@
 1073	pont
 1074	fotó
 1075	tegnap
-1076	Kitalált szabályok (felejtés = 3 korty)
-1077	Normál blackjack, de 34 lapnak ereje van: a 17 különleges lap mindegyikéből 2 példány. Az erő annak a játékosnak jár, akinél a kör végén a lap van. Az osztó különleges lapjainak nincs hatása. Büntetés = egy erőből származó kortyok. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek, húzáskor és az osztónál soha. Nem lehet egy kézben Dáma (védekezés) és Bubi (támadás).
+1076	Kitalált szabályok (felejtés = 3 büntetőpont)
+1077	Normál blackjack, de 34 lapnak ereje van: a 17 különleges lap mindegyikéből 2 példány. Az erő annak a játékosnak jár, akinél a kör végén a lap van. Az osztó különleges lapjainak nincs hatása. Büntetés = egy erőből származó büntetőpontok. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek, húzáskor és az osztónál soha. Nem lehet egy kézben Dáma (védekezés) és Bubi (támadás).
 1078	{0}, különleges lap: {1}
 1079	VIP Kártya
 1080	VIP Tárgy

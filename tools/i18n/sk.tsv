@@ -4,10 +4,10 @@
 4	Hráč 2
 5	Hráč 3
 6	{0} {0|one:bod|few:body|many:bodu|other:bodov}
-7	{0} {0|one:dúšok|few:dúšky|many:dúška|other:dúškov}
+7	{0} {0|one:mínus|few:mínusy|many:mínusu|other:mínusov}
 8	{0}{1} {1|one:bod|few:body|many:bodu|other:bodov}
 9	Hráme o body: výhra +tvoja stávka, Blackjack +dvojnásobok, prehra −tvoja stávka. Vyhráva najlepšie skóre.
-10	Hráme o dúšky: keď prehráš, vypiješ svoju stávku, keď vyhráš, rozdáš ju.
+10	Hráme o mínusy: keď prehráš, vypiješ svoju stávku, keď vyhráš, rozdáš ju.
 11	Verzia hry
 12	🍺 S alkoholom
 13	🥤 Bez alkoholu
@@ -31,55 +31,55 @@
 31	Len jedna karta
 32	Každý hráč si môže potiahnuť len jednu kartu navyše.
 33	Terč
-34	Keď iný hráč porazí krupiéra, terč vypije 5 dúškov.
+34	Keď iný hráč porazí krupiéra, terč vypije 5 mínusov.
 35	Terč: {0}
 36	Dvojnásobok alebo nič
 37	Každý hráč musí zdvojiť stávku. Prehra: pije dvojnásobok. Výhra: rozdáva dvojnásobok.
 38	Zrkadlo
 39	Každý hráč musí zopakovať prvý ťah predchádzajúceho hráča: Ťahať alebo Stáť.
 40	Výzva
-41	Vylosovaný hráč musí poraziť krupiéra. Ak sa mu to nepodarí: 10 dúškov.
+41	Vylosovaný hráč musí poraziť krupiéra. Ak sa mu to nepodarí: 10 mínusov.
 42	Vyzvaný: {0}
 43	Súboj
-44	Dvaja hráči sa stretnú. Víťaz vymyslí pravidlo, ktoré platí do konca hry. Kto ho zabudne: 3 dúšky.
+44	Dvaja hráči sa stretnú. Víťaz vymyslí pravidlo, ktoré platí do konca hry. Kto ho zabudne: 3 mínusy.
 45	Súboj: {0} proti {1}
 46	Kráľ / kráľovná stola
-47	Najlepší hráč kola sa stane kráľom alebo kráľovnou: imúnny voči rozdaným dúškom, nie voči trestom. Vláda trvá, kým sa toto pravidlo nevráti.
+47	Najlepší hráč kola sa stane kráľom alebo kráľovnou: imúnny voči rozdaným mínusom, nie voči trestom. Vláda trvá, kým sa toto pravidlo nevráti.
 48	Súčasný kráľ/kráľovná: {0}
 49	Krádež
 50	Zlodeji si vyberú obeť, pozrú sa na jednu z jej kariet a vymenia ju za jednu svoju.
 51	Zlodeji
 52	Zlodej
 53	Prekvapenie
-54	Losuje sa tajné číslo od 5 do 21. Presný súčet tvojich prvých dvoch kariet: 8 dúškov na rozdanie. O jeden bod vedľa: 3.
+54	Losuje sa tajné číslo od 5 do 21. Presný súčet tvojich prvých dvoch kariet: 8 mínusov na rozdanie. O jeden bod vedľa: 3.
 55	Sused
-56	Vyhráš: tvoj ľavý sused (ďalší hráč) vypije 3 dúšky. Prehráš: vypiješ 1 dúšok. Remíza: nič.
+56	Vyhráš: tvoj ľavý sused (ďalší hráč) vypije 3 mínusy. Prehráš: vypiješ 1 mínus. Remíza: nič.
 57	Žolík
 58	Dvaja hráči dostanú Žolíka: raz za kolo môžu zrušiť potiahnutú kartu.
 59	Žolíci: {0}
 60	Pakt
-61	Dvaja hráči vytvoria tím. Ak obaja porazia krupiéra: každý rozdá 4 dúšky.
+61	Dvaja hráči vytvoria tím. Ak obaja porazia krupiéra: každý rozdá 4 mínusy.
 62	Pakt: {0}
 63	Lovec
-64	Lovec si vyberie terč. Lovec vyhrá: terč vypije 3 dúšky. Lovec prehrá: sám vypije 3 dúšky.
+64	Lovec si vyberie terč. Lovec vyhrá: terč vypije 3 mínusy. Lovec prehrá: sám vypije 3 mínusy.
 65	Lovec: {0}
 66	Posledná nádej
-67	Vybraný hráč vyhrá: všetky dúšky vypité v kole sa rušia. Prehrá: zdvojnásobia sa.
+67	Vybraný hráč vyhrá: všetky mínusy vypité v kole sa rušia. Prehrá: zdvojnásobia sa.
 68	Posledná nádej: {0}
 69	Odveta
-70	Každý hráč si vyberie súpera. Porovnajú sa výsledky: porazený vypije 3 dúšky.
+70	Každý hráč si vyberie súpera. Porovnajú sa výsledky: porazený vypije 3 mínusy.
 71	Skrytý hráč
 72	Karty skrytého hráča sú pre ostatných neviditeľné. Stavte na jeho výhru alebo prehru. Dobrý tip: 2 na rozdanie. Zlý: 2 na vypitie.
 73	Skrytý hráč: {0}
 74	Odpočítavanie
 75	5 sekúnd na výber Ťahať alebo Stáť. Čas vypršal: automaticky Stáť.
 76	Rival
-77	Najlepšie skóre bez prekročenia 21. Porazený vypije 4 dúšky. Remíza: nič.
+77	Najlepšie skóre bez prekročenia 21. Porazený vypije 4 mínusy. Remíza: nič.
 78	Rivali: {0}
 79	Krupiérovo šťastie
 80	Krupiér dostane jednu skrytú kartu navyše, ktorá sa odkryje na konci kola a pripočíta sa k jeho súčtu.
 81	Sused oproti
-82	Hráč si vyberie súpera. Počítajú sa len prvé dve karty. Porazený vypije 3 dúšky.
+82	Hráč si vyberie súpera. Počítajú sa len prvé dve karty. Porazený vypije 3 mínusy.
 83	Vyberá súpera: {0}
 84	{0} a {1} si vymenili ruky.
 85	Krupiér má Blackjack.
@@ -114,8 +114,8 @@
 114	Zlý tip na skrytého hráča
 115	Rival porazený
 116	Sused oproti
-117	Posledná nádej: dúšky zrušené
-118	Posledná nádej: dúšky zdvojnásobené
+117	Posledná nádej: mínusy zrušené
+118	Posledná nádej: mínusy zdvojnásobené
 119	Čas vypršal: automatické rozhodnutie.
 120	Skrytá karta
 121	Karta BLACKOUT, má hodnotu 3
@@ -160,7 +160,7 @@
 160	Všetko
 161	Vymazať
 162	Stávka
-163	Stávky v dúškoch (určuje hostiteľ)
+163	Stávky v mínusoch (určuje hostiteľ)
 164	Tvoja stávka v minciach · kolo {0}/{1}
 165	Stavte si
 166	Výhra: ×2 · Blackjack: ×2,5 · Remíza: vrátené · Prehra: stávka prepadá. Maximálna stávka {0} mincí.
@@ -197,62 +197,62 @@
 197	Ťukni na jednu zo svojich kariet a vymeň ju za túto.
 198	Ruka hráča {0}
 199	svoje {0}
-200	svoj dúšok
+200	svoj mínus
 201	tajne rozdal {0}
 202	{0} tajne rozdáva {1}
 203	Podaj telefón hráčovi {0}. Ostatní sa nepozerajú!
 204	Rozdať tajne
 205	rozdal: {0}
 206	rozdáva svoje {0}…
-207	: nikto nemôže dostať dúšky.
+207	: nikto nemôže dostať mínusy.
 208	Zostáva {0}
 209	Všetko rozdané
-210	O dúšok menej pre: {0}
-211	O dúšok viac pre: {0}
+210	O mínus menej pre: {0}
+211	O mínus viac pre: {0}
 212	{0} rozdáva {1}
 213	Potvrdiť rozdanie
-214	{0} je kráľ/kráľovná: nemôže dostať rozdané dúšky.
-215	{0} je chránený Dámou: nemôže dostať rozdané dúšky.
-216	Rozdaj vyhrané dúšky
-217	Tajne prijaté dúšky
-218	Nikto nevie, kto mu dal dúšky: každý vidí len, koľko ich dostal.
-219	Každý vidí, kto mu dáva dúšky.
-220	Rozdávanie dúškov
+214	{0} je kráľ/kráľovná: nemôže dostať rozdané mínusy.
+215	{0} je chránený Dámou: nemôže dostať rozdané mínusy.
+216	Rozdaj vyhrané mínusy
+217	Tajne prijaté mínusy
+218	Nikto nevie, kto mu dal mínusy: každý vidí len, koľko ich dostal.
+219	Každý vidí, kto mu dáva mínusy.
+220	Rozdávanie mínusov
 221	Viditeľné
 222	Tajné
 223	Od: {0}
 224	Výzva
-225	Ak vyhráš, vybraný hráč vypije 10 dúškov.
+225	Ak vyhráš, vybraný hráč vypije 10 mínusov.
 226	Jed
-227	Nech to dopadne akokoľvek, vybraný hráč vypije 3 dúšky.
+227	Nech to dopadne akokoľvek, vybraný hráč vypije 3 mínusy.
 228	Upír
 229	Ak vyhráš, vybraný hráč vypije navyše tvoju stávku.
 230	Prepad
-231	Ak vyhráš, každý hráč, ktorý kolo prehral, vypije 3 dúšky navyše.
+231	Ak vyhráš, každý hráč, ktorý kolo prehral, vypije 3 mínusy navyše.
 232	Dáma ♠
-233	Zruší tvoju prehranú stávku a trest 10 a viac dúškov z tohto kola.
+233	Zruší tvoju prehranú stávku a trest 10 a viac mínusov z tohto kola.
 234	Dáma ♥
-235	Na konci kola odpočíta 5 dúškov.
+235	Na konci kola odpočíta 5 mínusov.
 236	Dáma ♦
 237	Zruší tvoju prehranú stávku a pošle prvý trest z tohto kola späť odosielateľovi.
 238	Dáma ♣
-239	Zruší tvoju prehranú stávku a prvý trest z tohto kola, potom dáš 5 dúškov jednému hráčovi.
+239	Zruší tvoju prehranú stávku a prvý trest z tohto kola, potom dáš 5 mínusov jednému hráčovi.
 240	Kráľ ♠
-241	Pri prehre: +10 dúškov.
+241	Pri prehre: +10 mínusov.
 242	Kráľ ♥
-243	Zdvojnásobí dúšky, ktoré musíš v tomto kole vypiť.
+243	Zdvojnásobí mínusy, ktoré musíš v tomto kole vypiť.
 244	Kráľ ♦
-245	Pri prehre vybraný hráč vypije 5 dúškov.
+245	Pri prehre vybraný hráč vypije 5 mínusov.
 246	Kráľ ♣
-247	Pri prehre: vypiješ 10 dúškov a vybraný hráč 5.
-248	Ak máš Blackjack a vyhráš, dvaja vybraní hráči vypijú po 10 dúškov.
+247	Pri prehre: vypiješ 10 mínusov a vybraný hráč 5.
+248	Ak máš Blackjack a vyhráš, dvaja vybraní hráči vypijú po 10 mínusov.
 249	Zázrak
-250	Ak vyhráš, v tomto kole nepiješ ani dúšok.
+250	Ak vyhráš, v tomto kole nepiješ ani mínus.
 251	Kráľ tabuľky
-252	Ak vyhráš, vybraný hráč vypije 10 dúškov pri svojej ďalšej prehre.
+252	Ak vyhráš, vybraný hráč vypije 10 mínusov pri svojej ďalšej prehre.
 253	Chaos
-254	Ak vyhráš, všetci ostatní hráči vypijú 5 dúškov.
-255	Prekliata karta, má hodnotu 3. Ak prehráš: 20 dúškov.
+254	Ak vyhráš, všetci ostatní hráči vypijú 5 mínusov.
+255	Prekliata karta, má hodnotu 3. Ak prehráš: 20 mínusov.
 256	Dolník · útok
 257	Dáma · obrana
 258	Kráľ · trest
@@ -281,9 +281,9 @@
 281	Blackjack Esa ♠ hráča {0}
 282	Kráľ tabuľky hráča {0}
 283	{0}: tvoja prehraná stávka je zrušená
-284	Eso ♥ Zázrak: v tomto kole žiadny dúšok
-285	Dáma ♥: odpočítaných 5 dúškov
-286	Kráľ ♥: dúšky zdvojnásobené
+284	Eso ♥ Zázrak: v tomto kole žiadny mínus
+285	Dáma ♥: odpočítaných 5 mínusov
+286	Kráľ ♥: mínusy zdvojnásobené
 287	Prekliaty Esom ♦ hráča {0}: +10 pri ďalšej prehre
 288	Kliatba 10
 289	× {0} hráčov
@@ -293,13 +293,13 @@
 293	Potvrdiť
 294	Sily na použitie
 295	Tajné číslo:
-296	sa stáva kráľom/kráľovnou: imúnny voči rozdaným dúškom, kým sa nevráti pravidlo 13.
+296	sa stáva kráľom/kráľovnou: imúnny voči rozdaným mínusom, kým sa nevráti pravidlo 13.
 297	{0} vyhráva súboj a vymýšľa pravidlo na zvyšok hry.
 298	Napr.: zakázané hovoriť „karta“
 299	Pridať
 300	Súboj nerozhodne: žiadne nové pravidlo.
 301	pre tvoju úroveň
-302	{0} je kráľ/kráľovná: imúnny voči rozdaným dúškom. Tresty platia.
+302	{0} je kráľ/kráľovná: imúnny voči rozdaným mínusom. Tresty platia.
 303	Krupiér
 304	prekročil
 305	Výsledky
@@ -342,9 +342,9 @@
 342	Hráči pri stole
 343	Si na rade s krádežou.
 344	Niekto
-345	{0} ti dal {1} {1|one:dúšok|few:dúšky|many:dúška|other:dúškov}
+345	{0} ti dal {1} {1|one:mínus|few:mínusy|many:mínusu|other:mínusov}
 346	Tajné rozdávanie
-347	Rozdané dúšky
+347	Rozdané mínusy
 348	Bežné
 349	Epické
 350	Legendárne
@@ -500,15 +500,15 @@
 500	Späť do menu
 501	Všetky pravidlá už padli 2-krát.
 502	Najväčší smäd
-503	vypitý dúšok
-504	vypité dúšky
+503	vypitý mínus
+504	vypité mínusy
 505	Najštedrejší
-506	rozdaný dúšok
-507	rozdané dúšky
+506	rozdaný mínus
+507	rozdané mínusy
 508	Šampión prekročenia
 509	Bilancia večera
 510	Odohrané kolá v režime {1}: {0}.{2}
-511	Poradie (najmenej vypitých dúškov hore)
+511	Poradie (najmenej vypitých mínusov hore)
 512	Vypité
 513	Rozdané
 514	Hrať
@@ -523,7 +523,7 @@
 523	Dolník, Dáma, Kráľ
 524	: 11, alebo 1, ak by 11 prekročilo 21. Ruka zobrazená ako „7/17“ môže ešte platiť tak aj tak.
 525	Priebeh kola
-526	Každý hráč stavia dúšky.
+526	Každý hráč stavia mínusy.
 527	Každý dostane 2 odkryté karty. Podľa amerických pravidiel dostane krupiér 2, jednu skrytú. Podľa francúzskych len jednu a druhú si potiahne po hráčoch.
 528	Každý hráč hrá, keď je na rade. Má 20 sekúnd na rozhodnutie, inak automaticky stojí.
 529	Krupiér otočí skrytú kartu a ťahá, kým nemá aspoň 17. Pri 17 a viac prestane.
@@ -545,7 +545,7 @@
 545	: skrytá karta krupiéra, kontrola Blackjacku, zdvojenie na ľubovoľné 2 karty.
 546	: len jedna karta pre krupiéra na začiatku, zdvojenie len pri súčte 9, 10 alebo 11.
 547	Hostiteľ vyberá pri spustení hry.
-548	Dúšky
+548	Mínusy
 549	Prehra alebo cez
 550	Vypiješ svoju stávku
 551	Rozdáš svoju stávku
@@ -553,20 +553,20 @@
 553	Nič
 554	Zdvojená ruka
 555	Všetko sa počíta dvakrát
-556	Stávka od 1 do {0} dúškov, určuje hostiteľ. Karty idú z boxu s {1} sadami po 52 kariet, znova zamiešaného, keď zostáva menej ako štvrtina.
+556	Stávka od 1 do {0} mínusov, určuje hostiteľ. Karty idú z boxu s {1} sadami po 52 kariet, znova zamiešaného, keď zostáva menej ako štvrtina.
 557	BLACKOUT (jedinečná 3)
 558	(dočasná sila)
 559	Dolníci · útok
 560	Dámy · obrana (platia v kole, keď ich máš)
 561	Králi · trest
 562	Esá · legendárne
-563	dúšky na ruku
-564	dúšok na ruku
+563	mínusy na ruku
+564	mínus na ruku
 565	Prehra: vypiješ svoju stávku. Výhra: rozdáš ju. Blackjack: rozdáš dvojnásobok. Remíza: nič.
 566	Denné výzvy
 567	Načítava sa…
 568	🥤 Bez alkoholu: hráš sám so svojimi skutočnými mincami ({0}). Stávku volíš v každom kole pred rozdaním.
-569	🍺 Verzia s alkoholom: hráme o dúšky. Zmeň to v Nastaveniach.
+569	🍺 Verzia s alkoholom: hráme o mínusy. Zmeň to v Nastaveniach.
 570	Stávka každého hráča
 571	Výhra: ×2. Blackjack: ×2,5. Remíza: vrátené. Prehra: prídeš o stávku.
 572	Počet kôl
@@ -579,7 +579,7 @@
 579	Klasický blackjack
 580	Nastavenia
 581	Predvolená stávka (určuje hostiteľ)
-582	Maximálna stávka: {0} dúškov. 20 sekúnd na rozhodnutie v každom ťahu.
+582	Maximálna stávka: {0} mínusov. 20 sekúnd na rozhodnutie v každom ťahu.
 583	Sólo · {0}
 584	Hráš so svojimi mincami: {0}
 585	{0} {0|one:hráč|few:hráči|many:hráča|other:hráčov}
@@ -592,7 +592,7 @@
 592	Najhranejší
 593	Šialené pravidlo každé kolo. 26 pravidiel na objavenie.
 594	2 až 6 hráčov
-595	Dúšky
+595	Mínusy
 596	Na začiatok
 597	KLASIKA
 598	Skutočný blackjack, počet kôl podľa chuti.
@@ -634,8 +634,8 @@
 635	Šialené pravidlo každé kolo
 636	Skutočný blackjack
 637	34 kariet so silami
-638	dúšky
-639	dúšok
+638	mínusy
+639	mínus
 640	Režim
 641	Herný režim
 642	1 pravidlo na kolo
@@ -709,7 +709,7 @@
 710	Príliš chamtivý
 711	Vyhrané zdvojené ruky
 712	Smädný
-713	Vypité dúšky
+713	Vypité mínusy
 714	Štedrý
 715	Online žúrovač
 716	Online hry
@@ -946,7 +946,7 @@
 947	Odohraj hru BLACKOUT
 948	Odohraj hru PARTY
 949	Odohraj online hru
-950	Rozdaj 10 dúškov
+950	Rozdaj 10 mínusov
 951	Otvor balíček
 952	Vyhraj zdvojenú ruku
 953	Pokúšaj šťastie: prekroč 2-krát
@@ -976,7 +976,7 @@
 977	Ako hráš?
 978	Kedykoľvek to môžeš zmeniť v Nastaveniach.
 979	S alkoholom
-980	Párty hra: pije sa a rozdávajú sa dúšky. PARTY, BLACKOUT a Klasika. Len pre dospelých, pi s mierou.
+980	Párty hra: pije sa a rozdávajú sa mínusy. PARTY, BLACKOUT a Klasika. Len pre dospelých, pi s mierou.
 981	Bez alkoholu
 982	Blackjack o body pre každého: vyhrávaj body, prehrávaj ich, šplhaj v rebríčku bez alkoholu.
 983	+{0} úrovní počas hry
@@ -1022,7 +1022,7 @@
 1023	Zatiaľ nikto nie je zaradený
 1024	Odohraj kolo a objavíš sa v rebríčku.
 1025	Rebríček nemusí byť aktuálny.
-1026	Dúšky vypité od začiatku
+1026	Mínusy vypité od začiatku
 1027	Mince vyhrané v blackjacku, po odpočítaní strát
 1028	· koniec o {0}
 1029	Zobraziť ruku hráča {0}
@@ -1072,8 +1072,8 @@
 1073	bod
 1074	fotka
 1075	včera
-1076	Vymyslené pravidlá (zabudnutie = 3 dúšky)
-1077	Normálny blackjack, ale 34 kariet má silu: po 2 kusy z každej zo 17 špeciálnych kariet. Sila patrí hráčovi, ktorý má kartu v ruke na konci kola. Špeciálne karty krupiéra nemajú účinok. Trest = dúšky, ktoré pochádzajú zo sily. Špeciálne karty padajú len medzi prvé 2 karty hráčov, nikdy pri ťahaní ani krupiérovi. V jednej ruke nemožno mať Dámu (obrana) a Dolníka (útok).
+1076	Vymyslené pravidlá (zabudnutie = 3 mínusy)
+1077	Normálny blackjack, ale 34 kariet má silu: po 2 kusy z každej zo 17 špeciálnych kariet. Sila patrí hráčovi, ktorý má kartu v ruke na konci kola. Špeciálne karty krupiéra nemajú účinok. Trest = mínusy, ktoré pochádzajú zo sily. Špeciálne karty padajú len medzi prvé 2 karty hráčov, nikdy pri ťahaní ani krupiérovi. V jednej ruke nemožno mať Dámu (obrana) a Dolníka (útok).
 1078	{0}, špeciálna karta {1}
 1079	VIP Karty
 1080	VIP Predmety

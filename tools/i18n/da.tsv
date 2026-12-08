@@ -4,10 +4,10 @@
 4	Spiller 2
 5	Spiller 3
 6	{0} {0|one:point|other:point}
-7	{0} {0|one:slurk|other:slurke}
+7	{0} {0|one:bøde|other:bøder}
 8	{0}{1} point
 9	Vi spiller om point: sejr +din indsats, Blackjack +det dobbelte, tab −din indsats. Den bedste score vinder spillet.
-10	Vi spiller om slurke: taber du, drikker du din indsats, vinder du, deler du den ud.
+10	Vi spiller om bøder: taber du, drikker du din indsats, vinder du, deler du den ud.
 11	Spilversion
 12	🍺 Med alkohol
 13	🥤 Uden alkohol
@@ -31,55 +31,55 @@
 31	Kun ét kort
 32	Hver spiller må kun tage ét ekstra kort.
 33	Målet
-34	Hvis en anden spiller slår dealeren, drikker målet 5 slurke.
+34	Hvis en anden spiller slår dealeren, drikker målet 5 bøder.
 35	Mål: {0}
 36	Dobbelt eller intet
 37	Alle spillere skal doble deres indsats. Tab: drik det dobbelte. Sejr: del det dobbelte ud.
 38	Spejl
 39	Hver spiller skal gentage den forrige spillers første træk: Kort eller Stå.
 40	Udfordringen
-41	Den udtrukne spiller skal slå dealeren. Lykkes det ikke: 10 slurke.
+41	Den udtrukne spiller skal slå dealeren. Lykkes det ikke: 10 bøder.
 42	Udfordret: {0}
 43	Duellen
-44	To spillere mødes. Vinderen finder på en regel, der gælder resten af spillet. Glemmer man den: 3 slurke.
+44	To spillere mødes. Vinderen finder på en regel, der gælder resten af spillet. Glemmer man den: 3 bøder.
 45	Duel: {0} mod {1}
 46	Kongen / dronningen ved bordet
-47	Rundens bedste spiller bliver konge eller dronning: immun over for uddelte slurke, men ikke over for straffe. Styret varer, til denne regel kommer igen.
+47	Rundens bedste spiller bliver konge eller dronning: immun over for uddelte bøder, men ikke over for straffe. Styret varer, til denne regel kommer igen.
 48	Nuværende konge/dronning: {0}
 49	Tyveriet
 50	Tyvene vælger et offer, kigger på et af offerets kort og bytter det med et af deres egne.
 51	Tyve
 52	Tyv
 53	Overraskelsen
-54	Et hemmeligt tal mellem 5 og 21 trækkes. Præcis sum af dine to første kort: 8 slurke at dele ud. Ét point fra: 3.
+54	Et hemmeligt tal mellem 5 og 21 trækkes. Præcis sum af dine to første kort: 8 bøder at dele ud. Ét point fra: 3.
 55	Naboen
-56	Du vinder: din venstre nabo (næste spiller) drikker 3 slurke. Du taber: du drikker 1 slurk. Uafgjort: intet.
+56	Du vinder: din venstre nabo (næste spiller) drikker 3 bøder. Du taber: du drikker 1 bøde. Uafgjort: intet.
 57	Jokeren
 58	To spillere får en Joker: én gang i runden kan de annullere et trukket kort.
 59	Jokere: {0}
 60	Pagten
-61	To spillere slår sig sammen. Slår begge dealeren: 4 slurke hver at dele ud.
+61	To spillere slår sig sammen. Slår begge dealeren: 4 bøder hver at dele ud.
 62	Pagt: {0}
 63	Jægeren
-64	Jægeren vælger et mål. Jægeren vinder: målet drikker 3 slurke. Jægeren taber: jægeren drikker 3 slurke.
+64	Jægeren vælger et mål. Jægeren vinder: målet drikker 3 bøder. Jægeren taber: jægeren drikker 3 bøder.
 65	Jæger: {0}
 66	Det sidste håb
-67	Den valgte spiller vinder: alle slurke drukket i runden annulleres. Taber: de fordobles.
+67	Den valgte spiller vinder: alle bøder drukket i runden annulleres. Taber: de fordobles.
 68	Sidste håb: {0}
 69	Revanchen
-70	Hver spiller vælger en modstander. Resultaterne sammenlignes: taberen drikker 3 slurke.
+70	Hver spiller vælger en modstander. Resultaterne sammenlignes: taberen drikker 3 bøder.
 71	Den skjulte spiller
 72	Den skjulte spillers kort er usynlige for de andre. Sats på, om vedkommende vinder eller taber. Rigtigt: 2 at dele ud. Forkert: 2 at drikke.
 73	Skjult spiller: {0}
 74	Nedtællingen
 75	5 sekunder til at vælge Kort eller Stå. Tiden er gået: automatisk Stå.
 76	Rivalen
-77	Bedste sum uden at gå over 21. Taberen drikker 4 slurke. Uafgjort: intet.
+77	Bedste sum uden at gå over 21. Taberen drikker 4 bøder. Uafgjort: intet.
 78	Rivaler: {0}
 79	Dealerens held
 80	Dealeren får et ekstra skjult kort, der vises i slutningen af runden og lægges til summen.
 81	Genboen
-82	En spiller vælger en modstander. Kun de to første kort tæller. Taberen drikker 3 slurke.
+82	En spiller vælger en modstander. Kun de to første kort tæller. Taberen drikker 3 bøder.
 83	Vælger en modstander: {0}
 84	{0} og {1} har byttet hænder.
 85	Dealeren har Blackjack.
@@ -114,8 +114,8 @@
 114	Forkert bet på den skjulte spiller
 115	Rivalen slået
 116	Genbo
-117	Sidste håb: slurke annulleret
-118	Sidste håb: slurke fordoblet
+117	Sidste håb: bøder annulleret
+118	Sidste håb: bøder fordoblet
 119	Tiden er gået: automatisk valg.
 120	Skjult kort
 121	BLACKOUT-kort, tæller 3
@@ -160,7 +160,7 @@
 160	All-in
 161	Ryd
 162	Indsats
-163	Indsatser i slurke (bestemt af værten)
+163	Indsatser i bøder (bestemt af værten)
 164	Din indsats i mønter · runde {0}/{1}
 165	Placer jeres indsatser
 166	Sejr: ×2 · Blackjack: ×2,5 · Uafgjort: tilbage · Tab: indsatsen tabt. Maks. indsats {0} mønter.
@@ -197,62 +197,62 @@
 197	Tryk på et af dine kort for at bytte det med dette.
 198	{0}s hånd
 199	sine {0}
-200	sin slurk
+200	sin bøde
 201	delte i hemmelighed {0} ud
 202	{0} deler i hemmelighed {1} ud
 203	Giv mobilen til {0}. De andre kigger ikke!
 204	Del ud i hemmelighed
 205	delte ud: {0}
 206	deler sine {0} ud…
-207	: ingen kan få slurke.
+207	: ingen kan få bøder.
 208	{0} tilbage
 209	Alt er delt ud
-210	Én slurk mindre til {0}
-211	Én slurk mere til {0}
+210	Én bøde mindre til {0}
+211	Én bøde mere til {0}
 212	{0} deler {1} ud
 213	Bekræft uddelingen
-214	{0} er konge/dronning: kan ikke få uddelte slurke.
-215	{0} er beskyttet af sin Dame: kan ikke få uddelte slurke.
-216	Del de vundne slurke ud
-217	Slurke modtaget i hemmelighed
-218	Ingen ved, hvem der gav dem slurkene: alle ser kun, hvor mange de fik.
-219	Alle ser, hvem der giver dem slurke.
-220	Uddeling af slurke
+214	{0} er konge/dronning: kan ikke få uddelte bøder.
+215	{0} er beskyttet af sin Dame: kan ikke få uddelte bøder.
+216	Del de vundne bøder ud
+217	Bøder modtaget i hemmelighed
+218	Ingen ved, hvem der gav dem bøderne: alle ser kun, hvor mange de fik.
+219	Alle ser, hvem der giver dem bøder.
+220	Uddeling af bøder
 221	Synlig
 222	Hemmelig
 223	Fra {0}
 224	Udfordring
-225	Hvis du vinder, drikker en valgt spiller 10 slurke.
+225	Hvis du vinder, drikker en valgt spiller 10 bøder.
 226	Gift
-227	Uanset udfaldet drikker en valgt spiller 3 slurke.
+227	Uanset udfaldet drikker en valgt spiller 3 bøder.
 228	Vampyr
 229	Hvis du vinder, drikker en valgt spiller også din indsats.
 230	Baghold
-231	Hvis du vinder, drikker hver spiller, der tabte runden, 3 slurke ekstra.
+231	Hvis du vinder, drikker hver spiller, der tabte runden, 3 bøder ekstra.
 232	Dame ♠
-233	Annullerer din tabte indsats og en straf på 10 slurke eller mere fra denne runde.
+233	Annullerer din tabte indsats og en straf på 10 bøder eller mere fra denne runde.
 234	Dame ♥
-235	Fjerner 5 slurke i slutningen af runden.
+235	Fjerner 5 bøder i slutningen af runden.
 236	Dame ♦
 237	Annullerer din tabte indsats og sender rundens første straf tilbage til afsenderen.
 238	Dame ♣
-239	Annullerer din tabte indsats og rundens første straf, derefter giver du 5 slurke til en spiller.
+239	Annullerer din tabte indsats og rundens første straf, derefter giver du 5 bøder til en spiller.
 240	Konge ♠
-241	Ved tab: +10 slurke.
+241	Ved tab: +10 bøder.
 242	Konge ♥
-243	Fordobler de slurke, du skal drikke i denne runde.
+243	Fordobler de bøder, du skal drikke i denne runde.
 244	Konge ♦
-245	Ved tab drikker en valgt spiller 5 slurke.
+245	Ved tab drikker en valgt spiller 5 bøder.
 246	Konge ♣
-247	Ved tab: du drikker 10 slurke og en valgt spiller 5.
-248	Hvis du får Blackjack og vinder, drikker to valgte spillere 10 slurke hver.
+247	Ved tab: du drikker 10 bøder og en valgt spiller 5.
+248	Hvis du får Blackjack og vinder, drikker to valgte spillere 10 bøder hver.
 249	Mirakel
-250	Hvis du vinder, drikker du ingen slurke i denne runde.
+250	Hvis du vinder, drikker du ingen bøder i denne runde.
 251	Tavlens konge
-252	Hvis du vinder, drikker en valgt spiller 10 slurke ved sit næste tab.
+252	Hvis du vinder, drikker en valgt spiller 10 bøder ved sit næste tab.
 253	Kaos
-254	Hvis du vinder, drikker alle de andre spillere 5 slurke.
-255	Forbandet kort, tæller 3. Hvis du taber: 20 slurke.
+254	Hvis du vinder, drikker alle de andre spillere 5 bøder.
+255	Forbandet kort, tæller 3. Hvis du taber: 20 bøder.
 256	Knægt · angreb
 257	Dame · forsvar
 258	Konge · straf
@@ -281,9 +281,9 @@
 281	{0}s Es ♠-Blackjack
 282	{0}s Tavlens konge
 283	{0}: din tabte indsats er annulleret
-284	Es ♥ Mirakel: ingen slurke i denne runde
-285	Dame ♥: 5 slurke fjernet
-286	Konge ♥: slurke fordoblet
+284	Es ♥ Mirakel: ingen bøder i denne runde
+285	Dame ♥: 5 bøder fjernet
+286	Konge ♥: bøder fordoblet
 287	Forbandet af {0}s Es ♦: +10 ved dit næste tab
 288	Forbandelse på 10
 289	× {0} spillere
@@ -293,13 +293,13 @@
 293	Bekræft
 294	Kræfter at bruge
 295	Hemmeligt tal:
-296	bliver konge/dronning: immun over for uddelte slurke, til regel 13 kommer igen.
+296	bliver konge/dronning: immun over for uddelte bøder, til regel 13 kommer igen.
 297	{0} vinder duellen og finder på en regel for resten af spillet.
 298	F.eks.: forbudt at sige »kort«
 299	Tilføj
 300	Uafgjort duel: ingen ny regel.
 301	til dit niveau
-302	{0} er konge/dronning: immun over for uddelte slurke. Straffe gælder stadig.
+302	{0} er konge/dronning: immun over for uddelte bøder. Straffe gælder stadig.
 303	Dealeren
 304	går bust
 305	Resultater
@@ -342,9 +342,9 @@
 342	Spillere ved bordet
 343	Din tur til at stjæle.
 344	Nogen
-345	{0} gav dig {1} {1|one:slurk|other:slurke}
+345	{0} gav dig {1} {1|one:bøde|other:bøder}
 346	Hemmelig uddeling
-347	Uddelte slurke
+347	Uddelte bøder
 348	Almindelig
 349	Episk
 350	Legendarisk
@@ -500,15 +500,15 @@
 500	Tilbage til menuen
 501	Alle regler er kommet 2 gange.
 502	Den tørstigste
-503	slurk drukket
-504	slurke drukket
+503	bøde drukket
+504	bøder drukket
 505	Den gavmildeste
-506	slurk uddelt
-507	slurke uddelt
+506	bøde uddelt
+507	bøder uddelt
 508	Bustmester
 509	Aftenens opsummering
 510	{0} runder spillet i tilstanden {1}.{2}
-511	Rangliste (færrest drukne slurke først)
+511	Rangliste (færrest drukne bøder først)
 512	Drukket
 513	Uddelt
 514	Spil
@@ -523,7 +523,7 @@
 523	Knægt, Dame, Konge
 524	: 11, eller 1 hvis 11 ville føre dig over 21. En hånd vist som »7/17« kan stadig være det ene eller det andet værd.
 525	Sådan går en runde
-526	Hver spiller satser slurke.
+526	Hver spiller satser bøder.
 527	Alle får 2 åbne kort. Med amerikanske regler får dealeren 2, det ene skjult. Med franske regler får dealeren kun ét og trækker det 2. efter spillerne.
 528	Hver spiller spiller på skift. Man har 20 sekunder til at beslutte sig, ellers står man automatisk.
 529	Dealeren vender sit skjulte kort og trækker, til summen er mindst 17. Ved 17 eller mere stopper dealeren.
@@ -545,7 +545,7 @@
 545	: dealerens skjulte kort, Blackjack-tjek, doble på alle 2 kort.
 546	: kun ét kort til dealeren i starten, doble kun på en sum af 9, 10 eller 11.
 547	Værten vælger, når spillet startes.
-548	Slurkene
+548	Bøderne
 549	Tab eller bust
 550	Du drikker din indsats
 551	Du deler din indsats ud
@@ -553,20 +553,20 @@
 553	Intet
 554	Doblet hånd
 555	Alt tæller dobbelt
-556	Indsats fra 1 til {0} slurke, bestemt af værten. Kortene kommer fra en sko med {1} spil á 52 kort, der blandes igen, når der er under en fjerdedel tilbage.
+556	Indsats fra 1 til {0} bøder, bestemt af værten. Kortene kommer fra en sko med {1} spil á 52 kort, der blandes igen, når der er under en fjerdedel tilbage.
 557	BLACKOUT (en unik 3'er)
 558	(midlertidig kraft)
 559	Knægte · angreb
 560	Damer · forsvar (gælder i den runde, du har dem)
 561	Konger · straf
 562	Esser · legendariske
-563	slurke pr. hånd
-564	slurk pr. hånd
+563	bøder pr. hånd
+564	bøde pr. hånd
 565	Tab: du drikker din indsats. Sejr: du deler den ud. Blackjack: du deler det dobbelte ud. Uafgjort: intet.
 566	Dagens udfordringer
 567	Indlæser…
 568	🥤 Uden alkohol: du spiller alene med dine rigtige mønter ({0}). Du vælger din indsats hver runde, før der deles ud.
-569	🍺 Version med alkohol: vi spiller om slurke. Skift i Indstillinger.
+569	🍺 Version med alkohol: vi spiller om bøder. Skift i Indstillinger.
 570	Hver spillers indsats
 571	Sejr: ×2. Blackjack: ×2,5. Uafgjort: tilbage. Tab: du mister din indsats.
 572	Antal runder
@@ -579,7 +579,7 @@
 579	Klassisk blackjack
 580	Indstillinger
 581	Standardindsats (bestemt af værten)
-582	Maks. indsats: {0} slurke. 20 sekunder til at beslutte sig hver tur.
+582	Maks. indsats: {0} bøder. 20 sekunder til at beslutte sig hver tur.
 583	Solo · {0}
 584	Du spiller med dine mønter: {0}
 585	{0} {0|one:spiller|other:spillere}
@@ -592,7 +592,7 @@
 592	Mest spillet
 593	En vild regel hver runde. 26 regler at opdage.
 594	2 til 6 spillere
-595	Slurke
+595	Bøder
 596	Til at starte med
 597	KLASSISK
 598	Rigtig blackjack, med lige så mange runder du vil.
@@ -634,8 +634,8 @@
 635	En vild regel pr. runde
 636	Rigtig blackjack
 637	34 kraftkort
-638	slurke
-639	slurk
+638	bøder
+639	bøde
 640	Tilstand
 641	Spiltilstand
 642	1 regel pr. runde
@@ -709,7 +709,7 @@
 710	For grådig
 711	Vundne doblede hænder
 712	Tørstig
-713	Drukne slurke
+713	Drukne bøder
 714	Gavmild
 715	Online festabe
 716	Onlinespil
@@ -946,7 +946,7 @@
 947	Spil et BLACKOUT-spil
 948	Spil et PARTY-spil
 949	Spil et onlinespil
-950	Del 10 slurke ud
+950	Del 10 bøder ud
 951	Åbn en pakke
 952	Vind en doblet hånd
 953	Udfordr skæbnen: gå bust 2 gange
@@ -976,7 +976,7 @@
 977	Hvordan spiller du?
 978	Du kan altid ændre det i Indstillinger.
 979	Med alkohol
-980	Festspillet: man drikker og deler slurke ud. PARTY, BLACKOUT og Klassisk. Kun for voksne, drik med måde.
+980	Festspillet: man drikker og deler bøder ud. PARTY, BLACKOUT og Klassisk. Kun for voksne, drik med måde.
 981	Uden alkohol
 982	Blackjack om point, for alle: vind point, tab nogle, klatr op ad ranglisten uden alkohol.
 983	+{0} niveauer under spillet
@@ -1022,7 +1022,7 @@
 1023	Ingen er placeret endnu
 1024	Spil en runde for at komme på ranglisten.
 1025	Ranglisten er måske ikke opdateret.
-1026	Drukne slurke siden starten
+1026	Drukne bøder siden starten
 1027	Mønter vundet i blackjack, tab fratrukket
 1028	· slutter om {0}
 1029	Se {0}s hånd
@@ -1072,8 +1072,8 @@
 1073	point
 1074	foto
 1075	i går
-1076	Opfundne regler (glemt = 3 slurke)
-1077	Almindelig blackjack, men 34 kort har en kraft: 2 eksemplarer af hvert af de 17 specialkort. Kraften tilhører den spiller, der har kortet på hånden i slutningen af runden. Dealerens specialkort har ingen effekt. En straf = slurke, der kommer fra en kraft. Specialkort lander kun blandt spillernes 2 første kort, aldrig når man trækker og aldrig hos dealeren. Man kan ikke have en Dame (forsvar) og en Knægt (angreb) i samme hånd.
+1076	Opfundne regler (glemt = 3 bøder)
+1077	Almindelig blackjack, men 34 kort har en kraft: 2 eksemplarer af hvert af de 17 specialkort. Kraften tilhører den spiller, der har kortet på hånden i slutningen af runden. Dealerens specialkort har ingen effekt. En straf = bøder, der kommer fra en kraft. Specialkort lander kun blandt spillernes 2 første kort, aldrig når man trækker og aldrig hos dealeren. Man kan ikke have en Dame (forsvar) og en Knægt (angreb) i samme hånd.
 1078	{0}, specialkort {1}
 1079	VIP-kort
 1080	VIP-genstande

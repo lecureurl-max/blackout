@@ -4,10 +4,10 @@
 4	Igrač 2
 5	Igrač 3
 6	{0} {0|one:bod|few:boda|other:bodova}
-7	{0} {0|one:gutljaj|few:gutljaja|other:gutljaja}
+7	{0} {0|one:minus|few:minusa|other:minusa}
 8	{0}{1} {1|one:bod|few:boda|other:bodova}
 9	Igramo za bodove: pobjeda +tvoj ulog, Blackjack +dvostruko, poraz −tvoj ulog. Najbolji rezultat pobjeđuje.
-10	Igramo za gutljaje: ako izgubiš, piješ svoj ulog, ako pobijediš, dijeliš ga.
+10	Igramo za minuse: ako izgubiš, piješ svoj ulog, ako pobijediš, dijeliš ga.
 11	Verzija igre
 12	🍺 S alkoholom
 13	🥤 Bez alkohola
@@ -31,55 +31,55 @@
 31	Samo jedna karta
 32	Svaki igrač smije povući samo jednu dodatnu kartu.
 33	Meta
-34	Ako drugi igrač pobijedi djelitelja, meta pije 5 gutljaja.
+34	Ako drugi igrač pobijedi djelitelja, meta pije 5 minusa.
 35	Meta: {0}
 36	Dvostruko ili ništa
 37	Svaki igrač mora udvostručiti ulog. Poraz: pije dvostruko. Pobjeda: dijeli dvostruko.
 38	Ogledalo
 39	Svaki igrač mora ponoviti prvi potez prethodnog igrača: Karta ili Stoj.
 40	Izazov
-41	Izvučeni igrač mora pobijediti djelitelja. Ako ne uspije: 10 gutljaja.
+41	Izvučeni igrač mora pobijediti djelitelja. Ako ne uspije: 10 minusa.
 42	Izazvan: {0}
 43	Dvoboj
-44	Dva igrača se sučeljavaju. Pobjednik smišlja pravilo koje vrijedi do kraja igre. Tko ga zaboravi: 3 gutljaja.
+44	Dva igrača se sučeljavaju. Pobjednik smišlja pravilo koje vrijedi do kraja igre. Tko ga zaboravi: 3 minusa.
 45	Dvoboj: {0} protiv {1}
 46	Kralj / kraljica stola
-47	Najbolji igrač runde postaje kralj ili kraljica: imun na podijeljene gutljaje, ali ne i na kazne. Vladavina traje dok se ovo pravilo ne vrati.
+47	Najbolji igrač runde postaje kralj ili kraljica: imun na podijeljene minuse, ali ne i na kazne. Vladavina traje dok se ovo pravilo ne vrati.
 48	Trenutni kralj/kraljica: {0}
 49	Krađa
 50	Lopovi biraju žrtvu, pogledaju jednu njezinu kartu i zamijene je jednom svojom.
 51	Lopovi
 52	Lopov
 53	Iznenađenje
-54	Izvlači se tajni broj između 5 i 21. Točan zbroj tvoje prve dvije karte: 8 gutljaja za podijeliti. Jedan bod razlike: 3.
+54	Izvlači se tajni broj između 5 i 21. Točan zbroj tvoje prve dvije karte: 8 minusa za podijeliti. Jedan bod razlike: 3.
 55	Susjed
-56	Pobijediš: tvoj susjed slijeva (sljedeći igrač) pije 3 gutljaja. Izgubiš: piješ 1 gutljaj. Neriješeno: ništa.
+56	Pobijediš: tvoj susjed slijeva (sljedeći igrač) pije 3 minusa. Izgubiš: piješ 1 minus. Neriješeno: ništa.
 57	Joker
 58	Dva igrača dobivaju Jokera: jednom u rundi mogu poništiti izvučenu kartu.
 59	Jokeri: {0}
 60	Pakt
-61	Dva igrača se udružuju. Ako oba pobijede djelitelja: svaki dijeli po 4 gutljaja.
+61	Dva igrača se udružuju. Ako oba pobijede djelitelja: svaki dijeli po 4 minusa.
 62	Pakt: {0}
 63	Lovac
-64	Lovac bira metu. Lovac pobijedi: meta pije 3 gutljaja. Lovac izgubi: on pije 3 gutljaja.
+64	Lovac bira metu. Lovac pobijedi: meta pije 3 minusa. Lovac izgubi: on pije 3 minusa.
 65	Lovac: {0}
 66	Posljednja nada
-67	Odabrani igrač pobijedi: svi gutljaji popijeni u rundi se poništavaju. Izgubi: udvostručuju se.
+67	Odabrani igrač pobijedi: svi minusi popijeni u rundi se poništavaju. Izgubi: udvostručuju se.
 68	Posljednja nada: {0}
 69	Revanš
-70	Svaki igrač bira protivnika. Uspoređuju se rezultati: gubitnik pije 3 gutljaja.
+70	Svaki igrač bira protivnika. Uspoređuju se rezultati: gubitnik pije 3 minusa.
 71	Skriveni igrač
 72	Karte skrivenog igrača nevidljive su ostalima. Kladite se na njegovu pobjedu ili poraz. Dobra oklada: 2 za podijeliti. Loša: 2 za popiti.
 73	Skriveni igrač: {0}
 74	Odbrojavanje
 75	5 sekundi za izbor Karta ili Stoj. Vrijeme je isteklo: automatski Stoj.
 76	Suparnik
-77	Najbolji rezultat bez prelaska 21. Gubitnik pije 4 gutljaja. Neriješeno: ništa.
+77	Najbolji rezultat bez prelaska 21. Gubitnik pije 4 minusa. Neriješeno: ništa.
 78	Suparnici: {0}
 79	Djeliteljeva sreća
 80	Djelitelj dobiva dodatnu skrivenu kartu, koja se otkriva na kraju runde i dodaje njegovu zbroju.
 81	Susjed preko puta
-82	Igrač bira protivnika. Broje se samo prve dvije karte. Gubitnik pije 3 gutljaja.
+82	Igrač bira protivnika. Broje se samo prve dvije karte. Gubitnik pije 3 minusa.
 83	Bira protivnika: {0}
 84	{0} i {1} zamijenili su ruke.
 85	Djelitelj ima Blackjack.
@@ -114,8 +114,8 @@
 114	Loša oklada na skrivenog igrača
 115	Suparnik pobijeđen
 116	Susjed preko puta
-117	Posljednja nada: gutljaji poništeni
-118	Posljednja nada: gutljaji udvostručeni
+117	Posljednja nada: minusi poništeni
+118	Posljednja nada: minusi udvostručeni
 119	Vrijeme je isteklo: automatska odluka.
 120	Skrivena karta
 121	Karta BLACKOUT, vrijedi 3
@@ -160,7 +160,7 @@
 160	Sve
 161	Obriši
 162	Ulog
-163	Ulozi u gutljajima (određuje domaćin)
+163	Ulozi u minusima (određuje domaćin)
 164	Tvoj ulog u kovanicama · runda {0}/{1}
 165	Uložite
 166	Pobjeda: ×2 · Blackjack: ×2,5 · Neriješeno: povrat · Poraz: ulog izgubljen. Najveći ulog {0} kovanica.
@@ -197,62 +197,62 @@
 197	Dodirni jednu od svojih karata da je zamijeniš ovom.
 198	Ruka igrača {0}
 199	svoje {0}
-200	svoj gutljaj
+200	svoj minus
 201	tajno je podijelio {0}
 202	{0} tajno dijeli {1}
 203	Daj mobitel igraču {0}. Ostali ne gledaju!
 204	Podijeli tajno
 205	podijelio je: {0}
 206	dijeli svoje {0}…
-207	: nitko ne može dobiti gutljaje.
+207	: nitko ne može dobiti minuse.
 208	Ostalo {0}
 209	Sve je podijeljeno
-210	Gutljaj manje za: {0}
-211	Gutljaj više za: {0}
+210	Minus manje za: {0}
+211	Minus više za: {0}
 212	{0} dijeli {1}
 213	Potvrdi dijeljenje
-214	{0} je kralj/kraljica: ne može dobiti podijeljene gutljaje.
-215	{0} je zaštićen svojom Damom: ne može dobiti podijeljene gutljaje.
-216	Podijeli osvojene gutljaje
-217	Tajno primljeni gutljaji
-218	Nitko ne zna tko mu je dao gutljaje: svatko vidi samo koliko ih je dobio.
-219	Svatko vidi tko mu daje gutljaje.
-220	Dijeljenje gutljaja
+214	{0} je kralj/kraljica: ne može dobiti podijeljene minuse.
+215	{0} je zaštićen svojom Damom: ne može dobiti podijeljene minuse.
+216	Podijeli osvojene minuse
+217	Tajno primljeni minusi
+218	Nitko ne zna tko mu je dao minuse: svatko vidi samo koliko ih je dobio.
+219	Svatko vidi tko mu daje minuse.
+220	Dijeljenje minusa
 221	Vidljivo
 222	Tajno
 223	Od: {0}
 224	Izazov
-225	Ako pobijediš, odabrani igrač pije 10 gutljaja.
+225	Ako pobijediš, odabrani igrač pije 10 minusa.
 226	Otrov
-227	Kako god završilo, odabrani igrač pije 3 gutljaja.
+227	Kako god završilo, odabrani igrač pije 3 minusa.
 228	Vampir
 229	Ako pobijediš, odabrani igrač pije i tvoj ulog.
 230	Zasjeda
-231	Ako pobijediš, svaki igrač koji je izgubio rundu pije 3 gutljaja više.
+231	Ako pobijediš, svaki igrač koji je izgubio rundu pije 3 minusa više.
 232	Dama ♠
-233	Poništava tvoj izgubljeni ulog i kaznu od 10 ili više gutljaja iz ove runde.
+233	Poništava tvoj izgubljeni ulog i kaznu od 10 ili više minusa iz ove runde.
 234	Dama ♥
-235	Oduzima 5 gutljaja na kraju runde.
+235	Oduzima 5 minusa na kraju runde.
 236	Dama ♦
 237	Poništava tvoj izgubljeni ulog i vraća prvu kaznu iz ove runde pošiljatelju.
 238	Dama ♣
-239	Poništava tvoj izgubljeni ulog i prvu kaznu iz ove runde, a zatim daješ 5 gutljaja jednom igraču.
+239	Poništava tvoj izgubljeni ulog i prvu kaznu iz ove runde, a zatim daješ 5 minusa jednom igraču.
 240	Kralj ♠
-241	Kod poraza: +10 gutljaja.
+241	Kod poraza: +10 minusa.
 242	Kralj ♥
-243	Udvostručuje gutljaje koje moraš popiti u ovoj rundi.
+243	Udvostručuje minuse koje moraš popiti u ovoj rundi.
 244	Kralj ♦
-245	Kod poraza odabrani igrač pije 5 gutljaja.
+245	Kod poraza odabrani igrač pije 5 minusa.
 246	Kralj ♣
-247	Kod poraza: piješ 10 gutljaja, a odabrani igrač 5.
-248	Ako napraviš Blackjack i pobijediš, dva odabrana igrača piju po 10 gutljaja.
+247	Kod poraza: piješ 10 minusa, a odabrani igrač 5.
+248	Ako napraviš Blackjack i pobijediš, dva odabrana igrača piju po 10 minusa.
 249	Čudo
-250	Ako pobijediš, u ovoj rundi ne piješ nijedan gutljaj.
+250	Ako pobijediš, u ovoj rundi ne piješ nijedan minus.
 251	Kralj ljestvice
-252	Ako pobijediš, odabrani igrač popit će 10 gutljaja kod svog sljedećeg poraza.
+252	Ako pobijediš, odabrani igrač popit će 10 minusa kod svog sljedećeg poraza.
 253	Kaos
-254	Ako pobijediš, svi ostali igrači piju 5 gutljaja.
-255	Ukleta karta, vrijedi 3. Ako izgubiš: 20 gutljaja.
+254	Ako pobijediš, svi ostali igrači piju 5 minusa.
+255	Ukleta karta, vrijedi 3. Ako izgubiš: 20 minusa.
 256	Dečko · napad
 257	Dama · obrana
 258	Kralj · kazna
@@ -281,9 +281,9 @@
 281	Blackjack Asa ♠ igrača {0}
 282	Kralj ljestvice igrača {0}
 283	{0}: tvoj izgubljeni ulog je poništen
-284	As ♥ Čudo: nijedan gutljaj u ovoj rundi
-285	Dama ♥: oduzeto 5 gutljaja
-286	Kralj ♥: gutljaji udvostručeni
+284	As ♥ Čudo: nijedan minus u ovoj rundi
+285	Dama ♥: oduzeto 5 minusa
+286	Kralj ♥: minusi udvostručeni
 287	Proklet Asom ♦ igrača {0}: +10 kod sljedećeg poraza
 288	Kletva od 10
 289	× {0} igrača
@@ -293,13 +293,13 @@
 293	Potvrdi
 294	Moći za korištenje
 295	Tajni broj:
-296	postaje kralj/kraljica: imun na podijeljene gutljaje dok se ne vrati pravilo 13.
+296	postaje kralj/kraljica: imun na podijeljene minuse dok se ne vrati pravilo 13.
 297	{0} pobjeđuje u dvoboju i smišlja pravilo za ostatak igre.
 298	Npr.: zabranjeno je reći „karta”
 299	Dodaj
 300	Dvoboj neriješen: nema novog pravila.
 301	za tvoju razinu
-302	{0} je kralj/kraljica: imun na podijeljene gutljaje. Kazne vrijede.
+302	{0} je kralj/kraljica: imun na podijeljene minuse. Kazne vrijede.
 303	Djelitelj
 304	prelazi 21
 305	Rezultati
@@ -342,9 +342,9 @@
 342	Igrači za stolom
 343	Tvoj je red za krađu.
 344	Netko
-345	{0} ti je dao {1} {1|one:gutljaj|few:gutljaja|other:gutljaja}
+345	{0} ti je dao {1} {1|one:minus|few:minusa|other:minusa}
 346	Tajno dijeljenje
-347	Podijeljeni gutljaji
+347	Podijeljeni minusi
 348	Obično
 349	Epsko
 350	Legendarno
@@ -500,15 +500,15 @@
 500	Natrag na izbornik
 501	Sva su pravila izašla po 2 puta.
 502	Najžedniji
-503	popijen gutljaj
-504	popijenih gutljaja
+503	popijen minus
+504	popijenih minusa
 505	Najdarežljiviji
-506	podijeljen gutljaj
-507	podijeljenih gutljaja
+506	podijeljen minus
+507	podijeljenih minusa
 508	Prvak prelaska
 509	Sažetak večeri
 510	Odigrane runde u načinu {1}: {0}.{2}
-511	Poredak (najmanje popijenih gutljaja gore)
+511	Poredak (najmanje popijenih minusa gore)
 512	Popijeno
 513	Podijeljeno
 514	Igraj
@@ -523,7 +523,7 @@
 523	Dečko, Dama, Kralj
 524	: 11, ili 1 ako bi s 11 prešao 21. Ruka prikazana kao „7/17” još može vrijediti jedno ili drugo.
 525	Tijek runde
-526	Svaki igrač ulaže gutljaje.
+526	Svaki igrač ulaže minuse.
 527	Svatko dobiva 2 otvorene karte. Prema američkim pravilima djelitelj dobiva 2, jednu skrivenu. Prema francuskim dobiva samo jednu i vuče drugu nakon igrača.
 528	Svaki igrač igra kad je na redu. Ima 20 sekundi za odluku, inače automatski staje.
 529	Djelitelj okreće skrivenu kartu i vuče dok nema najmanje 17. Na 17 ili više staje.
@@ -545,7 +545,7 @@
 545	: djeliteljeva skrivena karta, provjera Blackjacka, udvostručenje na bilo koje 2 karte.
 546	: samo jedna karta djelitelju na početku, udvostručenje samo na zbroj 9, 10 ili 11.
 547	Domaćin bira pri pokretanju igre.
-548	Gutljaji
+548	Minusi
 549	Poraz ili preko
 550	Piješ svoj ulog
 551	Dijeliš svoj ulog
@@ -553,20 +553,20 @@
 553	Ništa
 554	Udvostručena ruka
 555	Sve se broji dvostruko
-556	Ulog od 1 do {0} gutljaja, određuje domaćin. Karte dolaze iz kutije sa {1} špilova od 52 karte, ponovno promiješane kad ostane manje od četvrtine.
+556	Ulog od 1 do {0} minusa, određuje domaćin. Karte dolaze iz kutije sa {1} špilova od 52 karte, ponovno promiješane kad ostane manje od četvrtine.
 557	BLACKOUT (jedinstvena 3)
 558	(privremena moć)
 559	Dečki · napad
 560	Dame · obrana (vrijede u rundi u kojoj ih imaš)
 561	Kraljevi · kazna
 562	Asovi · legendarni
-563	gutljaja po ruci
-564	gutljaj po ruci
+563	minusa po ruci
+564	minus po ruci
 565	Poraz: piješ svoj ulog. Pobjeda: dijeliš ga. Blackjack: dijeliš dvostruko. Neriješeno: ništa.
 566	Dnevni izazovi
 567	Učitavanje…
 568	🥤 Bez alkohola: igraš sam sa svojim pravim kovanicama ({0}). Ulog biraš u svakoj rundi, prije dijeljenja.
-569	🍺 Verzija s alkoholom: igramo za gutljaje. Promijeni u Postavkama.
+569	🍺 Verzija s alkoholom: igramo za minuse. Promijeni u Postavkama.
 570	Ulog svakog igrača
 571	Pobjeda: ×2. Blackjack: ×2,5. Neriješeno: povrat. Poraz: gubiš ulog.
 572	Broj rundi
@@ -579,7 +579,7 @@
 579	Klasični blackjack
 580	Postavke
 581	Zadani ulog (određuje domaćin)
-582	Najveći ulog: {0} gutljaja. 20 sekundi za odluku u svakom potezu.
+582	Najveći ulog: {0} minusa. 20 sekundi za odluku u svakom potezu.
 583	Solo · {0}
 584	Igraš sa svojim kovanicama: {0}
 585	{0} {0|one:igrač|few:igrača|other:igrača}
@@ -592,7 +592,7 @@
 592	Najigraniji
 593	Ludo pravilo u svakoj rundi. 26 pravila za otkriti.
 594	2 do 6 igrača
-595	Gutljaji
+595	Minusi
 596	Za početak
 597	KLASIČNO
 598	Pravi blackjack, s brojem rundi po želji.
@@ -634,8 +634,8 @@
 635	Ludo pravilo svaku rundu
 636	Pravi blackjack
 637	34 karte s moćima
-638	gutljaji
-639	gutljaj
+638	minusi
+639	minus
 640	Način
 641	Način igre
 642	1 pravilo po rundi
@@ -709,7 +709,7 @@
 710	Prepohlepan
 711	Dobivene udvostručene ruke
 712	Žedan
-713	Popijeni gutljaji
+713	Popijeni minusi
 714	Darežljiv
 715	Online tulumaš
 716	Online igre
@@ -946,7 +946,7 @@
 947	Odigraj igru BLACKOUT
 948	Odigraj igru PARTY
 949	Odigraj online igru
-950	Podijeli 10 gutljaja
+950	Podijeli 10 minusa
 951	Otvori paket
 952	Dobij udvostručenu ruku
 953	Iskušaj sreću: prijeđi 21 dvaput
@@ -976,7 +976,7 @@
 977	Kako igraš?
 978	Možeš promijeniti bilo kada u Postavkama.
 979	S alkoholom
-980	Igra za tulum: pije se i dijele se gutljaji. PARTY, BLACKOUT i Klasično. Samo za odrasle, pij umjereno.
+980	Igra za tulum: pije se i dijele se minusi. PARTY, BLACKOUT i Klasično. Samo za odrasle, pij umjereno.
 981	Bez alkohola
 982	Blackjack za bodove, za sve: osvajaj bodove, gubi ih, penji se na ljestvici bez alkohola.
 983	+{0} razina tijekom igre
@@ -1022,7 +1022,7 @@
 1023	Još nitko nije na ljestvici
 1024	Odigraj rundu da se pojaviš na ljestvici.
 1025	Ljestvica možda nije ažurna.
-1026	Gutljaji popijeni od početka
+1026	Minusi popijeni od početka
 1027	Kovanice osvojene u blackjacku, nakon odbitka gubitaka
 1028	· završava za {0}
 1029	Pogledaj ruku igrača {0}
@@ -1072,8 +1072,8 @@
 1073	bod
 1074	fotografija
 1075	jučer
-1076	Izmišljena pravila (zaborav = 3 gutljaja)
-1077	Normalan blackjack, ali 34 karte imaju moć: po 2 primjerka svake od 17 posebnih karata. Moć pripada igraču koji ima kartu u ruci na kraju runde. Posebne karte djelitelja nemaju učinka. Kazna = gutljaji koji dolaze od moći. Posebne karte padaju samo među prve 2 karte igrača, nikad pri vučenju ni kod djelitelja. Ne možeš imati Damu (obrana) i Dečka (napad) u istoj ruci.
+1076	Izmišljena pravila (zaborav = 3 minusa)
+1077	Normalan blackjack, ali 34 karte imaju moć: po 2 primjerka svake od 17 posebnih karata. Moć pripada igraču koji ima kartu u ruci na kraju runde. Posebne karte djelitelja nemaju učinka. Kazna = minusi koji dolaze od moći. Posebne karte padaju samo među prve 2 karte igrača, nikad pri vučenju ni kod djelitelja. Ne možeš imati Damu (obrana) i Dečka (napad) u istoj ruci.
 1078	{0}, posebna karta {1}
 1079	VIP Karte
 1080	VIP Predmeti

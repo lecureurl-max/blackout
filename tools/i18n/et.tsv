@@ -4,10 +4,10 @@
 4	Mängija 2
 5	Mängija 3
 6	{0} {0|one:punkt|other:punkti}
-7	{0} {0|one:lonks|other:lonksu}
+7	{0} {0|one:trahv|other:trahvi}
 8	{0}{1} {1|one:punkt|other:punkti}
 9	Mängime punktidele: võit +sinu panus, Blackjack +topelt, kaotus −sinu panus. Parim tulemus võidab.
-10	Mängime lonksudele: kaotad – jood oma panuse, võidad – jagad selle laiali.
+10	Mängime trahvidele: kaotad – jood oma panuse, võidad – jagad selle laiali.
 11	Mängu versioon
 12	🍺 Alkoholiga
 13	🥤 Alkoholita
@@ -31,55 +31,55 @@
 31	Ainult üks kaart
 32	Iga mängija võib võtta ainult ühe lisakaardi.
 33	Märklaud
-34	Kui mõni teine mängija võidab diilerit, joob märklaud 5 lonksu.
+34	Kui mõni teine mängija võidab diilerit, joob märklaud 5 trahvi.
 35	Märklaud: {0}
 36	Topelt või mitte midagi
 37	Iga mängija peab oma panuse kahekordistama. Kaotus: joob topelt. Võit: jagab topelt.
 38	Peegel
 39	Iga mängija peab kordama eelmise mängija esimest käiku: Võta või Jää.
 40	Väljakutse
-41	Loositud mängija peab diilerit võitma. Kui ei õnnestu: 10 lonksu.
+41	Loositud mängija peab diilerit võitma. Kui ei õnnestu: 10 trahvi.
 42	Väljakutsutu: {0}
 43	Duell
-44	Kaks mängijat lähevad vastamisi. Võitja mõtleb välja reegli, mis kehtib mängu lõpuni. Kes selle unustab: 3 lonksu.
+44	Kaks mängijat lähevad vastamisi. Võitja mõtleb välja reegli, mis kehtib mängu lõpuni. Kes selle unustab: 3 trahvi.
 45	Duell: {0} vs {1}
 46	Laua kuningas / kuninganna
-47	Vooru parim mängija saab kuningaks või kuningannaks: puutumatu jagatud lonksudele, aga mitte karistustele. Valitsusaeg kestab, kuni see reegel tagasi tuleb.
+47	Vooru parim mängija saab kuningaks või kuningannaks: puutumatu jagatud trahvidele, aga mitte karistustele. Valitsusaeg kestab, kuni see reegel tagasi tuleb.
 48	Praegune kuningas/kuninganna: {0}
 49	Vargus
 50	Vargad valivad ohvri, vaatavad ühte tema kaarti ja vahetavad selle enda omaga.
 51	Vargad
 52	Varas
 53	Üllatus
-54	Loositakse salajane arv 5 ja 21 vahel. Sinu kahe esimese kaardi täpne summa: 8 lonksu jagada. Ühe punkti kaugusel: 3.
+54	Loositakse salajane arv 5 ja 21 vahel. Sinu kahe esimese kaardi täpne summa: 8 trahvi jagada. Ühe punkti kaugusel: 3.
 55	Naaber
-56	Võidad: su vasakpoolne naaber (järgmine mängija) joob 3 lonksu. Kaotad: jood 1 lonksu. Viik: mitte midagi.
+56	Võidad: su vasakpoolne naaber (järgmine mängija) joob 3 trahvi. Kaotad: jood 1 trahvi. Viik: mitte midagi.
 57	Jokker
 58	Kaks mängijat saavad Jokkeri: kord vooru jooksul saavad nad tühistada võetud kaardi.
 59	Jokkerid: {0}
 60	Pakt
-61	Kaks mängijat ühinevad. Kui mõlemad võidavad diilerit: kumbki jagab 4 lonksu.
+61	Kaks mängijat ühinevad. Kui mõlemad võidavad diilerit: kumbki jagab 4 trahvi.
 62	Pakt: {0}
 63	Kütt
-64	Kütt valib märklaua. Kütt võidab: märklaud joob 3 lonksu. Kütt kaotab: ta ise joob 3 lonksu.
+64	Kütt valib märklaua. Kütt võidab: märklaud joob 3 trahvi. Kütt kaotab: ta ise joob 3 trahvi.
 65	Kütt: {0}
 66	Viimane lootus
-67	Valitud mängija võidab: kõik vooru jooksul joodud lonksud tühistatakse. Kaotab: need kahekordistatakse.
+67	Valitud mängija võidab: kõik vooru jooksul joodud trahvid tühistatakse. Kaotab: need kahekordistatakse.
 68	Viimane lootus: {0}
 69	Revanš
-70	Iga mängija valib vastase. Tulemusi võrreldakse: kaotaja joob 3 lonksu.
+70	Iga mängija valib vastase. Tulemusi võrreldakse: kaotaja joob 3 trahvi.
 71	Peidetud mängija
 72	Peidetud mängija kaardid on teistele nähtamatud. Panustage tema võidule või kaotusele. Õige: 2 jagada. Vale: 2 juua.
 73	Peidetud mängija: {0}
 74	Loendus
 75	5 sekundit, et valida Võta või Jää. Aeg läbi: automaatselt Jää.
 76	Rivaal
-77	Parim tulemus ilma 21 ületamata. Kaotaja joob 4 lonksu. Viik: mitte midagi.
+77	Parim tulemus ilma 21 ületamata. Kaotaja joob 4 trahvi. Viik: mitte midagi.
 78	Rivaalid: {0}
 79	Diileri õnn
 80	Diiler saab lisaks peidetud kaardi, mis avatakse vooru lõpus ja liidetakse tema summale.
 81	Vastasnaaber
-82	Mängija valib vastase. Loevad ainult kaks esimest kaarti. Kaotaja joob 3 lonksu.
+82	Mängija valib vastase. Loevad ainult kaks esimest kaarti. Kaotaja joob 3 trahvi.
 83	Valib vastase: {0}
 84	{0} ja {1} vahetasid käed.
 85	Diileril on Blackjack.
@@ -114,8 +114,8 @@
 114	Vale panus peidetud mängijale
 115	Rivaal alistatud
 116	Vastasnaaber
-117	Viimane lootus: lonksud tühistatud
-118	Viimane lootus: lonksud kahekordistatud
+117	Viimane lootus: trahvid tühistatud
+118	Viimane lootus: trahvid kahekordistatud
 119	Aeg läbi: automaatne otsus.
 120	Peidetud kaart
 121	BLACKOUT-kaart, väärtus 3
@@ -160,7 +160,7 @@
 160	Kõik
 161	Tühjenda
 162	Panus
-163	Panused lonksudes (määrab võõrustaja)
+163	Panused trahvides (määrab võõrustaja)
 164	Sinu panus müntides · voor {0}/{1}
 165	Tehke panused
 166	Võit: ×2 · Blackjack: ×2,5 · Viik: tagasi · Kaotus: panus kaotatud. Maksimaalne panus {0} münti.
@@ -197,62 +197,62 @@
 197	Puuduta üht oma kaarti, et see selle vastu vahetada.
 198	Käsi: {0}
 199	oma {0}
-200	oma lonksu
+200	oma trahvi
 201	jagas salaja {0}
 202	{0} jagab salaja {1}
 203	Anna telefon: {0}. Teised ei vaata!
 204	Jaga salaja
 205	jagas: {0}
 206	jagab oma {0}…
-207	: keegi ei saa lonkse saada.
+207	: keegi ei saa trahve saada.
 208	Jäänud {0}
 209	Kõik jagatud
-210	Üks lonks vähem: {0}
-211	Üks lonks rohkem: {0}
+210	Üks trahv vähem: {0}
+211	Üks trahv rohkem: {0}
 212	{0} jagab {1}
 213	Kinnita jagamine
-214	{0} on kuningas/kuninganna: ei saa jagatud lonkse.
-215	{0} kaitseb Emand: ei saa jagatud lonkse.
-216	Jaga võidetud lonksud
-217	Salaja saadud lonksud
-218	Keegi ei tea, kes talle lonksud andis: igaüks näeb ainult, mitu ta sai.
-219	Igaüks näeb, kes talle lonkse annab.
-220	Lonksude jagamine
+214	{0} on kuningas/kuninganna: ei saa jagatud trahve.
+215	{0} kaitseb Emand: ei saa jagatud trahve.
+216	Jaga võidetud trahvid
+217	Salaja saadud trahvid
+218	Keegi ei tea, kes talle trahvid andis: igaüks näeb ainult, mitu ta sai.
+219	Igaüks näeb, kes talle trahve annab.
+220	Trahvide jagamine
 221	Nähtav
 222	Salajane
 223	Saatja: {0}
 224	Väljakutse
-225	Kui võidad, joob valitud mängija 10 lonksu.
+225	Kui võidad, joob valitud mängija 10 trahvi.
 226	Mürk
-227	Mis ka ei juhtuks, valitud mängija joob 3 lonksu.
+227	Mis ka ei juhtuks, valitud mängija joob 3 trahvi.
 228	Vampiir
 229	Kui võidad, joob valitud mängija lisaks sinu panuse.
 230	Varitsus
-231	Kui võidad, joob iga vooru kaotanud mängija 3 lonksu rohkem.
+231	Kui võidad, joob iga vooru kaotanud mängija 3 trahvi rohkem.
 232	Emand ♠
-233	Tühistab sinu kaotatud panuse ja selle vooru 10 või enama lonksu karistuse.
+233	Tühistab sinu kaotatud panuse ja selle vooru 10 või enama trahvi karistuse.
 234	Emand ♥
-235	Võtab vooru lõpus maha 5 lonksu.
+235	Võtab vooru lõpus maha 5 trahvi.
 236	Emand ♦
 237	Tühistab sinu kaotatud panuse ja saadab selle vooru esimese karistuse saatjale tagasi.
 238	Emand ♣
-239	Tühistab sinu kaotatud panuse ja selle vooru esimese karistuse, siis annad mängijale 5 lonksu.
+239	Tühistab sinu kaotatud panuse ja selle vooru esimese karistuse, siis annad mängijale 5 trahvi.
 240	Kuningas ♠
-241	Kaotuse korral: +10 lonksu.
+241	Kaotuse korral: +10 trahvi.
 242	Kuningas ♥
-243	Kahekordistab lonksud, mis pead selles voorus jooma.
+243	Kahekordistab trahvid, mis pead selles voorus jooma.
 244	Kuningas ♦
-245	Kaotuse korral joob valitud mängija 5 lonksu.
+245	Kaotuse korral joob valitud mängija 5 trahvi.
 246	Kuningas ♣
-247	Kaotuse korral: jood 10 lonksu ja valitud mängija 5.
-248	Kui saad Blackjacki ja võidad, joovad kaks valitud mängijat kumbki 10 lonksu.
+247	Kaotuse korral: jood 10 trahvi ja valitud mängija 5.
+248	Kui saad Blackjacki ja võidad, joovad kaks valitud mängijat kumbki 10 trahvi.
 249	Ime
-250	Kui võidad, ei joo sa selles voorus ühtegi lonksu.
+250	Kui võidad, ei joo sa selles voorus ühtegi trahvi.
 251	Tabeli kuningas
-252	Kui võidad, joob valitud mängija oma järgmisel kaotusel 10 lonksu.
+252	Kui võidad, joob valitud mängija oma järgmisel kaotusel 10 trahvi.
 253	Kaos
-254	Kui võidad, joovad kõik teised mängijad 5 lonksu.
-255	Neetud kaart, väärtus 3. Kui kaotad: 20 lonksu.
+254	Kui võidad, joovad kõik teised mängijad 5 trahvi.
+255	Neetud kaart, väärtus 3. Kui kaotad: 20 trahvi.
 256	Soldat · rünnak
 257	Emand · kaitse
 258	Kuningas · karistus
@@ -281,9 +281,9 @@
 281	Äss ♠ Blackjack ({0})
 282	Tabeli kuningas ({0})
 283	{0}: sinu kaotatud panus on tühistatud
-284	Äss ♥ Ime: selles voorus mitte ühtegi lonksu
-285	Emand ♥: 5 lonksu maha võetud
-286	Kuningas ♥: lonksud kahekordistatud
+284	Äss ♥ Ime: selles voorus mitte ühtegi trahvi
+285	Emand ♥: 5 trahvi maha võetud
+286	Kuningas ♥: trahvid kahekordistatud
 287	Neetud Äss ♦ poolt ({0}): +10 järgmisel kaotusel
 288	10 needus
 289	× {0} mängijat
@@ -293,13 +293,13 @@
 293	Kinnita
 294	Kasutatavad võimed
 295	Salajane arv:
-296	saab kuningaks/kuningannaks: puutumatu jagatud lonksudele, kuni reegel 13 tagasi tuleb.
+296	saab kuningaks/kuningannaks: puutumatu jagatud trahvidele, kuni reegel 13 tagasi tuleb.
 297	{0} võidab duelli ja mõtleb välja reegli ülejäänud mänguks.
 298	Nt: keelatud öelda „kaart“
 299	Lisa
 300	Duell viigis: uut reeglit ei tule.
 301	sinu tasemele
-302	{0} on kuningas/kuninganna: puutumatu jagatud lonksudele. Karistused kehtivad.
+302	{0} on kuningas/kuninganna: puutumatu jagatud trahvidele. Karistused kehtivad.
 303	Diiler
 304	läheb üle
 305	Tulemused
@@ -342,9 +342,9 @@
 342	Mängijad laua taga
 343	Sinu kord varastada.
 344	Keegi
-345	{0} andis sulle {1} {1|one:lonksu|other:lonksu}
+345	{0} andis sulle {1} {1|one:trahvi|other:trahvi}
 346	Salajane jagamine
-347	Jagatud lonksud
+347	Jagatud trahvid
 348	Tavaline
 349	Eepiline
 350	Legendaarne
@@ -500,15 +500,15 @@
 500	Tagasi menüüsse
 501	Kõik reeglid on tulnud 2 korda.
 502	Kõige janusem
-503	joodud lonks
-504	joodud lonksu
+503	joodud trahv
+504	joodud trahvi
 505	Kõige heldem
-506	jagatud lonks
-507	jagatud lonksu
+506	jagatud trahv
+507	jagatud trahvi
 508	Ületamise meister
 509	Õhtu kokkuvõte
 510	Mängitud voore režiimis {1}: {0}.{2}
-511	Edetabel (kõige vähem joodud lonkse üleval)
+511	Edetabel (kõige vähem joodud trahve üleval)
 512	Joodud
 513	Jagatud
 514	Mängi
@@ -523,7 +523,7 @@
 523	Soldat, Emand, Kuningas
 524	: 11 või 1, kui 11 viiks üle 21. Käsi, mis näitab „7/17“, võib veel olla väärt üht või teist.
 525	Vooru käik
-526	Iga mängija panustab lonkse.
+526	Iga mängija panustab trahve.
 527	Igaüks saab 2 avatud kaarti. Ameerika reeglite järgi saab diiler 2, ühe peidetult. Prantsuse reeglite järgi ainult ühe ja võtab teise pärast mängijaid.
 528	Iga mängija mängib oma korral. Tal on otsustamiseks 20 sekundit, muidu jääb ta automaatselt.
 529	Diiler pöörab peidetud kaardi ja võtab, kuni tal on vähemalt 17. 17 või rohkema juures ta peatub.
@@ -545,7 +545,7 @@
 545	: diileri peidetud kaart, Blackjacki kontroll, kahekordistamine mis tahes 2 kaardiga.
 546	: diilerile alguses ainult üks kaart, kahekordistamine ainult summa 9, 10 või 11 korral.
 547	Võõrustaja valib mängu alustamisel.
-548	Lonksud
+548	Trahvid
 549	Kaotus või üle
 550	Jood oma panuse
 551	Jagad oma panuse
@@ -553,20 +553,20 @@
 553	Mitte midagi
 554	Kahekordistatud käsi
 555	Kõik loeb topelt
-556	Panus 1 kuni {0} lonksu, määrab võõrustaja. Kaardid tulevad kingast, kus on {1} 52-kaardilist pakki, ja see segatakse uuesti, kui alles on vähem kui veerand.
+556	Panus 1 kuni {0} trahvi, määrab võõrustaja. Kaardid tulevad kingast, kus on {1} 52-kaardilist pakki, ja see segatakse uuesti, kui alles on vähem kui veerand.
 557	BLACKOUT (ainulaadne 3)
 558	(ajutine võime)
 559	Soldatid · rünnak
 560	Emandad · kaitse (kehtivad voorus, kus need sul on)
 561	Kuningad · karistus
 562	Ässad · legendaarsed
-563	lonksu käe kohta
-564	lonks käe kohta
+563	trahvi käe kohta
+564	trahv käe kohta
 565	Kaotus: jood oma panuse. Võit: jagad selle. Blackjack: jagad topelt. Viik: mitte midagi.
 566	Päeva väljakutsed
 567	Laadimine…
 568	🥤 Alkoholita: mängid üksi oma päris müntidega ({0}). Valid panuse igas voorus enne jagamist.
-569	🍺 Alkoholiga versioon: mängime lonksudele. Muuda Seadetes.
+569	🍺 Alkoholiga versioon: mängime trahvidele. Muuda Seadetes.
 570	Iga mängija panus
 571	Võit: ×2. Blackjack: ×2,5. Viik: tagasi. Kaotus: kaotad panuse.
 572	Voorude arv
@@ -579,7 +579,7 @@
 579	Klassikaline blackjack
 580	Seaded
 581	Vaikepanus (määrab võõrustaja)
-582	Maksimaalne panus: {0} lonksu. Igal käigul 20 sekundit otsustamiseks.
+582	Maksimaalne panus: {0} trahvi. Igal käigul 20 sekundit otsustamiseks.
 583	Üksi · {0}
 584	Mängid oma müntidega: {0}
 585	{0} {0|one:mängija|other:mängijat}
@@ -592,7 +592,7 @@
 592	Kõige mängitum
 593	Igas voorus hull reegel. 26 reeglit avastada.
 594	2 kuni 6 mängijat
-595	Lonksud
+595	Trahvid
 596	Alustuseks
 597	KLASSIKALINE
 598	Päris blackjack, voorude arv omal valikul.
@@ -634,8 +634,8 @@
 635	Iga voor hull reegel
 636	Päris blackjack
 637	34 võimekaarti
-638	lonksud
-639	lonks
+638	trahvid
+639	trahv
 640	Režiim
 641	Mängurežiim
 642	1 reegel vooru kohta
@@ -709,7 +709,7 @@
 710	Liiga ahne
 711	Võidetud kahekordistatud käed
 712	Janune
-713	Joodud lonksud
+713	Joodud trahvid
 714	Helde
 715	Võrgu peoloom
 716	Võrgumängud
@@ -946,7 +946,7 @@
 947	Mängi BLACKOUT-mäng
 948	Mängi PARTY-mäng
 949	Mängi võrgumäng
-950	Jaga 10 lonksu
+950	Jaga 10 trahvi
 951	Ava pakk
 952	Võida kahekordistatud käsi
 953	Pane õnn proovile: ületa 21 kaks korda
@@ -976,7 +976,7 @@
 977	Kuidas sa mängid?
 978	Saad seda igal ajal Seadetes muuta.
 979	Alkoholiga
-980	Pidumäng: juuakse ja jagatakse lonkse. PARTY, BLACKOUT ja Klassikaline. Ainult täiskasvanutele, joo mõõdukalt.
+980	Pidumäng: juuakse ja jagatakse trahve. PARTY, BLACKOUT ja Klassikaline. Ainult täiskasvanutele, joo mõõdukalt.
 981	Alkoholita
 982	Punktiblackjack kõigile: võida punkte, kaota neid, roni alkoholita edetabelis üles.
 983	+{0} taset mängu ajal
@@ -1022,7 +1022,7 @@
 1023	Edetabelis pole veel kedagi
 1024	Mängi voor, et edetabelisse jõuda.
 1025	Edetabel ei pruugi olla ajakohane.
-1026	Joodud lonksud algusest
+1026	Joodud trahvid algusest
 1027	Blackjackis võidetud mündid, kaotused maha arvatud
 1028	· lõpeb {0} pärast
 1029	Vaata kätt: {0}
@@ -1072,8 +1072,8 @@
 1073	punkt
 1074	foto
 1075	eile
-1076	Väljamõeldud reeglid (unustamine = 3 lonksu)
-1077	Tavaline blackjack, aga 34 kaardil on võime: 17 erikaardist igaühest 2 eksemplari. Võime kuulub mängijale, kelle käes kaart vooru lõpus on. Diileri erikaartidel pole mõju. Karistus = võimest tulevad lonksud. Erikaardid satuvad ainult mängijate esimese 2 kaardi hulka, mitte kunagi võttes ega diilerile. Samas käes ei saa olla Emandat (kaitse) ja Soldatit (rünnak).
+1076	Väljamõeldud reeglid (unustamine = 3 trahvi)
+1077	Tavaline blackjack, aga 34 kaardil on võime: 17 erikaardist igaühest 2 eksemplari. Võime kuulub mängijale, kelle käes kaart vooru lõpus on. Diileri erikaartidel pole mõju. Karistus = võimest tulevad trahvid. Erikaardid satuvad ainult mängijate esimese 2 kaardi hulka, mitte kunagi võttes ega diilerile. Samas käes ei saa olla Emandat (kaitse) ja Soldatit (rünnak).
 1078	{0}, erikaart {1}
 1079	VIP-kaardid
 1080	VIP-esemed
