@@ -1,0 +1,69 @@
+BLACKOUT · FICHE APP STORE (à copier dans App Store Connect)
+=============================================================
+
+NOM
+BLACKOUT
+(si déjà pris : BLACKOUT : Blackjack Soirée)
+
+SOUS-TITRE
+Le blackjack des soirées
+
+TEXTE PROMOTIONNEL
+Le blackjack revisité pour les soirées entre potes : règles surprises, cartes à pouvoir et défis du jour. Avec ou sans alcool.
+
+DESCRIPTION
+BLACKOUT, c'est le blackjack des soirées entre potes.
+
+Jouez à plusieurs sur un seul téléphone ou chacun sur le sien en ligne, contre le croupier.
+
+3 MODES DE JEU
+• Classique : le vrai blackjack, règles américaines ou françaises.
+• PARTY : à chaque manche, une règle surprise parmi 26 (duel, échange de mains, joker, roi de la table…).
+• BLACKOUT : 34 cartes spéciales avec des pouvoirs qui changent tout.
+
+AVEC OU SANS ALCOOL
+• Version soirée : on mise des pénalités, on en distribue. Réservée aux adultes, à consommer avec modération. Personne n'est obligé de boire.
+• Version sans alcool : on joue aux points et on grimpe au classement.
+
+ET AUSSI
+• Défis du jour et succès à débloquer
+• Boutique et collection : dos de cartes, tapis, fonds animés
+• Profil, amis et classement de la semaine
+• 24 langues
+
+L'abus d'alcool est dangereux pour la santé. Ne prends jamais le volant après avoir bu.
+
+MOTS-CLÉS
+blackjack,cartes,soirée,jeu à boire,apéro,party,amis,casino,21,croupier,jeu de société
+
+URL D'ASSISTANCE
+https://github.com/lecureurl-max/blackout/issues
+
+URL DE POLITIQUE DE CONFIDENTIALITÉ
+https://lecureurl-max.github.io/blackout/privacy.html
+
+IDENTIFIANT DE LOT (BUNDLE ID)
+io.github.lecureurlmax.blackout
+
+UGS (SKU)
+blackout-001
+
+CATÉGORIES
+Principale : Jeux → Cartes
+Secondaire : Jeux → Société
+
+CLASSIFICATION PAR ÂGE (questionnaire)
+• Consommation ou mention d'alcool, de tabac ou de drogues : Fréquent / intense
+• Jeux de hasard simulés : Peu fréquent / léger
+• Tout le reste : Aucun
+→ résultat attendu : 18+
+
+CONFIDENTIALITÉ DE L'APP (données collectées : Oui)
+• Coordonnées → Adresse e-mail
+• Contenu utilisateur → Photos (photo de profil), Autre contenu (messages)
+• Identifiants → Identifiant utilisateur
+• Utilisation → Interactions avec le produit (statistiques de jeu)
+Pour chacune : usage « Fonctionnalités de l'app », liée à l'identité : Oui, pistage : Non
+
+TARIF
+Gratuit
