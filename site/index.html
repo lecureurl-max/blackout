@@ -20,7 +20,7 @@
 <div class="wrap">
 <header class="top">
   <a class="brand" href="./">BLACK<span>OUT</span></a>
-  <nav class="nav"><a href="#modes">Les modes</a><a href="#jouer">Jouer</a><a href="mentions-legales.html#contact">Contact</a></nav>
+  <nav class="nav"><a href="#modes">Les modes</a><a href="#installer">Installer</a><a href="mentions-legales.html#contact">Contact</a></nav>
 </header>
 
 <main>
@@ -30,6 +30,7 @@
   <p class="sub">Règles surprises, cartes à pouvoir et parties en ligne : jouez à plusieurs sur un seul téléphone, ou chacun sur le sien.</p>
   <div class="cta" id="jouer">
     <a class="btn main" href="https://lecureurl-max.github.io/blackout/">▶ Jouer maintenant</a>
+    <a class="btn ghost" href="#installer"><span aria-hidden="true">📲</span><span class="two"><small>Gratuit</small>Installer sur mon téléphone</span></a>
     <span class="btn ghost" aria-disabled="true"><span aria-hidden="true"></span><span class="two"><small>Bientôt sur</small>l’App Store</span></span>
   </div>
   <div class="shots" aria-label="Captures du jeu">
@@ -48,6 +49,39 @@
     <article class="mode c"><div class="ic">🃏</div><h3>Classique</h3><p>Le vrai blackjack, en règles américaines ou françaises.</p></article>
     <article class="mode p"><div class="ic">🎉</div><h3>Party</h3><p>À chaque manche, une règle surprise parmi 26 : duel, échange de mains, joker, roi de la table…</p></article>
     <article class="mode b"><div class="ic">⚡</div><h3>Blackout</h3><p>34 cartes spéciales avec des pouvoirs qui changent tout, et une carte maudite.</p></article>
+  </div>
+</section>
+
+<section class="block" id="installer">
+  <h2>Installer le jeu</h2>
+  <p class="inst-lead">BLACKOUT s’installe gratuitement sur ton téléphone, directement depuis le navigateur : il apparaît sur l’écran d’accueil comme une vraie appli, en plein écran, et se met à jour tout seul.</p>
+  <div class="inst">
+    <div class="inst-tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-os="ios" class="on">📱 iPhone</button>
+      <button role="tab" aria-selected="false" data-os="android">🤖 Android</button>
+      <button role="tab" aria-selected="false" data-os="pc">💻 Ordinateur</button>
+    </div>
+    <div class="inst-body">
+      <ol class="inst-steps" data-os="ios">
+        <li>Ouvre <a href="https://lecureurl-max.github.io/blackout/">le jeu</a> avec <b>Safari</b> (pas depuis Instagram, TikTok ou Snap : appuie sur « Ouvrir dans le navigateur »).</li>
+        <li>Appuie sur le bouton <b>Partager</b> <span class="key">⬆︎</span> en bas de l’écran (ou en haut sur iPad).</li>
+        <li>Fais défiler et choisis <b>« Sur l’écran d’accueil »</b>.</li>
+        <li>Appuie sur <b>Ajouter</b> : l’icône BLACKOUT apparaît sur ton écran d’accueil. 🎉</li>
+      </ol>
+      <ol class="inst-steps" data-os="android" hidden>
+        <li>Ouvre <a href="https://lecureurl-max.github.io/blackout/">le jeu</a> avec <b>Chrome</b>.</li>
+        <li>Appuie sur le menu <span class="key">⋮</span> en haut à droite.</li>
+        <li>Choisis <b>« Installer l’application »</b> (ou « Ajouter à l’écran d’accueil »).</li>
+        <li>Confirme avec <b>Installer</b> : BLACKOUT apparaît avec tes autres applis. 🎉</li>
+      </ol>
+      <ol class="inst-steps" data-os="pc" hidden>
+        <li>Le plus simple : <b>scanne le QR code</b> avec l’appareil photo de ton téléphone, puis suis les étapes iPhone ou Android.</li>
+        <li>Pour jouer sur l’ordinateur : ouvre <a href="https://lecureurl-max.github.io/blackout/">le jeu</a> avec <b>Chrome</b> ou <b>Edge</b>, puis clique sur l’icône d’installation <span class="key">⊕</span> au bout de la barre d’adresse.</li>
+      </ol>
+      <div class="qr"><img src="img/qr-jeu.svg" alt="QR code vers le jeu BLACKOUT" width="132" height="132"><span>Scanne pour ouvrir le jeu sur ton téléphone</span></div>
+    </div>
+    <div class="cta" style="margin-top:18px"><a class="btn main" href="https://lecureurl-max.github.io/blackout/">▶ Ouvrir le jeu</a></div>
+    <p class="inst-note">Ta progression est enregistrée sur ton téléphone. Crée un compte dans le jeu (Profil) pour la retrouver sur un autre appareil.</p>
   </div>
 </section>
 
@@ -72,5 +106,11 @@
   </div>
 </footer>
 </div>
+<script>
+(()=>{const tabs=[...document.querySelectorAll('.inst-tabs button')],steps=[...document.querySelectorAll('.inst-steps')];
+const show=os=>{tabs.forEach(t=>{const on=t.dataset.os===os;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});steps.forEach(s=>s.hidden=s.dataset.os!==os)};
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.os)));
+const ua=navigator.userAgent;show(/android/i.test(ua)?'android':/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':'pc');})();
+</script>
 </body>
 </html>
