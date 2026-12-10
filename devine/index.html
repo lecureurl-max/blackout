@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0f0a1d">
+<title>Tête en l'air</title>
+<meta name="claude:search" content="Jeu d'ambiance à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer. Écrans sombres aux couleurs vives, gros mots lisibles de loin, score et récapitulatif en fin de manche. Genre jeu de devinettes, mimes et charades.">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Rubik+Mono+One&display=swap">
+<style>
+/* VOICE  : une soirée entre potes, fort et joyeux, lisible à 2 mètres.
+   IDEA   : le téléphone devient une pancarte qu'on porte sur le front.
+   PICTURE: une pancarte-téléphone qui se penche ; en jeu, le mot plein écran sur la couleur de la catégorie.
+   COLOUR+TYPE : nuit #0f0a1d (comme BLACKOUT), une couleur franche par catégorie, vert trouvé, orange passe ; Rubik Mono One + Manrope 800.
+   LAYOUT : accueil en une colonne (pancarte, durée, catégories) ; en jeu, un seul mot centré, rien d'autre. */
+:root{color-scheme:dark;--bg:#0f0a1d;--ink:#f3effa;--muted:#b4aacb;--line:rgba(236,228,255,.15);--panel:rgba(255,255,255,.06);
+--ok:#5fd39a;--pass:#ff9a3c;--dark:#0f0a1d;--display:'Rubik Mono One','Arial Black',Impact,sans-serif;--body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);overflow-x:clip;-webkit-user-select:none;user-select:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.scr{display:none;min-height:100%;padding:max(env(safe-area-inset-top),18px) max(env(safe-area-inset-right),18px) max(env(safe-area-inset-bottom),18px) max(env(safe-area-inset-left),18px)}
+.scr.on{display:flex;flex-direction:column}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,9vw,52px)}
+h2{font-size:clamp(24px,6vw,34px)}
+.muted{color:var(--muted)}
+.wrap{width:100%;max-width:880px;margin:0 auto}
+/* accueil */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0 22px}
+.hero p{margin:10px 0 0;font-size:17px;max-width:30ch}
+.sign{aspect-ratio:2/1;border-radius:22px;background:#1c1533;border:6px solid #2c2348;display:grid;place-items:center;box-shadow:0 18px 40px -12px rgba(255,79,154,.45),inset 0 0 0 2px rgba(255,255,255,.05);transform:rotate(-8deg);animation:nod 3.2s ease-in-out infinite}
+.sign span{font:800 clamp(22px,6vw,40px)/1 var(--body);color:var(--dark);background:#ff4f9a;width:calc(100% - 14px);height:calc(100% - 14px);border-radius:14px;display:grid;place-items:center}
+@keyframes nod{0%,100%{transform:rotate(-8deg) translateY(0)}45%{transform:rotate(-8deg) translateY(0)}55%{transform:rotate(-2deg) translateY(10px)}65%{transform:rotate(-8deg) translateY(0)}}
+@media(prefers-reduced-motion:reduce){.sign{animation:none}}
+.lbl{font-weight:700;margin:18px 0 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);font-weight:700}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--dark);border-color:var(--ink)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat{min-height:112px;border-radius:18px;padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);color:var(--ci);box-shadow:inset 0 -6px 0 rgba(0,0,0,.18);transition:transform .12s}
+.cat:active{transform:scale(.97)}
+.cat b{font:400 17px/1.15 var(--display)}
+.cat small{font-weight:700;opacity:.8;font-size:13px}
+details{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+details ol{margin:4px 0 0;padding-left:22px}details li{margin:6px 0}
+.opt{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px}
+.opt input{width:22px;height:22px;accent-color:#ff4f9a}
+/* prêt */
+#ready{align-items:center;justify-content:center;text-align:center;gap:14px}
+#ready svg{width:min(380px,80vw);height:auto;max-height:34vh}
+#ready .row{justify-content:center}
+.big{min-height:56px;padding:12px 34px;border-radius:999px;background:var(--ink);color:var(--dark);font-weight:800;font-size:18px}
+.ghost{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);font-weight:700}
+.hint{font-size:14px;color:var(--pass);font-weight:700;margin:0}
+/* jeu */
+#play{position:fixed;inset:0;background:var(--c);color:var(--ci);padding:max(env(safe-area-inset-top),12px) max(env(safe-area-inset-right),16px) max(env(safe-area-inset-bottom),12px) max(env(safe-area-inset-left),16px)}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:20px;gap:12px}
+.time{font:400 clamp(22px,5vw,34px)/1 var(--display)}
+.time.low{color:#e2223b;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.15)}}
+.stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+#word{font-weight:800;line-height:1.02;text-wrap:balance;max-width:100%;overflow-wrap:break-word}
+.rule{font-weight:700;opacity:.75;font-size:15px;margin-top:8px}
+.ctl{display:flex;justify-content:space-between;gap:12px}
+.ctl button{min-height:48px;padding:8px 20px;border-radius:999px;background:rgba(15,10,29,.14);font-weight:800}
+.flash{position:fixed;inset:0;display:none;place-items:center;font:400 clamp(36px,12vw,96px)/1 var(--display);color:var(--dark);z-index:5}
+.flash.on{display:grid}
+#count{position:fixed;inset:0;background:var(--bg);display:none;place-items:center;z-index:6;text-align:center}
+#count.on{display:grid}
+#count b{font:400 clamp(90px,30vh,220px)/1 var(--display)}
+#count p{margin:0;font-weight:700;color:var(--muted)}
+/* fin */
+.score{font:400 clamp(64px,18vw,120px)/1 var(--display);color:var(--ok)}
+.res{list-style:none;margin:18px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 18px}
+.res li{display:flex;gap:10px;align-items:baseline;font-weight:700;font-size:18px;padding:6px 0;border-bottom:1px solid var(--line)}
+.res i{font-style:normal;font-size:12px;font-weight:800;padding:2px 8px;border-radius:6px;flex:none}
+.res .y i{background:var(--ok);color:var(--dark)}
+.res .n{color:var(--muted);text-decoration:line-through}
+.res .n i{background:rgba(255,255,255,.12);color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero .sign{max-width:320px;width:80%;margin:6px auto 0}}
+</style>
+</head>
+<body>
+
+<section id="home" class="scr on"><div class="wrap">
+  <div class="hero">
+    <div><h1>Tête en l'air</h1><p class="muted">Le téléphone sur ton front, tes potes te font deviner. Une minute pour en trouver un maximum.</p></div>
+    <div class="sign" aria-hidden="true"><span>GIRAFE</span></div>
+  </div>
+  <div class="lbl">Durée d'une manche</div>
+  <div class="chips" id="durs"></div>
+  <div class="lbl">Choisis une catégorie</div>
+  <div class="cats" id="cats"></div>
+  <details>
+    <summary>Comment jouer</summary>
+    <ol>
+      <li>Choisis une catégorie et tiens le téléphone à l'horizontale, écran vers tes potes, collé à ton front.</li>
+      <li>Tes potes te font deviner le mot sans le dire (ils le décrivent, le miment ou le chantent).</li>
+      <li>Trouvé : penche le téléphone vers le bas. Tu passes : penche-le vers le haut.</li>
+      <li>Sans capteurs (ordinateur…), utilise les boutons ou les flèches du clavier.</li>
+    </ol>
+    <label class="opt"><input type="checkbox" id="inv"> Inverser haut et bas (si ton téléphone réagit à l'envers)</label>
+  </details>
+</div></section>
+
+<section id="ready" class="scr">
+  <h2 id="rTitle">Films</h2>
+  <svg viewBox="0 0 380 220" role="img" aria-label="Téléphone sur le front : penche vers le bas pour trouvé, vers le haut pour passer">
+    <circle cx="120" cy="120" r="62" fill="#2c2348"/>
+    <path d="M70 196c10-30 90-30 100 0z" fill="#2c2348"/>
+    <rect x="178" y="70" width="26" height="100" rx="8" fill="#f3effa"/>
+    <rect x="183" y="78" width="16" height="84" rx="4" fill="#ff4f9a"/>
+    <path d="M230 120 q40 0 46 52" fill="none" stroke="#5fd39a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M264 160l12 16 10-19" fill="none" stroke="#5fd39a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M230 112 q40 0 46 -52" fill="none" stroke="#ff9a3c" stroke-width="7" stroke-linecap="round"/>
+    <path d="M264 72l12 -16 10 19" fill="none" stroke="#ff9a3c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="296" y="190" fill="#5fd39a" font-family="Manrope,sans-serif" font-weight="800" font-size="20">Trouvé</text>
+    <text x="296" y="48" fill="#ff9a3c" font-family="Manrope,sans-serif" font-weight="800" font-size="20">Passe</text>
+  </svg>
+  <p class="muted" style="margin:0;max-width:36ch">Mets le téléphone à l'horizontale sur ton front, écran vers tes potes.</p>
+  <p class="hint" id="rot" hidden>Tourne ton téléphone à l'horizontale.</p>
+  <div class="row"><button class="big" id="go">Je suis prêt</button><button class="ghost" id="back">Changer de catégorie</button></div>
+</section>
+
+<section id="play" class="scr" aria-live="polite">
+  <div class="top"><button class="ghost" id="quit" style="border-color:rgba(15,10,29,.3)">Quitter</button><span id="sc">0</span><span class="time" id="tm">60</span></div>
+  <div class="stage"><div id="word"></div><div class="rule" id="rule"></div></div>
+  <div class="ctl"><button id="bPass">↑ Passe</button><button id="bOk">Trouvé ↓</button></div>
+</section>
+<div class="flash" id="flash"></div>
+<div id="count"><div><b id="cn">3</b><p id="cTxt">Sur ton front !</p></div></div>
+
+<section id="end" class="scr"><div class="wrap">
+  <h2>Temps écoulé !</h2>
+  <div class="score" id="eScore">0</div>
+  <p class="muted" id="eTxt" style="margin:4px 0 0"></p>
+  <ul class="res" id="eList"></ul>
+  <div class="row"><button class="big" id="again">Rejouer</button><button class="ghost" id="home2">Changer de catégorie</button></div>
+</div></section>
+
+<script>
+{
+const CATS=[
+ {id:'films',n:'Films',c:'#ff4f9a',i:'#0f0a1d',w:"Titanic|Le Roi Lion|Avatar|Star Wars|Harry Potter|Intouchables|Bienvenue chez les Ch'tis|Astérix et Obélix|Jurassic Park|Shrek|La Reine des neiges|Le Seigneur des anneaux|Retour vers le futur|Les Dents de la mer|E.T.|Toy Story|Amélie Poulain|Spider-Man|Batman|Pirates des Caraïbes|Le Dîner de cons|Les Visiteurs|Matrix|Le Monde de Nemo|Ratatouille|Mission impossible|Rocky|Taxi|Les Bronzés|Kirikou"},
+ {id:'animaux',n:'Animaux',c:'#5fd39a',i:'#0f0a1d',w:"Girafe|Éléphant|Pingouin|Kangourou|Crocodile|Hérisson|Chauve-souris|Paresseux|Flamant rose|Méduse|Escargot|Ornithorynque|Pieuvre|Zèbre|Hippopotame|Caméléon|Panda|Requin|Lama|Castor|Hibou|Dauphin|Moustique|Tortue|Ours polaire|Gorille|Écureuil|Coq|Homard|Koala"},
+ {id:'metiers',n:'Métiers',c:'#4fd8ff',i:'#0f0a1d',w:"Pompier|Boulanger|Astronaute|Dentiste|Plombier|Chirurgien|Facteur|Magicien|Coiffeur|Pilote d'avion|Professeur|Policier|Vétérinaire|Cuisinier|Agriculteur|Électricien|Journaliste|Clown|Infirmier|Avocat|Maçon|Photographe|Danseuse étoile|Arbitre|Serveur|Chauffeur de taxi|DJ|Pêcheur|Bûcheron|Archéologue"},
+ {id:'objets',n:'Objets',c:'#f2b84b',i:'#0f0a1d',w:"Parapluie|Brosse à dents|Grille-pain|Aspirateur|Télécommande|Trombone|Lunettes de soleil|Chaussette|Cintre|Tire-bouchon|Sèche-cheveux|Réveil|Bougie|Ciseaux|Fourchette|Oreiller|Ventilateur|Agrafeuse|Valise|Clé USB|Ballon de baudruche|Miroir|Casserole|Lampe de poche|Râteau|Passoire|Paillasson|Thermomètre|Écharpe|Poubelle"},
+ {id:'sports',n:'Sports',c:'#ff7a59',i:'#0f0a1d',w:"Football|Tennis|Natation|Ski|Boxe|Judo|Basket|Rugby|Surf|Escalade|Golf|Équitation|Ping-pong|Karaté|Patinage artistique|Saut à la perche|Cyclisme|Handball|Volley|Pétanque|Bowling|Escrime|Aviron|Snowboard|Plongée|Haltérophilie|Marathon|Skateboard|Badminton|Curling"},
+ {id:'pays',n:'Pays',c:'#b9a2ff',i:'#0f0a1d',w:"France|Japon|Brésil|Italie|Égypte|Canada|Australie|Mexique|Chine|Inde|Espagne|Russie|Maroc|Grèce|Allemagne|États-Unis|Suisse|Belgique|Argentine|Sénégal|Islande|Kenya|Portugal|Thaïlande|Norvège|Pérou|Jamaïque|Turquie|Irlande|Nouvelle-Zélande"},
+ {id:'mime',n:'Mimes',c:'#8f6bff',i:'#f3effa',r:'Interdit de parler : on mime !',w:"Se brosser les dents|Faire du vélo|Jongler|Promener un chien|Pêcher|Changer une couche|Faire un selfie|Conduire une voiture|Monter à cheval|Danser le tango|Plonger|Faire la vaisselle|Jouer de la guitare|Tricoter|Repasser|Ramer|Tirer à l'arc|Faire un gâteau|Se maquiller|Marcher sur la lune|Traire une vache|Faire du hula-hoop|Peindre un mur|Jouer au bowling|Escalader|Se raser|Ouvrir un cadeau|Éternuer|Jouer du piano|Faire du karaté"}
+];
+const DURS=[30,60,90];
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem('tla.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('tla.'+k,JSON.stringify(v))}catch(e){}}};
+let dur=store.get('dur',60),cat=null,state='home',deck=[],res=[],cur='',endAt=0,tick=null,busy=false,armed=false,z0=0,zs=null,samples=[],sensor=false,lastBeep=-1,wake=null,ac=null;
+const used={};
+$('inv').checked=store.get('inv',false);
+$('inv').onchange=e=>store.set('inv',e.target.checked);
+
+function drawHome(){
+  $('durs').innerHTML=DURS.map(d=>`<button class="chip" data-d="${d}" aria-pressed="${d===dur}">${d} s</button>`).join('');
+  $('cats').innerHTML=CATS.map(c=>{const b=store.get('best.'+c.id,0);return `<button class="cat" data-c="${c.id}" style="--c:${c.c};--ci:${c.i}"><b>${c.n}</b><small>${c.w.split('|').length} mots${b?' · record '+b:''}</small></button>`}).join('');
+}
+$('durs').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dur=+b.dataset.d;store.set('dur',dur);drawHome()};
+$('cats').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=CATS.find(c=>c.id===b.dataset.c);show('ready')};
+
+function show(id){
+  state=id;for(const s of document.querySelectorAll('.scr'))s.classList.toggle('on',s.id===id);
+  if(id==='home')drawHome();
+  if(id==='ready'){$('rTitle').textContent=cat.n;checkRot()}
+  document.querySelector('meta[name=theme-color]').content=id==='play'?cat.c:'#0f0a1d';
+  window.scrollTo(0,0);
+}
+function checkRot(){$('rot').hidden=!(matchMedia('(pointer:coarse)').matches&&innerHeight>innerWidth)}
+addEventListener('resize',()=>{if(state==='ready')checkRot();if(state==='play')fit()});
+
+/* son et vibrations */
+function beep(f,d=.12,type='sine',v=.25){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+function buzz(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+
+/* capteurs : z = gravité perpendiculaire à l'écran ; écran vers le sol -> z négatif */
+function onMotion(e){
+  const g=e.accelerationIncludingGravity;if(!g||g.z==null)return;
+  sensor=true;const z=g.z*($('inv').checked?-1:1);
+  zs=zs==null?z:zs*.65+z*.35;
+  if(state==='count')samples.push(zs);
+  if(state!=='play'||busy)return;
+  const d=zs-z0;
+  if(!armed){if(Math.abs(d)<3)armed=true;return}
+  if(d<-6)answer(true);else if(d>6)answer(false);
+}
+async function askSensors(){
+  try{if(window.DeviceMotionEvent&&typeof DeviceMotionEvent.requestPermission==='function')await DeviceMotionEvent.requestPermission()}catch(e){}
+  addEventListener('devicemotion',onMotion);
+}
+async function keepAwake(){try{if('wakeLock' in navigator)wake=await navigator.wakeLock.request('screen')}catch(e){}}
+
+/* déroulé d'une manche */
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function buildDeck(){
+  const all=cat.w.split('|'),u=used[cat.id]||(used[cat.id]=new Set());
+  let fresh=all.filter(w=>!u.has(w));if(fresh.length<12){u.clear();fresh=all.slice()}
+  deck=shuffle(fresh);
+}
+$('go').onclick=async()=>{beep(1,.01,'sine',0.001);await askSensors();keepAwake();start()};
+$('back').onclick=()=>show('home');
+function start(){
+  buildDeck();res=[];samples=[];busy=false;armed=false;lastBeep=-1;
+  state='count';$('count').classList.add('on');let n=3;$('cn').textContent=n;beep(520);
+  const iv=setInterval(()=>{n--;if(n>0){$('cn').textContent=n;beep(520);return}
+    clearInterval(iv);$('count').classList.remove('on');
+    const s=samples.slice(-12).sort((a,b)=>a-b);z0=s.length?Math.max(-4,Math.min(4,s[s.length>>1])):0;
+    play();
+  },1000);
+}
+function play(){
+  const p=$('play');p.style.setProperty('--c',cat.c);p.style.setProperty('--ci',cat.i);
+  $('rule').textContent=cat.r||'';$('sc').textContent='0';
+  show('play');beep(880,.25);buzz(80);next();
+  endAt=performance.now()+dur*1000;clearInterval(tick);tick=setInterval(upd,100);upd();
+  setTimeout(()=>{if(state==='play'&&!sensor)$('rule').textContent=(cat.r?cat.r+' · ':'')+'Pas de capteurs : utilise les boutons'},1500);
+}
+function upd(){
+  const left=Math.max(0,Math.ceil((endAt-performance.now())/1000));
+  $('tm').textContent=left;$('tm').classList.toggle('low',left<=10);
+  if(left<=5&&left>0&&left!==lastBeep){lastBeep=left;beep(660,.08,'square',.15)}
+  if(left===0)finish();
+}
+function next(){if(!deck.length)buildDeck();cur=deck.pop();used[cat.id].add(cur);$('word').textContent=cur;fit()}
+function fit(){
+  const w=$('word'),st=w.parentNode,W=st.clientWidth*.94,H=st.clientHeight*.8;
+  let s=Math.min(innerWidth*.16,innerHeight*.34,180);w.style.fontSize=s+'px';
+  for(let i=0;i<20&&(w.scrollWidth>W||w.offsetHeight>H);i++){s*=.9;w.style.fontSize=s+'px'}
+}
+function answer(ok){
+  if(state!=='play'||busy)return;busy=true;armed=false;
+  res.push({w:cur,ok});if(ok)$('sc').textContent=res.filter(r=>r.ok).length;
+  const f=$('flash');f.textContent=ok?'Trouvé !':'Passe';f.style.background=ok?'var(--ok)':'var(--pass)';f.classList.add('on');
+  ok?(beep(784,.1),setTimeout(()=>beep(1046,.18),90)):beep(220,.25,'triangle');buzz(ok?60:[40,60,40]);
+  setTimeout(()=>{f.classList.remove('on');busy=false;if(state==='play')next()},700);
+}
+function finish(){
+  clearInterval(tick);if(state!=='play')return;state='end';
+  $('flash').classList.remove('on');beep(180,.6,'sawtooth',.2);buzz([200,80,200]);
+  try{wake&&wake.release();wake=null}catch(e){}
+  const sc=res.filter(r=>r.ok).length,best=store.get('best.'+cat.id,0);
+  if(sc>best)store.set('best.'+cat.id,sc);
+  $('eScore').textContent=sc;
+  $('eTxt').textContent=(sc===1?'1 mot trouvé':sc+' mots trouvés')+' en '+cat.n+(sc>best&&sc>0?' · nouveau record !':best?' · record : '+best:'');
+  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+  $('eList').innerHTML=res.length?res.map(r=>`<li class="${r.ok?'y':'n'}"><i>${r.ok?'Trouvé':'Passé'}</i>${esc(r.w)}</li>`).join(''):'<li class="n" style="text-decoration:none">Aucun mot cette fois-ci.</li>';
+  show('end');
+}
+$('bOk').onclick=()=>answer(true);
+$('bPass').onclick=()=>answer(false);
+$('quit').onclick=()=>{clearInterval(tick);state='home';try{wake&&wake.release()}catch(e){}show('home')};
+$('again').onclick=()=>show('ready');
+$('home2').onclick=()=>show('home');
+addEventListener('keydown',e=>{
+  if(state!=='play')return;
+  if(e.key==='ArrowDown'||e.key===' '||e.key==='Enter'){e.preventDefault();answer(true)}
+  else if(e.key==='ArrowUp'){e.preventDefault();answer(false)}
+});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&state==='play')keepAwake()});
+drawHome();
+}
+</script>
+</body>
+</html>
