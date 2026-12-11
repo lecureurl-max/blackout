@@ -518,7 +518,7 @@ function hud(force){
  if(force||left!==lastLeft){$('left').textContent=fmt(left);const p=Math.min(100,state.crushed/GOAL*100);$('prog').style.width=p+'%';$('pct').textContent=(p<10?p.toFixed(2):p.toFixed(1)).replace('.',',')+' % de la planète nettoyée';lastLeft=left}
  $('money').textContent=fmt(state.money);
  $('mtn').textContent=(mtnH<10?mtnH.toFixed(1).replace('.',','):Math.round(mtnH))+' m';
- $('mtnTxt').textContent=pileSum>0?fmt(pileSum)+' déchets à creuser':'La montagne a disparu';
+ $('mtnTxt').textContent=pileSum>0?fmt(Math.round(pileSum))+' déchets à creuser':'La montagne a disparu';
  const c=cap(),full=state.bag>=c-.01;$('bagTxt').textContent=fmt(state.bag)+' / '+fmt(c);$('bagBar').style.width=Math.min(100,state.bag/c*100)+'%';
  $('bag').classList.toggle('full',full);$('bagMsg').textContent=full?'Sac plein ! Va le vider sur un cercle jaune.':'';
  shopUpdate();
