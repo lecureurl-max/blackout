@@ -58,6 +58,8 @@ button:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
 #shop footer{display:flex;gap:8px;font-size:14px}
 #shop footer button{flex:1;height:44px;border-radius:12px;background:#eef1f5;font-weight:700}
 #shop footer #reset.sure{background:var(--r);color:#fff}
+.maxall{height:44px;border-radius:12px;background:#7b4dd8;color:#fff;font-weight:800;box-shadow:0 3px 0 #5a35a8}
+.maxall:disabled{background:#dfe3ea;color:#7a8494;box-shadow:none;cursor:default}
 #joy{position:fixed;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:rgba(255,255,255,.25);border:3px solid rgba(255,255,255,.7);pointer-events:none;display:none}
 #joy i{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:rgba(255,255,255,.85)}
 #toast{position:fixed;left:50%;top:150px;transform:translateX(-50%);padding:10px 20px;font-weight:800;font-size:18px;opacity:0;transition:opacity .3s;pointer-events:none;text-align:center;max-width:90%}
@@ -128,6 +130,7 @@ body.touch #help{display:none}
 <aside id="shop" class="card" aria-label="Améliorations">
  <header><h2>Améliorations</h2><button class="x" id="shopX" aria-label="Fermer">✕</button></header>
  <div id="ups"></div>
+ <button id="maxAll" class="maxall">Tout au max</button>
  <footer><button id="mute">Son : oui</button><button id="reset">Recommencer</button></footer>
 </aside>
 
@@ -526,7 +529,7 @@ function shopUpdate(){
  for(const u of UP){const l=lv[u.id],b=$('u-'+u.id),mx=l>=u.m,c=mx?0:cost(u);
   $('l-'+u.id).textContent=u.m>1?'niv. '+l:'';$('d-'+u.id).textContent=mx?(u.m>1?'Niveau maximum atteint':'Acquis !'):u.d(l);$('p-'+u.id).textContent=mx?(u.m>1?'Max':'✓'):fmt(c);
   b.classList.toggle('max',mx);b.disabled=mx||state.money<c;can=can||!b.disabled}
- $('shopBtn').classList.toggle('can',can);
+ $('shopBtn').classList.toggle('can',can);$('maxAll').disabled=UP.every(u=>lv[u.id]>=u.m);
 }
 function buy(u){
  if(lv[u.id]>=u.m)return;const c=cost(u);if(state.money<c)return;
@@ -578,6 +581,7 @@ $('zin').onclick=()=>camD=clamp(camD*.8,7,120);$('zout').onclick=()=>camD=clamp(
 const shop=$('shop');
 $('shopBtn').onclick=()=>shop.classList.toggle('open');$('shopX').onclick=()=>shop.classList.remove('open');
 if(innerWidth>=900)shop.classList.add('open');
+$('maxAll').onclick=()=>{for(const u of UP)while(lv[u.id]<u.m){lv[u.id]++;if(u.id==='dro')addDrone();if(u.id==='sta')buildPad(PADS[lv.sta])}chord([523,659,784,1047]);toast('Toutes les améliorations sont au maximum !');shopUpdate();hud(true);save()};
 $('mute').onclick=()=>{muted=!muted;$('mute').textContent='Son : '+(muted?'non':'oui')};
 let resetArm=0,noSave=false;
 $('reset').onclick=()=>{const b=$('reset');if(!resetArm){resetArm=1;b.classList.add('sure');b.textContent='Tout effacer ?';setTimeout(()=>{resetArm=0;b.classList.remove('sure');b.textContent='Recommencer'},3000);return}restart()};
