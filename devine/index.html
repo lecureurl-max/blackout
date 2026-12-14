@@ -6,13 +6,13 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f0a1d">
 <title>Tête en l'air</title>
-<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). Neuf thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
+<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). Quinze thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé, Noël, espace, bonbons, tableau noir, disco, jungle), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Rubik+Mono+One&family=Lilita+One&family=Nunito:wght@600;700;800;900&family=Luckiest+Guy&family=Bangers&family=Fredoka:wght@500;600;700&family=Press+Start+2P&family=Chakra+Petch:wght@500;700&family=Rubik+Wet+Paint&family=Archivo:wght@600;800;900&family=Shrikhand&family=DM+Sans:wght@500;700;800&family=Archivo+Black&family=Caveat+Brush&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Rubik+Mono+One&family=Lilita+One&family=Nunito:wght@600;700;800;900&family=Luckiest+Guy&family=Bangers&family=Fredoka:wght@500;600;700&family=Press+Start+2P&family=Chakra+Petch:wght@500;700&family=Rubik+Wet+Paint&family=Archivo:wght@600;800;900&family=Shrikhand&family=DM+Sans:wght@500;700;800&family=Archivo+Black&family=Caveat+Brush&family=Lobster&family=Orbitron:wght@700;900&family=Exo+2:wght@500;700;800&family=Chewy&family=Cabin+Sketch:wght@700&family=Kalam:wght@400;700&family=Righteous&family=Poppins:wght@500;700;800&family=Titan+One&display=swap">
 <style>
 /* VOICE  : une soirée entre potes, fort et joyeux, lisible à 2 mètres.
-   IDEA   : le téléphone devient une pancarte qu'on porte sur le front ; 9 thèmes changent tout l'habillage.
+   IDEA   : le téléphone devient une pancarte qu'on porte sur le front ; 15 thèmes changent tout l'habillage.
    PICTURE: une pancarte-téléphone qui se penche ; en jeu, le mot plein écran sur la couleur de la catégorie.
    COLOUR+TYPE : chaque thème fixe ses couleurs, ses polices, ses bords et ses ombres (variables ci-dessous).
    LAYOUT : une colonne (pancarte, réglages, catégories) ; en jeu, un seul mot centré ; tableau des scores entre les tours. */
@@ -46,16 +46,40 @@
 [data-skin=papier]{color-scheme:light;--bg:#c9a678;--ink:#2a1f14;--muted:#3d2e1e;--dark:#2a1f14;--line:#2a1f14;--panel:#f7f1e3;--r:2px;--rs:2px;--sh:3px 4px 0 rgba(0,0,0,.22);--tilt:-1.5deg;--frame:#2a1f14;
 --display:'Archivo Black',sans-serif;--body:'Archivo',system-ui,sans-serif;--tcol:#2a1f14;--tsh:none;--btn:#2b59c3;--btnink:#f7f1e3;--bsh:4px 5px 0 rgba(0,0,0,.3);
 --ok:#3a9d5d;--pass:#f2c230;--hi:#d94032;--fink:#2a1f14;--wfont:'Archivo Black',sans-serif;--ww:400;--wbg:#f7f1e3;--wpad:.1em .4em;--wsh:5px 7px 0 rgba(0,0,0,.25);--wtilt:-2deg}
+[data-skin=noel]{color-scheme:dark;--bg:#12402f;--bgimg:radial-gradient(rgba(255,255,255,.22) 1.6px,transparent 2.2px),radial-gradient(rgba(255,255,255,.12) 1.2px,transparent 1.8px);--ink:#fff6e8;--muted:#cfe3d6;--dark:#0a2a1f;--line:rgba(255,246,232,.22);--panel:rgba(0,0,0,.2);--pbd:0 solid transparent;--r:18px;--rs:12px;--sh:0 5px 0 rgba(0,0,0,.25);--tilt:0deg;--frame:#0a2a1f;
+--display:'Lobster',cursive;--body:'Nunito',system-ui,sans-serif;--dw:400;--dcase:none;--dls:0;--dsz:1.1;--tcol:#fff6e8;--tsh:0 4px 0 #c8102e;--tstroke:0 transparent;--btn:#d7263d;--btnink:#fff;--bsh:0 6px 0 #8a0f20;
+--ok:#4cc38a;--pass:#f2c14e;--hi:#f2c14e;--fink:#0a2a1f;--wfont:'Lobster',cursive;--ww:400;--wtsh:0 4px 0 rgba(0,0,0,.18)}
+[data-skin=espace]{color-scheme:dark;--bg:#070b24;--bgimg:radial-gradient(rgba(255,255,255,.75) 1px,transparent 1.6px),radial-gradient(rgba(170,185,255,.5) 1px,transparent 1.6px),radial-gradient(ellipse at 85% 0%,rgba(122,92,255,.35),transparent 60%);--ink:#e9ecff;--muted:#a9b0dd;--dark:#070b24;--line:rgba(233,236,255,.16);--panel:rgba(255,255,255,.06);--pbd:1.5px solid rgba(233,236,255,.18);--r:16px;--rs:12px;--sh:none;--tilt:0deg;--frame:#2a2f66;
+--display:'Orbitron',sans-serif;--body:'Exo 2',system-ui,sans-serif;--dw:900;--dcase:uppercase;--dls:.04em;--dsz:.82;--tcol:#e9ecff;--tsh:0 0 16px rgba(122,92,255,.95);--tstroke:0 transparent;--btn:#7a5cff;--btnink:#fff;--bsh:0 0 24px rgba(122,92,255,.6);
+--ok:#3ee6b0;--pass:#ffb547;--hi:#5ce1ff;--fink:#070b24;--wfont:'Orbitron',sans-serif;--ww:900}
+[data-skin=bonbons]{color-scheme:light;--bg:#ffe3ef;--bgimg:repeating-linear-gradient(-45deg,#ffd6e8 0 14px,#ffe3ef 14px 28px);--ink:#5a1840;--muted:#86476b;--dark:#5a1840;--line:#f4a6c8;--panel:#fff;--pbd:0 solid transparent;--r:28px;--rs:20px;--sh:0 6px 0 #f4a6c8;--tilt:0deg;--frame:#ff7eb6;
+--display:'Chewy',cursive;--body:'Nunito',system-ui,sans-serif;--dw:400;--dcase:none;--dls:.01em;--dsz:1.1;--tcol:#5a1840;--tsh:3px 3px 0 #ff9cc6;--tstroke:0 transparent;--btn:#ff4f9a;--btnink:#fff;--bsh:0 6px 0 #c2266b;
+--ok:#33c9a0;--pass:#ffb23e;--hi:#7c5cff;--fink:#5a1840;--wfont:'Chewy',cursive;--ww:400;--wtsh:0 4px 0 rgba(90,24,64,.22)}
+[data-skin=craie]{color-scheme:dark;--bg:#24372f;--bgimg:radial-gradient(ellipse at 30% 15%,rgba(255,255,255,.07),transparent 60%),radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.5px);--ink:#f1f1e8;--muted:#c8d0c4;--dark:#1a2a23;--line:rgba(241,241,232,.35);--panel:rgba(255,255,255,.03);--pbd:2px dashed rgba(241,241,232,.4);--r:10px;--rs:8px;--sh:none;--tilt:0deg;--frame:#7a5432;
+--display:'Cabin Sketch',cursive;--body:'Kalam',system-ui,sans-serif;--dw:700;--dcase:none;--dls:.01em;--dsz:1.05;--tcol:#fff;--tsh:none;--tstroke:0 transparent;--btn:#f1f1e8;--btnink:#24372f;--bsh:none;
+--ok:#9be39b;--pass:#ffd36e;--hi:#ffd36e;--fink:#1a2a23;--wfont:'Kalam',cursive;--ww:700}
+[data-skin=disco]{color-scheme:dark;--bg:#2d1a12;--bgimg:repeating-conic-gradient(from 0deg at 50% 110%,#3a2117 0deg 8deg,#2d1a12 8deg 16deg);--ink:#ffe9c7;--muted:#e0c39a;--dark:#2d1a12;--line:#6b3b22;--panel:rgba(0,0,0,.25);--pbd:2px solid #6b3b22;--r:26px;--rs:18px;--sh:0 5px 0 rgba(0,0,0,.3);--tilt:0deg;--frame:#f28c28;
+--display:'Righteous',sans-serif;--body:'Poppins',system-ui,sans-serif;--dw:400;--dcase:none;--dls:.01em;--dsz:1;--tcol:#ffb627;--tsh:3px 3px 0 #e2711d,6px 6px 0 #cc3f0c;--tstroke:0 transparent;--btn:#ffb627;--btnink:#2d1a12;--bsh:0 6px 0 #cc3f0c;
+--ok:#8ac926;--pass:#ff9f1c;--hi:#ffb627;--fink:#2d1a12;--wfont:'Righteous',sans-serif;--ww:400;--wtsh:3px 3px 0 rgba(0,0,0,.2)}
+[data-skin=jungle]{color-scheme:dark;--bg:#0f3b25;--bgimg:radial-gradient(circle at 15% 5%,rgba(160,230,90,.2),transparent 40%),radial-gradient(circle at 95% 85%,rgba(255,200,60,.13),transparent 45%),radial-gradient(ellipse 22px 9px,rgba(120,200,90,.09) 96%,transparent 100%);--ink:#f3ffe6;--muted:#bfe0b0;--dark:#0a2818;--line:rgba(243,255,230,.2);--panel:rgba(0,0,0,.22);--pbd:0 solid transparent;--r:22px;--rs:14px;--sh:0 5px 0 rgba(0,0,0,.25);--tilt:0deg;--frame:#0a2818;
+--display:'Titan One',sans-serif;--body:'Nunito',system-ui,sans-serif;--dw:400;--dcase:none;--dls:.01em;--dsz:1;--tcol:#ffd23f;--tsh:0 4px 0 #0a2818;--tstroke:0 transparent;--btn:#ffd23f;--btnink:#0a2818;--bsh:0 6px 0 #a17c00;
+--ok:#7ed957;--pass:#ff9f1c;--hi:#ffd23f;--fink:#0a2818;--wfont:'Titan One',sans-serif;--ww:400;--wtsh:0 4px 0 rgba(0,0,0,.2)}
 [data-skin=papier] #word{color:#2a1f14}
 [data-skin=bd] #word,[data-skin=stickers] #word{color:#111}
 [data-skin=plateau] #word,[data-skin=ete] #word{color:#fff}
 [data-skin=plateau] .flash{text-shadow:0 5px 0 rgba(0,0,0,.25)}
+[data-skin=craie] .flash{font-family:'Kalam',cursive;font-weight:700}
 
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
 body{margin:0;background-color:var(--bg);background-image:var(--bgimg);background-size:auto;color:var(--ink);font:16px/1.5 var(--body);overflow-x:clip;-webkit-user-select:none;user-select:none}
 [data-skin=bd] body,[data-skin=bd].th{background-size:12px 12px}
 [data-skin=graffiti] body,[data-skin=graffiti].th{background-size:7px 7px}
+[data-skin=noel] body,[data-skin=noel].th{background-size:34px 34px,21px 21px;background-position:0 0,10px 13px}
+[data-skin=espace] body,[data-skin=espace].th{background-size:53px 53px,31px 31px,100% 100%;background-position:0 0,14px 9px,0 0}
+[data-skin=bonbons] body,[data-skin=bonbons].th{background-attachment:fixed}
+[data-skin=craie] body,[data-skin=craie].th{background-size:100% 100%,6px 6px}
+[data-skin=jungle] body,[data-skin=jungle].th{background-size:100% 100%,100% 100%,48px 48px}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 button:focus-visible,input:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 .scr{display:none;min-height:100%;padding:max(env(safe-area-inset-top),18px) max(env(safe-area-inset-right),18px) max(env(safe-area-inset-bottom),18px) max(env(safe-area-inset-left),18px)}
@@ -339,7 +363,13 @@ const THEMES=[
  {id:'arcade',n:'Arcade',bg:'#0d0d1a',cats:[['#ff2e88','#0d0d1a'],['#39ff6a','#0d0d1a'],['#00e5ff','#0d0d1a'],['#ffe600','#0d0d1a'],['#ff8a00','#0d0d1a'],['#b26bff','#0d0d1a'],['#f2f2ff','#0d0d1a']],teams:['#ff2e88','#00e5ff','#ffe600','#39ff6a','#b26bff','#ff8a00']},
  {id:'graffiti',n:'Graffiti',bg:'#2b2b30',cats:[['#ff3fa4','#232327'],['#c6ff00','#232327'],['#2f6bff','#fff'],['#ffb800','#232327'],['#ff6b2b','#232327'],['#b47cff','#232327'],['#00e0c6','#232327']],teams:['#ff3fa4','#2f6bff','#ffb800','#c6ff00','#b47cff','#ff6b2b']},
  {id:'ete',n:'Coucher de soleil',bg:'#fff1e0',cats:[['#ff5c8a','#3d1a4a'],['#2ec4b6','#3d1a4a'],['#4aa3ff','#3d1a4a'],['#ffd166','#3d1a4a'],['#ff9f1c','#3d1a4a'],['#8e6cff','#fff'],['#e8552a','#fff1e0']],teams:['#ff5c8a','#4aa3ff','#ffd166','#2ec4b6','#8e6cff','#ff9f1c']},
- {id:'papier',n:'Papier',bg:'#c9a678',cats:[['#e8618c','#fff'],['#3a9d5d','#f7f1e3'],['#2b59c3','#f7f1e3'],['#f2c230','#2a1f14'],['#f08c3a','#2a1f14'],['#8a5cc7','#fff'],['#d94032','#f7f1e3']],teams:['#e8618c','#2b59c3','#f2c230','#3a9d5d','#8a5cc7','#f08c3a']}
+ {id:'papier',n:'Papier',bg:'#c9a678',cats:[['#e8618c','#fff'],['#3a9d5d','#f7f1e3'],['#2b59c3','#f7f1e3'],['#f2c230','#2a1f14'],['#f08c3a','#2a1f14'],['#8a5cc7','#fff'],['#d94032','#f7f1e3']],teams:['#e8618c','#2b59c3','#f2c230','#3a9d5d','#8a5cc7','#f08c3a']},
+ {id:'noel',n:'Noël',bg:'#12402f',cats:[['#e0394f','#fff'],['#4cc38a','#0a2a1f'],['#5aa9e6','#0a2a1f'],['#f2c14e','#0a2a1f'],['#f28c38','#0a2a1f'],['#a77bd9','#fff'],['#fff6e8','#c8102e']],teams:['#ff7aa2','#5aa9e6','#f2c14e','#4cc38a','#a77bd9','#f28c38']},
+ {id:'espace',n:'Espace',bg:'#070b24',cats:[['#ff5fa2','#070b24'],['#3ee6b0','#070b24'],['#5ce1ff','#070b24'],['#ffd84d','#070b24'],['#ff8a4c','#070b24'],['#a88bff','#070b24'],['#7a5cff','#fff']],teams:['#ff5fa2','#5ce1ff','#ffd84d','#3ee6b0','#a88bff','#ff8a4c']},
+ {id:'bonbons',n:'Bonbons',bg:'#ffe3ef',cats:[['#ff4f9a','#fff'],['#6fe0b8','#5a1840'],['#7fc8ff','#5a1840'],['#ffe066','#5a1840'],['#ffa55c','#5a1840'],['#c39bff','#5a1840'],['#ff6b6b','#fff']],teams:['#ff4f9a','#7fc8ff','#ffe066','#6fe0b8','#c39bff','#ffa55c']},
+ {id:'craie',n:'Tableau noir',bg:'#24372f',cats:[['#f6a5c0','#1a2a23'],['#9be39b','#1a2a23'],['#9fd3ff','#1a2a23'],['#ffe38a','#1a2a23'],['#ffb27a','#1a2a23'],['#c9b2ff','#1a2a23'],['#f1f1e8','#24372f']],teams:['#f6a5c0','#9fd3ff','#ffe38a','#9be39b','#c9b2ff','#ffb27a']},
+ {id:'disco',n:'Disco',bg:'#2d1a12',cats:[['#e85d75','#fff'],['#8ac926','#2d1a12'],['#3fa7d6','#2d1a12'],['#ffb627','#2d1a12'],['#e2711d','#fff'],['#9d6bd1','#fff'],['#cc3f0c','#ffe9c7']],teams:['#e85d75','#3fa7d6','#ffb627','#8ac926','#9d6bd1','#e2711d']},
+ {id:'jungle',n:'Jungle',bg:'#0f3b25',cats:[['#ff6f91','#0a2818'],['#7ed957','#0a2818'],['#46b5d1','#0a2818'],['#ffd23f','#0a2818'],['#ff9f1c','#0a2818'],['#b084f5','#0a2818'],['#e4572e','#fff']],teams:['#ff6f91','#46b5d1','#ffd23f','#7ed957','#b084f5','#ff9f1c']}
 ];
 
 const TDEF=['Équipe Rose','Équipe Bleue','Équipe Jaune','Équipe Verte','Équipe Violette','Équipe Orange'];
