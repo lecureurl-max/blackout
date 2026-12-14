@@ -95,6 +95,14 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .cta{margin-top:20px}
 .opt{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px}
 .opt input{width:22px;height:22px;accent-color:var(--btn)}
+.gauge{position:relative;height:240px;width:120px;margin:16px auto 10px;border-radius:22px;border:2px solid var(--line);overflow:hidden}
+.gz{position:absolute;left:0;right:0;display:grid;place-items:center;font-weight:800;font-size:15px;transition:opacity .2s}
+.gp{top:0;align-content:start;padding-top:10px;background:var(--pass);color:var(--fink)}
+.gf{bottom:0;align-content:end;padding-bottom:10px;background:var(--ok);color:var(--fink)}
+.gauge.hitp .gp,.gauge.hitf .gf{outline:4px solid var(--ink);outline-offset:-4px}
+#gDot{position:absolute;left:12px;right:12px;height:8px;margin-top:-4px;border-radius:9px;background:var(--ink);top:50%;box-shadow:0 0 0 3px var(--bg)}
+.mtRes{text-align:center;font-weight:800;font-size:22px;min-height:34px}
+.mtCnt{text-align:center;margin:4px 0 0}
 .menu{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:8px 0 16px}
 .mbtn{min-height:104px;border-radius:var(--r);background:var(--btn);color:var(--btnink);border:var(--pbd);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:18px;text-align:left;box-shadow:var(--bsh);transition:transform .12s}
 .mbtn:active{transform:scale(.97)}
@@ -245,7 +253,22 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
   <button class="ghost" data-go="themes" id="setTheme">Changer de thème</button>
   <div class="lbl">Durée d'un tour</div>
   <div class="chips" id="durs"></div>
+  <div class="lbl">Sensibilité des mouvements</div>
+  <div class="chips" id="sens"></div>
+  <p class="muted" style="margin:8px 0 0">Si un mot passe alors que vous l'aviez trouvé, choisis « Moins sensible » : il faudra pencher un peu plus franchement.</p>
+  <button class="ghost" data-go="mtest" id="mtGo" style="margin-top:12px">Tester les mouvements</button>
   <label class="opt"><input type="checkbox" id="inv"> Inverser haut et bas (si ton téléphone réagit à l'envers)</label>
+</div></section>
+
+<section id="mtest" class="scr"><div class="wrap">
+  <button class="backb" data-go="settings">← Retour</button>
+  <h2>Tester les mouvements</h2>
+  <p class="muted" style="margin:0">Tiens le téléphone droit, puis penche l'écran vers le sol (Trouvé) ou vers le ciel (Passe). Reviens bien droit entre deux mouvements.</p>
+  <div class="gauge" id="gauge"><div class="gz gp">↑ Passe</div><div class="gz gf">↓ Trouvé</div><i id="gDot"></i></div>
+  <div class="mtRes" id="mtRes">Penche le téléphone…</div>
+  <p class="muted mtCnt" id="mtCnt"></p>
+  <div class="lbl">Sensibilité</div>
+  <div class="chips" id="sens2"></div>
 </div></section>
 
 <section id="themes" class="scr"><div class="wrap">
@@ -333,14 +356,18 @@ const cst=c=>{const[b,i]=cc(c);return `--c:${b};--ci:${i}`};
 function applySkin(id){skin=id;store.set('skin',id);document.documentElement.dataset.skin=id;document.querySelector('meta[name=theme-color]').content=TH().bg;if(state==='themes')drawThemes()}
 function drawThemes(){$('ths').innerHTML=THEMES.map(t=>`<button class="th" data-skin="${t.id}" aria-pressed="${t.id===skin}">${t.id===skin?'<span class="ck">Choisi</span>':''}<span class="tn">${t.n}</span><span class="tb">Jouer</span><span class="sw" aria-hidden="true">${t.teams.slice(0,4).map(x=>`<i style="background:${x}"></i>`).join('')}</span></button>`).join('')}
 $('ths').onclick=e=>{const b=e.target.closest('[data-skin]');if(b)applySkin(b.dataset.skin)};
-let game=null,cat=null,state='home',deck=[],res=[],cur='',endAt=0,wordAt=0,tick=null,busy=false,armed=false,z0=0,zs=null,samples=[],sensor=false,lastBeep=-1,wake=null,ac=null;
+let game=null,cat=null,state='home',deck=[],res=[],cur='',endAt=0,wordAt=0,tick=null,busy=false,samples=[],sensor=false,lastBeep=-1,wake=null,ac=null;
 const used={};
 const pts=sec=>sec<4?3:sec<7?2:1;
 const plur=n=>n+(n>1?' points':' point');
 const total=r=>r.reduce((s,x)=>s+x.p,0);
 const tName=t=>(t.n||'').trim()||TDEF[t.c];
 $('inv').checked=store.get('inv',false);
-$('inv').onchange=e=>store.set('inv',e.target.checked);
+$('inv').onchange=e=>{store.set('inv',e.target.checked);resetTilt(0)};
+const SENS={low:{n:'Moins sensible',a:42,hold:220},mid:{n:'Normal',a:32,hold:140},high:{n:'Plus sensible',a:24,hold:80}},SKEYS=Object.keys(SENS);
+let sens=store.get('sens','mid');if(!SENS[sens])sens='mid';
+function drawSens(){for(const id of ['sens','sens2'])chips(id,SKEYS,sens,k=>SENS[k].n);if(state==='mtest')drawGauge()}
+for(const id of ['sens','sens2'])$(id).onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;sens=b.dataset.v;store.set('sens',sens);drawSens()};
 
 /* accueil */
 const chips=(el,list,val,fmt)=>$(el).innerHTML=list.map(v=>`<button class="chip" data-v="${v}" aria-pressed="${v===val}">${fmt(v)}</button>`).join('');
@@ -350,7 +377,7 @@ function drawTeams(){
   const n=teams.length,m=sel.length;
   $('teamInfo').textContent=`${m} manche${m>1?'s':''} × ${n} équipes = ${m*n} tours de ${dur} s`;
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;if(!['rules','settings','catList','themes'].includes(b.dataset.go))game=null;show(b.dataset.go)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;if(!['rules','settings','catList','themes','mtest'].includes(b.dataset.go))game=null;show(b.dataset.go)});
 function drawSel(){
   $('selCats').innerHTML=CATS.map(c=>{const k=sel.indexOf(c.id);return `<button class="cat" data-c="${c.id}" aria-pressed="${k>=0}" style="${cst(c)}"><b>${c.n}</b><small>${c.w.split('|').length} mots</small>${k>=0?`<span class="num">${k+1}</span>`:''}</button>`}).join('');
   const m=sel.length;
@@ -403,7 +430,8 @@ function show(id){
   if(id==='catSel')drawSel();
   if(id==='catList')drawList();
   if(id==='teamsScr')drawTeams();
-  if(id==='settings')chips('durs',DURS,dur,v=>v+' s');
+  if(id==='settings'){chips('durs',DURS,dur,v=>v+' s');drawSens()}
+  if(id==='mtest')startTest();
   document.querySelector('meta[name=theme-color]').content=id==='play'?cc(cat)[0]:TH().bg;
   if(id==='themes')drawThemes();
   window.scrollTo(0,0);
@@ -415,18 +443,65 @@ addEventListener('resize',()=>{if(state==='pick')checkRot();if(state==='play')fi
 function beep(f,d=.12,type='sine',v=.25){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
 function buzz(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
 
-/* capteurs : z = gravité perpendiculaire à l'écran ; écran vers le sol -> z négatif */
-let listening=false;
+/* capteurs
+   On lit la gravité (accelerationIncludingGravity), on la lisse pour ignorer les secousses,
+   puis on en tire l'angle de l'écran : 0° = téléphone droit sur le front,
+   négatif = écran vers le sol (Trouvé), positif = écran vers le ciel (Passe).
+   Un geste ne compte que s'il dépasse le seuil ET y reste un court instant (hold).
+   Après un geste, il faut revenir droit pendant un moment avant le suivant :
+   le rebond quand on relève la tête ne déclenche donc plus un « Passe ». */
+let listening=false,gv=null,ang=0,a0=0,armed=false,calm=0,dir=0,dirAt=0,shake=0;
+const NEUTRAL=14,CALM_MS=220;
+function resetTilt(base){a0=base;armed=false;calm=0;dir=0;dirAt=0}
 function onMotion(e){
   const g=e.accelerationIncludingGravity;if(!g||g.z==null)return;
-  sensor=true;const z=g.z*($('inv').checked?-1:1);
-  zs=zs==null?z:zs*.65+z*.35;
-  if(state==='count')samples.push(zs);
+  sensor=true;const now=performance.now(),a=e.acceleration;
+  let x=g.x||0,y=g.y||0,z=g.z;
+  /* si le téléphone donne son propre mouvement, on le retire : il ne reste que l'inclinaison.
+     sinon, quand la mesure est faussée par une secousse, on l'ignore un court instant */
+  if(a&&a.z!=null){x-=a.x||0;y-=a.y||0;z-=a.z||0}
+  else if(Math.abs(Math.hypot(x,y,z)-9.81)>2.5)shake=now+150;
+  if(!gv)gv={x,y,z};else{gv.x+=(x-gv.x)*.2;gv.y+=(y-gv.y)*.2;gv.z+=(z-gv.z)*.2}
+  const m=Math.hypot(gv.x,gv.y,gv.z);if(m<4)return;
+  ang=Math.asin(Math.max(-1,Math.min(1,gv.z/m)))*57.2958*($('inv').checked?-1:1);
+  if(state==='count'){samples.push(ang);return}
+  if(state==='mtest'){const r=tilt(now);drawGauge(r);if(r)testHit(r);return}
   if(state!=='play'||busy)return;
-  const d=zs-z0;
-  if(!armed){if(Math.abs(d)<3)armed=true;return}
-  if(d<-6)answer(true);else if(d>6)answer(false);
+  const r=tilt(now);if(r)answer(r>0);
 }
+/* renvoie 1 (trouvé), -1 (passe) ou 0 */
+function tilt(now){
+  const S=SENS[sens],d=ang-a0;
+  if(!armed){
+    if(Math.abs(d)<NEUTRAL){if(!calm)calm=now;if(now-calm>=CALM_MS){armed=true;dir=0}}else calm=0;
+    return 0;
+  }
+  if(now<shake){dir=0;return 0}
+  if(Math.abs(d)<NEUTRAL/2)a0=Math.max(-25,Math.min(25,a0+(ang-a0)*.01));
+  const s=d<=-S.a?1:d>=S.a?-1:0;
+  if(s!==dir){dir=s;dirAt=now;return 0}
+  if(s&&now-dirAt>=S.hold){armed=false;calm=0;dir=0;return s}
+  return 0;
+}
+/* écran de test */
+let tCnt={ok:0,ps:0},tMsg=0;
+function startTest(){resetTilt(0);tCnt={ok:0,ps:0};$('mtRes').textContent='Penche le téléphone…';$('mtCnt').textContent='';drawSens();drawGauge();
+  setTimeout(()=>{if(state==='mtest'&&!sensor)$('mtRes').textContent='Pas de capteur ici : essaie sur un téléphone.'},1500)}
+function drawGauge(){
+  const S=SENS[sens],pc=v=>50-Math.max(-90,Math.min(90,v))/90*50;
+  $('gauge').querySelector('.gp').style.height=pc(a0+S.a)+'%';
+  $('gauge').querySelector('.gf').style.height=(100-pc(a0-S.a))+'%';
+  $('gDot').style.top=pc(ang)+'%';
+  $('gauge').querySelector('.gp').style.opacity=$('gauge').querySelector('.gf').style.opacity=armed?1:.45;
+}
+function testHit(r){
+  r>0?(tCnt.ok++,beep(784,.1),setTimeout(()=>beep(1046,.18),90)):(tCnt.ps++,beep(220,.25,'triangle'));buzz(r>0?60:[40,60,40]);
+  const el=$('mtRes');el.textContent=r>0?'↓ Trouvé !':'↑ Passe';el.style.color=r>0?'var(--ok)':'var(--pass)';
+  $('gauge').className='gauge '+(r>0?'hitf':'hitp');
+  clearTimeout(tMsg);tMsg=setTimeout(()=>{$('gauge').className='gauge';el.style.color='';el.textContent='Reviens droit, puis recommence'},900);
+  $('mtCnt').textContent=`Trouvé : ${tCnt.ok} · Passe : ${tCnt.ps}`;
+}
+$('mtGo').addEventListener('click',()=>askSensors());
 async function askSensors(){
   try{if(window.DeviceMotionEvent&&typeof DeviceMotionEvent.requestPermission==='function')await DeviceMotionEvent.requestPermission()}catch(e){}
   if(!listening){addEventListener('devicemotion',onMotion);listening=true}
@@ -443,11 +518,11 @@ function buildDeck(){
 }
 $('go').onclick=async()=>{beep(1,.01,'sine',.001);await askSensors();keepAwake();start()};
 function start(){
-  buildDeck();res=[];samples=[];busy=false;armed=false;lastBeep=-1;
+  buildDeck();res=[];samples=[];busy=false;resetTilt(0);lastBeep=-1;
   state='count';$('count').classList.add('on');let n=3;$('cn').textContent=n;beep(520);
   const iv=setInterval(()=>{n--;if(n>0){$('cn').textContent=n;beep(520);return}
     clearInterval(iv);$('count').classList.remove('on');
-    const s=samples.slice(-12).sort((a,b)=>a-b);z0=s.length?Math.max(-4,Math.min(4,s[s.length>>1])):0;
+    const s=samples.slice(-20).sort((a,b)=>a-b);resetTilt(s.length?Math.max(-25,Math.min(25,s[s.length>>1])):0);
     play();
   },1000);
 }
@@ -472,7 +547,7 @@ function fit(){
   for(let i=0;i<20&&(w.scrollWidth>W||w.offsetHeight>H);i++){s*=.9;w.style.fontSize=s+'px'}
 }
 function answer(ok){
-  if(state!=='play'||busy)return;busy=true;armed=false;
+  if(state!=='play'||busy)return;busy=true;armed=false;calm=0;
   const p=ok?pts((performance.now()-wordAt)/1000):0;
   res.push({w:cur,ok,p});$('sc').textContent=plur(total(res));
   const f=$('flash');f.innerHTML=ok?`<div>Trouvé !<small>+${p}</small></div>`:'<div>Passe</div>';f.style.background=ok?'var(--ok)':'var(--pass)';f.classList.add('on');
