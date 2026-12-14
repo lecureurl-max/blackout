@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Le Grand Broyeur</title>
-<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser un par un (bouteilles, canettes, sacs, cartons, pneus, barils, télés, frigos, épaves de voiture). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls, Rex le chien qui suit le joueur, et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
+<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser un par un (bouteilles, canettes, sacs, cartons, pneus, barils, télés, frigos, épaves de voiture). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
@@ -226,7 +226,7 @@ body.playing.unlocked:not(.nolock) #lockHint{display:block}
   <div class="pbody">
    <div class="kick">Chantier de nettoyage de la planète</div>
    <h1 class="t">Le Grand Broyeur</h1>
-   <div class="gtalk"><div class="por"></div><div class="bub"><b>Gérard, chef de chantier</b>Tu vois cette montagne&nbsp;? Un million de déchets&nbsp;: bouteilles, pneus, frigos, épaves… On va tout ramasser et tout broyer. Mon équipe et Rex le chien comptent sur toi&nbsp;!</div></div>
+   <div class="gtalk"><div class="por"></div><div class="bub"><b>Gérard, chef de chantier</b>Tu vois cette montagne&nbsp;? Un million de déchets&nbsp;: bouteilles, pneus, frigos, épaves… On va tout ramasser et tout broyer. Toute mon équipe compte sur toi&nbsp;!</div></div>
    <div class="steps">
     <div><b>1</b>Vise les déchets et clique pour les ramasser avec ta pince.</div>
     <div><b>2</b>Sac plein&nbsp;? Vide-le sur un cercle jaune devant un broyeur.</div>
@@ -621,9 +621,33 @@ const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.5
 jawL.add(new THREE.Mesh(jawG(1),VC));jawR.add(new THREE.Mesh(jawG(-1),VC));claw.add(jawL,jawR);
 const clawPos=new THREE.Vector3(),clawT=new THREE.Vector3();let clawCyc=0,clawSnap=false;
 // le sac
-const vsack=new THREE.Group();vmCam.add(vsack);
-vsack.add(new THREE.Mesh(merge([[G.ico(.16,1),0x8a6a44,0,0,0,0,0,0,[1,1.1,1]],[G.cone(.07,.1,6),0x7a5a3a,0,.19,0],[G.box(.11,.025,.025),0xffcf33,0,.22,0]]),VC));
-const BAGL=new THREE.Vector3(-.36,-.36,-.72);
+// le sac : grand sac de chantier vert tenu par les anses, déchets visibles dedans
+const vsack=new THREE.Group();vsack.rotation.order='YXZ';vsack.scale.setScalar(.78);vmCam.add(vsack);
+const sackBody=new THREE.Group();vsack.add(sackBody);
+{const SG=0x2f7d4f,SD=0x23603c;
+ sackBody.add(new THREE.Mesh(merge([
+  [new THREE.CylinderGeometry(.15,.13,.24,12,1,true),SG,0,0,0],
+  [new THREE.SphereGeometry(.13,12,6,0,TAU,PI/2,PI/2),SG,0,-.12,0,0,0,0,[1,.55,1]],
+  [new THREE.CylinderGeometry(.153,.148,.05,12,1,true),0xffcf33,0,-.02,0],
+  [new THREE.TorusGeometry(.15,.013,5,16),SD,0,.12,0,H,0,0],
+  [G.box(.07,.034,.01),0xf5f7fa,0,-.02,.152]
+ ]),new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide})))}
+// la main gantée tient le bord du sac ouvert
+vsack.add(new THREE.Mesh(merge([
+ [G.box(.08,.045,.07),0xff8a3d,-.1,.13,.1,0,.6,.25],
+ [G.box(.07,.02,.03),0xe0702a,-.075,.115,.13,0,.6,.25],
+ [G.box(.07,.07,.2),0x2f6fd8,-.17,.08,.2,-.5,.6,.25]
+]),VC));
+// les déchets dans le sac (montent quand il se remplit)
+const sackIn=new THREE.Group();sackBody.add(sackIn);
+sackIn.add(new THREE.Mesh(merge([
+ [G.cyl(.022,.022,.11,6),0x6fd0f0,-.05,0,.02,.4,0,1.2],[G.cyl(.01,.02,.03,6),0x6fd0f0,-.1,.02,.03,.4,0,1.2],
+ [G.cyl(.02,.02,.06,7),0xe23b3b,.05,.0,-.04,.3,0,.2],
+ [G.box(.06,.045,.05),0xc19260,.03,-.005,.06,0,.5,0],
+ [G.ico(.04,0),0x2a2d33,-.02,-.01,-.06],[G.ico(.035,0),0xf4f4f4,.08,-.01,.05],
+ [new THREE.CylinderGeometry(.14,.14,.01,12),0x3a3128,0,-.03,0]
+]),VC));
+const BAGL=new THREE.Vector3(-.33,-.27,-.7);
 
 // ---------- personnages ----------
 function person(o){
@@ -694,19 +718,6 @@ function addWorker(){
  const a=R()*TAU,w=Object.assign(p,{x:Math.sin(a)*2.5,z:79+Math.cos(a)*2.5,face:PI,st:'idle',tx:0,tz:0,carry:0,val:0,acc:0,t:0,ph:R()*TAU,sack:sk,sp:new THREE.Vector3(),name:WNAMES[i%WNAMES.length],pad:PADS[0]});
  w.tgt=()=>w.sp;p.g.position.set(w.x,0,w.z);scene.add(p.g);workers.push(w);pickW(w);return w;
 }
-
-// Rex, le chien
-const dog=(()=>{
- const g=new THREE.Group();g.rotation.order='YXZ';
- const C1=0xc98a4a,C2=0xf0dcc0,C3=0x7a4f2a,BK=0x1d1d1d;
- const body=new THREE.Mesh(merge([[G.box(.34,.3,.68),C1,0,.52,0],[G.box(.28,.26,.2),C2,0,.5,.3],[G.box(.3,.3,.32),C1,0,.8,.42],[G.box(.17,.14,.2),C2,0,.73,.64],[G.box(.08,.06,.05),BK,0,.78,.75],[G.box(.05,.05,.02),BK,-.08,.86,.585],[G.box(.05,.05,.02),BK,.08,.86,.585],[G.box(.08,.16,.1),C3,-.13,.99,.38,0,0,.25],[G.box(.08,.16,.1),C3,.13,.99,.38,0,0,-.25],[G.box(.32,.06,.34),0xe8453c,0,.67,.4],[G.box(.06,.06,.03),0xffcf33,0,.63,.58]]),VC);g.add(body);
- const legs=[[-.11,.26],[.11,.26],[-.11,-.26],[.11,-.26]].map(([x,z])=>{const p=new THREE.Group();p.position.set(x,.42,z);p.add(new THREE.Mesh(merge([[G.box(.1,.42,.1),C1,0,-.21,0],[G.box(.11,.06,.13),C2,0,-.39,.02]]),VC));g.add(p);return p});
- const tail=new THREE.Group();tail.position.set(0,.62,-.33);tail.add(new THREE.Mesh(merge([[G.box(.06,.06,.32),C1,0,0,-.16]]),VC));tail.rotation.x=.7;g.add(tail);
- g.traverse(m=>{if(m.isMesh)m.castShadow=true});
- const t=tag('Rex');t.scale.set(.9,.34,1);t.position.y=1.35;g.add(t);
- g.scale.setScalar(1.1);scene.add(g);
- return{g,legs,tail,x:-1.8,z:78,ph:0,still:0,face:PI};
-})();
 
 // le public derrière la clôture
 const fans=[];let cheerT=0;
@@ -790,7 +801,6 @@ function hiss(freq,vol){if(!AC||muted||!noise)return;const s=AC.createBufferSour
 function crunch(){if(!AC)return;const t=AC.currentTime;if(t-lastCrunch<.12)return;lastCrunch=t;hiss(700+R()*900,.12);tone(70+R()*30,.12,'square',.03,40)}
 function digSnd(fill){if(!AC)return;const t=AC.currentTime;if(t-lastDig<.09)return;lastDig=t;tone(420+fill*500+R()*80,.05,'sine',.07,800+fill*500);if(R()<.4)hiss(2000,.05)}
 function chord(ns){ns.forEach((f,i)=>setTimeout(()=>tone(f,.25,'triangle',.12),i*90))}
-function bark(){tone(640,.07,'square',.045,380);setTimeout(()=>tone(600,.08,'square',.045,340),150)}
 function crowd(){for(let i=0;i<7;i++)setTimeout(()=>hiss(1500+R()*1800,.07),i*110)}
 function blah(){for(let i=0;i<3;i++)setTimeout(()=>tone(170+R()*70,.07,'triangle',.05,140+R()*60),i*95)}
 
@@ -804,7 +814,6 @@ const TIPS=[
  'Mes ouvriers travaillent même quand tu fais une pause. Embauche-les à l’atelier, onglet Équipe.',
  'Une station de dépôt plus près de la montagne, c’est beaucoup moins de marche.',
  'Saute avec Espace pour grimper plus vite sur les tas.',
- 'Rex adore quand tu vides ton sac. Brave chien !',
  'La pince attrape ce que tu vises. Avec la pince large, elle prend aussi ce qui est juste autour.',
  'Le broyeur n’avale pas assez vite ? Améliore-le dans l’onglet Usine.',
  'Les gens derrière la clôture applaudissent à chaque fois qu’on nettoie dix pour cent de la montagne.',
@@ -940,7 +949,7 @@ $('admire').onclick=()=>{$('win').classList.add('hide');startPlay()};
 $('again').onclick=restart;
 
 // ---------- boucle ----------
-let last=performance.now(),orbitA=.6,gainAcc=0,gainT=0,saveT=0,dumpT=0,swept=false,digAcc=0,lastStep=0,dogBarkCd=0,wasDump=false;
+let last=performance.now(),orbitA=.6,gainAcc=0,gainT=0,saveT=0,dumpT=0,swept=false,digAcc=0,lastStep=0;
 const camPos=new THREE.Vector3(0,80,170),camLook=new THREE.Vector3(),tv=new THREE.Vector3(),dir=new THREE.Vector3();
 function nearestPad(x,z){let b=PADS[0],bd=1e9;for(const p of padsOn()){const d=Math.hypot(p.x-x,p.z-z);if(d<bd){bd=d;b=p}}return b}
 function tick(dt){
@@ -1005,11 +1014,9 @@ function tick(dt){
    const amt=Math.min(state.bag,Math.max(1,Math.ceil(Math.max(c/.7,40)*dt))),vv=state.bagVal*amt/state.bag;
    state.bag-=amt;state.bagVal-=vv;if(state.bag<=0){state.bag=0;state.bagVal=0}state.queue+=amt;state.queueVal+=vv;
    dumpT-=dt;if(dumpT<=0){dumpT=.05;launch(typeOf(R()),bagPos.x,bagPos.y,bagPos.z,()=>pd.hop,.6);tone(380+R()*200,.05,'sine',.05)}
-   if(!wasDump&&dogBarkCd<=0){bark();dogBarkCd=6}wasDump=true;
-  }else wasDump=false;
+  }
   if(!state.tips.shop&&UP.some(u=>lv[u.id]<u.m&&state.money>=cost(u))){state.tips.shop=1;say('Tu as assez de crédits pour une amélioration ! Viens à mon atelier : touche B.',8)}
  }
- dogBarkCd-=dt;
  // --- pince et sac en main
  // geste en trois temps : tendre (pince ouverte), pincer, ramener vers le sac
  const vk=clamp(camera.aspect,.55,1),bx=.3*vk,by=-.3,bz=-.42,wb=Math.sin(P.ph)*.012*Math.min(1,mv/5),wb2=Math.abs(Math.cos(P.ph))*.012*Math.min(1,mv/5);
@@ -1027,7 +1034,7 @@ function tick(dt){
  clawPos.lerp(clawT,1-Math.exp(-dt*30));claw.position.copy(clawPos);
  claw.rotation.set(aimX-toSack*.25-reach*.18,aimY+toSack*.25+reach*.12,-toSack*.4);
  jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*28));jawR.rotation.y=-jawL.rotation.y;
- const skS=.45+fill*1.05;vsack.scale.set(skS,skS*(1+Math.sin(t*9)*.03*fill),skS);vsack.position.set(BAGL.x*vk-wb,BAGL.y-wb2,BAGL.z);
+ vsack.position.set(BAGL.x*vk+.03-wb,BAGL.y-.07-wb2,BAGL.z);vsack.rotation.set(.62,.3,.12+Math.sin(P.ph)*.04*Math.min(1,mv/5));sackBody.scale.set(1+fill*.18,1+fill*.1+Math.sin(t*9)*.015*fill,1+fill*.18);sackIn.visible=state.bag>0;sackIn.position.y=lerp(-.05,.1,fill);
  for(const p of padsOn())if(p.ring)p.ring.material.color.copy(lin(state.bag>0&&Math.sin(t*6)>0?0xffffff:0xffd23f));
  // --- drones
  const dRate=drR(lv.drp),dCap=dcR(lv.drp);
@@ -1091,19 +1098,6 @@ function tick(dt){
   else if(talkT>0){ger.armR.rotation.x=-.7+Math.sin(t*5)*.35;ger.armR.rotation.z=0}
   else{ger.armR.rotation.x=lerp(ger.armR.rotation.x,Math.sin(t*1.2)*.05,dt*6);ger.armR.rotation.z=0}
   ger.armL.rotation.x=-.85;ger.head.rotation.x=talkT>0?Math.sin(t*9)*.07:0;ger.torso.scale.y=1+Math.sin(t*2)*.01}
- // --- Rex
- {const bx=Math.sin(yaw),bz=Math.cos(yaw);
-  const gx=P.x+bx*1.7+Math.cos(yaw)*1.2,gz=P.z+bz*1.7-Math.sin(yaw)*1.2,dx=gx-dog.x,dz=gz-dog.z,l=Math.hypot(dx,dz);
-  if(l>30){dog.x=gx;dog.z=gz}
-  let dmv=0;
-  if(l>.8&&fps){const s=Math.min(l*3,sp*1.25+1)*dt;dog.x+=dx/l*Math.min(s,l);dog.z+=dz/l*Math.min(s,l);dog.face=Math.atan2(dx,dz);dmv=s/dt;dog.still=0}
-  else{dog.still+=dt;if(fps)dog.face=Math.atan2(P.x-dog.x,P.z-dog.z)}
-  for(const o of solids){const ex=dog.x-o.x,ez=dog.z-o.z,e=Math.hypot(ex,ez),m=o.r+.3;if(e<m&&e>1e-4){dog.x=o.x+ex/e*m;dog.z=o.z+ez/e*m}}
-  dog.ph+=dt*dmv*2.4;const a=Math.min(1,dmv/3)*.8,s=Math.sin(dog.ph)*a,sit=clamp((dog.still-.6)*3,0,1);
-  dog.legs[0].rotation.x=s+.4*sit;dog.legs[1].rotation.x=-s+.4*sit;dog.legs[2].rotation.x=-s-1.1*sit;dog.legs[3].rotation.x=s-1.1*sit;
-  dog.g.position.set(dog.x,hAt(dog.x,dog.z)-.08*sit+Math.abs(Math.sin(dog.ph))*.05*a,dog.z);
-  dog.g.rotation.y=lerpA(dog.g.rotation.y,dog.face,dt*8);dog.g.rotation.x=-.42*sit;
-  dog.tail.rotation.y=Math.sin(t*(digging||wasDump?22:9))*.6;dog.tail.rotation.x=.7+sit*.3}
  // --- le public
  cheerT-=dt;
  for(const f of fans){
@@ -1161,7 +1155,7 @@ function win(){
  state.won=true;state.crushed=GOAL;save();
  chord([523,659,784,1047,1319]);greenery();cheerT=12;crowd();
  const min=Math.max(1,Math.round(state.time/60));
- $('winTxt').textContent=`Incroyable ! Le million de déchets a été ramassé et broyé en ${min} minute${min>1?'s':''}. À la place de la montagne, l’herbe repousse et les arbres grandissent. Toute l’équipe te dit merci, et Rex aussi !`;
+ $('winTxt').textContent=`Incroyable ! Le million de déchets a été ramassé et broyé en ${min} minute${min>1?'s':''}. À la place de la montagne, l’herbe repousse et les arbres grandissent. Toute l’équipe te dit merci !`;
  setTimeout(()=>{$('win').classList.remove('hide');$('shop').classList.add('hide');$('pause').classList.add('hide');shopOpen=paused=false;winOrbit=true;playing=false;document.body.classList.remove('playing');$('talk').classList.remove('on');try{document.exitPointerLock()}catch(e){}},1500);
 }
 if(state.won)greenery();
