@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Le Grand Broyeur</title>
-<meta name="claude:search" content="Jeu 3D à la première personne dans le navigateur : une montagne géante faite d'un million de déchets à ramasser un par un (bouteilles, canettes, sacs, cartons, pneus, barils, télés, frigos, épaves de voiture). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls, Rex le chien qui suit le joueur, et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
+<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser un par un (bouteilles, canettes, sacs, cartons, pneus, barils, télés, frigos, épaves de voiture). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls, Rex le chien qui suit le joueur, et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
@@ -65,7 +65,7 @@ kbd{display:inline-block;min-width:24px;padding:0 6px;border-radius:6px;backgrou
 #tgt:empty{display:none}
 #tgt b{color:var(--y)}
 #lockHint{position:fixed;left:50%;top:calc(50% + 52px);transform:translateX(-50%);padding:6px 14px;border-radius:10px;background:rgba(20,24,32,.8);font-weight:700;font-size:14px;pointer-events:none;display:none}
-body.playing.unlocked:not(.nolock):not(.touch) #lockHint{display:block}
+body.playing.unlocked:not(.nolock) #lockHint{display:block}
 #talk{position:fixed;left:50%;bottom:58px;transform:translate(-50%,20px);width:min(520px,calc(100% - 20px));display:flex;gap:12px;align-items:center;padding:10px 16px 10px 10px;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;z-index:3}
 #talk.on{opacity:1;transform:translate(-50%,0)}
 #talk .por{width:54px;height:54px}
@@ -80,14 +80,6 @@ body.playing.unlocked:not(.nolock):not(.touch) #lockHint{display:block}
 #shopBtn kbd{background:rgba(0,0,0,.15);border-bottom-color:rgba(0,0,0,.25);color:var(--ink)}
 #shopBtn .dot{position:absolute;top:-6px;right:-6px;width:18px;height:18px;border-radius:50%;background:var(--r);border:3px solid #fff;display:none}
 #shopBtn.can .dot{display:block;animation:pulse 1s infinite}
-#dig,#jump{position:fixed;display:none;border-radius:50%;color:#fff;font-weight:800;touch-action:none}
-#dig{right:14px;bottom:80px;width:88px;height:88px;background:var(--o);box-shadow:0 6px 0 #b8561a;font-size:14px}
-#jump{right:112px;bottom:76px;width:62px;height:62px;background:#3a4252;box-shadow:0 5px 0 #1f242e;font-size:14px}
-#dig.on{transform:translateY(4px);box-shadow:0 2px 0 #b8561a}
-body.touch #dig,body.touch #jump{display:block}
-body.touch #hint,body.touch kbd.k{display:none}
-#joy{position:fixed;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.6);pointer-events:none;display:none}
-#joy i{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:rgba(255,255,255,.85)}
 #toast{position:fixed;left:50%;top:140px;transform:translateX(-50%);padding:8px 20px;font-weight:800;font-size:18px;opacity:0;transition:opacity .3s;pointer-events:none;text-align:center;max-width:90%;color:var(--y);border-color:rgba(255,207,51,.4)}
 #toast.on{opacity:1}
 .fl{position:fixed;pointer-events:none;font:26px 'Lilita One','Baloo 2',sans-serif;color:var(--y);text-shadow:0 3px 0 rgba(0,0,0,.4);animation:up 1s ease-out forwards;white-space:nowrap;transform:translate(-50%,-50%)}
@@ -225,10 +217,7 @@ body.touch #hint,body.touch kbd.k{display:none}
 <div id="lockHint">Clique pour reprendre la visée</div>
 <div id="talk" class="pan"><div class="por"></div><div><b>Gérard<small>chef de chantier</small></b><p id="talkTxt"></p></div></div>
 <div id="hint" class="hud"></div>
-<button id="dig" class="hud">Ramasser</button>
-<button id="jump" class="hud">Sauter</button>
 <button id="shopBtn" class="hud"><span class="pi" data-i="wrench"></span>Atelier<kbd class="k">B</kbd><i class="dot"></i></button>
-<div id="joy"><i></i></div>
 <div id="toast" class="pan"></div>
 
 <div id="start" class="ov">
@@ -246,6 +235,7 @@ body.touch #hint,body.touch kbd.k{display:none}
    <div class="keys" id="keys"><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> marcher · <kbd>Souris</kbd> regarder · <kbd>Clic</kbd> ramasser · <kbd>Espace</kbd> sauter · <kbd>B</kbd> atelier · <kbd>Échap</kbd> pause</div>
    <div id="err"></div>
    <button class="btn" id="play">Jouer</button>
+   <button class="btn ghost" id="sFull">Plein écran</button>
   </div>
  </div>
 </div>
@@ -259,6 +249,7 @@ body.touch #hint,body.touch kbd.k{display:none}
    <p class="sub">Le broyeur, les ouvriers et les drones continuent de travailler pendant que tu souffles.</p>
    <button class="btn" id="resume">Reprendre</button>
    <div class="row2"><button class="btn ghost" id="pShop">Atelier</button><button class="btn ghost" id="pMute">Son : oui</button></div>
+   <button class="btn ghost" id="pFull">Plein écran</button>
   </div>
  </div>
 </div>
@@ -301,10 +292,10 @@ const fmt=n=>Math.floor(n).toLocaleString('fr-FR');
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 let sd=20261211;const sr=()=>{sd=sd+0x6D2B79F5|0;let t=Math.imul(sd^sd>>>15,1|sd);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const hs=(k,L,s)=>{let h=Math.imul(k+1,0x9E3779B1)^Math.imul(L+7,0x85EBCA77)^Math.imul(s+3,0xC2B2AE3D);h^=h>>>15;h=Math.imul(h,0x2C1B3C6D);h^=h>>>12;h=Math.imul(h,0x297A2D39);h^=h>>>15;return(h>>>0)/4294967296};
-const touch=matchMedia('(pointer:coarse)').matches;
-if(touch){document.body.classList.add('touch');$('keys').textContent='Glisse à gauche de l’écran pour marcher, à droite pour tourner la caméra. Maintiens le bouton orange pour ramasser.'}
+const noPC=!matchMedia('(any-pointer:fine)').matches;
+if(noPC){$('err').textContent='Le Grand Broyeur se joue sur ordinateur, avec un clavier et une souris. Ouvre cette page sur un PC pour jouer.';$('play').disabled=true}
 
-const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46,SHOW=touch?2:4;
+const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46,SHOW=4;
 // ---------- rendu ----------
 const renderer=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -511,20 +502,30 @@ function takeTop(k,tgt){ // enlève l'objet du dessus de la colonne k, renvoie s
  cnt[k]=L;hideSlot(k*SHOW+L%SHOW);if(L-SHOW>=0)showLayer(k,L-SHOW);tmk(k);return t;
 }
 function putTop(k){const L=cnt[k];cnt[k]=L+1;showLayer(k,L);tmk(k)}
-function relax(i0,i1,j0,j1){
- i0=Math.max(1,i0);j0=Math.max(1,j0);i1=Math.min(N-2,i1);j1=Math.min(N-2,j1);let moves=0;
+function slideTo(k,n){ // un déchet dégringole de la colonne k vers le trou n (animé)
+ const L=cnt[k]-1;layerPos(k,L,lpos);const sx=lpos.x,sy=lpos.y,sz=lpos.z;takeTop(k,null);
+ const Ln=cnt[n];cnt[n]=Ln+1;tmk(n);const t=layerType(n,Ln),M=TYPES[t];
+ if(!M.ffree.length){showLayer(n,Ln);return}
+ const end=layerPos(n,Ln,new THREE.Vector3());
+ flyers.push({M,slot:M.ffree.pop(),fx:sx,fy:sy,fz:sz,tgt:()=>end,k:0,dur:.28+R()*.18,rx:R()*6,ry:R()*6,slide:true,
+  r1:[(hs(n,Ln,3)-.5)*1.6,hs(n,Ln,4)*TAU,(hs(n,Ln,5)-.5)*1.6],sc:M.ss*(.9+hs(n,Ln,6)*.3),
+  done:()=>{if(cnt[n]>Ln&&Ln>=cnt[n]-SHOW)showLayer(n,Ln)}});
+}
+function relax(i0,i1,j0,j1,anim){
+ i0=Math.max(1,i0);j0=Math.max(1,j0);i1=Math.min(N-2,i1);j1=Math.min(N-2,j1);let moves=0,na=0;
  for(let pass=0;pass<2;pass++)for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){
   const k=j*N+i;
-  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<400){takeTop(k,null);putTop(n);moves++}}
+  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<400){if(anim&&na<16&&flyers.length<150){slideTo(k,n);na++}else{takeTop(k,null);putTop(n)}moves++}}
  }
 }
-function dig(x,z,rad,n,tgt){ // ramasse n objets dans le cercle, renvoie [nombre, valeur]
- const fx=x+HALF,fz=z+HALF,i0=Math.max(0,Math.floor(fx-rad)),i1=Math.min(N-1,Math.ceil(fx+rad)),j0=Math.max(0,Math.floor(fz-rad)),j1=Math.min(N-1,Math.ceil(fz+rad));
+function dig(x,z,rad,n,tgt,near){ // ramasse n objets dans le cercle, renvoie [nombre, valeur] ; near : d'abord ce qui est sous le viseur
+ rad=Math.max(rad,.75);const fx=x+HALF,fz=z+HALF,i0=Math.max(0,Math.floor(fx-rad)),i1=Math.min(N-1,Math.ceil(fx+rad)),j0=Math.max(0,Math.floor(fz-rad)),j1=Math.min(N-1,Math.ceil(fz+rad));
  const L=[];for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const k=j*N+i;if(cnt[k]>0&&Math.hypot(i-fx,j-fz)<=rad)L.push(k)}
  if(!L.length||n<=0)return[0,0];
  let got=0,val=0;
- for(let m=0;m<n;m++){let best=-1,bh=0;for(const k of L){const s=cnt[k]+R()*.9;if(cnt[k]>0&&s>bh){bh=s;best=k}}if(best<0)break;const t=takeTop(best,tgt);got++;val+=TYPES[t].v}
- relax(i0-3,i1+3,j0-3,j1+3);pileSum-=got;flushTerrain();
+ const D=near?L.map(k=>Math.hypot(k%N-fx,((k/N)|0)-fz)):null;
+ for(let m=0;m<n;m++){let best=-1,bh=-1e9;for(let q=0;q<L.length;q++){const k=L[q];if(cnt[k]<=0)continue;const s=near?cnt[k]*T*.35-D[q]+R()*.15:cnt[k]+R()*.9;if(s>bh){bh=s;best=k}}if(best<0)break;const t=takeTop(best,tgt);got++;val+=TYPES[t].v}
+ relax(i0-3,i1+3,j0-3,j1+3,near);pileSum-=got;flushTerrain();
  return[got,val];
 }
 
@@ -747,12 +748,12 @@ for(let i=0;i<lv.dro;i++)addDrone();
 for(let i=0;i<lv.ouv;i++)addWorker();
 
 // ---------- améliorations ----------
-const digR=l=>5*1.45**l,radR=l=>1.3+.3*l,capR=l=>Math.round(20*1.5**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
+const digR=l=>5*1.45**l,radR=l=>.55+.13*l,capR=l=>Math.round(20*1.5**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
 const nf=v=>v<100?(Math.round(v*10)/10).toLocaleString('fr-FR'):fmt(v);
 const SIDES=['est','ouest','nord'];
 const UP=[
  {id:'pel',n:'Pince turbo',d:l=>`${nf(digR(l))} → <b>${nf(digR(l+1))}</b> déchets ramassés par seconde`,b:20,k:1.75,m:25},
- {id:'lar',n:'Pince large',d:l=>`Zone de ${nf(radR(l)*2)} → <b>${nf(radR(l+1)*2)} m</b> de large`,b:45,k:1.9,m:14},
+ {id:'lar',n:'Pince large',d:l=>`Attrape sur ${nf(radR(l)*2)} → <b>${nf(radR(l+1)*2)} m</b> autour du viseur`,b:45,k:1.9,m:14},
  {id:'sac',n:'Sac géant',d:l=>`Contient ${fmt(capR(l))} → <b>${fmt(capR(l+1))}</b> déchets`,b:15,k:1.62,m:28},
  {id:'vit',n:'Baskets turbo',d:l=>`Vitesse ${nf(spdR(l))} → <b>${nf(spdR(l+1))} m/s</b>`,b:30,k:1.8,m:15},
  {id:'auto',n:'Pince automatique',d:()=>'La pince ramasse <b>toute seule</b> ce que tu vises, sans cliquer.',dm:'La pince ramasse toute seule ce que tu vises.',b:300,k:1,m:1},
@@ -804,7 +805,7 @@ const TIPS=[
  'Une station de dépôt plus près de la montagne, c’est beaucoup moins de marche.',
  'Saute avec Espace pour grimper plus vite sur les tas.',
  'Rex adore quand tu vides ton sac. Brave chien !',
- 'Avec la pince large, tu ramasses sur toute une zone d’un coup.',
+ 'La pince attrape ce que tu vises. Avec la pince large, elle prend aussi ce qui est juste autour.',
  'Le broyeur n’avale pas assez vite ? Améliore-le dans l’onglet Usine.',
  'Les gens derrière la clôture applaudissent à chaque fois qu’on nettoie dix pour cent de la montagne.',
 ];
@@ -844,7 +845,7 @@ function shopUpdate(){
  $('shopBtn').classList.toggle('can',can);$('maxAll').disabled=UP.every(u=>lv[u.id]>=u.m);
  $('money2').textContent=fmt(state.money);
 }
-const BUYL={pel:'Ta pince claque deux fois plus vite. Attention aux doigts !',lar:'Une pince plus large, ça ratisse plus de déchets d’un coup.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'La pince ramasse maintenant toute seule ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
+const BUYL={pel:'Ta pince claque deux fois plus vite. Attention aux doigts !',lar:'Une pince plus large : tu attrapes un peu plus de déchets autour du viseur.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'La pince ramasse maintenant toute seule ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
 function buy(u){
  if(lv[u.id]>=u.m)return;const c=cost(u);if(state.money<c)return;
  state.money-=c;lv[u.id]++;
@@ -876,12 +877,11 @@ function hud(force){
 }
 
 // ---------- contrôles ----------
-const keys={};let mouseDig=false,btnDig=false,jumpReq=false;
-let playing=false,winOrbit=false,shopOpen=false,paused=false,locked=false,noLock=touch,lastLockChg=0;
+const keys={};let mouseDig=false;
+let playing=false,winOrbit=false,shopOpen=false,paused=false,locked=false,noLock=false,lastLockChg=0;
 const cv=$('c');
 function hintUpd(){$('hint').textContent=(noLock?'Glisse la souris pour regarder · ':'')+'Clic : ramasser · ZQSD : marcher · Espace : sauter · B : atelier · Échap : pause';document.body.classList.toggle('nolock',noLock)}
 hintUpd();
-if(touch)$('keys').innerHTML='Pouce gauche : marcher · pouce droit : regarder · bouton orange : ramasser · bouton gris : sauter.';
 function lockIn(){if(noLock||!playing||shopOpen||paused)return;try{const r=cv.requestPointerLock();if(r&&r.catch)r.catch(()=>{})}catch(e){}}
 document.addEventListener('pointerlockchange',()=>{
  locked=document.pointerLockElement===cv;lastLockChg=performance.now();document.body.classList.toggle('unlocked',!locked);
@@ -893,7 +893,7 @@ document.addEventListener('pointerlockerror',()=>{if(!everLocked){noLock=true;hi
 document.body.classList.add('unlocked');
 function openShop(){if(!playing)return;shopOpen=true;paused=false;$('pause').classList.add('hide');$('shop').classList.remove('hide');
  $('shopSay').textContent=['Qu’est-ce que je te sers ?','Tout est en stock, choisis ce qui te plaît.','Avec de bons outils, la montagne va fondre.','Mon équipe n’attend qu’un coup de fil.'][(R()*4)|0];
- shopRender();mouseDig=btnDig=false;if(locked)try{document.exitPointerLock()}catch(e){}tone(440,.06,'triangle',.08)}
+ shopRender();mouseDig=false;if(locked)try{document.exitPointerLock()}catch(e){}tone(440,.06,'triangle',.08)}
 function closeShop(){if(!shopOpen)return;shopOpen=false;$('shop').classList.add('hide');lockIn()}
 function pause(){paused=true;$('pause').classList.remove('hide')}
 function resume(){paused=false;$('pause').classList.add('hide');lockIn()}
@@ -901,37 +901,28 @@ addEventListener('keydown',e=>{
  keys[e.code]=true;if(e.code.startsWith('Arrow')||e.code==='Space'||e.code==='Tab')e.preventDefault();
  if(!playing||e.repeat)return;
  if(e.code==='KeyB'||e.code==='Tab'){shopOpen?closeShop():openShop()}
- if(e.code==='Escape'){if(shopOpen)closeShop();else if(!locked&&performance.now()-lastLockChg>400)paused?resume():pause()}
+ if(e.code==='Escape'){if(shopOpen)closeShop();else if(locked){pause();try{document.exitPointerLock()}catch(_){}}else if(performance.now()-lastLockChg>400)paused?resume():pause()}
 });
 addEventListener('keyup',e=>{keys[e.code]=false});
-addEventListener('blur',()=>{for(const k in keys)keys[k]=false;mouseDig=btnDig=false});
+addEventListener('blur',()=>{for(const k in keys)keys[k]=false;mouseDig=false});
 const act=()=>playing&&!shopOpen&&!paused&&!winOrbit;
 function look(dx,dy){if(!act())return;yaw-=dx;pitch=clamp(pitch-dy,-1.45,1.4)}
-const joy={on:false,id:-1,ox:0,oy:0,x:0,y:0},rot={id:-1,x:0,y:0},jEl=$('joy');
+const rot={id:-1,x:0,y:0};
 cv.addEventListener('contextmenu',e=>e.preventDefault());
 cv.addEventListener('pointerdown',e=>{
  if(!act())return;
- if(e.pointerType==='mouse'){
-  if(!locked)lockIn();
-  if(e.button===0)mouseDig=true;
-  if(!locked){rot.id=e.pointerId;rot.x=e.clientX;rot.y=e.clientY;try{cv.setPointerCapture(e.pointerId)}catch(_){}}
-  return;
- }
- try{cv.setPointerCapture(e.pointerId)}catch(_){}
- if(e.clientX<innerWidth*.45&&!joy.on){joy.on=true;joy.id=e.pointerId;joy.ox=e.clientX;joy.oy=e.clientY;joy.x=joy.y=0;jEl.style.display='block';jEl.style.left=e.clientX+'px';jEl.style.top=e.clientY+'px';jEl.firstChild.style.transform=''}
- else if(rot.id<0){rot.id=e.pointerId;rot.x=e.clientX;rot.y=e.clientY}
+ if(!locked)lockIn();
+ if(e.button===0)mouseDig=true;
+ if(!locked){rot.id=e.pointerId;rot.x=e.clientX;rot.y=e.clientY;try{cv.setPointerCapture(e.pointerId)}catch(_){}}
 });
 cv.addEventListener('pointermove',e=>{
- if(e.pointerType==='mouse'&&locked){const mx=clamp(e.movementX,-150,150),my=clamp(e.movementY,-150,150);look(mx*.0022,my*.0022);return}
- if(e.pointerId===rot.id){const k=e.pointerType==='mouse'?.005:.0065;look((e.clientX-rot.x)*k,(e.clientY-rot.y)*k);rot.x=e.clientX;rot.y=e.clientY}
- if(joy.on&&e.pointerId===joy.id){let dx=e.clientX-joy.ox,dy=e.clientY-joy.oy;const l=Math.hypot(dx,dy),mx=55;if(l>mx){dx*=mx/l;dy*=mx/l}joy.x=dx/mx;joy.y=dy/mx;jEl.firstChild.style.transform=`translate(${dx}px,${dy}px)`}
+ if(locked){const mx=clamp(e.movementX,-150,150),my=clamp(e.movementY,-150,150);look(mx*.0022,my*.0022);return}
+ if(e.pointerId===rot.id){look((e.clientX-rot.x)*.005,(e.clientY-rot.y)*.005);rot.x=e.clientX;rot.y=e.clientY}
 });
-const pEnd=e=>{if(e.pointerType==='mouse'&&e.button===0)mouseDig=false;if(e.pointerId===rot.id)rot.id=-1;if(e.pointerId===joy.id){joy.on=false;joy.id=-1;joy.x=joy.y=0;jEl.style.display='none'}};
+const pEnd=e=>{if(e.button===0)mouseDig=false;if(e.pointerId===rot.id)rot.id=-1};
 cv.addEventListener('pointerup',pEnd);cv.addEventListener('pointercancel',pEnd);
-const db=$('dig');
-db.addEventListener('pointerdown',e=>{e.preventDefault();btnDig=true;db.classList.add('on');try{db.setPointerCapture(e.pointerId)}catch(_){}});
-const dbEnd=()=>{btnDig=false;db.classList.remove('on')};db.addEventListener('pointerup',dbEnd);db.addEventListener('pointercancel',dbEnd);
-$('jump').addEventListener('pointerdown',e=>{e.preventDefault();jumpReq=true});
+function fullScreen(){try{if(document.fullscreenElement)document.exitFullscreen();else{const r=document.documentElement.requestFullscreen();if(r&&r.catch)r.catch(()=>{})}}catch(e){}}
+$('sFull').onclick=fullScreen;$('pFull').onclick=fullScreen;
 $('shopBtn').onclick=openShop;$('shopX').onclick=closeShop;$('pShop').onclick=openShop;$('resume').onclick=resume;
 $('shop').addEventListener('pointerdown',e=>{if(e.target===$('shop'))closeShop()});
 $('maxAll').onclick=maxAll;
@@ -943,7 +934,7 @@ function restart(){noSave=true;try{localStorage.removeItem(KEY);localStorage.rem
 $('play').textContent=state.crushed>0||pileSum<GOAL?'Continuer':'Jouer';
 function startPlay(){audioInit();$('start').classList.add('hide');playing=true;winOrbit=false;camY=P.y+EYE;document.body.classList.add('playing');hud(true);lockIn()}
 $('play').onclick=()=>{startPlay();
- if(!state.tips.intro){state.tips.intro=1;say(touch?'Salut ! Moi c’est Gérard. Vise les déchets et garde le doigt sur le bouton orange pour les ramasser.':'Salut ! Moi c’est Gérard. Vise les déchets avec la souris et clique pour les ramasser.',8)}
+ if(!state.tips.intro){state.tips.intro=1;say('Salut ! Moi c’est Gérard. Vise les déchets avec la souris et clique pour les ramasser.',8)}
  else say(`Content de te revoir ! Il reste ${fmt(Math.max(0,GOAL-state.crushed))} déchets à broyer.`,5)};
 $('admire').onclick=()=>{$('win').classList.add('hide');startPlay()};
 $('again').onclick=restart;
@@ -959,7 +950,7 @@ function tick(dt){
  if(A){
   if(keys.KeyA)ix--;if(keys.KeyD)ix++;if(keys.KeyW||keys.ArrowUp)iz--;if(keys.KeyS||keys.ArrowDown)iz++;
   if(keys.ArrowLeft)yaw+=dt*2.2;if(keys.ArrowRight)yaw-=dt*2.2;
-  ix+=joy.x;iz+=joy.y;const l=Math.hypot(ix,iz);if(l>1){ix/=l;iz/=l}
+  const l=Math.hypot(ix,iz);if(l>1){ix/=l;iz/=l}
  }
  const fwx=-Math.sin(yaw),fwz=-Math.cos(yaw),rtx=Math.cos(yaw),rtz=-Math.sin(yaw);
  const wx=fwx*-iz+rtx*ix,wz=fwz*-iz+rtz*ix;
@@ -969,8 +960,7 @@ function tick(dt){
  for(const o of solids){const dx=P.x-o.x,dz=P.z-o.z,d=Math.hypot(dx,dz),m=o.r+.4;if(d<m&&d>1e-4){P.x=o.x+dx/d*m;P.z=o.z+dz/d*m}}
  {const lim=122.5,d=Math.hypot(P.x,P.z);if(d>lim){P.x*=lim/d;P.z*=lim/d}}
  const gh=hAt(P.x,P.z),gy=gh+Math.min(.55,gh*1.5);
- if(A&&(keys.Space||jumpReq)&&P.ground){P.vy=7.8;P.ground=false;tone(300,.12,'sine',.05,520)}
- jumpReq=false;
+ if(A&&keys.Space&&P.ground){P.vy=7.8;P.ground=false;tone(300,.12,'sine',.05,520)}
  P.vy-=22*dt;P.y+=P.vy*dt;
  if(P.y<=gy||(P.ground&&P.vy<=0&&P.y-gy<.6)){if(!P.ground&&P.vy<-8)tone(110,.1,'sine',.08,60);P.y=gy;P.vy=0;P.ground=true}else P.ground=false;
  const mv=Math.hypot(P.vx,P.vz);
@@ -991,21 +981,21 @@ function tick(dt){
  const c=cap(),fill=Math.min(1,state.bag/c),rad=radR(lv.lar);
  let hit=false,tx=0,tz=0,th=0;
  if(A){
-  camera.getWorldDirection(dir);const o=camera.position,reach=4.2+rad*.6;
+  camera.getWorldDirection(dir);const o=camera.position,reach=4.8+rad*.4;
   for(let s=.25;s<=reach;s+=.12){const x=o.x+dir.x*s,y=o.y+dir.y*s,z=o.z+dir.z*s,h=hAt(x,z);if(y<=h+.4){if(h>.05){hit=true;tx=x;tz=z;th=h}break}}
  }
  tgtK=hit?Math.round(tz+HALF)*N+Math.round(tx+HALF):-1;
- digMark.visible=hit;if(hit){digMark.scale.setScalar(rad);digMark.position.set(tx,th+.35,tz);digMark.material.opacity=.22+Math.sin(t*5)*.08}
+ digMark.visible=hit;if(hit){digMark.scale.setScalar(Math.max(rad,.75));digMark.position.set(tx,th+.35,tz);digMark.material.opacity=.22+Math.sin(t*5)*.08}
  $('xh').classList.toggle('on',hit);
  // --- ramasser
  let digging=false,grab=false;
  if(A){
   state.time+=dt;
-  const press=mouseDig||btnDig||keys.KeyF||keys.KeyE;
+  const press=mouseDig||keys.KeyF||keys.KeyE;
   if((press||(lv.auto&&hit))&&hit){
    const room=c-state.bag;
    if(room>0){grab=true;digAcc+=digR(lv.pel)*dt;const n=Math.min(room,Math.floor(digAcc),900);
-    if(n>0){digAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt);if(got>0){state.bag+=got;state.bagVal+=val;digging=true;digSnd(fill)}}}
+    if(n>0){digAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true;digSnd(fill)}}}
    else{digAcc=0;if(press&&toastT<=0)toast('Sac plein ! Va le vider au cercle jaune.',1.6);
     if(!state.tips.full){state.tips.full=1;say('Ton sac est plein ! La flèche en haut de l’écran t’indique le cercle jaune le plus proche. Marche dessus pour le vider.',8)}}
   }else digAcc=Math.min(digAcc,1);
@@ -1017,7 +1007,7 @@ function tick(dt){
    dumpT-=dt;if(dumpT<=0){dumpT=.05;launch(typeOf(R()),bagPos.x,bagPos.y,bagPos.z,()=>pd.hop,.6);tone(380+R()*200,.05,'sine',.05)}
    if(!wasDump&&dogBarkCd<=0){bark();dogBarkCd=6}wasDump=true;
   }else wasDump=false;
-  if(!state.tips.shop&&UP.some(u=>lv[u.id]<u.m&&state.money>=cost(u))){state.tips.shop=1;say(touch?'Tu as assez de crédits pour une amélioration ! Appuie sur Atelier.':'Tu as assez de crédits pour une amélioration ! Viens à mon atelier : touche B.',8)}
+  if(!state.tips.shop&&UP.some(u=>lv[u.id]<u.m&&state.money>=cost(u))){state.tips.shop=1;say('Tu as assez de crédits pour une amélioration ! Viens à mon atelier : touche B.',8)}
  }
  dogBarkCd-=dt;
  // --- pince et sac en main
@@ -1146,9 +1136,10 @@ function tick(dt){
  for(const p of puffs){if(p.k>=1){p.m.visible=false;continue}p.k+=dt*.7;p.m.visible=true;p.m.position.y+=dt*p.vy;p.m.scale.setScalar(.4+p.k*2);p.m.material.opacity=.6*(1-p.k)}
  for(const s of sparks){if(s.k>=1){s.m.visible=false;continue}s.k+=dt*2.2;s.m.visible=true;s.vy-=dt*9;s.m.position.x+=s.vx*dt;s.m.position.y+=s.vy*dt;s.m.position.z+=s.vz*dt;s.m.rotation.y+=dt*8;s.m.scale.setScalar(1-s.k)}
  for(let i=flyers.length-1;i>=0;i--){const f=flyers[i];f.k+=dt/f.dur;const k=Math.min(1,f.k),tg2=f.tgt(),toBag=tg2===bagPos;
-  const ke=toBag?1-(1-k)**2:k;dum.position.set(lerp(f.fx,tg2.x,ke),lerp(f.fy,tg2.y,ke)+Math.sin(k*PI)*(toBag?.5:1.8),lerp(f.fz,tg2.z,ke));dum.rotation.set(f.rx+k*7,f.ry+k*5,0);dum.scale.setScalar(toBag?lerp(1,.08,Math.min(1,k*1.6)):lerp(1.2,.45,k));dum.updateMatrix();
+  if(f.slide){const ke=k*k;dum.position.set(lerp(f.fx,tg2.x,ke),lerp(f.fy,tg2.y,ke)+Math.sin(k*PI)*.25,lerp(f.fz,tg2.z,ke));dum.rotation.set(lerp(f.rx,f.r1[0],k),lerp(f.ry,f.r1[1],k),lerp(0,f.r1[2],k));dum.scale.setScalar(f.sc)}
+  else{const ke=toBag?1-(1-k)**2:k;dum.position.set(lerp(f.fx,tg2.x,ke),lerp(f.fy,tg2.y,ke)+Math.sin(k*PI)*(toBag?.5:1.8),lerp(f.fz,tg2.z,ke));dum.rotation.set(f.rx+k*7,f.ry+k*5,0);dum.scale.setScalar(toBag?lerp(1,.08,Math.min(1,k*1.6)):lerp(1.2,.45,k))}dum.updateMatrix();
   f.M.fm.setMatrixAt(f.slot,dum.matrix);f.M.fd=true;
-  if(k>=1){f.M.fm.setMatrixAt(f.slot,ZERO);f.M.ffree.push(f.slot);flyers.splice(i,1)}}
+  if(k>=1){f.M.fm.setMatrixAt(f.slot,ZERO);f.M.ffree.push(f.slot);flyers.splice(i,1);if(f.done)f.done()}}
  for(const M of TYPES){if(M.dirty){M.mesh.instanceMatrix.needsUpdate=true;M.dirty=false}if(M.fd){M.fm.instanceMatrix.needsUpdate=true;M.fd=false}}
  nrmT-=dt;if(nrmDirty&&nrmT<=0){tg.computeVertexNormals();nrmDirty=false;nrmT=.15}
  for(const g of gulls){g.a+=dt*g.s;const hh=mtnH+g.h;g.m.position.set(Math.cos(g.a)*g.r,hh+Math.sin(t*2+g.r)*.6,Math.sin(g.a)*g.r);g.m.rotation.y=-g.a+(g.s>0?PI:0);g.m.scale.y=1+Math.sin(t*9+g.r)*.4;g.m.visible=!state.won}
