@@ -295,7 +295,7 @@ const hs=(k,L,s)=>{let h=Math.imul(k+1,0x9E3779B1)^Math.imul(L+7,0x85EBCA77)^Mat
 const noPC=!matchMedia('(any-pointer:fine)').matches;
 if(noPC){$('err').textContent='Le Grand Broyeur se joue sur ordinateur, avec un clavier et une souris. Ouvre cette page sur un PC pour jouer.';$('play').disabled=true}
 
-const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46,SHOW=4;
+const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46;
 // ---------- rendu ----------
 const renderer=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -442,7 +442,7 @@ try{
 }catch(e){}
 const lv=state.lv;if(!state.tips||typeof state.tips!=='object')state.tips={};state.ms=Math.max(state.ms||0,Math.floor(state.crushed/GOAL*10+1e-9));
 let pileSum=0;for(let k=0;k<N*N;k++)pileSum+=cnt[k];
-const pileVerts=[];for(let k=0;k<N*N;k++)if(h0[k]>0)pileVerts.push(k);
+const pileVerts=[],inPV=new Uint8Array(N*N);const addPV=k=>{if(!inPV[k]){inPV[k]=1;pileVerts.push(k)}};for(let k=0;k<N*N;k++)if(h0[k]>0||cnt[k]>0)addPV(k);
 const hk=k=>cnt[k]*T;
 function hAt(x,z){
  const fx=x+HALF,fz=z+HALF;if(fx<0||fz<0||fx>=N-1||fz>=N-1)return 0;
@@ -460,38 +460,60 @@ fillTex.wrapS=fillTex.wrapT=THREE.RepeatWrapping;fillTex.repeat.set(32,32);
 const tg=new THREE.PlaneGeometry(N-1,N-1,N-1,N-1);tg.rotateX(-H);
 const tp=tg.attributes.position,g2v=new Int32Array(N*N);
 for(let v=0;v<tp.count;v++){const i=Math.round(tp.getX(v)+HALF),j=Math.round(tp.getZ(v)+HALF);g2v[j*N+i]=v}
-const FILLD=SHOW*T+.08;
-const vy=k=>cnt[k]>0?Math.max(-.35,hk(k)-FILLD):-.4;
+// chaque colonne montre ses objets du dessus jusqu'au niveau de ses voisines :
+// les parois des trous sont faites de vrais déchets, le fond sombre reste caché dessous
+const SMIN=3,SMAX=MDI*2+2;
+function depthOf(k){const c=cnt[k];if(c<=0)return 0;const i=k%N,j=(k/N)|0;let m=c;
+ if(i>0)m=Math.min(m,cnt[k-1]);if(i<N-1)m=Math.min(m,cnt[k+1]);if(j>0)m=Math.min(m,cnt[k-N]);if(j<N-1)m=Math.min(m,cnt[k+N]);
+ return Math.min(c,SMAX,Math.max(SMIN,c-m+1))}
+const vy=k=>cnt[k]>0?Math.max(-.35,(cnt[k]-depthOf(k))*T-.04):-.4;
 for(let k=0;k<N*N;k++)tp.setY(g2v[k],vy(k));tg.computeVertexNormals();
 const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({map:fillTex,color:lin(0x9a9088)}));
 terrain.castShadow=terrain.receiveShadow=true;terrain.frustumCulled=false;scene.add(terrain);
 let nrmDirty=false,nrmT=0;
 const tmark=new Uint8Array(N*N),tchg=[];
-const tmk=k=>{if(!tmark[k]){tmark[k]=1;tchg.push(k)}};
-function flushTerrain(){for(const k of tchg){tmark[k]=0;tp.setY(g2v[k],vy(k))}if(tchg.length){tp.needsUpdate=true;nrmDirty=true;tchg.length=0}}
+const umark=new Uint8Array(N*N);let uq=[],uqh=0;
+const unst=k=>{if(!umark[k]){umark[k]=1;uq.push(k)}};
+const tmk=k=>{if(!tmark[k]){tmark[k]=1;tchg.push(k)}unst(k)};
+const rmark=new Uint8Array(N*N),rl=[];
+function flushTerrain(){
+ if(!tchg.length)return;
+ for(const k of tchg){tmark[k]=0;for(const q of [k,k-1,k+1,k-N,k+N])if(q>=0&&q<N*N&&!rmark[q]){rmark[q]=1;rl.push(q)}}
+ tchg.length=0;
+ for(const q of rl){rmark[q]=0;refresh(q);tp.setY(g2v[q],vy(q))}
+ rl.length=0;tp.needsUpdate=true;nrmDirty=true;
+}
 
-// objets visibles : les SHOW couches du dessus de chaque colonne
-let visible=0;for(const k of pileVerts)visible+=Math.min(SHOW,cnt[k]);
+// objets visibles
+let visible=0;for(let k=0;k<N*N;k++)visible+=depthOf(k);
 const FLN=48;
 TYPES.forEach(t=>{
- const c=Math.ceil(visible*t.w/WS*1.25)+300;
+ const c=Math.ceil(visible*t.w/WS*1.5)+800;
  t.mesh=new THREE.InstancedMesh(t.g,VC,c);t.mesh.frustumCulled=false;t.mesh.receiveShadow=true;
  for(let i=0;i<c;i++)t.mesh.setMatrixAt(i,ZERO);t.free=[];for(let i=c-1;i>=0;i--)t.free.push(i);scene.add(t.mesh);
  t.fm=new THREE.InstancedMesh(t.g,VC,FLN);t.fm.frustumCulled=false;t.fm.castShadow=true;
  for(let i=0;i<FLN;i++)t.fm.setMatrixAt(i,ZERO);t.ffree=[...Array(FLN).keys()];scene.add(t.fm);
 });
-const slotT=new Int8Array(N*N*SHOW).fill(-1),slotI=new Int32Array(N*N*SHOW);
+const slotT=new Int8Array(N*N*SMAX).fill(-1),slotI=new Int32Array(N*N*SMAX),slotL=new Int16Array(N*N*SMAX).fill(-1),pend=new Set();
 const lpos=new THREE.Vector3();
 function layerPos(k,L,v){return v.set(k%N-HALF+(hs(k,L,1)-.5)*.95,L*T+.12+hs(k,L,7)*.12,((k/N)|0)-HALF+(hs(k,L,2)-.5)*.95)}
-function hideSlot(s){const t=slotT[s];if(t<0)return;const M=TYPES[t];M.mesh.setMatrixAt(slotI[s],ZERO);M.free.push(slotI[s]);M.dirty=true;slotT[s]=-1}
+function hideSlot(s){const t=slotT[s];slotL[s]=-1;if(t<0)return;const M=TYPES[t];M.mesh.setMatrixAt(slotI[s],ZERO);M.free.push(slotI[s]);M.dirty=true;slotT[s]=-1}
 function showLayer(k,L){
- const s=k*SHOW+L%SHOW;hideSlot(s);if(L<0)return;
+ const s=k*SMAX+L%SMAX;hideSlot(s);if(L<0)return;
  const t=layerType(k,L),M=TYPES[t];if(!M.free.length)return;
- const i=M.free.pop();slotT[s]=t;slotI[s]=i;
+ const i=M.free.pop();slotT[s]=t;slotI[s]=i;slotL[s]=L;
  layerPos(k,L,dum.position);dum.rotation.set((hs(k,L,3)-.5)*1.6,hs(k,L,4)*TAU,(hs(k,L,5)-.5)*1.6);dum.scale.setScalar(M.ss*(.9+hs(k,L,6)*.3));dum.updateMatrix();
  M.mesh.setMatrixAt(i,dum.matrix);M.dirty=true;
 }
-for(const k of pileVerts)for(let L=cnt[k]-1;L>=Math.max(0,cnt[k]-SHOW);L--)showLayer(k,L);
+function refresh(k){ // met à jour les objets affichés de la colonne k
+ const c=cnt[k],lo=c>0?c-depthOf(k):0,b=k*SMAX;
+ for(let i=0;i<SMAX;i++){const L=slotL[b+i];if(L>=0&&(L<lo||L>=c))hideSlot(b+i)}
+ for(let L=lo;L<c;L++){const q=b+L%SMAX;if(slotL[q]!==L&&!pend.has(k*4096+L))showLayer(k,L)}
+}
+// au chargement : les parois trop raides (anciennes parties) s'éboulent d'abord
+for(let k=0;k<N*N;k++)if(cnt[k]>0)unst(k);
+settle(5e6,false);
+for(let k=0;k<N*N;k++)if(cnt[k]>0)refresh(k);
 
 // ---------- ramasser ----------
 const flyers=[];
@@ -499,24 +521,42 @@ function launch(t,x,y,z,tgt,dur){const M=TYPES[t];if(!M.ffree.length)return;flye
 function takeTop(k,tgt){ // enlève l'objet du dessus de la colonne k, renvoie son type
  const L=cnt[k]-1;if(L<0)return -1;const t=layerType(k,L);
  if(tgt&&flyers.length<160){layerPos(k,L,lpos);launch(t,lpos.x,lpos.y,lpos.z,tgt)}
- cnt[k]=L;hideSlot(k*SHOW+L%SHOW);if(L-SHOW>=0)showLayer(k,L-SHOW);tmk(k);return t;
+ cnt[k]=L;const q=k*SMAX+L%SMAX;if(slotL[q]===L)hideSlot(q);tmk(k);return t;
 }
-function putTop(k){const L=cnt[k];cnt[k]=L+1;showLayer(k,L);tmk(k)}
+function putTop(k){cnt[k]++;addPV(k);tmk(k)}
 function slideTo(k,n){ // un déchet dégringole de la colonne k vers le trou n (animé)
  const L=cnt[k]-1;layerPos(k,L,lpos);const sx=lpos.x,sy=lpos.y,sz=lpos.z;takeTop(k,null);
- const Ln=cnt[n];cnt[n]=Ln+1;tmk(n);const t=layerType(n,Ln),M=TYPES[t];
- if(!M.ffree.length){showLayer(n,Ln);return}
+ const Ln=cnt[n];cnt[n]=Ln+1;addPV(n);tmk(n);const t=layerType(n,Ln),M=TYPES[t];
+ if(!M.ffree.length)return;
+ const key=n*4096+Ln;pend.add(key);
  const end=layerPos(n,Ln,new THREE.Vector3());
  flyers.push({M,slot:M.ffree.pop(),fx:sx,fy:sy,fz:sz,tgt:()=>end,k:0,dur:.28+R()*.18,rx:R()*6,ry:R()*6,slide:true,
   r1:[(hs(n,Ln,3)-.5)*1.6,hs(n,Ln,4)*TAU,(hs(n,Ln,5)-.5)*1.6],sc:M.ss*(.9+hs(n,Ln,6)*.3),
-  done:()=>{if(cnt[n]>Ln&&Ln>=cnt[n]-SHOW)showLayer(n,Ln)}});
+  done:()=>{pend.delete(key);refresh(n)}});
 }
 function relax(i0,i1,j0,j1,anim){
  i0=Math.max(1,i0);j0=Math.max(1,j0);i1=Math.min(N-2,i1);j1=Math.min(N-2,j1);let moves=0,na=0;
- for(let pass=0;pass<2;pass++)for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){
+ for(let pass=0;pass<3;pass++)for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){
   const k=j*N+i;
-  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<400){if(anim&&na<16&&flyers.length<150){slideTo(k,n);na++}else{takeTop(k,null);putTop(n)}moves++}}
+  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<900){if(anim&&na<16&&flyers.length<150){slideTo(k,n);na++}else{takeTop(k,null);putTop(n)}moves++}}
  }
+}
+function settle(budget,anim){ // éboulement progressif : aucune paroi plus raide que MDI couches, partout
+ let moves=0,na=0;
+ while(uqh<uq.length&&moves<budget){
+  const k=uq[uqh++];umark[k]=0;const i=k%N,j=(k/N)|0;if(i<1||j<1||i>N-2||j>N-2)continue;
+  for(const n of [k-1,k+1,k-N,k+N]){
+   for(let g=0;g<40&&moves<budget;g++){
+    let a=-1,b=-1;if(cnt[k]-cnt[n]>MDI){a=k;b=n}else if(cnt[n]-cnt[k]>MDI){a=n;b=k}else break;
+    if(anim&&na<8&&flyers.length<150&&Math.hypot(a%N-HALF-P.x,((a/N)|0)-HALF-P.z)<30){slideTo(a,b);na++}else{takeTop(a,null);putTop(b)}
+    moves++;
+   }
+  }
+  if(moves>=budget)unst(k);
+ }
+ if(uqh>=uq.length){uq=[];uqh=0}else if(uqh>20000){uq=uq.slice(uqh);uqh=0}
+ if(moves)flushTerrain();
+ return moves;
 }
 function dig(x,z,rad,n,tgt,near){ // ramasse n objets dans le cercle, renvoie [nombre, valeur] ; near : d'abord ce qui est sous le viseur
  rad=Math.max(rad,.75);const fx=x+HALF,fz=z+HALF,i0=Math.max(0,Math.floor(fx-rad)),i1=Math.min(N-1,Math.ceil(fx+rad)),j0=Math.max(0,Math.floor(fz-rad)),j1=Math.min(N-1,Math.ceil(fz+rad));
@@ -525,7 +565,7 @@ function dig(x,z,rad,n,tgt,near){ // ramasse n objets dans le cercle, renvoie [n
  let got=0,val=0;
  const D=near?L.map(k=>Math.hypot(k%N-fx,((k/N)|0)-fz)):null;
  for(let m=0;m<n;m++){let best=-1,bh=-1e9;for(let q=0;q<L.length;q++){const k=L[q];if(cnt[k]<=0)continue;const s=near?cnt[k]*T*.35-D[q]+R()*.15:cnt[k]+R()*.9;if(s>bh){bh=s;best=k}}if(best<0)break;const t=takeTop(best,tgt);got++;val+=TYPES[t].v}
- relax(i0-3,i1+3,j0-3,j1+3,near);pileSum-=got;flushTerrain();
+ relax(i0-4,i1+4,j0-4,j1+4,near);pileSum-=got;flushTerrain();
  return[got,val];
 }
 
@@ -1111,6 +1151,7 @@ function tick(dt){
  }
  // --- paliers
  {const m=Math.floor(state.crushed/GOAL*10+1e-9);if(m>state.ms){state.ms=m;if(m<10&&playing){cheerT=4;crowd();chord([523,659,784]);say(`${m*10} % de la planète nettoyée ! Écoute le public derrière la clôture !`,6)}}}
+ settle(400,playing);
  // --- dernières miettes
  if(playing&&!swept&&pileSum>0&&pileSum<150){
   swept=true;let v=0;for(const k of pileVerts)while(cnt[k]>0){v+=TYPES[takeTop(k,null)].v}flushTerrain();
