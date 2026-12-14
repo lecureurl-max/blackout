@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f0a1d">
 <title>Tête en l'air</title>
-<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). Quinze thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé, Noël, espace, bonbons, tableau noir, disco, jungle), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
+<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). 17 catégories (films, animaux, célébrités, dessins animés, chansons, jeux vidéo, séries, bruitages…). Quinze thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé, Noël, espace, bonbons, tableau noir, disco, jungle), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Rubik+Mono+One&family=Lilita+One&family=Nunito:wght@600;700;800;900&family=Luckiest+Guy&family=Bangers&family=Fredoka:wght@500;600;700&family=Press+Start+2P&family=Chakra+Petch:wght@500;700&family=Rubik+Wet+Paint&family=Archivo:wght@600;800;900&family=Shrikhand&family=DM+Sans:wght@500;700;800&family=Archivo+Black&family=Caveat+Brush&family=Lobster&family=Orbitron:wght@700;900&family=Exo+2:wght@500;700;800&family=Chewy&family=Cabin+Sketch:wght@700&family=Kalam:wght@400;700&family=Righteous&family=Poppins:wght@500;700;800&family=Titan+One&display=swap">
@@ -104,9 +104,9 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .cat{position:relative;min-height:104px;border-radius:var(--r);padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh);transition:transform .12s,opacity .12s}
 .cat:active{transform:scale(.97)}
-.cat b,.clist b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(18px*var(--dsz));line-height:1.15}
+.cat b,.clist b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(18px*var(--dsz)*var(--fz,1));line-height:1.15}
 .cat small{font-weight:700;opacity:.8;font-size:13px}
-.cat .num{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:700 15px/1 var(--body)}
+.cat .num{position:absolute;bottom:10px;right:10px;width:32px;height:32px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:700 15px/1 var(--body)}
 .cat[aria-pressed=false]{opacity:.5}
 .cat[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px;opacity:1;transform:rotate(var(--tilt))}
 .teams{display:grid;gap:8px}
@@ -351,7 +351,17 @@ const CATS=[
  {id:'objets',n:'Objets',c:'#f2b84b',i:'#0f0a1d',w:"Parapluie|Brosse à dents|Grille-pain|Aspirateur|Télécommande|Trombone|Lunettes de soleil|Chaussette|Cintre|Tire-bouchon|Sèche-cheveux|Réveil|Bougie|Ciseaux|Fourchette|Oreiller|Ventilateur|Agrafeuse|Valise|Clé USB|Ballon de baudruche|Miroir|Casserole|Lampe de poche|Râteau|Passoire|Paillasson|Thermomètre|Écharpe|Poubelle"},
  {id:'sports',n:'Sports',c:'#ff7a59',i:'#0f0a1d',w:"Football|Tennis|Natation|Ski|Boxe|Judo|Basket|Rugby|Surf|Escalade|Golf|Équitation|Ping-pong|Karaté|Patinage artistique|Saut à la perche|Cyclisme|Handball|Volley|Pétanque|Bowling|Escrime|Aviron|Snowboard|Plongée|Haltérophilie|Marathon|Skateboard|Badminton|Curling"},
  {id:'pays',n:'Pays',c:'#b9a2ff',i:'#0f0a1d',w:"France|Japon|Brésil|Italie|Égypte|Canada|Australie|Mexique|Chine|Inde|Espagne|Russie|Maroc|Grèce|Allemagne|États-Unis|Suisse|Belgique|Argentine|Sénégal|Islande|Kenya|Portugal|Thaïlande|Norvège|Pérou|Jamaïque|Turquie|Irlande|Nouvelle-Zélande"},
- {id:'mime',n:'Mimes',c:'#8f6bff',i:'#f3effa',r:'Interdit de parler : on mime !',w:"Se brosser les dents|Faire du vélo|Jongler|Promener un chien|Pêcher|Changer une couche|Faire un selfie|Conduire une voiture|Monter à cheval|Danser le tango|Plonger|Faire la vaisselle|Jouer de la guitare|Tricoter|Repasser|Ramer|Tirer à l'arc|Faire un gâteau|Se maquiller|Marcher sur la lune|Traire une vache|Faire du hula-hoop|Peindre un mur|Jouer au bowling|Escalader|Se raser|Ouvrir un cadeau|Éternuer|Jouer du piano|Faire du karaté"}
+ {id:'mime',n:'Mimes',c:'#8f6bff',i:'#f3effa',r:'Interdit de parler : on mime !',w:"Se brosser les dents|Faire du vélo|Jongler|Promener un chien|Pêcher|Changer une couche|Faire un selfie|Conduire une voiture|Monter à cheval|Danser le tango|Plonger|Faire la vaisselle|Jouer de la guitare|Tricoter|Repasser|Ramer|Tirer à l'arc|Faire un gâteau|Se maquiller|Marcher sur la lune|Traire une vache|Faire du hula-hoop|Peindre un mur|Jouer au bowling|Escalader|Se raser|Ouvrir un cadeau|Éternuer|Jouer du piano|Faire du karaté"},
+ {id:'celebs',n:'Célébrités',w:"Zinedine Zidane|Kylian Mbappé|Beyoncé|Michael Jackson|Céline Dion|Omar Sy|Napoléon|Albert Einstein|Mozart|Marilyn Monroe|Elvis Presley|Lionel Messi|Cristiano Ronaldo|Rihanna|Taylor Swift|Charlie Chaplin|Louis XIV|Jeanne d'Arc|Léonard de Vinci|Picasso|Teddy Riner|Tony Parker|Jul|Aya Nakamura|Jean Dujardin|Squeezie|Thomas Pesquet|Charles de Gaulle|Johnny Hallyday|Usain Bolt"},
+ {id:'animes',n:'Dessins animés',w:"Bob l'éponge|Les Simpson|Pokémon|Dragon Ball|One Piece|Naruto|Tom et Jerry|Peppa Pig|Scooby-Doo|Les Schtroumpfs|Oui-Oui|Totally Spies|Miraculous|Bip Bip et Coyote|Titeuf|Code Lyoko|Barbapapa|Les Razmoket|Inspecteur Gadget|Bugs Bunny|Mickey Mouse|Casimir|Trotro|Pat'Patrouille|Le Monde incroyable de Gumball|Sonic|Garfield|Ninjago|Tchoupi|Les Minions"},
+ {id:'chansons',n:'Chansons',r:'Chante ou fredonne, sans dire le titre !',w:"La Macarena|Joyeux anniversaire|Frère Jacques|Au clair de la lune|La Marseillaise|Despacito|Thriller|Bohemian Rhapsody|Alors on danse|Papaoutai|Jingle Bells|Vive le vent|Les Lacs du Connemara|Djadja|Libérée, délivrée|We Will Rock You|Happy|Gangnam Style|La Danse des canards|L'Aventurier|Les Champs-Élysées|Petit Papa Noël|Billie Jean|Dancing Queen|Hakuna Matata|Ce rêve bleu|Shape of You|Bella|Allumer le feu|Le Lion est mort ce soir"},
+ {id:'bouffe',n:'Nourriture',w:"Pizza|Croissant|Raclette|Sushi|Hamburger|Crêpe|Baguette|Fondue|Couscous|Spaghetti|Tacos|Gaufre|Camembert|Croque-monsieur|Pop-corn|Barbe à papa|Glace|Macaron|Paella|Hot-dog|Frites|Omelette|Quiche lorraine|Kebab|Pain au chocolat|Éclair au chocolat|Soupe|Brochette|Huîtres|Tarte aux pommes"},
+ {id:'marques',n:'Marques',w:"Nike|Coca-Cola|McDonald's|Apple|Lego|Ikea|Nutella|Adidas|Netflix|Google|Samsung|Ferrari|Disney|PlayStation|Haribo|Kinder|Decathlon|Carrefour|Renault|Instagram|TikTok|Amazon|Red Bull|Michelin|Evian|Lacoste|YouTube|Snapchat|Orangina|Nintendo"},
+ {id:'jeux',n:'Jeux vidéo',w:"Super Mario|Minecraft|Fortnite|Tetris|Pac-Man|Zelda|FIFA|Pong|Les Sims|Call of Duty|GTA|Among Us|Rocket League|Just Dance|Animal Crossing|Candy Crush|Angry Birds|Clash Royale|Street Fighter|Assassin's Creed|Roblox|Fall Guys|Brawl Stars|Space Invaders|Super Smash Bros|Rayman|League of Legends|Donkey Kong|Subway Surfers|Les Lapins Crétins"},
+ {id:'series',n:'Séries',w:"Friends|Stranger Things|Game of Thrones|La Casa de Papel|Lupin|Squid Game|Kaamelott|Breaking Bad|Plus belle la vie|Grey's Anatomy|Mercredi|The Office|Dix pour cent|Prison Break|Sherlock|Lost|Desperate Housewives|Dr House|Scènes de ménages|Camping Paradis|Le Bureau des légendes|Vikings|The Walking Dead|Peaky Blinders|La Chronique des Bridgerton|Emily in Paris|Hannah Montana|Un gars, une fille|Caméra Café|Dexter"},
+ {id:'persos',n:'Personnages',w:"Père Noël|Dark Vador|Raiponce|Cupidon|Superman|Pikachu|Cendrillon|Blanche-Neige|Sherlock Holmes|Le Petit Prince|Pinocchio|Dracula|Frankenstein|Tintin|Lucky Luke|Wonder Woman|Hulk|Iron Man|Le Chat Botté|Peter Pan|Capitaine Crochet|Robin des Bois|Zorro|James Bond|Indiana Jones|La Fée Clochette|Le Petit Chaperon rouge|Le Grand Méchant Loup|Gollum|Mary Poppins"},
+ {id:'lieux',n:'Lieux',w:"Plage|Hôpital|Aéroport|Boulangerie|Piscine|Cinéma|Bibliothèque|Zoo|Prison|Supermarché|Gare|Musée|Cirque|Château|Église|Camping|Stade|Désert|Igloo|Phare|Volcan|Ferme|Discothèque|Salle de sport|Parc d'attractions|Station de ski|Grotte|Laverie|Commissariat|Sous-marin"},
+ {id:'bruits',n:'Bruitages',r:'Que des bruits, pas un seul mot !',w:"Ambulance|Moto|Train|Chat|Vache|Mouche|Chien|Pluie|Orage|Porte qui grince|Téléphone|Hélicoptère|Bébé qui pleure|Mouton|Cochon|Canard|Klaxon|Feu d'artifice|Machine à laver|Avion|Bouchon de champagne|Abeille|Serpent|Éternuement|Ronflement|Applaudissements|Bouilloire|Cheval|Chewing-gum|Tondeuse à gazon"}
 ];
 const DURS=[30,60,90];
 const THEMES=[
@@ -381,8 +391,31 @@ let teams=store.get('teams',null);if(!Array.isArray(teams)||teams.length<2)teams
 let skin=store.get('skin','neon');if(!THEMES.some(t=>t.id===skin))skin='neon';
 const TH=()=>THEMES.find(t=>t.id===skin);
 const tc=k=>TH().teams[k];
-const cc=c=>TH().cats[CATS.indexOf(c)];
-const cst=c=>{const[b,i]=cc(c);return `--c:${b};--ci:${i}`};
+/* les thèmes ont 7 couleurs de catégories ; au-delà, on en dérive en décalant la teinte */
+const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);
+const toHex=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(1,v))*255).toString(16).padStart(2,'0')).join('');
+const lumi=h=>{const [r,g,b]=hx(h).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b};
+const contrast=(a,b)=>{const x=lumi(a),y=lumi(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+function hueShift(h,deg){
+  const [r,g,b]=hx(h),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;
+  if(!d)return h;
+  const sat=d/(1-Math.abs(2*l-1));let hu=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;hu=(hu*60+deg+720)%360;
+  const C=(1-Math.abs(2*l-1))*sat,X=C*(1-Math.abs((hu/60)%2-1)),m=l-C/2;
+  const [a,bb,cc2]=hu<60?[C,X,0]:hu<120?[X,C,0]:hu<180?[0,C,X]:hu<240?[0,X,C]:hu<300?[X,0,C]:[C,0,X];
+  return toHex([a+m,bb+m,cc2+m]);
+}
+const palCache={};
+function catPal(){
+  if(palCache[skin])return palCache[skin];
+  const t=TH(),base=t.cats,dark=base.map(x=>x[1]).sort((a,b)=>lumi(a)-lumi(b))[0],out=base.slice();
+  for(let i=base.length;i<CATS.length;i++){
+    const k=Math.floor(i/base.length),c=hueShift(base[i%base.length][0],k%2?38:-38*Math.ceil(k/2));
+    out.push([c,contrast(c,dark)>=contrast(c,'#ffffff')?dark:'#fff']);
+  }
+  return palCache[skin]=out;
+}
+const cc=c=>catPal()[CATS.indexOf(c)];
+const cst=c=>{const[b,i]=cc(c),L=Math.max(...c.n.split(' ').map(w=>w.length));return `--c:${b};--ci:${i};--fz:${Math.min(1,8.5/L).toFixed(2)}`};
 function applySkin(id){skin=id;store.set('skin',id);document.documentElement.dataset.skin=id;document.querySelector('meta[name=theme-color]').content=TH().bg;if(state==='themes')drawThemes()}
 function drawThemes(){$('ths').innerHTML=THEMES.map(t=>`<button class="th" data-skin="${t.id}" aria-pressed="${t.id===skin}">${t.id===skin?'<span class="ck">Choisi</span>':''}<span class="tn">${t.n}</span><span class="tb">Jouer</span><span class="sw" aria-hidden="true">${t.teams.slice(0,4).map(x=>`<i style="background:${x}"></i>`).join('')}</span></button>`).join('')}
 $('ths').onclick=e=>{const b=e.target.closest('[data-skin]');if(b)applySkin(b.dataset.skin)};
