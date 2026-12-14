@@ -304,7 +304,7 @@ const hs=(k,L,s)=>{let h=Math.imul(k+1,0x9E3779B1)^Math.imul(L+7,0x85EBCA77)^Mat
 const touch=matchMedia('(pointer:coarse)').matches;
 if(touch){document.body.classList.add('touch');$('keys').textContent='Glisse à gauche de l’écran pour marcher, à droite pour tourner la caméra. Maintiens le bouton orange pour ramasser.'}
 
-const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46,SHOW=touch?2:3;
+const GOAL=1e6,N=129,HALF=64,RP=58,HMAX=46,SHOW=touch?2:4;
 // ---------- rendu ----------
 const renderer=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -421,6 +421,8 @@ const TYPES=[
  {n:'Épave de voiture',w:.45,v:25,g:merge([[G.box(2.4,.7,1.2),0xb5503d,0,0,0],[G.box(1.3,.55,1.1),0x93402f,-.15,.62,0],[G.box(1.34,.3,1),0x33414d,-.15,.67,0],
    ...[[.8,.6],[.8,-.6],[-.8,.6],[-.8,-.6]].map(([x,z])=>[G.tor(.22,.12,4,8),0x222222,x,-.28,z])])},
 ];
+TYPES[11].g.rotateX(-H);
+[1.15,1.15,1.3,1.3,1.1,1,1.1,1,.95,.8,.8,.75,.75].forEach((v,i)=>TYPES[i].ss=v);
 const WS=TYPES.reduce((a,t)=>a+t.w,0);
 const CW=[];{let a=0;for(const t of TYPES){a+=t.w/WS;CW.push(a)}}
 const typeOf=u=>{for(let i=0;i<CW.length;i++)if(u<CW[i])return i;return 0};
@@ -457,14 +459,20 @@ function hAt(x,z){
  return lerp(lerp(hk(k),hk(k+1),tx),lerp(hk(k+N),hk(k+N+1),tx),tz);
 }
 // fond sombre sous les déchets (on ne le voit qu'entre les objets)
-const fillTex=canvasTex(128,128,g=>{g.fillStyle='#3e352c';g.fillRect(0,0,128,128);const cs=['#5b6b7a','#7d6a52','#2a2d33','#6b4b3a','#4f6a55','#8a8378'];for(let n=0;n<160;n++){g.fillStyle=cs[n%cs.length];g.globalAlpha=.7;g.save();g.translate(sr()*128,sr()*128);g.rotate(sr()*PI);g.fillRect(-4,-2,4+sr()*8,2+sr()*5);g.restore()}});
-fillTex.wrapS=fillTex.wrapT=THREE.RepeatWrapping;fillTex.repeat.set(40,40);
+const fillTex=canvasTex(256,256,g=>{g.fillStyle='#1f1b18';g.fillRect(0,0,256,256);
+ const cs=['#3f6f80','#2f5a3c','#7a2a26','#24406e','#8a8a86','#6e5236','#1a1c20','#7a3e1c','#5a5450','#2a2d33'];
+ for(let n=0;n<420;n++){const x=sr()*256,y=sr()*256,c=cs[(sr()*cs.length)|0],k=sr();g.save();g.translate(x,y);g.rotate(sr()*PI);g.globalAlpha=.55+sr()*.35;g.fillStyle=c;
+  if(k<.45){g.fillRect(-7,-2.5,14,5);g.fillRect(7,-1.2,3,2.4)}else if(k<.7){g.beginPath();g.arc(0,0,3+sr()*3,0,TAU);g.fill()}else if(k<.85){g.fillRect(-6,-4,12,8)}else{g.beginPath();g.ellipse(0,0,7,4.5,0,0,TAU);g.fill()}
+  g.globalAlpha=.35;g.fillStyle='#000';g.fillRect(-7,2,14,2);g.restore()}
+ });
+fillTex.wrapS=fillTex.wrapT=THREE.RepeatWrapping;fillTex.repeat.set(32,32);
 const tg=new THREE.PlaneGeometry(N-1,N-1,N-1,N-1);tg.rotateX(-H);
 const tp=tg.attributes.position,g2v=new Int32Array(N*N);
 for(let v=0;v<tp.count;v++){const i=Math.round(tp.getX(v)+HALF),j=Math.round(tp.getZ(v)+HALF);g2v[j*N+i]=v}
-const vy=k=>cnt[k]>0?hk(k)-.18:-.4;
+const FILLD=SHOW*T+.08;
+const vy=k=>cnt[k]>0?Math.max(-.35,hk(k)-FILLD):-.4;
 for(let k=0;k<N*N;k++)tp.setY(g2v[k],vy(k));tg.computeVertexNormals();
-const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({map:fillTex,color:lin(0xb0a090)}));
+const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({map:fillTex,color:lin(0x9a9088)}));
 terrain.castShadow=terrain.receiveShadow=true;terrain.frustumCulled=false;scene.add(terrain);
 let nrmDirty=false,nrmT=0;
 const tmark=new Uint8Array(N*N),tchg=[];
@@ -489,7 +497,7 @@ function showLayer(k,L){
  const s=k*SHOW+L%SHOW;hideSlot(s);if(L<0)return;
  const t=layerType(k,L),M=TYPES[t];if(!M.free.length)return;
  const i=M.free.pop();slotT[s]=t;slotI[s]=i;
- layerPos(k,L,dum.position);dum.rotation.set((hs(k,L,3)-.5)*1.6,hs(k,L,4)*TAU,(hs(k,L,5)-.5)*1.6);dum.scale.setScalar(1.05+hs(k,L,6)*.45);dum.updateMatrix();
+ layerPos(k,L,dum.position);dum.rotation.set((hs(k,L,3)-.5)*1.6,hs(k,L,4)*TAU,(hs(k,L,5)-.5)*1.6);dum.scale.setScalar(M.ss*(.9+hs(k,L,6)*.3));dum.updateMatrix();
  M.mesh.setMatrixAt(i,dum.matrix);M.dirty=true;
 }
 for(const k of pileVerts)for(let L=cnt[k]-1;L>=Math.max(0,cnt[k]-SHOW);L--)showLayer(k,L);
@@ -595,11 +603,22 @@ vmScene.add(new THREE.HemisphereLight(lin(0xeaf4ff),lin(0x6a5a44),1.4));
 function resize2(){vmCam.aspect=innerWidth/innerHeight;vmCam.updateProjectionMatrix()}
 addEventListener('resize',resize2);resize2();
 // la pince
-const claw=new THREE.Group();vmCam.add(claw);
-claw.add(new THREE.Mesh(merge([[G.cyl(.02,.02,.62,8),0x9aa2ac,0,0,-.22,H,0,0],[G.box(.075,.15,.09),0x3a414c,0,-.07,.1,.25,0,0],[G.box(.09,.03,.05),0xffc93c,0,.0,.04],[G.box(.1,.08,.13),0xffc93c,0,0,-.55],[G.cyl(.028,.028,.04,8),0xe8453c,0,.055,-.53]]),VC));
-const jawG=s=>merge([[G.box(.022,.045,.16),0xffc93c,0,0,-.08],[G.box(.05,.045,.022),0x3a414c,s*.016,0,-.155]]);
-const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.036,0,-.6);jawR.position.set(.036,0,-.6);
+const claw=new THREE.Group();claw.rotation.order='YXZ';claw.scale.setScalar(1.2);vmCam.add(claw);
+// pince ramasse-déchets : poignée pistolet, gâchette, long tube, tête jaune et deux doigts
+claw.add(new THREE.Mesh(merge([
+ [G.cyl(.02,.02,.46,8),0xb8c0ca,0,0,-.22,H,0,0],
+ [G.box(.065,.17,.085),0x2f353f,0,-.09,.07,-.35,0,0],
+ [G.box(.07,.055,.14),0xffc93c,0,.01,.04],
+ [G.box(.024,.05,.03),0xe8453c,0,-.045,-.02,.3,0,0],
+ [G.cyl(.012,.012,.42,6),0x5d6570,0,.03,-.24,H,0,0],
+ [G.box(.08,.07,.12),0xffc93c,0,0,-.5],
+ [G.box(.085,.02,.07),0x2f353f,0,.045,-.52],
+ [G.cyl(.03,.03,.02,10),0x2f353f,0,0,-.57,H,0,0]
+]),VC));
+const jawG=s=>merge([[G.box(.034,.05,.22),0xffc93c,0,0,-.11],[G.box(.034,.05,.1),0xffc93c,s*.028,0,-.25,0,-s*.65,0],[G.box(.04,.06,.045),0x2f353f,s*.058,0,-.285,0,-s*.65,0]]);
+const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.55);jawR.position.set(.03,0,-.55);
 jawL.add(new THREE.Mesh(jawG(1),VC));jawR.add(new THREE.Mesh(jawG(-1),VC));claw.add(jawL,jawR);
+const clawPos=new THREE.Vector3(),clawT=new THREE.Vector3();let clawCyc=0,clawSnap=false;
 // le sac
 const vsack=new THREE.Group();vmCam.add(vsack);
 vsack.add(new THREE.Mesh(merge([[G.ico(.16,1),0x8a6a44,0,0,0,0,0,0,[1,1.1,1]],[G.cone(.07,.1,6),0x7a5a3a,0,.19,0],[G.box(.11,.025,.025),0xffcf33,0,.22,0]]),VC));
@@ -949,7 +968,7 @@ function tick(dt){
  P.x+=P.vx*dt;P.z+=P.vz*dt;
  for(const o of solids){const dx=P.x-o.x,dz=P.z-o.z,d=Math.hypot(dx,dz),m=o.r+.4;if(d<m&&d>1e-4){P.x=o.x+dx/d*m;P.z=o.z+dz/d*m}}
  {const lim=122.5,d=Math.hypot(P.x,P.z);if(d>lim){P.x*=lim/d;P.z*=lim/d}}
- const gy=hAt(P.x,P.z);
+ const gh=hAt(P.x,P.z),gy=gh+Math.min(.55,gh*1.5);
  if(A&&(keys.Space||jumpReq)&&P.ground){P.vy=7.8;P.ground=false;tone(300,.12,'sine',.05,520)}
  jumpReq=false;
  P.vy-=22*dt;P.y+=P.vy*dt;
@@ -976,17 +995,17 @@ function tick(dt){
   for(let s=.25;s<=reach;s+=.12){const x=o.x+dir.x*s,y=o.y+dir.y*s,z=o.z+dir.z*s,h=hAt(x,z);if(y<=h+.4){if(h>.05){hit=true;tx=x;tz=z;th=h}break}}
  }
  tgtK=hit?Math.round(tz+HALF)*N+Math.round(tx+HALF):-1;
- digMark.visible=hit;if(hit){digMark.scale.setScalar(rad);digMark.position.set(tx,th+.45,tz);digMark.material.opacity=.35+Math.sin(t*5)*.15}
+ digMark.visible=hit;if(hit){digMark.scale.setScalar(rad);digMark.position.set(tx,th+.35,tz);digMark.material.opacity=.22+Math.sin(t*5)*.08}
  $('xh').classList.toggle('on',hit);
  // --- ramasser
- let digging=false;
+ let digging=false,grab=false;
  if(A){
   state.time+=dt;
   const press=mouseDig||btnDig||keys.KeyF||keys.KeyE;
   if((press||(lv.auto&&hit))&&hit){
    const room=c-state.bag;
-   if(room>0){digAcc+=digR(lv.pel)*dt;const n=Math.min(room,Math.floor(digAcc),900);
-    if(n>0){digAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt);if(got>0){state.bag+=got;state.bagVal+=val;digging=true;digSnd(fill);if(R()<dt*10)puff(tx,th+.4,tz,0xb49a78,1.5)}}}
+   if(room>0){grab=true;digAcc+=digR(lv.pel)*dt;const n=Math.min(room,Math.floor(digAcc),900);
+    if(n>0){digAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt);if(got>0){state.bag+=got;state.bagVal+=val;digging=true;digSnd(fill)}}}
    else{digAcc=0;if(press&&toastT<=0)toast('Sac plein ! Va le vider au cercle jaune.',1.6);
     if(!state.tips.full){state.tips.full=1;say('Ton sac est plein ! La flèche en haut de l’écran t’indique le cercle jaune le plus proche. Marche dessus pour le vider.',8)}}
   }else digAcc=Math.min(digAcc,1);
@@ -1002,10 +1021,22 @@ function tick(dt){
  }
  dogBarkCd-=dt;
  // --- pince et sac en main
- if(digging)P.sw+=dt*16;
- const ds=digging?Math.abs(Math.sin(P.sw)):0,wb=Math.sin(P.ph)*.012*Math.min(1,mv/5),wb2=Math.abs(Math.cos(P.ph))*.012*Math.min(1,mv/5);
- const vk=clamp(camera.aspect,.55,1);claw.position.set(.3*vk+wb,-.28-wb2-ds*.04,-.5-ds*.1);claw.rotation.set(.05-ds*.35,-.1,0);
- const jo=digging?.06+Math.abs(Math.cos(P.sw))*.5:(hit?.38:.14);jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*20));jawR.rotation.y=-jawL.rotation.y;
+ // geste en trois temps : tendre (pince ouverte), pincer, ramener vers le sac
+ const vk=clamp(camera.aspect,.55,1),bx=.3*vk,by=-.3,bz=-.42,wb=Math.sin(P.ph)*.012*Math.min(1,mv/5),wb2=Math.abs(Math.cos(P.ph))*.012*Math.min(1,mv/5);
+ const ax=-bx*.6,ay=-.2-by,az=-3-bz,al=Math.hypot(ax,ay,az),aimY=Math.atan2(-ax,-az),aimX=Math.atan2(ay,Math.hypot(ax,az));
+ let reach=0,jo=hit?.3:.08,toSack=0;
+ if(grab||(clawCyc%1)>.02){
+  clawCyc+=dt/.36;const c=clawCyc%1,sm=x=>x*x*(3-2*x);
+  if(c<.4){reach=sm(c/.4);jo=.5}
+  else if(c<.55){reach=1;jo=lerp(.5,0,sm((c-.4)/.15))}
+  else{const r=(c-.55)/.45;reach=1-sm(r);jo=r>.8?(r-.8)*1.2:0;toSack=Math.sin(r*PI)}
+  if(c>=.45&&!clawSnap){clawSnap=true;if(grab)tone(1400,.03,'square',.03,900)}else if(c<.45)clawSnap=false;
+  if(!grab&&c>.97)clawCyc=0;
+ }
+ clawT.set(bx+wb-bx*.55*reach-toSack*.12,by-wb2+.1*reach-toSack*.06,bz-.14*reach+toSack*.04);
+ clawPos.lerp(clawT,1-Math.exp(-dt*30));claw.position.copy(clawPos);
+ claw.rotation.set(aimX-toSack*.25-reach*.18,aimY+toSack*.25+reach*.12,-toSack*.4);
+ jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*28));jawR.rotation.y=-jawL.rotation.y;
  const skS=.45+fill*1.05;vsack.scale.set(skS,skS*(1+Math.sin(t*9)*.03*fill),skS);vsack.position.set(BAGL.x*vk-wb,BAGL.y-wb2,BAGL.z);
  for(const p of padsOn())if(p.ring)p.ring.material.color.copy(lin(state.bag>0&&Math.sin(t*6)>0?0xffffff:0xffd23f));
  // --- drones
@@ -1115,7 +1146,7 @@ function tick(dt){
  for(const p of puffs){if(p.k>=1){p.m.visible=false;continue}p.k+=dt*.7;p.m.visible=true;p.m.position.y+=dt*p.vy;p.m.scale.setScalar(.4+p.k*2);p.m.material.opacity=.6*(1-p.k)}
  for(const s of sparks){if(s.k>=1){s.m.visible=false;continue}s.k+=dt*2.2;s.m.visible=true;s.vy-=dt*9;s.m.position.x+=s.vx*dt;s.m.position.y+=s.vy*dt;s.m.position.z+=s.vz*dt;s.m.rotation.y+=dt*8;s.m.scale.setScalar(1-s.k)}
  for(let i=flyers.length-1;i>=0;i--){const f=flyers[i];f.k+=dt/f.dur;const k=Math.min(1,f.k),tg2=f.tgt(),toBag=tg2===bagPos;
-  dum.position.set(lerp(f.fx,tg2.x,k),lerp(f.fy,tg2.y,k)+Math.sin(k*PI)*(toBag?.9:1.8),lerp(f.fz,tg2.z,k));dum.rotation.set(f.rx+k*7,f.ry+k*5,0);dum.scale.setScalar(lerp(1.2,toBag?.12:.45,k));dum.updateMatrix();
+  const ke=toBag?1-(1-k)**2:k;dum.position.set(lerp(f.fx,tg2.x,ke),lerp(f.fy,tg2.y,ke)+Math.sin(k*PI)*(toBag?.5:1.8),lerp(f.fz,tg2.z,ke));dum.rotation.set(f.rx+k*7,f.ry+k*5,0);dum.scale.setScalar(toBag?lerp(1,.08,Math.min(1,k*1.6)):lerp(1.2,.45,k));dum.updateMatrix();
   f.M.fm.setMatrixAt(f.slot,dum.matrix);f.M.fd=true;
   if(k>=1){f.M.fm.setMatrixAt(f.slot,ZERO);f.M.ffree.push(f.slot);flyers.splice(i,1)}}
  for(const M of TYPES){if(M.dirty){M.mesh.instanceMatrix.needsUpdate=true;M.dirty=false}if(M.fd){M.fm.instanceMatrix.needsUpdate=true;M.fd=false}}
