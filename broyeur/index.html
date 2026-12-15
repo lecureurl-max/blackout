@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Le Grand Broyeur</title>
-<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser (bouteilles, canettes, sacs, cartons, boîtes de pizza, chaussures, chaises, valises, matelas, pneus, barils, télés, frigos, épaves de voiture, en plein de couleurs). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
+<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser (bouteilles, canettes, sacs, cartons, boîtes de pizza, chaussures, chaises, valises, matelas, pneus, barils, télés, frigos, épaves de voiture, en plein de couleurs). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, Nina la marchande d'outils (on commence à mains nues, puis pince, pelle et balayette, grande pelle, aspirateur à déchets et aspirateur géant), des ouvriers à embaucher qui creusent tout seuls et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
@@ -56,11 +56,14 @@ kbd{display:inline-block;min-width:24px;padding:0 6px;border-radius:6px;backgrou
 #bag.pop{animation:pop .18s}
 @keyframes pop{50%{transform:scale(1.04)}}
 #bagMsg{font-size:13px;font-weight:700;color:#ffb3ad;margin-top:4px}
-#bagMsg:empty{display:none}
+#bagMsg{display:none!important}
 #xh{position:fixed;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;pointer-events:none}
 #xh i{position:absolute;inset:0;border-radius:50%;border:2.5px solid rgba(255,255,255,.85);box-shadow:0 0 0 1.5px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(0,0,0,.25);transition:transform .12s,border-color .12s}
 #xh::after{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.4)}
 #xh.on i{border-color:var(--y);transform:scale(1.25)}
+#toolPill{position:fixed;left:10px;bottom:96px;pointer-events:none}
+#prompt{position:fixed;left:50%;top:calc(50% + 58px);transform:translateX(-50%);padding:6px 14px;border-radius:10px;background:rgba(20,24,32,.85);font-weight:700;font-size:15px;white-space:nowrap;pointer-events:none}
+#prompt:empty{display:none}
 #tgt{position:fixed;left:50%;top:calc(50% + 24px);transform:translateX(-50%);padding:2px 10px;border-radius:8px;background:rgba(20,24,32,.7);font-size:13px;font-weight:700;white-space:nowrap;pointer-events:none}
 #tgt:empty{display:none}
 #tgt b{color:var(--y)}
@@ -215,7 +218,9 @@ body.playing.unlocked:not(.nolock) #lockHint{display:block}
 <div id="xh" class="hud"><i></i></div>
 <div id="tgt" class="hud"></div>
 <div id="lockHint">Clique pour reprendre la visée</div>
-<div id="talk" class="pan"><div class="por"></div><div><b>Gérard<small>chef de chantier</small></b><p id="talkTxt"></p></div></div>
+<div id="talk" class="pan"><div class="por" id="talkPor"></div><div><b id="talkName">Gérard<small>chef de chantier</small></b><p id="talkTxt"></p></div></div>
+<div id="toolPill" class="pill pan hud"><span class="pi" id="toolIco" style="--c:#ff8a3d"></span><span><b id="toolName">Mains</b><small id="toolSub">outil en main</small></span></div>
+<div id="prompt" class="hud"></div>
 <div id="hint" class="hud"></div>
 <button id="shopBtn" class="hud"><span class="pi" data-i="wrench"></span>Atelier<kbd class="k">B</kbd><i class="dot"></i></button>
 <div id="toast" class="pan"></div>
@@ -226,13 +231,13 @@ body.playing.unlocked:not(.nolock) #lockHint{display:block}
   <div class="pbody">
    <div class="kick">Chantier de nettoyage de la planète</div>
    <h1 class="t">Le Grand Broyeur</h1>
-   <div class="gtalk"><div class="por"></div><div class="bub"><b>Gérard, chef de chantier</b>Tu vois cette montagne&nbsp;? Un million de déchets&nbsp;: bouteilles, pneus, frigos, épaves… On va tout ramasser et tout broyer. Toute mon équipe compte sur toi&nbsp;!</div></div>
+   <div class="gtalk"><div class="por"></div><div class="bub"><b>Gérard, chef de chantier</b>Tu vois cette montagne&nbsp;? Un million de déchets&nbsp;: bouteilles, pneus, frigos, épaves… On va tout ramasser et tout broyer. Pour commencer, ce sera à la main. Nina, la marchande d’outils, t’attend juste à côté&nbsp;!</div></div>
    <div class="steps">
-    <div><b>1</b>Vise les déchets et clique pour les ramasser avec ta pince.</div>
+    <div><b>1</b>Vise un déchet et clique pour le ramasser à la main.</div>
     <div><b>2</b>Sac plein&nbsp;? Vide-le sur un cercle jaune devant un broyeur.</div>
-    <div><b>3</b>À l'atelier, achète des outils, embauche des ouvriers et des drones.</div>
+    <div><b>3</b>Achète pince, pelle et aspirateur chez Nina, et le reste à l’atelier de Gérard.</div>
    </div>
-   <div class="keys" id="keys"><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> marcher · <kbd>Souris</kbd> regarder · <kbd>Clic</kbd> ramasser · <kbd>Espace</kbd> sauter · <kbd>B</kbd> atelier · <kbd>Échap</kbd> pause</div>
+   <div class="keys" id="keys"><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> marcher · <kbd>Souris</kbd> regarder · <kbd>Clic</kbd> ramasser · <kbd>Espace</kbd> sauter · <kbd>E</kbd> parler · <kbd>1</kbd>…<kbd>6</kbd> ou <kbd>Molette</kbd> outils · <kbd>B</kbd> atelier · <kbd>Échap</kbd> pause</div>
    <div id="err"></div>
    <button class="btn" id="play">Jouer</button>
    <button class="btn ghost" id="sFull">Plein écran</button>
@@ -258,14 +263,14 @@ body.playing.unlocked:not(.nolock) #lockHint{display:block}
  <div class="sbox" role="dialog" aria-label="L'atelier de Gérard">
   <div class="haz"></div>
   <header class="sh">
-   <div class="por"></div>
-   <div class="sht"><h2 class="t">L'atelier de Gérard</h2><p id="shopSay"></p></div>
+   <div class="por" id="shopPor"></div>
+   <div class="sht"><h2 class="t" id="shopTitle">L'atelier de Gérard</h2><p id="shopSay"></p></div>
    <div class="mpill"><span data-i="coin"></span><span id="money2">0</span></div>
    <button class="x" id="shopX" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </header>
   <nav class="tabs" id="tabs"></nav>
   <div id="ups"></div>
-  <footer class="sf"><button id="maxAll" class="mini vio">Tout au max</button><span class="sp"></span><button id="mute" class="mini">Son : oui</button><button id="reset" class="mini">Recommencer</button></footer>
+  <footer class="sf" id="shopFoot"><button id="maxAll" class="mini vio">Tout au max</button><span class="sp"></span><button id="mute" class="mini">Son : oui</button><button id="reset" class="mini">Recommencer</button></footer>
  </div>
 </div>
 
@@ -444,11 +449,11 @@ const T=S/GOAL,MDI=Math.max(2,Math.round(1.2/T));
 {const f=GOAL/S,fr=[];let tot=0;for(let k=0;k<N*N;k++){const v=h0[k]*f;cnt[k]=Math.floor(v);tot+=cnt[k];if(h0[k]>0)fr.push([v-cnt[k],k])}
  fr.sort((a,b)=>b[0]-a[0]);for(let n=0;tot<GOAL;n++,tot++)cnt[fr[n%fr.length][1]]++}
 const KEY='grand-broyeur-v3';
-const fresh=()=>({crushed:0,money:0,bag:0,bagVal:0,queue:0,queueVal:0,time:0,won:false,ms:0,tips:{},lv:{pel:0,lar:0,sac:0,vit:0,bro:0,val:0,auto:0,sta:0,dro:0,drp:0,ouv:0,ouc:0}});
+const fresh=()=>({crushed:0,money:0,bag:0,bagVal:0,queue:0,queueVal:0,time:0,won:false,ms:0,tips:{},eq:0,lv:{tool:0,pel:0,lar:0,sac:0,vit:0,bro:0,val:0,auto:0,sta:0,dro:0,drp:0,ouv:0,ouc:0}});
 let state=fresh();
 try{
  const s=JSON.parse(localStorage.getItem(KEY));
- if(s&&typeof s.crushed==='number'){state=Object.assign(fresh(),s);state.lv=Object.assign(fresh().lv,s.lv||{})}
+ if(s&&typeof s.crushed==='number'){state=Object.assign(fresh(),s);state.lv=Object.assign(fresh().lv,s.lv||{});if(!s.lv||s.lv.tool===undefined){if(s.crushed>0){state.lv.tool=1;state.eq=1}}}
  const hsv=localStorage.getItem(KEY+'-h');
  if(s&&hsv){const b=atob(hsv),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);if(u.length===N*N*4)cnt.set(new Int32Array(u.buffer))}
 }catch(e){}
@@ -639,11 +644,18 @@ const ICO={
  val:'<ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 8.5c0 1.9 3.6 3.5 8 3.5s8-1.6 8-3.5V12c0 1.9-3.6 3.5-8 3.5S4 13.9 4 12zm0 6c0 1.9 3.6 3.5 8 3.5s8-1.6 8-3.5V18c0 1.9-3.6 3.5-8 3.5S4 19.9 4 18z"/>',
  sta:'<path d="M4 2h2.5v20H4zM7 3h13l-3.5 4.5L20 12H7z"/>',
  mtn:'<path d="M1 21 8.5 7l4.5 7 3-4.5L23 21z"/>',
+ hand:'<path d="M7.5 11V5a1.5 1.5 0 0 1 3 0v5V3.5a1.5 1.5 0 0 1 3 0V10V4.5a1.5 1.5 0 0 1 3 0V10V7a1.5 1.5 0 0 1 3 0v7c0 4.5-3 8-7.5 8C8 22 6 19.5 4.7 17L2.6 13a1.5 1.5 0 0 1 2.6-1.5L7.5 15z"/>',
+ tongs:'<path d="M4 22l6.5-9.5L8 3h3l2.5 8L16 3h3l-2.5 9.5L23 22h-3l-6.5-8-6.5 8z"/>',
+ broom:'<path d="M14 1h3v10h-3z"/><path d="M8 11h15l-2.5 11h-10z"/><path d="M1 17h8l-1.5 5H2.5z"/>',
+ shovel:'<path d="M11 4h2v10h-2z"/><path d="M8 1h8v3H8z"/><path d="M6.5 13h11v4.5a5.5 5.5 0 0 1-11 0z"/>',
+ vac:'<path d="M2 20h6v-6.5A3.5 3.5 0 0 1 11.5 10H14V7h3v3h1.5L22 13.5V20h-3v-3h-8v3H8"/><path d="M14 2h3v3h-3z"/>',
+ vac2:'<path d="M1 21h7v-7a4 4 0 0 1 4-4h3V5h4v5h1l3 3.5V21h-4v-3h-7v3H8"/><circle cx="17" cy="3" r="2"/>',
  wrench:'<path d="M22 6.5a5.5 5.5 0 0 1-7.4 5.2l-7.8 7.8a2.2 2.2 0 0 1-3.1-3.1l7.8-7.8A5.5 5.5 0 0 1 17.5 1L14 4.5l.8 3.7 3.7.8z"/>',
 };
 const svg=p=>`<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const COIN='<svg class="coin" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#ffcf33"/><circle cx="12" cy="12" r="7.5" fill="#e6a90c"/><path d="M10 7.5h4v9h-4z" fill="#ffe27a"/></svg>';
 const GSVG='<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#4d8dff"/><rect x="10" y="44" width="44" height="26" rx="9" fill="#ff7a1a"/><rect x="10" y="52" width="44" height="4" fill="#f3f6c8"/><rect x="27" y="40" width="10" height="6" fill="#d9a07a"/><rect x="18" y="17" width="28" height="27" rx="7" fill="#e9b48a"/><rect x="23" y="27" width="4.5" height="5" rx="1.5" fill="#1d2433"/><rect x="36.5" y="27" width="4.5" height="5" rx="1.5" fill="#1d2433"/><rect x="29" y="30" width="6" height="7" rx="2.5" fill="#d38f66"/><path d="M21 37.5c3-2 7-2 11 0 4-2 8-2 11 0-2 3-6 3.5-11 1.5-5 2-9 1.5-11-1.5z" fill="#6a4a34"/><path d="M15 21a17 15 0 0 1 34 0z" fill="#f5f7fa"/><rect x="11" y="19" width="42" height="4.5" rx="2.2" fill="#dfe4ea"/><rect x="29.5" y="6" width="5" height="14" rx="2" fill="#dfe4ea"/></svg>';
+const NSVG='<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#2bb673"/><rect x="12" y="44" width="40" height="26" rx="9" fill="#f5f7fa"/><rect x="18" y="47" width="28" height="22" rx="4" fill="#1f8f57"/><rect x="27" y="40" width="10" height="6" fill="#a8703e"/><rect x="15" y="20" width="7" height="25" rx="3" fill="#2a1a10"/><rect x="42" y="20" width="7" height="25" rx="3" fill="#2a1a10"/><rect x="18" y="17" width="28" height="27" rx="7" fill="#c68c5e"/><rect x="23" y="27" width="4.5" height="5" rx="1.5" fill="#1d2433"/><rect x="36.5" y="27" width="4.5" height="5" rx="1.5" fill="#1d2433"/><rect x="29" y="31" width="6" height="6" rx="2.5" fill="#b07848"/><path d="M25 38q7 4 14 0" stroke="#7a2a26" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M16 21a16 12 0 0 1 32 0z" fill="#e8453c"/><rect x="30" y="18" width="24" height="5" rx="2.5" fill="#c0392b"/></svg>';
 document.querySelectorAll('.por').forEach(e=>e.innerHTML=GSVG);
 document.querySelectorAll('[data-i]').forEach(e=>{const i=e.dataset.i;e.innerHTML=i==='coin'?COIN:svg(ICO[i])});
 
@@ -671,7 +683,28 @@ claw.add(new THREE.Mesh(merge([
 const jawG=s=>merge([[G.box(.034,.05,.22),0xffc93c,0,0,-.11],[G.box(.034,.05,.1),0xffc93c,s*.028,0,-.25,0,-s*.65,0],[G.box(.04,.06,.045),0x2f353f,s*.058,0,-.285,0,-s*.65,0]]);
 const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.55);jawR.position.set(.03,0,-.55);
 jawL.add(new THREE.Mesh(jawG(1),VC));jawR.add(new THREE.Mesh(jawG(-1),VC));claw.add(jawL,jawR);
-const clawPos=new THREE.Vector3(),clawT=new THREE.Vector3();let clawCyc=0;
+const clawPos=new THREE.Vector3(.3,-.6,-.4),clawT=new THREE.Vector3();let clawCyc=0,grabAcc=0,vacAcc=0,vacOn=0,swapT=0;
+// les mains (gant)
+const hand=new THREE.Group();hand.rotation.order='YXZ';vmCam.add(hand);
+hand.add(new THREE.Mesh(merge([[G.box(.1,.04,.12),0xff8a3d,0,0,0],[G.box(.11,.032,.05),0xe0702a,0,0,.075],[G.box(.095,.095,.3),0x2f6fd8,0,-.015,.25]]),VC));
+const fingers=[-.036,-.012,.012,.036].map(x=>{const f=new THREE.Group();f.position.set(x,0,-.058);f.add(new THREE.Mesh(merge([[G.box(.022,.024,.05),0xff8a3d,0,0,-.025],[G.box(.02,.022,.04),0xe0702a,0,-.008,-.065,-.5,0,0]]),VC));hand.add(f);return f});
+const thumb=new THREE.Group();thumb.position.set(-.056,-.006,-.015);thumb.add(new THREE.Mesh(merge([[G.box(.024,.024,.065),0xff8a3d,0,0,-.032]]),VC));hand.add(thumb);
+// pelle et balayette
+const sweep=new THREE.Group();sweep.rotation.order='YXZ';vmCam.add(sweep);
+sweep.add(new THREE.Mesh(merge([[G.box(.26,.01,.22),0xe8453c,0,0,-.11],[G.box(.26,.075,.012),0xe8453c,0,.035,0],[G.box(.012,.05,.22),0xe8453c,-.13,.025,-.11],[G.box(.012,.05,.22),0xe8453c,.13,.025,-.11],[G.box(.04,.03,.16),0xc0392b,0,.03,.08],[G.box(.06,.06,.07),0xff8a3d,0,.03,.17]]),VC));
+const brush=new THREE.Group();sweep.add(brush);
+brush.add(new THREE.Mesh(merge([[G.box(.22,.04,.055),0x8a5a2b,0,0,0],[G.box(.22,.05,.05),0xd8b45a,0,-.045,0],[G.cyl(.012,.012,.22,6),0x8a5a2b,0,.03,.11,H,0,0]]),VC));
+// grande pelle
+const shovel=new THREE.Group();shovel.rotation.order='YXZ';vmCam.add(shovel);
+shovel.add(new THREE.Mesh(merge([[G.cyl(.018,.018,.72,8),0x9a6a3a,0,0,-.22,H,0,0],[G.box(.11,.025,.03),0x2f353f,0,0,.15],[G.box(.06,.04,.07),0x5d6570,0,-.005,-.58],[G.box(.22,.012,.26),0x8a939e,0,-.02,-.72,-.22,0,0],[G.box(.012,.05,.26),0x8a939e,-.11,0,-.72,-.22,0,0],[G.box(.012,.05,.26),0x8a939e,.11,0,-.72,-.22,0,0]]),VC));
+const shovelLoad=new THREE.Mesh(merge([[G.ico(.05,0),0x2f6fd8,-.045,.02,-.74],[G.ico(.045,0),0xe8453c,.045,.02,-.7],[G.box(.07,.04,.05),0xc19260,0,.035,-.78],[G.cyl(.02,.02,.08,6),0x2bb673,.02,.02,-.66,0,0,H]]),VC);shovel.add(shovelLoad);
+// aspirateurs
+function vacG(r,col,col2,len){const g=new THREE.Group();g.rotation.order='YXZ';vmCam.add(g);
+ g.add(new THREE.Mesh(merge([[G.cyl(r,r,len,10),col,0,0,-len/2,H,0,0],[new THREE.CylinderGeometry(r*2,r,.12,14,1,true),0x2f353f,0,0,-len-.05,-H,0,0],[G.cyl(r*1.18,r*1.18,.04,10),col2,0,0,-len*.35,H,0,0],[G.cyl(r*1.18,r*1.18,.04,10),col2,0,0,-len*.7,H,0,0],[G.box(.15,.13,.22),col2,0,-.07,.1],[G.box(.05,.1,.06),0x2f353f,0,-.13,.02],[G.cyl(.02,.02,.02,6),0x5cff8a,.06,-.02,.21,H,0,0]]),new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide})));
+ return g}
+const vac=vacG(.035,0xffcf33,0xe8453c,.6),vac2=vacG(.055,0x4d8dff,0xff8a3d,.72);
+const VMS=[hand,claw,sweep,shovel,vac,vac2],VMB=[[.22,-.2,-.4],[.3,-.3,-.42],[.24,-.3,-.4],[.28,-.33,-.3],[.27,-.3,-.3],[.28,-.32,-.28]];
+const mouthL=new THREE.Vector3(.15,-.2,-.9);
 // le sac
 // le sac : grand sac de chantier vert tenu par les anses, déchets visibles dedans
 const vsack=new THREE.Group();vsack.rotation.order='YXZ';vsack.scale.setScalar(.78);vmCam.add(vsack);
@@ -753,6 +786,28 @@ ger.g.position.set(5,0,69.5);ger.g.rotation.y=PI*.9;scene.add(ger.g);
 solids.push({x:5,z:69.5,r:.45});
 let gerWave=0,gerWaveCd=3;
 
+// la boutique d'outils de Nina
+const stall=new THREE.Group();stall.position.set(-8.5,0,73);stall.rotation.y=1.18;scene.add(stall);
+{const p=[[G.box(2.6,.08,1),0xa8794a,0,.9,0],[G.box(2.6,.72,.04),0x2f6fd8,0,.52,.5],[G.box(2.6,.06,.05),0xffcf33,0,.75,.52]];
+ for(const x of [-1.2,1.2])for(const z of [-.42,.42])p.push([G.box(.08,.86,.08),0x8a5a2b,x,.43,z]);
+ for(const x of [-1.25,1.25])for(const z of [-.55,.55])p.push([G.cyl(.04,.04,2.5,6),0xd0d4da,x,1.25,z]);
+ for(let i=0;i<6;i++)p.push([G.box(.47,.05,1.5),i%2?0xf5f7fa:0xe8453c,-1.17+i*.47,2.45,0,.22,0,0]);
+ p.push([G.cyl(.016,.016,.85,6),0x9a6a3a,-.75,.96,-.15,0,0,H],[G.box(.22,.02,.24),0x8a939e,-1.25,.95,-.15]);
+ p.push([G.box(.26,.012,.22),0xe8453c,-.15,.95,.15],[G.box(.22,.045,.055),0x8a5a2b,-.15,.98,-.2],[G.box(.22,.05,.05),0xd8b45a,-.15,.95,-.2]);
+ p.push([G.box(.26,.22,.32),0xffcf33,.5,1.05,0],[G.cyl(.035,.035,.5,8),0xe8453c,.88,1.0,0,0,0,H],[G.cyl(.07,.035,.08,8),0x2f353f,1.15,1.0,0,0,0,H]);
+ p.push([G.box(.12,.03,.16),0xff8a3d,1.05,.94,.3],[G.box(.12,.03,.16),0xff8a3d,.9,.94,.33,0,.4,0]);
+ p.push([G.box(.05,.3,.05),0x9aa2ac,.0,1.1,.3],[G.box(.12,.04,.04),0xffc93c,0,1.25,.3]);
+ const m=new THREE.Mesh(merge(p),VC);m.castShadow=m.receiveShadow=true;stall.add(m);
+ const st=canvasTex(512,128,g=>{g.fillStyle='#e8453c';g.fillRect(0,0,512,128);g.fillStyle='#fff';g.fillRect(8,8,496,112);g.fillStyle='#e8453c';g.textAlign='center';g.textBaseline='middle';g.font='70px "Lilita One","Baloo 2",sans-serif';g.fillText('OUTILS',256,68)});
+ const sg=new THREE.Mesh(new THREE.PlaneGeometry(1.8,.45),new THREE.MeshBasicMaterial({map:st}));sg.position.set(0,2.95,.62);stall.add(sg);
+ for(const x of [-.8,.8])add(stall,G.box(.05,.5,.05),GREY,x,2.7,.6);}
+solids.push({x:-8.5,z:73,r:1.7});
+const nina=person({skin:0xc68c5e,shirt:0xf5f7fa,pants:0x3a414c,hat:'cap',hatC:0xe8453c,hair:0x2a1a10,s:.88});
+{const ap=new THREE.Mesh(merge([[G.box(.62,.62,.36),0x2bb673,0,1.2,.005],[G.box(.3,.16,.37),0x1f8f57,0,1.08,.006],[G.box(.07,.4,.36),0x2a1a10,-.24,1.78,-.12],[G.box(.07,.4,.36),0x2a1a10,.24,1.78,-.12]]),VC);ap.castShadow=true;nina.g.add(ap)}
+stall.updateMatrixWorld();nina.g.position.copy(stall.localToWorld(new THREE.Vector3(0,0,-1)));nina.g.rotation.y=1.18;scene.add(nina.g);
+{const s=tag('Nina','marchande d’outils');s.position.y=2.55;nina.g.add(s)}
+let nearWho='';
+
 // les ouvriers
 const WNAMES=['Momo','Lucie','Kevin','Fatou','Jojo','Inès','Bruno','Yasmine','Théo','Nadia','Paulo','Chloé','Samir','Mireille','Hugo'];
 const wkR=l=>4*1.45**l,wkC=l=>Math.round(25*1.45**l);
@@ -811,15 +866,15 @@ for(let i=0;i<lv.dro;i++)addDrone();
 for(let i=0;i<lv.ouv;i++)addWorker();
 
 // ---------- améliorations ----------
-const CTf=l=>.42/(1+.1*l),pg=l=>1+Math.floor(l/2),radR=l=>.55+.13*l,capR=l=>Math.round(20*1.25**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
+capR=l=>Math.round(20*1.25**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
 const nf=v=>v<100?(Math.round(v*10)/10).toLocaleString('fr-FR'):fmt(v);
 const SIDES=['est','ouest','nord'];
 const UP=[
- {id:'pel',n:'Pince turbo',d:l=>`${nf(1/CTf(l))} → <b>${nf(1/CTf(l+1))}</b> prises par seconde`,b:20,k:1.75,m:25},
- {id:'lar',n:'Pince large',d:l=>`${pg(l)} → <b>${pg(l+1)}</b> déchet${pg(l+1)>1?'s':''} par prise`,b:45,k:1.9,m:14},
+ {id:'pel',n:'Gestes rapides',d:l=>`Vitesse de ramassage ×${nf(1+.1*l)} → <b>×${nf(1+.1*(l+1))}</b>`,b:20,k:1.75,m:25},
+ {id:'lar',n:'Prise large',d:l=>`Déchets par prise ×${nf(1+.12*l)} → <b>×${nf(1+.12*(l+1))}</b>`,b:45,k:1.9,m:14},
  {id:'sac',n:'Sac géant',d:l=>`Contient ${fmt(capR(l))} → <b>${fmt(capR(l+1))}</b> déchets`,b:15,k:1.62,m:28},
  {id:'vit',n:'Baskets turbo',d:l=>`Vitesse ${nf(spdR(l))} → <b>${nf(spdR(l+1))} m/s</b>`,b:30,k:1.8,m:15},
- {id:'auto',n:'Pince automatique',d:()=>'La pince ramasse <b>toute seule</b> ce que tu vises, sans cliquer.',dm:'La pince ramasse toute seule ce que tu vises.',b:300,k:1,m:1},
+ {id:'auto',n:'Ramassage automatique',d:()=>'Tu ramasses <b>tout seul</b> ce que tu vises, sans cliquer.',dm:'Tu ramasses tout seul ce que tu vises.',b:300,k:1,m:1},
  {id:'ouv',n:'Embaucher un ouvrier',d:l=>`${l} → <b>${l+1}</b> ouvrier${l+1>1?'s':''} sur le chantier`,b:250,k:1.7,m:15},
  {id:'ouc',n:'Ouvriers costauds',d:l=>`Par ouvrier : ${nf(wkR(l))} → <b>${nf(wkR(l+1))}</b> déchets/s, sac de <b>${fmt(wkC(l+1))}</b>`,b:600,k:2,m:15},
  {id:'dro',n:'Drone ramasseur',d:l=>`${l} → <b>${l+1}</b> drone${l+1>1?'s':''} qui ramasse${l+1>1?'nt':''} tout seul${l+1>1?'s':''}`,b:400,k:1.85,m:12},
@@ -829,6 +884,15 @@ const UP=[
  {id:'sta',n:'Station de dépôt',d:l=>`Nouvelle station côté <b>${SIDES[l]}</b> pour vider ton sac plus près`,dm:'Les trois stations sont construites.',c:[800,6000,40000],m:3},
 ];
 const UPM={};for(const u of UP)UPM[u.id]=u;
+const TOOLS=[
+ {n:'Mains',ic:'hand',c:0,ct:.7,pg:1,reach:2.8,rad:.35,d:'Un déchet à la fois, juste devant toi. Il faut bien commencer !'},
+ {n:'Pince ramasse-déchets',ic:'tongs',c:60,ct:.45,pg:2,reach:4.6,rad:.55,d:'Attrape 2 déchets par prise, et de plus loin.'},
+ {n:'Pelle et balayette',ic:'broom',c:450,ct:.6,pg:4,reach:3.2,rad:.9,d:'Un coup de balai et 4 déchets filent dans la pelle.'},
+ {n:'Grande pelle',ic:'shovel',c:3000,ct:.75,pg:9,reach:3.6,rad:1.1,d:'Une grosse pelletée : 9 déchets d’un coup.'},
+ {n:'Aspirateur à déchets',ic:'vac',c:18000,vac:16,len:.6,reach:5.5,rad:.9,d:'Garde le clic enfoncé : il aspire en continu.'},
+ {n:'Aspirateur géant',ic:'vac2',c:120000,vac:45,len:.72,reach:7,rad:1.5,d:'Le plus gros aspirateur du pays. Rien ne lui résiste.'},
+];
+const toolStat=T=>T.vac?`${T.vac} déchets/s · portée ${nf(T.reach)} m`:`${T.pg} par prise · ${nf(1/T.ct)} prises/s · portée ${nf(T.reach)} m`;
 const CAT=[{id:'out',n:'Outils',c:'#ff8a3d',ids:['pel','lar','sac','vit','auto']},{id:'eq',n:'Équipe',c:'#2bb673',ids:['ouv','ouc','dro','drp']},{id:'us',n:'Usine',c:'#4d8dff',ids:['bro','val','sta']}];
 const catOf={};for(const c of CAT)for(const id of c.ids)catOf[id]=c.id;
 const cost=u=>u.c?u.c[lv[u.id]]:Math.round(u.b*u.k**lv[u.id]);
@@ -860,13 +924,17 @@ function blah(){for(let i=0;i<3;i++)setTimeout(()=>tone(170+R()*70,.07,'triangle
 let toastT=0;
 function toast(m,s=2.6){const t=$('toast');t.textContent=m;t.classList.add('on');toastT=s}
 let talkT=0,tipT=40,tipI=0;
-function say(txt,dur=6){$('talkTxt').textContent=txt;$('talk').classList.add('on');talkT=dur;tipT=Math.max(tipT,45);blah();if(shopOpen)$('shopSay').textContent=txt}
+let talkWho='';
+function say(txt,dur=6,who='ger'){
+ if(who!==talkWho){talkWho=who;$('talkPor').innerHTML=who==='nina'?NSVG:GSVG;$('talkName').innerHTML=who==='nina'?'Nina<small>marchande d’outils</small>':'Gérard<small>chef de chantier</small>'}
+ $('talkTxt').textContent=txt;$('talk').classList.add('on');talkT=dur;tipT=Math.max(tipT,45);blah();if(shopOpen&&shopMode===who)$('shopSay').textContent=txt}
 const TIPS=[
  'Les épaves de voiture rapportent 25 crédits, les frigos 12, les bouteilles un seul. Vise les gros !',
  'Mes ouvriers travaillent même quand tu fais une pause. Embauche-les à l’atelier, onglet Équipe.',
  'Une station de dépôt plus près de la montagne, c’est beaucoup moins de marche.',
  'Saute avec Espace pour grimper plus vite sur les tas.',
- 'La pince attrape ce que tu vises. Avec la pince large, elle prend aussi ce qui est juste autour.',
+ 'Nina, à côté de l’arrivée, vend des outils : pince, pelle, aspirateur… Chacun ramasse plus vite que le précédent.',
+ 'Avec la molette ou les touches 1 à 6, tu changes d’outil en main.',
  'Le broyeur n’avale pas assez vite ? Améliore-le dans l’onglet Usine.',
  'Les gens derrière la clôture applaudissent à chaque fois qu’on nettoie dix pour cent de la montagne.',
 ];
@@ -883,7 +951,28 @@ function shopBuild(){
  for(const c of CAT)$('t-'+c.id).onclick=()=>{tab=c.id;shopRender();tone(520,.05,'triangle',.06)};
  shopRender();
 }
+let shopMode='ger';
+function toolCards(){
+ $('ups').innerHTML=TOOLS.map((T,i)=>`<div class="up" id="tl-${i}" style="--c:${['#8a6a44','#ff8a3d','#e8453c','#5d6570','#ffcf33','#4d8dff'][i]}"><div class="ic">${svg(ICO[T.ic])}</div><div class="nm">${T.n}</div><div class="lvl"><span>${toolStat(T)}</span></div><div class="ds">${T.d}</div><button class="buy" id="tb${i}"></button></div>`).join('');
+ TOOLS.forEach((T,i)=>$('tb'+i).onclick=()=>toolBuy(i));
+ toolsUpdate();
+}
+function toolsUpdate(){
+ TOOLS.forEach((T,i)=>{const b=$('tb'+i);if(!b)return;const own=i<=lv.tool,eqd=i===state.eq,next=i===lv.tool+1,card=$('tl-'+i);
+  card.classList.toggle('max',eqd);card.classList.toggle('can',next&&state.money>=T.c);
+  let h,dis;if(eqd){h='En main';dis=true}else if(own){h='Prendre en main';dis=false}else if(next){h=COIN+fmt(T.c);dis=state.money<T.c}else{h='Plus tard · '+COIN+fmt(T.c);dis=true}
+  if(b._t!==h){b.innerHTML=h;b._t=h}b.disabled=dis});
+}
+const NBUY=['','Une pince ! Plus besoin de te salir les mains.','Pelle et balayette : un coup de balai et hop, tout dans la pelle !','La grande pelle : ça, c’est du costaud.','L’aspirateur à déchets ! Vise, garde le clic, et ça aspire tout seul.','L’aspirateur géant… le plus gros que j’aie jamais vendu !'];
+function equip(i){if(i>lv.tool||i===state.eq)return;state.eq=i;swapT=1;clawCyc=0;tone(520,.05,'triangle',.06);if(shopOpen&&shopMode==='nina')toolsUpdate();hud(true)}
+function toolBuy(i){
+ if(i<=lv.tool){equip(i);return}
+ if(i!==lv.tool+1||state.money<TOOLS[i].c)return;
+ state.money-=TOOLS[i].c;lv.tool=i;equip(i);say(NBUY[i],5,'nina');
+ chord([523,659,784,1047]);toolsUpdate();hud(true);save();
+}
 function shopRender(){
+ if(shopMode==='nina'){toolCards();return}
  const c=CAT.find(c=>c.id===tab);
  for(const x of CAT)$('t-'+x.id).classList.toggle('on',x.id===tab);
  $('ups').innerHTML=c.ids.map(id=>{const u=UPM[id];return`<div class="up" id="u-${id}" style="--c:${c.c}"><div class="ic">${svg(ICO[id])}</div><div class="nm">${u.n}</div><div class="lvl"><span id="l-${id}"></span><span class="seg"><i id="s-${id}"></i></span></div><div class="ds" id="d-${id}"></div><button class="buy" id="p-${id}"></button></div>`}).join('');
@@ -905,8 +994,9 @@ function shopUpdate(){
  for(const c of CAT){const e=$('tb-'+c.id);if(e)e.textContent=cc[c.id]||''}
  $('shopBtn').classList.toggle('can',can);$('maxAll').disabled=UP.every(u=>lv[u.id]>=u.m);
  $('money2').textContent=fmt(state.money);
+ if(shopMode==='nina')toolsUpdate();
 }
-const BUYL={pel:'Ta pince claque plus vite. Attention aux doigts !',lar:'Une pince plus large : elle attrape plus de déchets à chaque prise.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'La pince ramasse maintenant toute seule ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
+const BUYL={pel:'Plus vite, plus vite ! Tu ramasses comme un champion.',lar:'Tu attrapes plus de déchets à chaque prise.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'Tu ramasses maintenant tout seul ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
 function buy(u){
  if(lv[u.id]>=u.m)return;const c=cost(u);if(state.money<c)return;
  state.money-=c;lv[u.id]++;
@@ -918,6 +1008,7 @@ function buy(u){
 }
 function maxAll(){
  for(const u of UP)while(lv[u.id]<u.m){lv[u.id]++;if(u.id==='dro')addDrone();if(u.id==='ouv')addWorker();if(u.id==='sta')buildPad(PADS[lv.sta])}
+ lv.tool=TOOLS.length-1;state.eq=lv.tool;swapT=1;
  chord([523,659,784,1047]);say('Tout est au maximum ! Toute l’équipe est sur le pont.');shopUpdate();hud(true);save();
 }
 let lastLeft=-1,mtnH=0,mtnT=0,hudT=0,lastBag=-1,tgtK=-1;
@@ -927,6 +1018,7 @@ function hud(force){
  $('money').textContent=fmt(state.money);
  $('mtn').textContent=(mtnH<10?mtnH.toFixed(1).replace('.',','):Math.round(mtnH))+' m';
  $('mtnTxt').textContent=pileSum>0?fmt(pileSum)+' déchets':'Montagne disparue';
+ {const T=TOOLS[state.eq];if(hud.tool!==T){hud.tool=T;$('toolName').textContent=T.n;$('toolIco').innerHTML=svg(ICO[T.ic])}$('toolSub').textContent=lv.tool>0?'molette ou 1 à '+(lv.tool+1)+' pour changer':'outils à acheter chez Nina'}
  $('crewPill').classList.toggle('off',!lv.ouv&&!lv.dro);$('crew').textContent=lv.ouv+' · '+lv.dro;
  const c=cap(),full=state.bag>=c;$('bagTxt').textContent=fmt(state.bag)+' / '+fmt(c);$('bagBar').style.width=Math.min(100,state.bag/c*100)+'%';
  const bg=$('bag');bg.classList.toggle('full',full);$('bagMsg').textContent=full?'Sac plein ! Suis la flèche jusqu’au cercle jaune.':'';
@@ -941,7 +1033,7 @@ function hud(force){
 const keys={};let mouseDig=false;
 let playing=false,winOrbit=false,shopOpen=false,paused=false,locked=false,noLock=false,lastLockChg=0;
 const cv=$('c');
-function hintUpd(){$('hint').textContent=(noLock?'Glisse la souris pour regarder · ':'')+'Clic : ramasser · ZQSD : marcher · Espace : sauter · B : atelier · Échap : pause';document.body.classList.toggle('nolock',noLock)}
+function hintUpd(){$('hint').textContent=(noLock?'Glisse la souris pour regarder · ':'')+'Clic : ramasser · ZQSD : marcher · Espace : sauter · E : parler · 1-6 : outils · B : atelier · Échap : pause';document.body.classList.toggle('nolock',noLock)}
 hintUpd();
 function lockIn(){if(noLock||!playing||shopOpen||paused)return;try{const r=cv.requestPointerLock();if(r&&r.catch)r.catch(()=>{})}catch(e){}}
 document.addEventListener('pointerlockchange',()=>{
@@ -952,8 +1044,9 @@ let everLocked=false;
 document.addEventListener('pointerlockchange',()=>{if(locked)everLocked=true});
 document.addEventListener('pointerlockerror',()=>{if(!everLocked){noLock=true;hintUpd()}});
 document.body.classList.add('unlocked');
-function openShop(){if(!playing)return;shopOpen=true;paused=false;$('pause').classList.add('hide');$('shop').classList.remove('hide');
- $('shopSay').textContent=['Qu’est-ce que je te sers ?','Tout est en stock, choisis ce qui te plaît.','Avec de bons outils, la montagne va fondre.','Mon équipe n’attend qu’un coup de fil.'][(R()*4)|0];
+function openShop(mode){if(!playing)return;shopMode=mode==='nina'?'nina':'ger';shopOpen=true;paused=false;$('pause').classList.add('hide');$('shop').classList.remove('hide');
+ const n=shopMode==='nina';$('shopTitle').textContent=n?'La boutique de Nina':'L’atelier de Gérard';$('shopPor').innerHTML=n?NSVG:GSVG;$('tabs').style.display=n?'none':'';$('shopFoot').style.display=n?'none':'';
+ $('shopSay').textContent=n?['Bienvenue à la boutique ! Des outils pour tous les budgets.','Tes mains, c’est bien… mais une bonne pelle, c’est mieux !','Tout est garanti, sauf contre les frigos qui tombent.'][(R()*3)|0]:['Qu’est-ce que je te sers ?','Tout est en stock, choisis ce qui te plaît.','Avec de bons outils, la montagne va fondre.','Mon équipe n’attend qu’un coup de fil.'][(R()*4)|0];
  shopRender();mouseDig=false;if(locked)try{document.exitPointerLock()}catch(e){}tone(440,.06,'triangle',.08)}
 function closeShop(){if(!shopOpen)return;shopOpen=false;$('shop').classList.add('hide');lockIn()}
 function pause(){paused=true;$('pause').classList.remove('hide')}
@@ -961,7 +1054,9 @@ function resume(){paused=false;$('pause').classList.add('hide');lockIn()}
 addEventListener('keydown',e=>{
  keys[e.code]=true;if(e.code.startsWith('Arrow')||e.code==='Space'||e.code==='Tab')e.preventDefault();
  if(!playing||e.repeat)return;
- if(e.code==='KeyB'||e.code==='Tab'){shopOpen?closeShop():openShop()}
+ if(e.code==='KeyB'||e.code==='Tab'){shopOpen?closeShop():openShop('ger')}
+ if(e.code==='KeyE'&&!shopOpen&&!paused&&nearWho)openShop(nearWho);
+ if(e.code.startsWith('Digit')&&!shopOpen){const i=+e.code.slice(5)-1;if(i>=0&&i<TOOLS.length)equip(i)}
  if(e.code==='Escape'){if(shopOpen)closeShop();else if(locked){pause();try{document.exitPointerLock()}catch(_){}}else if(performance.now()-lastLockChg>400)paused?resume():pause()}
 });
 addEventListener('keyup',e=>{keys[e.code]=false});
@@ -970,6 +1065,7 @@ const act=()=>playing&&!shopOpen&&!paused&&!winOrbit;
 function look(dx,dy){if(!act())return;yaw-=dx;pitch=clamp(pitch-dy,-1.45,1.4)}
 const rot={id:-1,x:0,y:0};
 cv.addEventListener('contextmenu',e=>e.preventDefault());
+cv.addEventListener('wheel',e=>{e.preventDefault();if(!act()||lv.tool<1)return;const n=lv.tool+1;equip(((state.eq+(e.deltaY>0?1:-1))%n+n)%n)},{passive:false});
 cv.addEventListener('pointerdown',e=>{
  if(!act())return;
  if(!locked)lockIn();
@@ -984,7 +1080,7 @@ const pEnd=e=>{if(e.button===0)mouseDig=false;if(e.pointerId===rot.id)rot.id=-1}
 cv.addEventListener('pointerup',pEnd);cv.addEventListener('pointercancel',pEnd);
 function fullScreen(){try{if(document.fullscreenElement)document.exitFullscreen();else{const r=document.documentElement.requestFullscreen();if(r&&r.catch)r.catch(()=>{})}}catch(e){}}
 $('sFull').onclick=fullScreen;$('pFull').onclick=fullScreen;
-$('shopBtn').onclick=openShop;$('shopX').onclick=closeShop;$('pShop').onclick=openShop;$('resume').onclick=resume;
+$('shopBtn').onclick=()=>openShop('ger');$('shopX').onclick=closeShop;$('pShop').onclick=()=>openShop('ger');$('resume').onclick=resume;
 $('shop').addEventListener('pointerdown',e=>{if(e.target===$('shop'))closeShop()});
 $('maxAll').onclick=maxAll;
 function setMute(){muted=!muted;$('mute').textContent=$('pMute').textContent='Son : '+(muted?'non':'oui')}
@@ -995,7 +1091,7 @@ function restart(){noSave=true;try{localStorage.removeItem(KEY);localStorage.rem
 $('play').textContent=state.crushed>0||pileSum<GOAL?'Continuer':'Jouer';
 function startPlay(){audioInit();$('start').classList.add('hide');playing=true;winOrbit=false;camY=P.y+EYE;document.body.classList.add('playing');hud(true);lockIn()}
 $('play').onclick=()=>{startPlay();
- if(!state.tips.intro){state.tips.intro=1;say('Salut ! Moi c’est Gérard. Vise les déchets avec la souris et clique pour les ramasser.',8)}
+ if(!state.tips.intro){state.tips.intro=1;say('Salut ! Moi c’est Gérard. Pour commencer, vise un déchet et clique pour le ramasser à la main. Quand tu auras des crédits, va voir Nina, à sa boutique juste à gauche.',10)}
  else say(`Content de te revoir ! Il reste ${fmt(Math.max(0,GOAL-state.crushed))} déchets à broyer.`,5)};
 $('admire').onclick=()=>{$('win').classList.add('hide');startPlay()};
 $('again').onclick=restart;
@@ -1037,12 +1133,12 @@ function tick(dt){
   camera.position.copy(camPos);camera.lookAt(camLook);
  }
  camera.updateMatrixWorld();
- bagPos.copy(BAGL);bagPos.x*=clamp(camera.aspect,.55,1);camera.localToWorld(bagPos);
+ if(TOOLS[state.eq].vac)bagPos.copy(mouthL);else{bagPos.copy(BAGL);bagPos.x*=clamp(camera.aspect,.55,1)}camera.localToWorld(bagPos);
  // --- visée
- const c=cap(),fill=Math.min(1,state.bag/c),rad=radR(lv.lar);
+ const TL=TOOLS[state.eq],c=cap(),fill=Math.min(1,state.bag/c),rad=TL.rad*(1+.03*lv.lar);
  let hit=false,tx=0,tz=0,th=0;
  if(A){
-  camera.getWorldDirection(dir);const o=camera.position,reach=4.8+rad*.4;
+  camera.getWorldDirection(dir);const o=camera.position,reach=TL.reach;
   for(let s=.25;s<=reach;s+=.12){const x=o.x+dir.x*s,y=o.y+dir.y*s,z=o.z+dir.z*s,h=hAt(x,z);if(y<=h+.4){if(h>.05){hit=true;tx=x;tz=z;th=h}break}}
  }
  tgtK=hit?Math.round(tz+HALF)*N+Math.round(tx+HALF):-1;
@@ -1052,7 +1148,7 @@ function tick(dt){
  let digging=false,grab=false;
  if(A){
   state.time+=dt;
-  const press=mouseDig||keys.KeyF||keys.KeyE;
+  const press=mouseDig||keys.KeyF;
   if((press||(lv.auto&&hit))&&hit){
    const room=c-state.bag;
    if(room>0)grab=true;
@@ -1068,26 +1164,44 @@ function tick(dt){
   }
   if(!state.tips.shop&&UP.some(u=>lv[u.id]<u.m&&state.money>=cost(u))){state.tips.shop=1;say('Tu as assez de crédits pour une amélioration ! Viens à mon atelier : touche B.',8)}
  }
- // --- pince et sac en main
- // geste en trois temps : tendre (pince ouverte), pincer, ramener vers le sac
- const vk=clamp(camera.aspect,.55,1),bx=.3*vk,by=-.3,bz=-.42,wb=Math.sin(P.ph)*.012*Math.min(1,mv/5),wb2=Math.abs(Math.cos(P.ph))*.012*Math.min(1,mv/5);
- const ax=-bx*.6,ay=-.2-by,az=-3-bz,al=Math.hypot(ax,ay,az),aimY=Math.atan2(-ax,-az),aimX=Math.atan2(ay,Math.hypot(ax,az));
+ // --- outil et sac en main : chaque outil a son geste
+ const vk=clamp(camera.aspect,.55,1),wb=Math.sin(P.ph)*.012*Math.min(1,mv/5),wb2=Math.abs(Math.cos(P.ph))*.012*Math.min(1,mv/5);
+ const ti=state.eq,vm=VMS[ti],B0=VMB[ti],bx=B0[0]*vk,by=B0[1],bz=B0[2];
+ for(let i=0;i<VMS.length;i++)VMS[i].visible=i===ti;
+ const ax=-bx*.6,ay=-.2-by,az=-3-bz,aimY=Math.atan2(-ax,-az),aimX=Math.atan2(ay,Math.hypot(ax,az));
+ const cad=1+.1*lv.pel,mul=1+.12*lv.lar;
  let reach=0,jo=hit?.3:.08,toSack=0;
- if(grab||(clawCyc%1)>.02){
-  const c0=clawCyc;clawCyc+=dt/CTf(lv.pel);const c=clawCyc%1,sm=x=>x*x*(3-2*x);
-  // la pince se referme : elle prend les déchets sous le viseur
+ if(TL.vac){ // l'aspirateur aspire en continu
+  const on=grab&&hit;
+  if(on){vacAcc+=TL.vac*cad*mul*dt;const n=Math.min(c-state.bag,Math.floor(vacAcc));
+   if(n>0){vacAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true}}
+   if(R()<dt*12)hiss(2200+R()*1800,.05);if(R()<dt*6)tone(90+R()*20,.12,'sawtooth',.02)}
+  else vacAcc=Math.min(vacAcc,1);
+  vacOn=lerp(vacOn,on?1:0,Math.min(1,dt*10));reach=.3*vacOn;
+ }else if(grab||(clawCyc%1)>.02){ // les autres outils : tendre, prendre, ramener vers le sac
+  const c0=clawCyc;clawCyc+=dt*cad/TL.ct;const cc=clawCyc%1,sm=x=>x*x*(3-2*x);
   const snaps=Math.min(3,Math.floor(clawCyc-.45)-Math.floor(c0-.45));
-  if(grab&&hit)for(let q=0;q<snaps;q++){const room=cap()-state.bag;if(room<=0)break;const [got,val]=dig(tx,tz,rad,Math.min(room,pg(lv.lar)),bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true}}
-  if(digging){digSnd(fill);tone(1400,.03,'square',.03,900)}
-  if(c<.4){reach=sm(c/.4);jo=.5}
-  else if(c<.55){reach=1;jo=lerp(.5,0,sm((c-.4)/.15))}
-  else{const r=(c-.55)/.45;reach=1-sm(r);jo=r>.8?(r-.8)*1.2:0;toSack=Math.sin(r*PI)}
-  if(!grab&&c>.97)clawCyc=0;
+  if(grab&&hit)for(let q=0;q<snaps;q++){const room=c-state.bag;if(room<=0)break;grabAcc+=TL.pg*mul;const n=Math.min(room,Math.floor(grabAcc));grabAcc-=n;if(n<=0)continue;const [got,val]=dig(tx,tz,rad,n,bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true}}
+  if(digging){digSnd(fill);if(ti===0)tone(320+R()*60,.05,'triangle',.06);else if(ti===1)tone(1400,.03,'square',.03,900);else if(ti===2)hiss(4500,.08);else{hiss(900,.14);tone(140,.08,'square',.04,90)}}
+  if(cc<.4){reach=sm(cc/.4);jo=.5}
+  else if(cc<.55){reach=1;jo=lerp(.5,0,sm((cc-.4)/.15))}
+  else{const r=(cc-.55)/.45;reach=1-sm(r);jo=r>.8?(r-.8)*1.2:0;toSack=Math.sin(r*PI)}
+  if(!grab&&cc>.97)clawCyc=0;
  }
- clawT.set(bx+wb-bx*.55*reach-toSack*.12,by-wb2+.1*reach-toSack*.06,bz-.14*reach+toSack*.04);
- clawPos.lerp(clawT,1-Math.exp(-dt*30));claw.position.copy(clawPos);
- claw.rotation.set(aimX-toSack*.25-reach*.18,aimY+toSack*.25+reach*.12,-toSack*.4);
- jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*28));jawR.rotation.y=-jawL.rotation.y;
+ swapT=Math.max(0,swapT-dt*2.5);
+ clawT.set(bx+wb-bx*.55*reach-toSack*.12,by-wb2+.1*reach-toSack*.06-swapT*.5,bz-.14*reach+toSack*.04);
+ if(TL.vac&&vacOn>.05){clawT.x+=(R()-.5)*.006*vacOn;clawT.y+=(R()-.5)*.006*vacOn}
+ clawPos.lerp(clawT,1-Math.exp(-dt*30));vm.position.copy(clawPos);
+ let rx=aimX-toSack*.25-reach*.18,ry=aimY+toSack*.25+reach*.12,rz=-toSack*.4;
+ if(ti===0)rx-=.25*reach;
+ if(ti===2)rx-=.15*reach;
+ if(ti===3)rx+=-.4*reach+.7*toSack;
+ vm.rotation.set(rx,ry,rz);
+ if(ti===0){const curl=lerp(-1.25,.12,Math.min(1,jo/.5));for(const f of fingers)f.rotation.x=lerp(f.rotation.x,curl,Math.min(1,dt*25));thumb.rotation.y=lerp(thumb.rotation.y,.2+jo*1.4,Math.min(1,dt*25))}
+ if(ti===1){jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*28));jawR.rotation.y=-jawL.rotation.y}
+ if(ti===2){brush.position.set(0,.045,-.46+.26*reach);brush.rotation.x=-.5*reach}
+ if(ti===3){const cc=clawCyc%1;shovelLoad.visible=grab&&cc>.45&&cc<.92}
+ if(TL.vac){vm.updateMatrixWorld();mouthL.set(0,0,-TL.len-.1);vm.localToWorld(mouthL)}
  vsack.position.set(BAGL.x*vk+.03-wb,BAGL.y-.07-wb2,BAGL.z);vsack.rotation.set(.62,.3,.12+Math.sin(P.ph)*.04*Math.min(1,mv/5));sackBody.scale.set(1+fill*.18,1+fill*.1+Math.sin(t*9)*.015*fill,1+fill*.18);sackIn.visible=state.bag>0;sackIn.position.y=lerp(-.05,.1,fill);
  for(const p of padsOn())if(p.ring)p.ring.material.color.copy(lin(state.bag>0&&Math.sin(t*6)>0?0xffffff:0xffd23f));
  // --- drones
@@ -1144,6 +1258,14 @@ function tick(dt){
   const f=Math.min(1,w.carry/wc);w.sack.scale.setScalar(.35+f*.95);
   w.sp.set(w.x-Math.sin(w.face)*.4,y+1.25,w.z-Math.cos(w.face)*.4);
  }
+ // --- Nina et l'invite pour parler
+ {const g=nina.g,dx=P.x-g.position.x,dz=P.z-g.position.z,dN=Math.hypot(dx,dz),dG=Math.hypot(P.x-ger.g.position.x,P.z-ger.g.position.z);
+  g.rotation.y=lerpA(g.rotation.y,dN<16&&fps?Math.atan2(dx,dz):1.18,dt*4);
+  nina.armR.rotation.x=dN<6&&fps?-2.6:lerp(nina.armR.rotation.x,0,dt*6);nina.armR.rotation.z=dN<6&&fps?Math.sin(t*9)*.35:0;
+  const w=!A?'':dN<4.5?'nina':dG<4?'ger':'';
+  if(w!==nearWho){nearWho=w;$('prompt').innerHTML=w==='nina'?'<kbd>E</kbd> Parler à Nina · boutique d’outils':w==='ger'?'<kbd>E</kbd> Atelier de Gérard':''}
+  if(A&&!state.tips.nina&&lv.tool===0&&state.money>=TOOLS[1].c){state.tips.nina=1;say('Tu as assez de crédits pour une pince ! Va voir Nina, à sa boutique juste à côté de l’arrivée, et appuie sur E.',9)}
+  if(A&&dN<4.5&&!state.tips.ninaHi){state.tips.ninaHi=1;say('Salut ! Moi c’est Nina. Appuie sur E pour voir mes outils.',5,'nina')}}
  // --- Gérard
  {const g=ger.g,dx=P.x-g.position.x,dz=P.z-g.position.z,d=Math.hypot(dx,dz);
   g.rotation.y=lerpA(g.rotation.y,d<18&&fps?Math.atan2(dx,dz):PI*.9,dt*4);
