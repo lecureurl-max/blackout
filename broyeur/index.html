@@ -739,43 +739,85 @@ vmScene.add(new THREE.HemisphereLight(lin(0xeaf4ff),lin(0x6a5a44),1.4));
 {const d=new THREE.DirectionalLight(lin(0xfff0d6),1.8);d.position.set(1,2,1.5);vmScene.add(d)}
 function resize2(){vmCam.aspect=innerWidth/innerHeight;vmCam.updateProjectionMatrix()}
 addEventListener('resize',resize2);resize2();
-// la pince
-const claw=new THREE.Group();claw.rotation.order='YXZ';claw.scale.setScalar(1.2);vmCam.add(claw);
-// pince ramasse-déchets : poignée pistolet, gâchette, long tube, tête jaune et deux doigts
-claw.add(new THREE.Mesh(merge([
- [G.cyl(.02,.02,.46,8),0xb8c0ca,0,0,-.22,H,0,0],
- [G.box(.065,.17,.085),0x2f353f,0,-.09,.07,-.35,0,0],
- [G.box(.07,.055,.14),0xffc93c,0,.01,.04],
- [G.box(.024,.05,.03),0xe8453c,0,-.045,-.02,.3,0,0],
- [G.cyl(.012,.012,.42,6),0x5d6570,0,.03,-.24,H,0,0],
- [G.box(.08,.07,.12),0xffc93c,0,0,-.5],
- [G.box(.085,.02,.07),0x2f353f,0,.045,-.52],
- [G.cyl(.03,.03,.02,10),0x2f353f,0,0,-.57,H,0,0]
-]),VC));
-const jawG=s=>merge([[G.box(.034,.05,.22),0xffc93c,0,0,-.11],[G.box(.034,.05,.1),0xffc93c,s*.028,0,-.25,0,-s*.65,0],[G.box(.04,.06,.045),0x2f353f,s*.058,0,-.285,0,-s*.65,0]]);
-const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.55);jawR.position.set(.03,0,-.55);
-jawL.add(new THREE.Mesh(jawG(1),VC));jawR.add(new THREE.Mesh(jawG(-1),VC));claw.add(jawL,jawR);
+// ---------- outils tenus en main ----------
+{const d=new THREE.DirectionalLight(lin(0xcfe4ff),.6);d.position.set(-1.5,.8,-1);vmScene.add(d)}
+const PLA=new THREE.MeshPhongMaterial({vertexColors:true,shininess:30,specular:lin(0x333333)});
+const MET=new THREE.MeshPhongMaterial({vertexColors:true,shininess:95,specular:lin(0xbfbfbf)});
+const vmM=(g,parts,mat=PLA)=>{const m=new THREE.Mesh(merge(parts),mat);g.add(m);return m};
+const vmG=()=>{const g=new THREE.Group();g.rotation.order='YXZ';vmCam.add(g);return g};
+const GL=0xff8a3d,GL2=0xd8692a,SL=0x2f6fd8,REF=0xe6ef4a,VEL=0x3a414c;
+// gant qui serre un manche horizontal (axe z) ; side 1 = main droite, -1 = main gauche
+function gloveH(x,y,z,side=1){return[[G.box(.082,.088,.1),GL,x,y,z],
+ ...[-.036,-.012,.012,.036].map(o=>[G.box(.018,.03,.022),GL2,x+side*.044,y+.012,z+o]),
+ [G.box(.03,.026,.06),GL,x-side*.03,y+.048,z-.01,0,0,side*.3],[G.box(.09,.07,.06),VEL,x,y-.005,z+.075],
+ [G.cyl(.033,.04,.18,10),SL,x+side*.01,y-.075,z+.09,2.36,0,0],[OC(.035,.02,10),REF,x+side*.005,y-.045,z+.06,2.36,0,0]]}
+// gant qui serre une poignée verticale (pistolet)
+function gloveV(x,y,z){return[[G.box(.085,.1,.09),GL,x,y,z],...[-.035,-.012,.012,.035].map(o=>[G.box(.022,.02,.024),GL2,x,y+o,z-.05]),
+ [G.box(.03,.05,.026),GL,x-.042,y+.05,z-.01],[G.box(.092,.06,.07),VEL,x,y-.07,z+.04,-.4,0,0],[G.cyl(.035,.042,.18,10),SL,x+.01,y-.15,z+.095,-.6,0,0],[OC(.037,.02,10),REF,x+.01,y-.105,z+.06,-.6,0,0]]}
 const clawPos=new THREE.Vector3(.3,-.6,-.4),clawT=new THREE.Vector3();let clawCyc=0,grabAcc=0,vacAcc=0,vacOn=0,swapT=0;
-// les mains (gant)
-const hand=new THREE.Group();hand.rotation.order='YXZ';vmCam.add(hand);
-hand.add(new THREE.Mesh(merge([[G.box(.1,.04,.12),0xff8a3d,0,0,0],[G.box(.11,.032,.05),0xe0702a,0,0,.075],[G.box(.095,.095,.3),0x2f6fd8,0,-.015,.25]]),VC));
-const fingers=[-.036,-.012,.012,.036].map(x=>{const f=new THREE.Group();f.position.set(x,0,-.058);f.add(new THREE.Mesh(merge([[G.box(.022,.024,.05),0xff8a3d,0,0,-.025],[G.box(.02,.022,.04),0xe0702a,0,-.008,-.065,-.5,0,0]]),VC));hand.add(f);return f});
-const thumb=new THREE.Group();thumb.position.set(-.056,-.006,-.015);thumb.add(new THREE.Mesh(merge([[G.box(.024,.024,.065),0xff8a3d,0,0,-.032]]),VC));hand.add(thumb);
-// pelle et balayette
-const sweep=new THREE.Group();sweep.rotation.order='YXZ';vmCam.add(sweep);
-sweep.add(new THREE.Mesh(merge([[G.box(.26,.01,.22),0xe8453c,0,0,-.11],[G.box(.26,.075,.012),0xe8453c,0,.035,0],[G.box(.012,.05,.22),0xe8453c,-.13,.025,-.11],[G.box(.012,.05,.22),0xe8453c,.13,.025,-.11],[G.box(.04,.03,.16),0xc0392b,0,.03,.08],[G.box(.06,.06,.07),0xff8a3d,0,.03,.17]]),VC));
+
+// 1. les mains : gant articulé
+const hand=vmG();
+vmM(hand,[[G.box(.1,.042,.115),GL,0,0,0],[G.box(.104,.026,.032),GL2,0,.012,-.045],[G.box(.06,.008,.05),GL2,0,.024,.005],
+ [G.box(.112,.052,.06),VEL,0,-.002,.085],[G.box(.06,.012,.045),REF,0,.026,.085],
+ [G.cyl(.034,.04,.18,10),SL,0,-.065,.16,2.5,0,0],[OC(.036,.02,10),REF,0,-.035,.13,2.5,0,0]],VC);
+const fingers=[-.036,-.012,.012,.036].map((x,i)=>{const f=new THREE.Group();f.position.set(x,0,-.058);
+ const L=i===0||i===3?.038:.045;vmM(f,[[G.box(.022,.025,L),GL,0,0,-L/2],[G.box(.023,.012,.012),GL2,0,.008,-L+.006]],VC);
+ const tip=new THREE.Group();tip.position.z=-L;vmM(tip,[[G.box(.02,.023,.034),GL,0,0,-.017],[G.box(.02,.01,.02),GL2,0,-.01,-.022]],VC);f.add(tip);f.tip=tip;hand.add(f);return f});
+const thumb=new THREE.Group();thumb.position.set(-.056,-.006,-.012);vmM(thumb,[[G.box(.026,.026,.045),GL,0,0,-.022]],VC);
+{const tip=new THREE.Group();tip.position.z=-.045;vmM(tip,[[G.box(.024,.024,.035),GL,0,0,-.017]],VC);thumb.add(tip);thumb.tip=tip}hand.add(thumb);
+
+// 2. la pince ramasse-déchets : tube alu, poignée pistolet, gâchette, tête et mâchoires caoutchoutées
+const claw=vmG();
+vmM(claw,[[G.cyl(.019,.019,.5,10),0xc8d0d8,0,0,-.27,H,0,0],[G.cyl(.022,.022,.02,10),0x8a939e,0,0,-.52,H,0,0],[G.cyl(.022,.022,.02,10),0x8a939e,0,0,-.03,H,0,0],[G.cyl(.008,.008,.46,6),0x8a939e,0,.026,-.28,H,0,0]],MET);
+vmM(claw,[[G.cyl(.027,.027,.13,10),0x2a2d33,0,0,-.1,H,0,0],...[0,1,2,3].map(i=>[G.cyl(.029,.029,.008,10),0x1d2126,0,0,-.05-i*.03,H,0,0]),
+ [G.box(.06,.07,.16),0xffc93c,0,.01,.06],[G.box(.064,.02,.12),0xe0a820,0,.05,.07],[G.box(.04,.01,.05),W,0,.061,.07],
+ [G.box(.055,.16,.075),0x2f353f,0,-.1,.09,-.3,0,0],[G.box(.058,.02,.078),0x1d2126,0,-.17,.11,-.3,0,0],[G.box(.02,.06,.03),0xe8453c,0,-.05,.01,.4,0,0],
+ [G.box(.08,.06,.1),0xffc93c,0,0,-.57],[G.box(.084,.02,.06),0x2f353f,0,.04,-.57],[G.cyl(.012,.012,.09,6),0x5d6570,0,-.015,-.59,0,0,H],[G.box(.05,.012,.03),W,0,.032,-.545]]);
+vmM(claw,gloveV(0,-.1,.1),VC);
+const jawG=s=>[[G.box(.032,.045,.2),0xffc93c,0,0,-.1],[G.box(.034,.02,.18),0xe0a820,0,.024,-.1],[G.box(.032,.045,.09),0xffc93c,s*.026,0,-.235,0,-s*.6,0],
+ [G.cyl(.032,.026,.03,8),0x1d2126,s*.052,0,-.275,0,-s*.6,H],...[0,1,2].map(i=>[G.box(.008,.04,.012),0x3a414c,s*-.017,0,-.05-i*.05])];
+const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.6);jawR.position.set(.03,0,-.6);
+vmM(jawL,jawG(1));vmM(jawR,jawG(-1));claw.add(jawL,jawR);
+
+// 3. pelle et balayette
+const sweep=vmG(),RD=0xe8453c,RD2=0xb8322a;
+vmM(sweep,[[G.box(.28,.012,.24),RD,0,0,-.12],[G.box(.28,.008,.03),0x1d2126,0,-.002,-.245],...[-.07,0,.07].map(x=>[G.box(.012,.012,.2),RD2,x,.008,-.11]),
+ [G.box(.28,.09,.014),RD,0,.04,0],[G.box(.014,.06,.24),RD,-.14,.025,-.12,0,0,.15],[G.box(.014,.06,.24),RD,.14,.025,-.12,0,0,-.15],
+ [G.box(.045,.032,.17),RD2,0,.055,.085],[G.box(.02,.034,.04),0x1d2126,0,.055,.14],[G.box(.08,.02,.012),W,0,.06,.008]]);
+vmM(sweep,gloveH(0,.055,.12),VC);
 const brush=new THREE.Group();sweep.add(brush);
-brush.add(new THREE.Mesh(merge([[G.box(.22,.04,.055),0x8a5a2b,0,0,0],[G.box(.22,.05,.05),0xd8b45a,0,-.045,0],[G.cyl(.012,.012,.22,6),0x8a5a2b,0,.03,.11,H,0,0]]),VC));
-// grande pelle
-const shovel=new THREE.Group();shovel.rotation.order='YXZ';vmCam.add(shovel);
-shovel.add(new THREE.Mesh(merge([[G.cyl(.018,.018,.72,8),0x9a6a3a,0,0,-.22,H,0,0],[G.box(.11,.025,.03),0x2f353f,0,0,.15],[G.box(.06,.04,.07),0x5d6570,0,-.005,-.58],[G.box(.22,.012,.26),0x8a939e,0,-.02,-.72,-.22,0,0],[G.box(.012,.05,.26),0x8a939e,-.11,0,-.72,-.22,0,0],[G.box(.012,.05,.26),0x8a939e,.11,0,-.72,-.22,0,0]]),VC));
-const shovelLoad=new THREE.Mesh(merge([[G.ico(.05,0),0x2f6fd8,-.045,.02,-.74],[G.ico(.045,0),0xe8453c,.045,.02,-.7],[G.box(.07,.04,.05),0xc19260,0,.035,-.78],[G.cyl(.02,.02,.08,6),0x2bb673,.02,.02,-.66,0,0,H]]),VC);shovel.add(shovelLoad);
-// aspirateurs
-function vacG(r,col,col2,len){const g=new THREE.Group();g.rotation.order='YXZ';vmCam.add(g);
- g.add(new THREE.Mesh(merge([[G.cyl(r,r,len,10),col,0,0,-len/2,H,0,0],[new THREE.CylinderGeometry(r*2,r,.12,14,1,true),0x2f353f,0,0,-len-.05,-H,0,0],[G.cyl(r*1.18,r*1.18,.04,10),col2,0,0,-len*.35,H,0,0],[G.cyl(r*1.18,r*1.18,.04,10),col2,0,0,-len*.7,H,0,0],[G.box(.15,.13,.22),col2,0,-.07,.1],[G.box(.05,.1,.06),0x2f353f,0,-.13,.02],[G.cyl(.02,.02,.02,6),0x5cff8a,.06,-.02,.21,H,0,0]]),new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide})));
+vmM(brush,[[G.box(.24,.045,.06),0x3a6fd8,0,0,0],[G.box(.25,.01,.062),0x2f5fb8,0,.022,0],[G.cyl(.014,.014,.2,8),0x3a6fd8,0,.03,.12,H,0,0],[G.cyl(.018,.018,.03,8),0xb8c0ca,0,.03,.03,H,0,0],
+ ...[0,1,2,3,4,5,6,7].flatMap(i=>[[G.box(.022,.06,.022),i%2?0xe8d48a:0xd8c070,-.105+i*.03,-.05,.014],[G.box(.022,.055,.022),i%2?0xd8c070:0xe8d48a,-.105+i*.03,-.047,-.014]])]);
+vmM(brush,gloveH(0,.03,.17,-1),VC);
+
+// 4. grande pelle : manche en bois, poignée en D, lame en acier
+const shovel=vmG(),WD=0xb07a45,WD2=0x8a5a2b;
+vmM(shovel,[[G.cyl(.019,.019,.78,10),WD,0,0,-.24,H,0,0],...[0,1,2,3,4].map(i=>[OC(.0195,.012,10),WD2,0,0,.05-i*.15,H,0,0]),
+ [G.box(.012,.012,.11),0x1d2126,-.035,0,.21,0,.35,0],[G.box(.012,.012,.11),0x1d2126,.035,0,.21,0,-.35,0],[G.cyl(.016,.016,.09,8),0x2a2d33,0,0,.26,0,0,H]]);
+vmM(shovel,[[G.cyl(.024,.021,.1,10),0x8a939e,0,0,-.66,H,0,0],[G.box(.06,.04,.07),0x9aa4ae,0,-.005,-.72],
+ [G.box(.26,.012,.32),0x9aa4ae,0,-.02,-.87,-.2,0,0],[G.box(.08,.012,.32),0x9aa4ae,-.16,.0,-.87,-.2,0,.5],[G.box(.08,.012,.32),0x9aa4ae,.16,.0,-.87,-.2,0,-.5],
+ [G.box(.3,.02,.03),0x6a737e,0,.01,-.72,-.2,0,0],[G.box(.12,.012,.12),0x9aa4ae,0,-.08,-1.03,-.2,.785,0],[G.box(.26,.004,.02),0xd8dee4,0,-.066,-1.02,-.2,0,0]],MET);
+vmM(shovel,[...gloveH(0,0,.22),...gloveH(-.0,0,-.22,-1)],VC);
+const shovelLoad=new THREE.Mesh(merge([[G.ico(.05,0),0x2f6fd8,-.045,.02,-.86],[G.ico(.045,0),0xe8453c,.045,.02,-.82],[G.box(.07,.04,.05),0xc19260,0,.035,-.9],[G.cyl(.02,.02,.08,6),0x2bb673,.02,.02,-.78,0,0,H]]),VC);shovel.add(shovelLoad);
+
+// 5. et 6. aspirateurs : moteur, poignée, tuyau annelé, embout avec hélice
+function vacG(r,col,col2,len,big){const g=vmG();
+ const p=[[G.cyl(r,r,len*.55,12),col,0,0,-len*.72,H,0,0],[G.sph(.1,12,10),col,0,-.04,.12,0,0,0,[big?1.3:1.1,big?1:.9,big?1.6:1.3]],[G.cyl(r*1.25,r*1.6,.1,12),col2,0,0,-.02,H,0,0],
+  [new THREE.TorusGeometry(.075,.015,6,12,PI),0x2a2d33,0,.06,.12,0,H,0],[G.box(.03,.028,.05),0x1d2126,0,.13,.12],
+  ...[0,1,2,3].map(i=>[G.box(.006,.05,.012),0x1d2126,.11*(big?1.2:1),-.05,.06+i*.035]),
+  [G.box(.07,.04,.004),0xffcf33,-.08,-.02,.04,0,-.6,0],[G.box(.05,.012,.005),DK,-.08,-.02,.042,0,-.6,0]];
+ for(let i=0;i<7;i++)p.push([G.cyl(r*1.12,r*1.12,.028,12),shade(col2,.75),0,0,-.09-i*.04,H,0,0]);
+ if(big)p.push([OC(r*1.02,.05,12),0xffcf33,0,0,-len*.6,H,0,0],[OC(r*1.03,.05,12),DK,0,0,-len*.66,H,0,0],[OC(r*1.02,.05,12),0xffcf33,0,0,-len*.72,H,0,0],[new THREE.TorusGeometry(.06,.013,6,12,PI),0x2a2d33,0,.0,-.25,0,H,H]);
+ vmM(g,p);
+ g.add(new THREE.Mesh(merge([[new THREE.CylinderGeometry(r*2.1,r,.14,16,1,true),0x2a2d33,0,0,-len-.02,-H,0,0],[G.tor(r*2.1,.012,5,16),0x1d2126,0,0,-len-.09]]),new THREE.MeshPhongMaterial({vertexColors:true,side:THREE.DoubleSide,shininess:20})));
+ vmM(g,[[G.sph(.012,6,5),0x5cff8a,.06,.03,.2],[G.sph(.012,6,5),big?0xff5a4f:0x5cff8a,-.06,.03,.2]],new THREE.MeshBasicMaterial({vertexColors:true}));
+ vmM(g,gloveH(0,.13,.12),VC);
+ const fan=new THREE.Group();fan.position.z=-len+.02;vmM(fan,[[G.cyl(.012,.012,.02,8),0x5d6570,0,0,0,H,0,0],...[0,1,2,3].map(i=>[G.box(r*1.7,.006,.012),0x9aa2ac,0,0,0,0,0,i*PI/4])],MET);g.add(fan);g.fan=fan;
  return g}
-const vac=vacG(.035,0xffcf33,0xe8453c,.6),vac2=vacG(.055,0x4d8dff,0xff8a3d,.72);
-const VMS=[hand,claw,sweep,shovel,vac,vac2],VMB=[[.22,-.2,-.4],[.3,-.3,-.42],[.24,-.3,-.4],[.28,-.33,-.3],[.27,-.3,-.3],[.28,-.32,-.28]];
+const vac=vacG(.035,0xffcf33,0xe8453c,.6,false),vac2=vacG(.05,0x4d8dff,0xff8a3d,.72,true);
+const VMS=[hand,claw,sweep,shovel,vac,vac2],VMB=[[.24,-.2,-.46],[.33,-.16,-.6],[.3,-.29,-.6],[.32,-.27,-.62],[.3,-.31,-.6],[.31,-.32,-.6]];
+[1,1,.8,.8,.85,.8].forEach((v,i)=>VMS[i].scale.setScalar(v));
 const mouthL=new THREE.Vector3(.15,-.2,-.9);
 // le sac
 // le sac : grand sac de chantier vert tenu par les anses, déchets visibles dedans
@@ -1269,11 +1311,11 @@ function tick(dt){
  if(ti===2)rx-=.15*reach;
  if(ti===3)rx+=-.4*reach+.7*toSack;
  vm.rotation.set(rx,ry,rz);
- if(ti===0){const curl=lerp(-1.25,.12,Math.min(1,jo/.5));for(const f of fingers)f.rotation.x=lerp(f.rotation.x,curl,Math.min(1,dt*25));thumb.rotation.y=lerp(thumb.rotation.y,.2+jo*1.4,Math.min(1,dt*25))}
+ if(ti===0){const curl=lerp(-1.25,.12,Math.min(1,jo/.5));for(const f of fingers){f.rotation.x=lerp(f.rotation.x,curl*.6,Math.min(1,dt*25));f.tip.rotation.x=f.rotation.x*1.1}thumb.rotation.y=lerp(thumb.rotation.y,.2+jo*1.4,Math.min(1,dt*25));thumb.tip.rotation.y=thumb.rotation.y*.5}
  if(ti===1){jawL.rotation.y=lerp(jawL.rotation.y,jo,Math.min(1,dt*28));jawR.rotation.y=-jawL.rotation.y}
  if(ti===2){brush.position.set(0,.045,-.46+.26*reach);brush.rotation.x=-.5*reach}
  if(ti===3){const cc=clawCyc%1;shovelLoad.visible=grab&&cc>.45&&cc<.92}
- if(TL.vac){vm.updateMatrixWorld();mouthL.set(0,0,-TL.len-.1);vm.localToWorld(mouthL)}
+ if(TL.vac){vm.fan.rotation.z+=dt*(3+60*vacOn);vm.updateMatrixWorld();mouthL.set(0,0,-TL.len-.1);vm.localToWorld(mouthL)}
  vsack.position.set(BAGL.x*vk+.03-wb,BAGL.y-.07-wb2,BAGL.z);vsack.rotation.set(.62,.3,.12+Math.sin(P.ph)*.04*Math.min(1,mv/5));sackBody.scale.set(1+fill*.18,1+fill*.1+Math.sin(t*9)*.015*fill,1+fill*.18);sackIn.visible=state.bag>0;sackIn.position.y=lerp(-.05,.1,fill);
  for(const p of padsOn())if(p.ring)p.ring.material.color.copy(lin(state.bag>0&&Math.sin(t*6)>0?0xffffff:0xffd23f));
  // --- drones
