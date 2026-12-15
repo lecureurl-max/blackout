@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Le Grand Broyeur</title>
-<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser un par un (bouteilles, canettes, sacs, cartons, pneus, barils, télés, frigos, épaves de voiture). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
+<meta name="claude:search" content="Jeu 3D à la première personne pour ordinateur (clavier et souris), dans le navigateur : une montagne géante faite d'un million de déchets à ramasser (bouteilles, canettes, sacs, cartons, boîtes de pizza, chaussures, chaises, valises, matelas, pneus, barils, télés, frigos, épaves de voiture, en plein de couleurs). On vise avec la souris, on ramasse avec une pince, on vide son sac au broyeur et la montagne fond couche par couche. Personnages : Gérard le chef de chantier qui donne des conseils et tient l'atelier, des ouvriers à embaucher qui creusent tout seuls et un public qui applaudit derrière la clôture. Atelier d'améliorations en onglets (outils, équipe, usine), drones, stations de dépôt, style low-poly coloré et interface de chantier jaune et noire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
@@ -396,24 +396,36 @@ const gullG=merge([[G.box(1.3,.06,.35),0xffffff,-.6,0,0,0,0,.3],[G.box(1.3,.06,.
 const gulls=Array.from({length:14},()=>{const m=new THREE.Mesh(gullG,VC);scene.add(m);return{m,r:20+R()*45,h:8+R()*16,s:(.15+R()*.15)*(R()<.5?1:-1),a:R()*TAU}});
 
 // ---------- les déchets ----------
-const TYPES=[
- {n:'Bouteille',w:20,v:1,g:merge([[G.cyl(.2,.2,.7,6),0x6fd0f0,0,0,0,0,0,H],[G.cyl(.09,.2,.22,6),0x6fd0f0,-.46,0,0,0,0,H],[G.cyl(.1,.1,.1,6),0xe8453c,-.62,0,0,0,0,H]])},
- {n:'Bouteille verte',w:8,v:1,g:merge([[G.cyl(.22,.22,.8,6),0x3f9a5a,0,0,0,0,0,H],[G.cyl(.09,.22,.28,6),0x3f9a5a,-.54,0,0,0,0,H]])},
- {n:'Canette',w:16,v:1,g:merge([[G.cyl(.16,.16,.44,7),0xe23b3b,0,0,0,H],[G.cyl(.14,.16,.04,7),0xd8d8d8,0,0,.24,H]])},
- {n:'Canette bleue',w:8,v:1,g:merge([[G.cyl(.16,.16,.44,7),0x2f6fd8,0,0,0,H],[G.cyl(.14,.16,.04,7),0xd8d8d8,0,0,.24,H]])},
- {n:'Sac plastique',w:14,v:1,g:merge([[G.ico(.45,0),0xf4f4f4,0,0,0,0,0,0,[1,.5,1.1]],[G.box(.06,.3,.06),0xe6e6e6,.12,.2,0],[G.box(.06,.3,.06),0xe6e6e6,-.12,.2,0]])},
- {n:'Carton',w:10,v:2,g:merge([[G.box(.9,.6,.7),0xc19260,0,0,0],[G.box(.92,.04,.18),0xe2cf9f,0,.31,0]])},
- {n:'Bidon',w:6,v:2,g:merge([[G.box(.5,.75,.32),0x2f7fd8,0,0,0],[G.cyl(.07,.07,.15,5),0xffd23f,.12,.45,0]])},
- {n:'Sac poubelle',w:9,v:3,g:merge([[G.ico(.55,1),0x2a2d33,0,0,0,0,0,0,[1,.85,1]],[G.cone(.18,.3,5),0x2a2d33,0,.55,0],[G.box(.25,.06,.06),0xffd23f,0,.66,0]])},
- {n:'Pneu',w:5,v:4,g:merge([[G.tor(.46,.2,5,10),0x26282c,0,0,0,H],[G.cyl(.28,.28,.1,8),0x9ba1a8,0,0,0]])},
- {n:'Baril',w:3,v:6,g:merge([[G.cyl(.45,.45,1.2,8),0xe86a2b,0,0,0],[G.cyl(.47,.47,.06,8),0x9b4519,0,-.3,0],[G.cyl(.47,.47,.06,8),0x9b4519,0,.3,0]])},
- {n:'Vieille télé',w:2,v:8,g:merge([[G.box(1.1,.85,.9),0x7a6a58,0,0,0],[G.box(.85,.6,.05),0x2b3a42,0,.02,.46]])},
- {n:'Frigo',w:1.3,v:12,g:merge([[G.box(.9,1.8,.8),0xf2f2ee,0,0,0],[G.box(.92,.04,.82),0xc8c8c4,0,.3,0],[G.box(.06,.4,.08),0x888888,.32,.55,.42]])},
- {n:'Épave de voiture',w:.45,v:25,g:merge([[G.box(2.4,.7,1.2),0xb5503d,0,0,0],[G.box(1.3,.55,1.1),0x93402f,-.15,.62,0],[G.box(1.34,.3,1),0x33414d,-.15,.67,0],
-   ...[[.8,.6],[.8,-.6],[-.8,.6],[-.8,-.6]].map(([x,z])=>[G.tor(.22,.12,4,8),0x222222,x,-.28,z])])},
+// familles de déchets, chacune en plusieurs couleurs (une variante = un type affiché)
+const shade=(c,f)=>{const r=(c>>16&255)*f,g=(c>>8&255)*f,b=(c&255)*f;return(Math.min(255,r|0)<<16)|(Math.min(255,g|0)<<8)|Math.min(255,b|0)};
+const FAM=[
+ ['Bouteille en plastique',1,20,1.15,[[0x6fd0f0,0xe8453c],[0x9fe0c8,0x2f6fd8],[0xd8eef8,0x2bb673],[0xf7b733,0xf5f7fa]],([c,d])=>[[G.cyl(.2,.2,.7,7),c,0,0,0,0,0,H],[G.cyl(.205,.205,.24,7),0xf5f7fa,.04,0,0,0,0,H],[G.cyl(.09,.2,.22,7),c,-.46,0,0,0,0,H],[G.cyl(.1,.1,.1,7),d,-.62,0,0,0,0,H]]],
+ ['Bouteille en verre',1,9,1.15,[[0x3f9a5a],[0x7a4a1e],[0xbfe3d8]],([c])=>[[G.cyl(.21,.21,.75,8),c,0,0,0,0,0,H],[G.cyl(.215,.215,.22,8),0xf0e6c8,.05,0,0,0,0,H],[G.cyl(.08,.21,.3,8),c,-.52,0,0,0,0,H],[G.cyl(.085,.085,.16,8),c,-.72,0,0,0,0,H]]],
+ ['Canette',1,16,1.3,[[0xe23b3b],[0x2f6fd8],[0x2bb673],[0xffcf33],[0x2a2d33],[0x7b4dd8]],([c])=>[[G.cyl(.16,.16,.44,8),c,0,0,0,H],[G.cyl(.165,.165,.1,8),0xf5f7fa,0,0,.04,H],[G.cyl(.14,.16,.04,8),0xd8d8d8,0,0,.24,H]]],
+ ['Sac plastique',1,12,1.1,[[0xf4f4f4],[0x6aa8e8],[0xffe27a],[0xf28fb3]],([c])=>[[G.ico(.45,0),c,0,0,0,0,0,0,[1,.5,1.1]],[G.box(.06,.3,.06),c,.12,.2,0],[G.box(.06,.3,.06),c,-.12,.2,0]]],
+ ['Carton',2,10,1,[[0xc19260],[0xa8794a],[0xd8b07a]],([c])=>[[G.box(.9,.6,.7),c,0,0,0],[G.box(.92,.04,.18),shade(c,1.25),0,.31,0],[G.box(.3,.2,.01),shade(c,.6),0,0,.355]]],
+ ['Boîte de pizza',1,6,1,[[0xe8453c],[0x2f6fd8]],([c])=>[[G.box(.8,.08,.8),0xe9dcc3,0,0,0],[G.cyl(.24,.24,.012,10),c,0,.045,0],[G.box(.82,.02,.1),shade(0xe9dcc3,.8),0,.03,.36]]],
+ ['Pile de journaux',1,5,1,[[0xe8e6e0]],()=>[[G.box(.7,.25,.5),0xe8e6e0,0,0,0],[G.box(.72,.04,.52),0xc8c6c0,0,.06,0],[G.box(.05,.27,.52),0x9a7a4a,.15,0,0],[G.box(.4,.01,.3),0x5a5f66,-.05,.131,0]]],
+ ['Bidon',2,6,1.1,[[0x2f7fd8],[0xe8453c],[0xffcf33],[0x2bb673]],([c])=>[[G.box(.5,.75,.32),c,0,0,0],[G.box(.2,.08,.08),shade(c,.7),-.1,.42,0],[G.cyl(.07,.07,.15,6),0x2a2d33,.12,.45,0]]],
+ ['Sac poubelle',3,9,1,[[0x2a2d33],[0x2f4f8a],[0x2f5a3c],[0x6a6f78]],([c])=>[[G.ico(.55,1),c,0,0,0,0,0,0,[1,.85,1]],[G.cone(.18,.3,5),c,0,.55,0],[G.box(.25,.06,.06),0xffd23f,0,.66,0]]],
+ ['Pneu',4,5,.95,[[0x26282c]],()=>[[G.tor(.46,.2,5,12),0x26282c,0,0,0,H],[G.cyl(.28,.28,.1,8),0x9ba1a8,0,0,0]]],
+ ['Cagette',2,4,1,[[0xc9a06a]],([c])=>{const p=[[G.box(.8,.06,.55),c,0,-.2,0]];for(const y of [-.05,.12]){p.push([G.box(.8,.08,.04),c,0,y,.26],[G.box(.8,.08,.04),c,0,y,-.26],[G.box(.04,.08,.55),c,.4,y,0],[G.box(.04,.08,.55),c,-.4,y,0])}for(const x of [-.38,.38])for(const z of [-.25,.25])p.push([G.box(.05,.4,.05),shade(c,.8),x,-.02,z]);return p}],
+ ['Pot de peinture',2,3.5,1,[[0xe8453c],[0x2f6fd8],[0xffcf33],[0x2bb673]],([c])=>[[G.cyl(.28,.28,.4,10),0xe8e8e8,0,0,0],[G.cyl(.285,.285,.16,10),c,0,.05,0],[G.cyl(.29,.29,.04,10),0x9aa2ac,0,.2,0],[G.box(.5,.02,.02),0x5d6570,0,.3,0]]],
+ ['Vieille chaussure',2,4,1.1,[[0xe8453c],[0x2f6fd8],[0x5a3a24],[0xf4f4f4]],([c])=>[[G.box(.32,.18,.7),c,0,0,0],[G.box(.3,.22,.32),c,0,.18,-.16],[G.box(.34,.08,.72),c===0xf4f4f4?0x3a414c:0xf5f7fa,0,-.1,0],[G.box(.2,.02,.25),0xf5f7fa,0,.1,.12]]],
+ ['Ballon crevé',2,2.5,1.1,[[0xff8a3d],[0xe8453c],[0x2bb673]],([c])=>[[G.sph(.35,10,8),c,0,0,0,0,0,0,[1,.75,1]],[G.tor(.35,.03,4,14),0xf5f7fa,0,0,0,H,0,0,[1,1,.75]]]],
+ ['Baril',6,3,.8,[[0xe86a2b],[0x2f5fa8],[0xc0392b],[0x3a7f55]],([c])=>[[G.cyl(.45,.45,1.2,10),c,0,0,0],[G.cyl(.47,.47,.06,10),shade(c,.6),0,-.3,0],[G.cyl(.47,.47,.06,10),shade(c,.6),0,.3,0]]],
+ ['Chaise en plastique',3,2,.85,[[0xf4f4f4],[0x2bb673],[0xe8453c]],([c])=>[[G.box(.6,.06,.6),c,0,.1,0],[G.box(.6,.6,.06),c,0,.42,-.28],...[[.26,.26],[.26,-.26],[-.26,.26],[-.26,-.26]].map(([x,z])=>[G.box(.05,.5,.05),c,x,-.15,z])]],
+ ['Valise',4,1.5,.9,[[0x2f6fd8],[0x7b4dd8],[0x3a414c]],([c])=>[[G.box(.8,.6,.3),c,0,0,0],[G.box(.82,.04,.32),shade(c,.65),0,0,0],[G.box(.3,.06,.06),0x2a2d33,0,.33,0]]],
+ ['Roue de vélo',3,1.4,.9,[[0x2a2d33]],()=>[[G.tor(.45,.04,4,16),0x2a2d33,0,0,0],[G.tor(.42,.015,3,16),0x9aa2ac,0,0,0],[G.cyl(.06,.06,.1,6),0x9aa2ac,0,0,0,H,0,0],...[0,.52,1.05,1.57,2.09,2.62].map(a=>[G.box(.84,.012,.012),0xb8c0ca,0,0,0,0,0,a])]],
+ ['Vieille télé',8,2,.8,[[0x7a6a58],[0x3a414c]],([c])=>[[G.box(1.1,.85,.9),c,0,0,0],[G.box(.85,.6,.05),0x2b3a42,0,.02,.46],[G.box(.1,.1,.03),0xc8c0a8,.45,-.3,.46]]],
+ ['Écran d’ordinateur',6,1.2,.85,[[0xd8d0b8]],()=>[[G.box(.8,.6,.5),0xd8d0b8,0,0,0],[G.box(.6,.42,.02),0x2b3a42,0,.03,.255],[G.box(.3,.05,.3),0xc8c0a8,0,-.33,0]]],
+ ['Vieux matelas',5,1,.75,[[0xeef0f4]],()=>[[G.box(1.6,.25,1),0xeef0f4,0,0,0],...[-.3,0,.3].map(z=>[G.box(1.62,.255,.06),0x6a8fd0,0,0,z])]],
+ ['Frigo',12,1.3,.75,[[0xf2f2ee],[0xbfd8e8],[0xe8453c]],([c])=>[[G.box(.9,1.8,.8),c,0,0,0],[G.box(.92,.04,.82),shade(c,.82),0,.3,0],[G.box(.06,.4,.08),0x888888,.32,.55,.42]],true],
+ ['Épave de voiture',25,.45,.75,[[0xb5503d],[0x3f6fa8],[0xd8b13c],[0x5a8a5a]],([c])=>[[G.box(2.4,.7,1.2),c,0,0,0],[G.box(1.3,.55,1.1),shade(c,.82),-.15,.62,0],[G.box(1.34,.3,1),0x33414d,-.15,.67,0],
+   ...[[.8,.6],[.8,-.6],[-.8,.6],[-.8,-.6]].map(([x,z])=>[G.tor(.22,.12,4,8),0x222222,x,-.28,z])]],
 ];
-TYPES[11].g.rotateX(-H);
-[1.15,1.15,1.3,1.3,1.1,1,1.1,1,.95,.8,.8,.75,.75].forEach((v,i)=>TYPES[i].ss=v);
+const TYPES=[];
+for(const [n,v,w,ss,vars,fn,lie] of FAM)for(const cs of vars){const g=merge(fn(cs));if(lie)g.rotateX(-H);TYPES.push({n,v,w:w/vars.length,ss,g})}
 const WS=TYPES.reduce((a,t)=>a+t.w,0);
 const CW=[];{let a=0;for(const t of TYPES){a+=t.w/WS;CW.push(a)}}
 const typeOf=u=>{for(let i=0;i<CW.length;i++)if(u<CW[i])return i;return 0};
@@ -486,12 +498,12 @@ function flushTerrain(){
 
 // objets visibles
 let visible=0;for(let k=0;k<N*N;k++)visible+=depthOf(k);
-const FLN=48;
+const FLN=24;
 TYPES.forEach(t=>{
- const c=Math.ceil(visible*t.w/WS*1.5)+800;
+ const c=Math.ceil(visible*t.w/WS*1.6)+250;
  t.mesh=new THREE.InstancedMesh(t.g,VC,c);t.mesh.frustumCulled=false;t.mesh.receiveShadow=true;
- for(let i=0;i<c;i++)t.mesh.setMatrixAt(i,ZERO);t.free=[];for(let i=c-1;i>=0;i--)t.free.push(i);scene.add(t.mesh);
- t.fm=new THREE.InstancedMesh(t.g,VC,FLN);t.fm.frustumCulled=false;t.fm.castShadow=true;
+ for(let i=0;i<c;i++)t.mesh.setMatrixAt(i,ZERO);t.mesh.count=0;t.free=[];for(let i=c-1;i>=0;i--)t.free.push(i);scene.add(t.mesh);
+ t.fm=new THREE.InstancedMesh(t.g,VC,FLN);t.fm.frustumCulled=false;
  for(let i=0;i<FLN;i++)t.fm.setMatrixAt(i,ZERO);t.ffree=[...Array(FLN).keys()];scene.add(t.fm);
 });
 const slotT=new Int8Array(N*N*SMAX).fill(-1),slotI=new Int32Array(N*N*SMAX),slotL=new Int16Array(N*N*SMAX).fill(-1),pend=new Set();
@@ -501,7 +513,7 @@ function hideSlot(s){const t=slotT[s];slotL[s]=-1;if(t<0)return;const M=TYPES[t]
 function showLayer(k,L){
  const s=k*SMAX+L%SMAX;hideSlot(s);if(L<0)return;
  const t=layerType(k,L),M=TYPES[t];if(!M.free.length)return;
- const i=M.free.pop();slotT[s]=t;slotI[s]=i;slotL[s]=L;
+ const i=M.free.pop();slotT[s]=t;slotI[s]=i;slotL[s]=L;if(i>=M.mesh.count)M.mesh.count=i+1;
  layerPos(k,L,dum.position);dum.rotation.set((hs(k,L,3)-.5)*1.6,hs(k,L,4)*TAU,(hs(k,L,5)-.5)*1.6);dum.scale.setScalar(M.ss*(.9+hs(k,L,6)*.3));dum.updateMatrix();
  M.mesh.setMatrixAt(i,dum.matrix);M.dirty=true;
 }
@@ -538,7 +550,7 @@ function relax(i0,i1,j0,j1,anim){
  i0=Math.max(1,i0);j0=Math.max(1,j0);i1=Math.min(N-2,i1);j1=Math.min(N-2,j1);let moves=0,na=0;
  for(let pass=0;pass<3;pass++)for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){
   const k=j*N+i;
-  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<900){if(anim&&na<16&&flyers.length<150){slideTo(k,n);na++}else{takeTop(k,null);putTop(n)}moves++}}
+  for(const n of [k-1,k+1,k-N,k+N]){let guard=0;while(cnt[k]-cnt[n]>MDI&&guard++<6&&moves<900){if(anim&&na<5&&flyers.length<150){slideTo(k,n);na++}else{takeTop(k,null);putTop(n)}moves++}}
  }
 }
 function settle(budget,anim){ // éboulement progressif : aucune paroi plus raide que MDI couches, partout
@@ -548,7 +560,7 @@ function settle(budget,anim){ // éboulement progressif : aucune paroi plus raid
   for(const n of [k-1,k+1,k-N,k+N]){
    for(let g=0;g<40&&moves<budget;g++){
     let a=-1,b=-1;if(cnt[k]-cnt[n]>MDI){a=k;b=n}else if(cnt[n]-cnt[k]>MDI){a=n;b=k}else break;
-    if(anim&&na<8&&flyers.length<150&&Math.hypot(a%N-HALF-P.x,((a/N)|0)-HALF-P.z)<30){slideTo(a,b);na++}else{takeTop(a,null);putTop(b)}
+    if(anim&&na<3&&flyers.length<150&&Math.hypot(a%N-HALF-P.x,((a/N)|0)-HALF-P.z)<30){slideTo(a,b);na++}else{takeTop(a,null);putTop(b)}
     moves++;
    }
   }
@@ -659,7 +671,7 @@ claw.add(new THREE.Mesh(merge([
 const jawG=s=>merge([[G.box(.034,.05,.22),0xffc93c,0,0,-.11],[G.box(.034,.05,.1),0xffc93c,s*.028,0,-.25,0,-s*.65,0],[G.box(.04,.06,.045),0x2f353f,s*.058,0,-.285,0,-s*.65,0]]);
 const jawL=new THREE.Group(),jawR=new THREE.Group();jawL.position.set(-.03,0,-.55);jawR.position.set(.03,0,-.55);
 jawL.add(new THREE.Mesh(jawG(1),VC));jawR.add(new THREE.Mesh(jawG(-1),VC));claw.add(jawL,jawR);
-const clawPos=new THREE.Vector3(),clawT=new THREE.Vector3();let clawCyc=0,clawSnap=false;
+const clawPos=new THREE.Vector3(),clawT=new THREE.Vector3();let clawCyc=0;
 // le sac
 // le sac : grand sac de chantier vert tenu par les anses, déchets visibles dedans
 const vsack=new THREE.Group();vsack.rotation.order='YXZ';vsack.scale.setScalar(.78);vmCam.add(vsack);
@@ -799,12 +811,12 @@ for(let i=0;i<lv.dro;i++)addDrone();
 for(let i=0;i<lv.ouv;i++)addWorker();
 
 // ---------- améliorations ----------
-const digR=l=>5*1.45**l,radR=l=>.55+.13*l,capR=l=>Math.round(20*1.5**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
+const CTf=l=>.42/(1+.1*l),pg=l=>1+Math.floor(l/2),radR=l=>.55+.13*l,capR=l=>Math.round(20*1.25**l),spdR=l=>7+.6*l,broR=l=>25*1.5**l,valR=l=>1+.5*l,drR=l=>8*1.45**l,dcR=l=>Math.round(30*1.45**l);
 const nf=v=>v<100?(Math.round(v*10)/10).toLocaleString('fr-FR'):fmt(v);
 const SIDES=['est','ouest','nord'];
 const UP=[
- {id:'pel',n:'Pince turbo',d:l=>`${nf(digR(l))} → <b>${nf(digR(l+1))}</b> déchets ramassés par seconde`,b:20,k:1.75,m:25},
- {id:'lar',n:'Pince large',d:l=>`Attrape sur ${nf(radR(l)*2)} → <b>${nf(radR(l+1)*2)} m</b> autour du viseur`,b:45,k:1.9,m:14},
+ {id:'pel',n:'Pince turbo',d:l=>`${nf(1/CTf(l))} → <b>${nf(1/CTf(l+1))}</b> prises par seconde`,b:20,k:1.75,m:25},
+ {id:'lar',n:'Pince large',d:l=>`${pg(l)} → <b>${pg(l+1)}</b> déchet${pg(l+1)>1?'s':''} par prise`,b:45,k:1.9,m:14},
  {id:'sac',n:'Sac géant',d:l=>`Contient ${fmt(capR(l))} → <b>${fmt(capR(l+1))}</b> déchets`,b:15,k:1.62,m:28},
  {id:'vit',n:'Baskets turbo',d:l=>`Vitesse ${nf(spdR(l))} → <b>${nf(spdR(l+1))} m/s</b>`,b:30,k:1.8,m:15},
  {id:'auto',n:'Pince automatique',d:()=>'La pince ramasse <b>toute seule</b> ce que tu vises, sans cliquer.',dm:'La pince ramasse toute seule ce que tu vises.',b:300,k:1,m:1},
@@ -894,7 +906,7 @@ function shopUpdate(){
  $('shopBtn').classList.toggle('can',can);$('maxAll').disabled=UP.every(u=>lv[u.id]>=u.m);
  $('money2').textContent=fmt(state.money);
 }
-const BUYL={pel:'Ta pince claque deux fois plus vite. Attention aux doigts !',lar:'Une pince plus large : tu attrapes un peu plus de déchets autour du viseur.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'La pince ramasse maintenant toute seule ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
+const BUYL={pel:'Ta pince claque plus vite. Attention aux doigts !',lar:'Une pince plus large : elle attrape plus de déchets à chaque prise.',sac:'Un sac plus grand : moins d’allers-retours !',vit:'Des baskets turbo. Je veux te voir courir !',auto:'La pince ramasse maintenant toute seule ce que tu vises.',ouc:'J’ai offert des gants neufs à l’équipe : ils vont plus vite !',dro:'Un drone de plus dans le ciel !',drp:'Drones gonflés à bloc !',bro:'Le broyeur tourne plus vite. Écoute-le ronronner !',val:'Le tri rapporte plus de crédits par déchet.'};
 function buy(u){
  if(lv[u.id]>=u.m)return;const c=cost(u);if(state.money<c)return;
  state.money-=c;lv[u.id]++;
@@ -989,7 +1001,7 @@ $('admire').onclick=()=>{$('win').classList.add('hide');startPlay()};
 $('again').onclick=restart;
 
 // ---------- boucle ----------
-let last=performance.now(),orbitA=.6,gainAcc=0,gainT=0,saveT=0,dumpT=0,swept=false,digAcc=0,lastStep=0;
+let last=performance.now(),orbitA=.6,gainAcc=0,gainT=0,saveT=0,dumpT=0,swept=false,lastStep=0;
 const camPos=new THREE.Vector3(0,80,170),camLook=new THREE.Vector3(),tv=new THREE.Vector3(),dir=new THREE.Vector3();
 function nearestPad(x,z){let b=PADS[0],bd=1e9;for(const p of padsOn()){const d=Math.hypot(p.x-x,p.z-z);if(d<bd){bd=d;b=p}}return b}
 function tick(dt){
@@ -1043,11 +1055,10 @@ function tick(dt){
   const press=mouseDig||keys.KeyF||keys.KeyE;
   if((press||(lv.auto&&hit))&&hit){
    const room=c-state.bag;
-   if(room>0){grab=true;digAcc+=digR(lv.pel)*dt;const n=Math.min(room,Math.floor(digAcc),900);
-    if(n>0){digAcc-=n;const [got,val]=dig(tx,tz,rad,n,bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true;digSnd(fill)}}}
-   else{digAcc=0;if(press&&toastT<=0)toast('Sac plein ! Va le vider au cercle jaune.',1.6);
+   if(room>0)grab=true;
+   else{if(press&&toastT<=0)toast('Sac plein ! Va le vider au cercle jaune.',1.6);
     if(!state.tips.full){state.tips.full=1;say('Ton sac est plein ! La flèche en haut de l’écran t’indique le cercle jaune le plus proche. Marche dessus pour le vider.',8)}}
-  }else digAcc=Math.min(digAcc,1);
+  }
   // vider le sac
   const pd=nearestPad(P.x,P.z),dd=Math.hypot(P.x-pd.x,P.z-pd.z);
   if(dd<3&&state.bag>0){
@@ -1063,11 +1074,14 @@ function tick(dt){
  const ax=-bx*.6,ay=-.2-by,az=-3-bz,al=Math.hypot(ax,ay,az),aimY=Math.atan2(-ax,-az),aimX=Math.atan2(ay,Math.hypot(ax,az));
  let reach=0,jo=hit?.3:.08,toSack=0;
  if(grab||(clawCyc%1)>.02){
-  clawCyc+=dt/.36;const c=clawCyc%1,sm=x=>x*x*(3-2*x);
+  const c0=clawCyc;clawCyc+=dt/CTf(lv.pel);const c=clawCyc%1,sm=x=>x*x*(3-2*x);
+  // la pince se referme : elle prend les déchets sous le viseur
+  const snaps=Math.min(3,Math.floor(clawCyc-.45)-Math.floor(c0-.45));
+  if(grab&&hit)for(let q=0;q<snaps;q++){const room=cap()-state.bag;if(room<=0)break;const [got,val]=dig(tx,tz,rad,Math.min(room,pg(lv.lar)),bagTgt,true);if(got>0){state.bag+=got;state.bagVal+=val;digging=true}}
+  if(digging){digSnd(fill);tone(1400,.03,'square',.03,900)}
   if(c<.4){reach=sm(c/.4);jo=.5}
   else if(c<.55){reach=1;jo=lerp(.5,0,sm((c-.4)/.15))}
   else{const r=(c-.55)/.45;reach=1-sm(r);jo=r>.8?(r-.8)*1.2:0;toSack=Math.sin(r*PI)}
-  if(c>=.45&&!clawSnap){clawSnap=true;if(grab)tone(1400,.03,'square',.03,900)}else if(c<.45)clawSnap=false;
   if(!grab&&c>.97)clawCyc=0;
  }
  clawT.set(bx+wb-bx*.55*reach-toSack*.12,by-wb2+.1*reach-toSack*.06,bz-.14*reach+toSack*.04);
