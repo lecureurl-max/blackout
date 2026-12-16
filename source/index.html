@@ -1969,6 +1969,33 @@ details.list li b{color:var(--gold)}
 .st-delbtns{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .st-delgo{padding:12px 10px;border-radius:14px;border:0;background:#e2504a;color:#fff;font:800 14px var(--body);cursor:pointer}
 .st-delgo:disabled{opacity:.6}
+/* ===== Lien vers l'autre jeu (BLACKOUT ⇄ LE VAGON) ===== */
+.xg{--a:#ff4f9a;position:relative;display:flex;align-items:center;gap:14px;margin:16px 0 8px;padding:16px 14px;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--a) 34%,transparent),transparent 60%),linear-gradient(135deg,#21143d,#0e0820);border:1.5px solid color-mix(in srgb,var(--a) 55%,transparent);box-shadow:0 14px 34px -14px color-mix(in srgb,var(--a) 70%,transparent);transition:transform .15s}
+.xg:active{transform:scale(.98)}
+.xg::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.13) 50%,transparent 65%);transform:translateX(-100%);animation:xgShine 5s ease-in-out infinite;pointer-events:none}
+@keyframes xgShine{0%,62%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.xg-art{position:relative;flex:none;width:80px;height:72px}
+.xg-c{position:absolute;top:6px;width:40px;height:56px;border-radius:7px;background:#fffdf8;color:#1b1026;font:400 15px/1 var(--display);display:grid;place-content:center;justify-items:center;gap:2px;box-shadow:0 6px 14px rgba(0,0,0,.45);border:2px solid #fff}
+.xg-c i{font-style:normal;font:800 16px/1 var(--body)}
+.xg-c.red{color:#e2504a}
+.xg-c.bk{background:repeating-linear-gradient(45deg,#2c2148 0 4px,#1a1130 4px 8px);border-color:#fff}
+.xg-bo .c1{left:4px;transform:rotate(-12deg)}.xg-bo .c2{left:32px;transform:rotate(9deg)}
+.xg-vg .c1{left:0;transform:rotate(-10deg)}.xg-vg .c2{left:20px;top:2px;box-shadow:0 0 0 2px var(--a),0 8px 18px -4px var(--a);z-index:1}.xg-vg .c3{left:40px;transform:rotate(10deg)}
+.xg-chip{position:absolute;z-index:2;right:-4px;bottom:-4px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:400 10px/1 var(--display);color:#fff;background:var(--a);border:3px dashed rgba(255,255,255,.75);box-shadow:0 0 14px var(--a)}
+.xg-vg{--a:#f2b84b}
+.xg-vg .xg-chip{color:#2a1d05;font:800 11px/1 var(--body);letter-spacing:-.05em}
+.xg-tx{flex:1;min-width:0;display:grid;gap:4px}
+.xg-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+.xg-logo{font:400 21px/1.1 var(--display);letter-spacing:-.01em;white-space:nowrap}
+.xg-logo span{display:inline-block;margin-left:.06em;padding:.04em .16em;border-radius:5px;background:var(--a);color:#fff;transform:rotate(-4deg);box-shadow:0 0 16px var(--a)}
+.xg-vg .xg-logo{font-size:clamp(14px,4.4vw,19px)}
+.xg-vg .xg-logo span{background:#f3effa;color:#140b26;transform:none;box-shadow:0 0 16px #ff4f9a}
+.xg-tx small{font-size:12px;line-height:1.35;color:var(--muted);font-weight:600}
+.xg-go{flex:none;display:inline-flex;align-items:center;gap:4px;padding:9px 13px;border-radius:999px;background:var(--a);color:#fff;font-weight:800;font-size:13px;box-shadow:0 6px 16px -6px var(--a)}
+.xg-vg .xg-go{color:#2a1d05}
+.xg-go i{font-style:normal}
+@media (max-width:380px){.xg{gap:10px;padding:14px 12px}.xg-art{width:66px;transform:scale(.82);transform-origin:left center}.xg-go{padding:8px 10px}.xg-logo{font-size:18px}}
+@media (prefers-reduced-motion:reduce){.xg::after{animation:none}}
 </style>
 
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
@@ -3995,6 +4022,12 @@ function banSheetHTML(){const cur=banId();
       ${BANNERS.map(([id,lbl])=>tile(id,lbl,bannerHTML(id,'',S.wallet.eq.bg))).join('')}
     </div></div></div>`}
 function xpBar(){const L=levelOf(S.profile.xp);return L.lvl>=MAX_LVL?`<div class="xpbar"><i style="width:100%"></i></div>`:`<div class="xpbar"><i style="width:${L.into/L.need*100}%"></i></div>`}
+/* lien vers LE VAGON, l'autre jeu (en français, ou en anglais pour les autres langues : LE VAGON est en français) */
+function vagonLinkHTML(){const fr=I18N.lang==='fr',T=fr?['L’autre jeu de la soirée','Plus ou moins : traverse le wagon sans boire · même compte, mêmes amis','Jouer','Jouer à LE VAGON, le plus ou moins des soirées (nouvel onglet)']:['The other party game','Higher or lower: cross the wagon without drinking · same account, same friends · in French','Play','Play LE VAGON, the higher-or-lower party game (new tab)'];
+  return `<a class="xg xg-vg notr" href="https://lecureurl-max.github.io/le-vagon/" target="_blank" rel="noopener" aria-label="${T[3]}">
+    <div class="xg-art" aria-hidden="true"><span class="xg-c c1">4<i>♣</i></span><span class="xg-c c2 red">9<i>♥</i></span><span class="xg-c c3 bk"></span><span class="xg-chip">▲▼</span></div>
+    <div class="xg-tx"><span class="xg-k">${T[0]}</span><b class="xg-logo">LE VA<span>GON</span></b><small>${T[1]}</small></div>
+    <span class="xg-go">${T[2]}<i aria-hidden="true">↗︎</i></span></a>`}
 function renderProfile(){
   const P=S.profile,L=levelOf(P.xp),st=P.stats,max=L.lvl>=MAX_LVL;
   const road=[];for(let l=L.lvl+1;l<=Math.min(MAX_LVL,L.lvl+6);l++)road.push(l);
@@ -4035,6 +4068,7 @@ function renderProfile(){
     <div class="pf-titles">${TITLES.map(([l,t],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${t}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
   ${accountHTML()}
   <section class="pf-card pf-lang">${langHTML()}</section>
+  ${vagonLinkHTML()}
   ${S.banSheet?banSheetHTML():''}${tabbar('profile')}`;
 }
 /* ---------- Compte e-mail (appli) : retrouver sa progression sur n'importe quel téléphone ---------- */
