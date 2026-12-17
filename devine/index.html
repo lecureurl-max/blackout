@@ -73,13 +73,13 @@
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
 body{margin:0;background-color:var(--bg);background-image:var(--bgimg);background-size:auto;color:var(--ink);font:16px/1.5 var(--body);overflow-x:clip;-webkit-user-select:none;user-select:none}
-[data-skin=bd] body,[data-skin=bd].th{background-size:12px 12px}
-[data-skin=graffiti] body,[data-skin=graffiti].th{background-size:7px 7px}
-[data-skin=noel] body,[data-skin=noel].th{background-size:34px 34px,21px 21px;background-position:0 0,10px 13px}
-[data-skin=espace] body,[data-skin=espace].th{background-size:53px 53px,31px 31px,100% 100%;background-position:0 0,14px 9px,0 0}
-[data-skin=bonbons] body,[data-skin=bonbons].th{background-attachment:fixed}
-[data-skin=craie] body,[data-skin=craie].th{background-size:100% 100%,6px 6px}
-[data-skin=jungle] body,[data-skin=jungle].th{background-size:100% 100%,100% 100%,48px 48px}
+[data-skin=bd] body,[data-skin=bd].th,[data-skin=bd] .g-theme{background-size:12px 12px}
+[data-skin=graffiti] body,[data-skin=graffiti].th,[data-skin=graffiti] .g-theme{background-size:7px 7px}
+[data-skin=noel] body,[data-skin=noel].th,[data-skin=noel] .g-theme{background-size:34px 34px,21px 21px;background-position:0 0,10px 13px}
+[data-skin=espace] body,[data-skin=espace].th,[data-skin=espace] .g-theme{background-size:53px 53px,31px 31px,100% 100%;background-position:0 0,14px 9px,0 0}
+[data-skin=bonbons] body,[data-skin=bonbons].th,[data-skin=bonbons] .g-theme{background-attachment:fixed}
+[data-skin=craie] body,[data-skin=craie].th,[data-skin=craie] .g-theme{background-size:100% 100%,6px 6px}
+[data-skin=jungle] body,[data-skin=jungle].th,[data-skin=jungle] .g-theme{background-size:100% 100%,100% 100%,48px 48px}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 button:focus-visible,input:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 .scr{display:none;min-height:100%;padding:max(env(safe-area-inset-top),18px) max(env(safe-area-inset-right),18px) max(env(safe-area-inset-bottom),18px) max(env(safe-area-inset-left),18px)}
@@ -92,22 +92,31 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .wrap{width:100%;max-width:880px;margin:0 auto}
 .sign{aspect-ratio:2/1;border-radius:var(--r);background:var(--panel);border:6px solid var(--frame);display:grid;place-items:center;box-shadow:var(--sh);transform:rotate(-8deg);animation:nod 3.2s ease-in-out infinite}
 .sign span{font:var(--ww) calc(clamp(20px,5.4vw,36px)*var(--dsz))/1.05 var(--wfont);text-transform:var(--dcase);color:var(--dark);background:#ff4f9a;width:calc(100% - 14px);height:calc(100% - 14px);border-radius:calc(var(--r)*.7);display:grid;place-items:center;text-align:center;padding:0 10px;transition:background .3s}
-/* accueil : pancarte au centre, gros bouton Jouer, onglets en bas */
-.home{max-width:460px;flex:1;display:flex;flex-direction:column;gap:16px}
-.h-title{text-align:center;font-size:calc(clamp(34px,10vw,48px)*var(--dsz));margin-top:6px}
-.h-stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;min-height:230px;padding:10px 0}
-.h-stage .sign{width:min(330px,82vw)}
-.h-stage .sign span{font-size:calc(30px*var(--dsz))}
-.h-hint{margin:0;display:flex;gap:10px}
-.h-hint b{padding:6px 14px;border-radius:999px;font-size:15px}
-.h-ok{background:var(--ok);color:var(--fink)}.h-ps{background:var(--pass);color:var(--fink)}
-.h-bottom{display:flex;flex-direction:column;gap:10px}
-.h-play{min-height:84px;border-radius:999px;background:var(--btn);color:var(--btnink);box-shadow:var(--bsh);border:var(--pbd);font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(34px*var(--dsz));transition:transform .12s}
-.h-play:active,.h-tabs button:active{transform:scale(.96)}
-.h-sub{margin:0 0 6px;text-align:center;color:var(--muted);font-weight:700;font-size:14px}
-.h-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px 6px;border-radius:var(--r);background:var(--panel);border:var(--pbd);box-shadow:var(--sh)}
-.h-tabs button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:58px;justify-content:center;font-size:12px;font-weight:800;border-radius:var(--rs);transition:transform .12s}
-.h-tabs svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* accueil : grille de cartes */
+.home{max-width:520px;flex:1;display:flex;flex-direction:column;gap:18px}
+.g-head h1{font-size:calc(clamp(32px,9vw,44px)*var(--dsz));margin-top:4px}
+.g-head p{margin:8px 0 0;font-size:16px;max-width:30ch}
+.g-grid{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(200px,1.45fr) minmax(150px,1fr) minmax(140px,1fr);gap:12px}
+.g-card{position:relative;overflow:hidden;text-align:left;border-radius:var(--r);background:var(--panel);border:var(--pbd);box-shadow:var(--sh);padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;color:var(--ink);transition:transform .12s}
+.g-card:active{transform:scale(.97)}
+.g-t{font-weight:800;font-size:17px;line-height:1.2}
+.g-play{grid-column:span 2;justify-content:flex-start;background:var(--btn);color:var(--btnink);box-shadow:var(--bsh)}
+.g-pt{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(46px*var(--dsz));line-height:1}
+.g-ps{font-weight:700;opacity:.85;max-width:22ch;margin-top:6px}
+.g-go{position:absolute;left:16px;bottom:16px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--btnink);color:var(--btn);font-size:26px;font-weight:800}
+.g-play .sign{position:absolute;right:-16px;bottom:16px;width:min(205px,52%);border-width:5px}
+.g-play .sign span{font-size:calc(22px*var(--dsz))}
+.g-big{font-family:var(--display);font-weight:var(--dw);font-size:calc(58px*var(--dsz));line-height:.95;color:var(--hi);margin-bottom:auto}
+.g-dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.g-dots i{width:12px;height:12px;border-radius:50%;display:block}
+.g-theme{background-color:var(--bg);background-image:var(--bgimg);border:3px solid var(--frame)}
+.g-tn{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(24px*var(--dsz));line-height:1.05;color:var(--tcol);text-shadow:var(--tsh);-webkit-text-stroke:var(--tstroke);paint-order:stroke fill;margin-bottom:auto}
+.g-sw{display:flex;gap:5px;margin-top:8px}.g-sw i{width:16px;height:16px;border-radius:50%;border:2px solid var(--frame);display:block}
+.g-mini{display:flex;flex-direction:column;gap:6px;margin-bottom:auto}
+.g-mini i{font-style:normal;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;align-self:flex-start}
+.g-ok{background:var(--ok);color:var(--fink)}.g-ps2{background:var(--pass);color:var(--fink)}
+.g-set svg{width:34px;height:34px;margin-bottom:auto;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.g-v{color:var(--muted);font-weight:700;font-size:14px}
 @keyframes nod{0%,45%,65%,100%{transform:rotate(-8deg) translateY(0)}55%{transform:rotate(-2deg) translateY(10px)}}
 @media(prefers-reduced-motion:reduce){.sign,.time.low{animation:none}}
 .lbl{font-weight:700;margin:18px 0 8px}
@@ -214,20 +223,13 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 <body>
 
 <section id="home" class="scr on"><div class="wrap home">
-  <h1 class="h-title">Tête en l'air</h1>
-  <div class="h-stage">
-    <div class="sign" aria-hidden="true"><span id="signW">GIRAFE</span></div>
-    <p class="h-hint"><b class="h-ok">↓ Trouvé</b><b class="h-ps">↑ Passe</b></p>
-  </div>
-  <div class="h-bottom">
-    <button class="h-play" data-go="catSel">Jouer</button>
-    <p class="h-sub">De 2 à 6 équipes, sur un seul téléphone</p>
-    <nav class="h-tabs" aria-label="Menu">
-      <button data-go="catList"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Catégories</button>
-      <button data-go="themes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.6-1 1.1-1.9-.6-1-.1-2.1 1.1-2.1H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg>Thème</button>
-      <button data-go="rules"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .8c0 1.8-2.5 2.2-2.5 3.8"/><circle cx="12" cy="17.2" r=".6"/></svg>Règles</button>
-      <button data-go="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg>Réglages</button>
-    </nav>
+  <div class="g-head"><h1>Tête en l'air</h1><p class="muted">Le téléphone sur ton front, tes potes te font deviner.</p></div>
+  <div class="g-grid">
+    <button class="g-card g-play" data-go="catSel"><span class="g-pt">Jouer</span><span class="g-ps">De 2 à 6 équipes, sur un seul téléphone</span><span class="g-go" aria-hidden="true">→</span><span class="sign" aria-hidden="true"><span id="signW">GIRAFE</span></span></button>
+    <button class="g-card g-cats" data-go="catList"><span class="g-big" id="gCatN">17</span><span class="g-t">Catégories</span><span class="g-dots" id="gDots" aria-hidden="true"></span></button>
+    <button class="g-card g-theme" data-go="themes"><span class="g-tn" id="gTn">Néon</span><span class="g-t">Thème</span><span class="g-sw" id="gSw" aria-hidden="true"></span></button>
+    <button class="g-card g-rules" data-go="rules"><span class="g-mini" aria-hidden="true"><i class="g-ok">↓ Trouvé</i><i class="g-ps2">↑ Passe</i></span><span class="g-t">Comment jouer</span></button>
+    <button class="g-card g-set" data-go="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg><span class="g-t">Réglages</span><span class="g-v" id="gSet">60 s · Normal</span></button>
   </div>
 </div></section>
 
@@ -416,7 +418,8 @@ function catPal(){
 }
 const cc=c=>catPal()[CATS.indexOf(c)];
 const cst=c=>{const[b,i]=cc(c),L=Math.max(...c.n.split(' ').map(w=>w.length));return `--c:${b};--ci:${i};--fz:${Math.min(1,8.5/L).toFixed(2)}`};
-function applySkin(id){skin=id;store.set('skin',id);document.documentElement.dataset.skin=id;document.querySelector('meta[name=theme-color]').content=TH().bg;if(state==='themes')drawThemes()}
+function drawHome(){$('gCatN').textContent=CATS.length;$('gDots').innerHTML=CATS.map(c=>`<i style="background:${cc(c)[0]}"></i>`).join('');$('gTn').textContent=TH().n;$('gSw').innerHTML=TH().teams.slice(0,4).map(x=>`<i style="background:${x}"></i>`).join('');$('gSet').textContent=dur+' s · '+SENS[sens].n}
+function applySkin(id){skin=id;store.set('skin',id);document.documentElement.dataset.skin=id;document.querySelector('meta[name=theme-color]').content=TH().bg;if(state==='themes')drawThemes();if(state==='home')drawHome()}
 function drawThemes(){$('ths').innerHTML=THEMES.map(t=>`<button class="th" data-skin="${t.id}" aria-pressed="${t.id===skin}">${t.id===skin?'<span class="ck">Choisi</span>':''}<span class="tn">${t.n}</span><span class="tb">Jouer</span><span class="sw" aria-hidden="true">${t.teams.slice(0,4).map(x=>`<i style="background:${x}"></i>`).join('')}</span></button>`).join('')}
 $('ths').onclick=e=>{const b=e.target.closest('[data-skin]');if(b)applySkin(b.dataset.skin)};
 let game=null,cat=null,state='home',deck=[],res=[],cur='',endAt=0,wordAt=0,tick=null,busy=false,samples=[],sensor=false,lastBeep=-1,wake=null,ac=null;
@@ -494,6 +497,7 @@ function show(id){
   if(id==='catList')drawList();
   if(id==='teamsScr')drawTeams();
   if(id==='settings'){chips('durs',DURS,dur,v=>v+' s');drawSens()}
+  if(id==='home')drawHome();
   if(id==='mtest')startTest();
   document.querySelector('meta[name=theme-color]').content=id==='play'?cc(cat)[0]:TH().bg;
   if(id==='themes')drawThemes();
