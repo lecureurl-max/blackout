@@ -90,10 +90,24 @@ h1{font-size:calc(clamp(32px,9vw,52px)*var(--dsz))}
 h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .muted{color:var(--muted)}
 .wrap{width:100%;max-width:880px;margin:0 auto}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0 14px}
-.hero p{margin:10px 0 0;font-size:17px;max-width:30ch}
 .sign{aspect-ratio:2/1;border-radius:var(--r);background:var(--panel);border:6px solid var(--frame);display:grid;place-items:center;box-shadow:var(--sh);transform:rotate(-8deg);animation:nod 3.2s ease-in-out infinite}
 .sign span{font:var(--ww) calc(clamp(20px,5.4vw,36px)*var(--dsz))/1.05 var(--wfont);text-transform:var(--dcase);color:var(--dark);background:#ff4f9a;width:calc(100% - 14px);height:calc(100% - 14px);border-radius:calc(var(--r)*.7);display:grid;place-items:center;text-align:center;padding:0 10px;transition:background .3s}
+/* accueil : pancarte au centre, gros bouton Jouer, onglets en bas */
+.home{max-width:460px;flex:1;display:flex;flex-direction:column;gap:16px}
+.h-title{text-align:center;font-size:calc(clamp(34px,10vw,48px)*var(--dsz));margin-top:6px}
+.h-stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;min-height:230px;padding:10px 0}
+.h-stage .sign{width:min(330px,82vw)}
+.h-stage .sign span{font-size:calc(30px*var(--dsz))}
+.h-hint{margin:0;display:flex;gap:10px}
+.h-hint b{padding:6px 14px;border-radius:999px;font-size:15px}
+.h-ok{background:var(--ok);color:var(--fink)}.h-ps{background:var(--pass);color:var(--fink)}
+.h-bottom{display:flex;flex-direction:column;gap:10px}
+.h-play{min-height:84px;border-radius:999px;background:var(--btn);color:var(--btnink);box-shadow:var(--bsh);border:var(--pbd);font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(34px*var(--dsz));transition:transform .12s}
+.h-play:active,.h-tabs button:active{transform:scale(.96)}
+.h-sub{margin:0 0 6px;text-align:center;color:var(--muted);font-weight:700;font-size:14px}
+.h-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px 6px;border-radius:var(--r);background:var(--panel);border:var(--pbd);box-shadow:var(--sh)}
+.h-tabs button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:58px;justify-content:center;font-size:12px;font-weight:800;border-radius:var(--rs);transition:transform .12s}
+.h-tabs svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @keyframes nod{0%,45%,65%,100%{transform:rotate(-8deg) translateY(0)}55%{transform:rotate(-2deg) translateY(10px)}}
 @media(prefers-reduced-motion:reduce){.sign,.time.low{animation:none}}
 .lbl{font-weight:700;margin:18px 0 8px}
@@ -127,11 +141,6 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 #gDot{position:absolute;left:12px;right:12px;height:8px;margin-top:-4px;border-radius:9px;background:var(--ink);top:50%;box-shadow:0 0 0 3px var(--bg)}
 .mtRes{text-align:center;font-weight:800;font-size:22px;min-height:34px}
 .mtCnt{text-align:center;margin:4px 0 0}
-.menu{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:8px 0 16px}
-.mbtn{min-height:104px;border-radius:var(--r);background:var(--btn);color:var(--btnink);border:var(--pbd);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:18px;text-align:left;box-shadow:var(--bsh);transition:transform .12s}
-.mbtn:active{transform:scale(.97)}
-.mbtn b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(clamp(22px,6vw,30px)*var(--dsz));line-height:1.1}
-.mbtn span{font-weight:700;opacity:.85}
 .center{justify-content:center}
 .backb{min-height:44px;padding:0;font-weight:700;color:var(--muted);margin-bottom:10px}
 .wide{width:100%}
@@ -144,14 +153,6 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .ptable div{padding:12px;text-align:center}
 .ptable b{display:block;font-family:var(--display);font-weight:var(--dw);font-size:calc(34px*var(--dsz));line-height:1.1;color:var(--ink)}
 .ptable span{font-weight:700;font-size:14px;color:var(--muted)}
-.brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.brief div{padding:12px;display:flex;flex-direction:column;gap:2px}
-.brief div:nth-child(odd){transform:rotate(var(--tilt))}
-.brief b{font-size:17px;white-space:nowrap}.brief span{font-size:13px;color:var(--muted);font-weight:600}
-.brief .g{background:var(--ok);color:var(--fink)}.brief .o{background:var(--pass);color:var(--fink)}
-.brief .g span,.brief .o span{color:inherit;opacity:.8}
-.brief .p b{color:var(--hi)}
-@media(max-width:600px){.brief{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .clist{display:grid;gap:10px;margin-top:16px}
 .clist div{border-radius:var(--r);padding:14px 16px;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh)}
 .clist small{font-weight:800;opacity:.75;margin-left:8px}
@@ -208,27 +209,26 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .res .n i{background:var(--line);color:var(--bg)}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 .win{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);font-size:calc(clamp(30px,9vw,56px)*var(--dsz));line-height:1.1;color:var(--t);margin:6px 0 4px;text-wrap:balance;-webkit-text-stroke:var(--tstroke);paint-order:stroke fill;text-shadow:var(--tsh)}
-@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero .sign{max-width:300px;width:78%;margin:6px auto 0}}
 </style>
 </head>
 <body>
 
-<section id="home" class="scr on"><div class="wrap">
-  <div class="hero">
-    <div><h1>Tête en l'air</h1><p class="muted">Le téléphone sur ton front, tes potes te font deviner.</p></div>
+<section id="home" class="scr on"><div class="wrap home">
+  <h1 class="h-title">Tête en l'air</h1>
+  <div class="h-stage">
     <div class="sign" aria-hidden="true"><span id="signW">GIRAFE</span></div>
+    <p class="h-hint"><b class="h-ok">↓ Trouvé</b><b class="h-ps">↑ Passe</b></p>
   </div>
-  <div class="menu">
-    <button class="mbtn" data-go="catSel" style="--t:#ff4f9a"><b>Jouer</b><span>De 2 à 6 équipes, sur un seul téléphone</span></button>
+  <div class="h-bottom">
+    <button class="h-play" data-go="catSel">Jouer</button>
+    <p class="h-sub">De 2 à 6 équipes, sur un seul téléphone</p>
+    <nav class="h-tabs" aria-label="Menu">
+      <button data-go="catList"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Catégories</button>
+      <button data-go="themes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.6-1 1.1-1.9-.6-1-.1-2.1 1.1-2.1H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg>Thème</button>
+      <button data-go="rules"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .8c0 1.8-2.5 2.2-2.5 3.8"/><circle cx="12" cy="17.2" r=".6"/></svg>Règles</button>
+      <button data-go="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg>Réglages</button>
+    </nav>
   </div>
-  <div class="lbl">En bref</div>
-  <div class="brief">
-    <div class="tile"><b>Sur le front</b><span>écran vers tes potes</span></div>
-    <div class="tile g"><b>↓ Trouvé</b><span>penche vers le bas</span></div>
-    <div class="tile o"><b>↑ Passe</b><span>penche vers le haut</span></div>
-    <div class="tile p"><b>3 · 2 · 1</b><span>points selon ta vitesse</span></div>
-  </div>
-  <div class="row center" style="margin-top:22px"><button class="ghost" data-go="themes">Thème</button><button class="ghost" data-go="catList">Catégories</button><button class="ghost" data-go="rules">Comment jouer</button><button class="ghost" data-go="settings">Réglages</button></div>
 </div></section>
 
 <section id="catSel" class="scr"><div class="wrap">
