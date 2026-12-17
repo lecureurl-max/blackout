@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f0a1d">
 <title>Tête en l'air</title>
-<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). 17 catégories (films, animaux, célébrités, dessins animés, chansons, jeux vidéo, séries, bruitages…). Quinze thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé, Noël, espace, bonbons, tableau noir, disco, jungle), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
+<meta name="claude:search" content="Jeu d'ambiance en équipes à jouer sur un seul téléphone : on choisit une catégorie, on pose le téléphone sur son front et les autres font deviner le mot affiché en une minute. On penche le téléphone vers le bas quand on a trouvé, vers le haut pour passer ; plus le mot est trouvé vite, plus il rapporte de points (3, 2 ou 1). 32 catégories (films, animaux, célébrités, dessins animés, chansons, jeux vidéo, séries, bruitages, villes, monuments, expressions, créatures, espace, danses…). Quinze thèmes au choix (néon, stickers, plateau télé, BD, pastel, arcade, graffiti, coucher de soleil, papier découpé, Noël, espace, bonbons, tableau noir, disco, jungle), tableau des scores et classement final. Genre jeu de devinettes, mimes et charades.">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Rubik+Mono+One&family=Lilita+One&family=Nunito:wght@600;700;800;900&family=Luckiest+Guy&family=Bangers&family=Fredoka:wght@500;600;700&family=Press+Start+2P&family=Chakra+Petch:wght@500;700&family=Rubik+Wet+Paint&family=Archivo:wght@600;800;900&family=Shrikhand&family=DM+Sans:wght@500;700;800&family=Archivo+Black&family=Caveat+Brush&family=Lobster&family=Orbitron:wght@700;900&family=Exo+2:wght@500;700;800&family=Chewy&family=Cabin+Sketch:wght@700&family=Kalam:wght@400;700&family=Righteous&family=Poppins:wght@500;700;800&family=Titan+One&display=swap">
@@ -363,7 +363,22 @@ const CATS=[
  {id:'series',n:'Séries',w:"Friends|Stranger Things|Game of Thrones|La Casa de Papel|Lupin|Squid Game|Kaamelott|Breaking Bad|Plus belle la vie|Grey's Anatomy|Mercredi|The Office|Dix pour cent|Prison Break|Sherlock|Lost|Desperate Housewives|Dr House|Scènes de ménages|Camping Paradis|Le Bureau des légendes|Vikings|The Walking Dead|Peaky Blinders|La Chronique des Bridgerton|Emily in Paris|Hannah Montana|Un gars, une fille|Caméra Café|Dexter"},
  {id:'persos',n:'Personnages',w:"Père Noël|Dark Vador|Raiponce|Cupidon|Superman|Pikachu|Cendrillon|Blanche-Neige|Sherlock Holmes|Le Petit Prince|Pinocchio|Dracula|Frankenstein|Tintin|Lucky Luke|Wonder Woman|Hulk|Iron Man|Le Chat Botté|Peter Pan|Capitaine Crochet|Robin des Bois|Zorro|James Bond|Indiana Jones|La Fée Clochette|Le Petit Chaperon rouge|Le Grand Méchant Loup|Gollum|Mary Poppins"},
  {id:'lieux',n:'Lieux',w:"Plage|Hôpital|Aéroport|Boulangerie|Piscine|Cinéma|Bibliothèque|Zoo|Prison|Supermarché|Gare|Musée|Cirque|Château|Église|Camping|Stade|Désert|Igloo|Phare|Volcan|Ferme|Discothèque|Salle de sport|Parc d'attractions|Station de ski|Grotte|Laverie|Commissariat|Sous-marin"},
- {id:'bruits',n:'Bruitages',r:'Que des bruits, pas un seul mot !',w:"Ambulance|Moto|Train|Chat|Vache|Mouche|Chien|Pluie|Orage|Porte qui grince|Téléphone|Hélicoptère|Bébé qui pleure|Mouton|Cochon|Canard|Klaxon|Feu d'artifice|Machine à laver|Avion|Bouchon de champagne|Abeille|Serpent|Éternuement|Ronflement|Applaudissements|Bouilloire|Cheval|Chewing-gum|Tondeuse à gazon"}
+ {id:'bruits',n:'Bruitages',r:'Que des bruits, pas un seul mot !',w:"Ambulance|Moto|Train|Chat|Vache|Mouche|Chien|Pluie|Orage|Porte qui grince|Téléphone|Hélicoptère|Bébé qui pleure|Mouton|Cochon|Canard|Klaxon|Feu d'artifice|Machine à laver|Avion|Bouchon de champagne|Abeille|Serpent|Éternuement|Ronflement|Applaudissements|Bouilloire|Cheval|Chewing-gum|Tondeuse à gazon"},
+ {id:'villes',n:'Villes',w:"Paris|Marseille|Lyon|New York|Londres|Tokyo|Rome|Barcelone|Venise|Los Angeles|Rio de Janeiro|Dubaï|Pékin|Moscou|Berlin|Amsterdam|Bruxelles|Genève|Montréal|Sydney|Le Caire|Istanbul|Lisbonne|Marrakech|Bordeaux|Toulouse|Nice|Las Vegas|Hong Kong|Athènes"},
+ {id:'monuments',n:'Monuments',w:"Tour Eiffel|Statue de la Liberté|Pyramides d'Égypte|Colisée|Tour de Pise|Big Ben|Grande Muraille de Chine|Taj Mahal|Arc de Triomphe|Mont-Saint-Michel|Sagrada Família|Christ Rédempteur|Opéra de Sydney|Machu Picchu|Stonehenge|Acropole|Notre-Dame de Paris|Château de Versailles|Golden Gate Bridge|Pyramide du Louvre|Burj Khalifa|Kremlin|Mont Rushmore|Sphinx|Petra|Angkor Vat|Tower Bridge|Atomium|Manneken-Pis|Empire State Building"},
+ {id:'instruments',n:'Instruments',w:"Guitare|Piano|Batterie|Violon|Trompette|Flûte|Saxophone|Harpe|Accordéon|Harmonica|Ukulélé|Violoncelle|Contrebasse|Clarinette|Tambourin|Xylophone|Triangle|Cornemuse|Banjo|Orgue|Maracas|Djembé|Tuba|Synthétiseur|Castagnettes|Cymbales|Hautbois|Didgeridoo|Kazoo|Platines de DJ"},
+ {id:'vehicules',n:'Véhicules',w:"Trottinette|Brouette|Montgolfière|Bateau|Voilier|Paquebot|Kayak|Jet-ski|Camping-car|Limousine|Side-car|Tank|Quad|Rollers|Monocycle|Calèche|Téléphérique|Bulldozer|Dépanneuse|Bus scolaire|Tandem|Deltaplane|Pédalo|Hoverboard|Formule 1|Vélo|Métro|Tracteur|Camion-poubelle|Tramway"},
+ {id:'fruits',n:'Fruits et légumes',w:"Banane|Fraise|Ananas|Pastèque|Carotte|Tomate|Brocoli|Cerise|Citron|Kiwi|Mangue|Poireau|Aubergine|Courgette|Champignon|Poivron|Raisin|Noix de coco|Framboise|Myrtille|Pomme de terre|Concombre|Radis|Artichaut|Chou-fleur|Citrouille|Grenade|Pêche|Poire|Petits pois"},
+ {id:'vetements',n:'Vêtements',w:"Pyjama|Jean|Cravate|Chaussons|Bonnet|Casquette|Robe|Jupe|Short|Maillot de bain|Bottes|Tongs|Baskets|Pull|Doudoune|Smoking|Tutu|Sandales|Gants|Ceinture|Bretelles|Kimono|Combinaison de ski|Imperméable|Chapeau de cowboy|Nœud papillon|Talons hauts|Salopette|Peignoir|Sweat à capuche"},
+ {id:'expressions',n:'Expressions',w:"Poser un lapin|Avoir le cafard|Coûter les yeux de la tête|Tomber dans les pommes|Avoir un poil dans la main|Casser les pieds|Mettre son grain de sel|Être dans la lune|Avoir la pêche|Raconter des salades|Donner sa langue au chat|Avoir le cœur sur la main|Il pleut des cordes|Faire la grasse matinée|Être une poule mouillée|Avoir un chat dans la gorge|Se creuser la tête|Mettre les pieds dans le plat|Avoir les yeux plus gros que le ventre|Prendre ses jambes à son cou|Faire d'une pierre deux coups|Avoir la chair de poule|Couper les cheveux en quatre|Tirer les vers du nez|Rouler sur l'or|Avoir une mémoire de poisson rouge|Passer du coq à l'âne|Mettre la main à la pâte|Avoir la tête dans le guidon|Se faire rouler dans la farine"},
+ {id:'fetes',n:'Fêtes',w:"Noël|Anniversaire|Mariage|Halloween|Pâques|Nouvel An|Carnaval|Saint-Valentin|Fête de la musique|14 Juillet|Fête des mères|Baptême|Poisson d'avril|Galette des rois|Chandeleur|Bal de promo|Crémaillère|Remise des diplômes|Soirée pyjama|Barbecue|Pique-nique|Kermesse|Festival|Réveillon|Fête foraine|Mardi gras|Saint-Patrick|Fête des voisins|Fête des pères|Enterrement de vie de jeune fille"},
+ {id:'corps',n:'Corps humain',w:"Coude|Genou|Nombril|Sourcil|Cheville|Épaule|Poignet|Cœur|Cerveau|Poumons|Estomac|Langue|Dent|Oreille|Talon|Menton|Mollet|Cil|Ongle|Squelette|Colonne vertébrale|Fesses|Joue|Narine|Pouce|Gorge|Hanche|Nuque|Paupière|Orteil"},
+ {id:'emotions',n:'Émotions',w:"Joie|Colère|Peur|Tristesse|Surprise|Dégoût|Jalousie|Fierté|Timidité|Ennui|Fou rire|Amoureux|Stress|Fatigue|Gêne|Impatience|Soulagement|Panique|Curiosité|Déception|Nostalgie|Confiance|Honte|Excitation|Vertige|Bonheur|Inquiétude|Méfiance|Admiration|Rancune"},
+ {id:'jouets',n:'Jeux et jouets',w:"Monopoly|Uno|Échecs|Puzzle|Cache-cache|Twister|Jenga|Rubik's Cube|Yo-yo|Toupie|Cerf-volant|Billes|Poupée|Dames|Dominos|Puissance 4|Scrabble|Cluedo|Bataille navale|Marelle|Chat perché|Action ou vérité|Trampoline|Toboggan|Balançoire|Pâte à modeler|Playmobil|Barbie|Mille Bornes|Mikado"},
+ {id:'creatures',n:'Créatures',w:"Licorne|Dragon|Sirène|Vampire|Loup-garou|Fantôme|Zombie|Momie|Sorcière|Fée|Lutin|Elfe|Troll|Ogre|Géant|Cyclope|Centaure|Pégase|Minotaure|Phénix|Yéti|Monstre du Loch Ness|Gnome|Génie de la lampe|Kraken|Zeus|Cerbère|Gargouille|Farfadet|Hercule"},
+ {id:'espace',n:'Espace',w:"Fusée|Lune|Soleil|Mars|Saturne|Jupiter|Terre|Étoile filante|Comète|Trou noir|Galaxie|Voie lactée|Satellite|Météorite|Extraterrestre|Soucoupe volante|Station spatiale|Combinaison spatiale|Télescope|Éclipse|Constellation|Big Bang|Astéroïde|Navette spatiale|Apesanteur|Cratère|Pleine lune|Neptune|Vénus|Grande Ourse"},
+ {id:'nature',n:'Nature et météo',w:"Arc-en-ciel|Tornade|Tsunami|Neige|Brouillard|Grêle|Éclair|Canicule|Avalanche|Tremblement de terre|Cascade|Montagne|Forêt|Rivière|Océan|Île|Aurore boréale|Marée haute|Glacier|Arbre|Fleur|Nuage|Vent|Tempête|Coucher de soleil|Geyser|Falaise|Dune|Cactus|Bonhomme de neige"},
+ {id:'danses',n:'Danses',r:'On danse, on ne parle pas !',w:"Valse|Salsa|Hip-hop|Breakdance|Moonwalk|Twist|Rock'n'roll|Disco|Flamenco|Danse classique|Claquettes|Zumba|Limbo|Danse du ventre|Haka|Polka|Madison|Samba|French cancan|Danse du robot|Slow|Floss|Dab|Country|Charleston|Bachata|Capoeira|Tecktonik|Paso doble|Danse des sept voiles"}
 ];
 const DURS=[30,60,90];
 const THEMES=[
@@ -398,20 +413,29 @@ const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);
 const toHex=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(1,v))*255).toString(16).padStart(2,'0')).join('');
 const lumi=h=>{const [r,g,b]=hx(h).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b};
 const contrast=(a,b)=>{const x=lumi(a),y=lumi(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
-function hueShift(h,deg){
+function toHsl(h){
   const [r,g,b]=hx(h),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;
-  if(!d)return h;
-  const sat=d/(1-Math.abs(2*l-1));let hu=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;hu=(hu*60+deg+720)%360;
-  const C=(1-Math.abs(2*l-1))*sat,X=C*(1-Math.abs((hu/60)%2-1)),m=l-C/2;
-  const [a,bb,cc2]=hu<60?[C,X,0]:hu<120?[X,C,0]:hu<180?[0,C,X]:hu<240?[0,X,C]:hu<300?[X,0,C]:[C,0,X];
-  return toHex([a+m,bb+m,cc2+m]);
+  if(!d)return [0,0,l];
+  let hu=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;
+  return [(hu*60+360)%360,d/(1-Math.abs(2*l-1)),l];
 }
+function fromHsl(hu,sat,l){
+  const C=(1-Math.abs(2*l-1))*sat,X=C*(1-Math.abs((hu/60)%2-1)),m=l-C/2;
+  const [a,b,c]=hu<60?[C,X,0]:hu<120?[X,C,0]:hu<180?[0,C,X]:hu<240?[0,X,C]:hu<300?[X,0,C]:[C,0,X];
+  return toHex([a+m,b+m,c+m]);
+}
+/* pour chaque tour de palette : décalage de teinte et de clarté */
+const ROUNDS=[[0,0],[38,0],[-38,-.1],[76,.07],[-76,-.06],[114,0],[-114,-.1]];
 const palCache={};
 function catPal(){
   if(palCache[skin])return palCache[skin];
-  const t=TH(),base=t.cats,dark=base.map(x=>x[1]).sort((a,b)=>lumi(a)-lumi(b))[0],out=base.slice();
-  for(let i=base.length;i<CATS.length;i++){
-    const k=Math.floor(i/base.length),c=hueShift(base[i%base.length][0],k%2?38:-38*Math.ceil(k/2));
+  const t=TH(),base=t.cats,n=base.length,dark=base.map(x=>x[1]).sort((a,b)=>lumi(a)-lumi(b))[0],out=base.slice();
+  for(let i=n;i<CATS.length;i++){
+    const k=Math.floor(i/n);let bi=i%n,extra=0;
+    /* une couleur grise ne change pas de teinte : on part d'une autre, à l'opposé du cercle */
+    for(let s=0;s<n&&toHsl(base[bi][0])[1]<.25;s++){bi=(bi+3)%n;extra=200}
+    const [hu,sa,l]=toHsl(base[bi][0]),[deg,dl]=ROUNDS[k]||[k*29,0];
+    const c=fromHsl((hu+deg+extra+720)%360,sa,Math.max(.14,Math.min(.86,l+dl)));
     out.push([c,contrast(c,dark)>=contrast(c,'#ffffff')?dark:'#fff']);
   }
   return palCache[skin]=out;
