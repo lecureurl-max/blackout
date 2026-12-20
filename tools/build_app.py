@@ -111,8 +111,9 @@ open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, 
 files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
         ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']] + \
-        ['games-bridge.js', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js']
+        ['games-bridge.js', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js', 'pyramide/logo.png', 'vagon/logo.png']
 _games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html'])
+_games += ''.join(hashlib.md5(open(os.path.join(OUT, f), 'rb').read()).hexdigest() for f in ['pyramide/logo.png', 'vagon/logo.png'])
 ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read() + _games).encode()).hexdigest()[:8]
 open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */
 const CACHE='blackout-{ver}';
