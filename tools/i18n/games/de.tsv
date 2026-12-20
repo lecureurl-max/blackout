@@ -263,7 +263,7 @@
 264	✓ gespielt
 265	✕ nicht gespielt
 266	{0} hat {1} seiner 3 Karten gespielt, ohne aufzufallen, und wählt, wer {2} {3}.
-267	Aber {0} hat nur {1} Karte{2} von 3 gespielt, nötig waren {3}: {4} {5} {6}.
+267	Aber {0} hat nur {1} {1|one:Karte|other:Karten} von 3 gespielt, nötig waren {3}: {4} {5} {6}.
 268	Spitze aufdecken
 269	Die Spitze
 270	{0} zum Schluss
@@ -327,7 +327,7 @@
 328	Verteilte Strafpunkte auf diesem Handy
 329	Erhaltene Punkte in der Version ohne Alkohol
 330	Beende ein Spiel, um in der Rangliste zu erscheinen.
-331	{0} Spiel{1}{2}
+331	{0} {0|one:Spiel|other:Spiele}{2}
 332	📱 Dieses Handy
 333	Die Spielregeln
 334	Jeder auf seinem Handy
@@ -799,7 +799,7 @@
 818	gleich wie
 819	🃏 Meinen Joker benutzen · hebt diesen Fehler auf
 820	Du hast gezogen:
-821	Nach {0} Fehler{1}
+821	Nach {0} {0|one:Fehler|other:Fehlern}
 822	Auf Anhieb, fehlerfrei
 823	+{0} XP für dein Profil
 824	Rennen ansehen
@@ -819,7 +819,7 @@
 838	Runde {0}
 839	Niemand hat getrunken
 840	Runde {0} · hat am meisten getrunken
-841	{0} Fehler{1}
+841	{0} Fehler
 842	Neues Spiel
 843	Zurück zum Start
 844	Pik-Dame! Alle {0} {1}.

@@ -261,7 +261,7 @@
 264	✓ giocata
 265	✕ non giocata
 266	{0} ha giocato {1} delle sue 3 carte senza farsi beccare, e sceglie chi {2} {3}.
-267	Ma {0} ha giocato solo {1} carta{2} su 3, ne servivano {3}: {4} {5} {6}.
+267	Ma {0} ha giocato solo {1} {1|one:carta|other:carte} su 3, ne servivano {3}: {4} {5} {6}.
 268	Gira la cima
 269	La cima
 270	{0} per finire
@@ -325,7 +325,7 @@
 328	Castighi distribuiti su questo telefono
 329	Punti ricevuti nella versione analcolica
 330	Finisci una partita per apparire in classifica.
-331	{0} partit{1}{2}
+331	{0} {0|one:partita|other:partite}{2}
 332	📱 Questo telefono
 333	Le regole del gioco
 334	Ognuno sul suo telefono
@@ -793,7 +793,7 @@
 817	uguale al
 818	🃏 Usa il mio jolly · annulla questo errore
 819	Hai pescato il
-820	Dopo {0} error{1}
+820	Dopo {0} {0|one:errore|other:errori}
 821	Al primo colpo, senza errori
 822	+{0} XP per il tuo profilo
 823	Vedi la gara
@@ -813,7 +813,7 @@
 837	Turno {0}
 838	Nessuno ha bevuto
 839	Turno {0} · ha bevuto di più
-840	{0} error{1}
+840	{0} {0|one:errore|other:errori}
 841	Nuova partita
 842	Torna all’inizio
 843	Donna di picche! Tutti {0} {1}.

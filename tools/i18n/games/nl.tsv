@@ -1,0 +1,939 @@
+0	Rood of zwart
+1	Rood of zwart?
+2	Hoger of lager
+3	Hoger of lager dan je 1e kaart?
+4	Binnen of buiten
+5	Tussen je eerste twee kaarten, of erbuiten?
+6	De kleur
+7	Welke kleur?
+8	GROTE PIRAMIDE
+9	De basisregels, maar niemand ziet je kaarten.
+10	De vertrouwde regels, iedereen met zijn kaarten op zijn telefoon.
+11	Geheime missies
+12	Iedereen krijgt een verborgen doel om tijdens de piramide te halen.
+13	Elke telefoon geeft een verborgen missie voor tijdens de piramide. Het spel controleert alles aan het eind.
+14	De Ziener
+15	Een van jullie kent vooraf 3 kaarten. Ontmasker hem!
+16	Eén speler kent vooraf 3 kaarten van de piramide. De tafel stemt om hem te ontmaskeren vóór de top.
+17	Punten geven
+18	geeft iemand punten
+19	aan wie geeft hij punten?
+20	Laten drinken
+21	laat iemand drinken
+22	wie laat hij drinken?
+23	Toerist
+24	Stenendrager
+25	Schrijver
+26	Architect
+27	Hogepriester
+28	Vizier
+29	Farao
+30	Legende van de Piramide
+31	Gespeelde potjes
+32	Waarzegger
+33	Goede antwoorden in de rondes
+34	Foutloos
+35	Potjes met 4 op 4
+36	Eerlijk
+37	Bewezen kaarten
+38	Bluffer
+39	Bluffs die niet werden betwist
+40	Leugendetector
+41	Ontmaskerde leugenaars
+42	In één keer!
+43	In één keer op de top
+44	Verzamelobjecten
+45	Profielniveau
+46	Grote piramide
+47	Een potje met 6 verdiepingen uitspelen
+48	Koning van de top
+49	Een bluff laten slagen op de topkaart
+50	Een potje spelen met 9 spelers
+51	Kleur
+52	4 kaarten van dezelfde kleur hebben
+53	Niveau {0} bereikt
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Speel een potje uit
+57	Speel 2 potjes uit
+58	Geef 4 goede antwoorden
+59	Geef 8 goede antwoorden
+60	Deel 5 strafpunten uit
+61	Laat een bluff slagen
+62	Ontmasker een leugenaar
+63	Bewijs dat je de kaart hebt
+64	Haal 4 op 4 in de rondes
+65	Object
+66	Object opgehaald ✓
+67	Een verzamelobject cadeau als je ze alle 3 ophaalt
+68	een {0}
+69	{0}e
+70	Laat 2 bluffs slagen
+71	Zeg dat je de kaart hebt zonder hem te hebben, en niemand betwist het.
+72	Laat 3 verschillende spelers drinken
+73	Geef punten aan 3 verschillende spelers
+74	Waarheid of bluff, maakt niet uit, zolang je niet ontmaskerd wordt.
+75	Ontmasker 1 leugenaar
+76	Roep «Leugenaar!» naar iemand die echt bluft.
+77	Bewijs 1 kaart
+78	Ze roepen «Leugenaar!», en jij laat de juiste kaart zien.
+79	Laat dezelfde persoon 3 keer drinken
+80	Geef dezelfde persoon 3 keer punten
+81	Kies je doelwit, maar blijf onopvallend.
+82	Laat drinken op 3 verschillende verdiepingen
+83	Geef punten op 3 verschillende verdiepingen
+84	Eén keer per verdieping is genoeg.
+85	Wijs 3 keer iemand aan zonder ontmaskerd te worden
+86	Eén ontmaskerde bluff en de missie is mislukt.
+87	Roep 2 keer «Leugenaar!»
+88	Of je nu gelijk hebt of niet.
+89	Laat drinken op 2 kaarten na elkaar
+90	Geef punten op 2 kaarten na elkaar
+91	Twee opeenvolgende kaarten in de piramide.
+92	Laat 4 keer drinken
+93	Geef 4 keer punten
+94	Aan wie je wilt, op de kaarten die je wilt.
+95	Gelijk, verloren.
+96	Precies op een grens, verloren.
+97	Je potje staat misschien nog open
+98	Hervatten
+99	Zonder verbinding
+100	Live kamer
+101	Geen account. De piramide wordt op jouw telefoon gespeeld.
+102	Alles wordt op elke telefoon gespeeld, verbonden via internet.
+103	{0} tot {1} spelers
+104	Tot {0} spelers per kamer · je bijnaam: {1}
+105	Potje met code, zonder account · tot {0} spelers
+106	Meedoen met een potje
+107	Heeft een vriend een potje gemaakt?
+108	Voer zijn code in
+109	Of maak je eigen potje: kies je modus
+110	5 verdiepingen, 15 kaarten. Raad je kaarten, onthoud ze en bluf dan.
+111	Langer
+112	6 verdiepingen, 21 kaarten. Meer kaarten, meer bluffs, {0} op de top.
+113	2 tot 7 spelers
+114	Alcoholvrije versie: je speelt met punten.
+115	Overmatig alcoholgebruik is schadelijk voor de gezondheid, drink met mate.
+116	Terug naar BLACKOUT en de andere spellen
+117	De piramide voor avonden met vrienden
+118	Je bent speler 1, met de bijnaam van je profiel. Voeg tot {0} vrienden toe: de volgorde van de lijst is de speelvolgorde rond de tafel.
+119	Piramide
+120	5 verdiepingen
+121	6 verdiepingen
+122	{0} per kaart
+123	Loopt op
+124	Altijd 1
+125	De Aas
+126	Hoog
+127	Laag
+128	Om te onthouden
+129	{0} s
+130	Van onder naar boven: {0} {1}
+131	1 {0} per kaart
+132	{0}, daarna
+133	op de top.
+134	Live kamer: tik op
+135	, en je verschijnt in de lijst van de host.
+136	Een code van 4 letters is een live kamer, en deze telefoon kan er geen verbinding mee maken. Controleer je internetverbinding, of vraag om een potje zonder verbinding (code van 6 letters).
+137	4 letters voor een live kamer, 6 letters voor een potje zonder verbinding.
+138	Deze code werkt niet. Controleer de letters.
+139	🥤 zonder alcohol
+140	🍺 met alcohol
+141	Jouw nummer · kijk in de lijst op de telefoon van de host
+142	· {0} · {1} spelers · {2} verdiepingen · Aas {3} · {4} s om te onthouden
+143	Je speelt met punten: fout is +1 punt, goed en je geeft 1 punt. Wie de minste punten heeft, wint.
+144	Je speelt met strafpunten: fout en je drinkt, goed en je deelt uit.
+145	Je voortgang wissen?
+146	Je niveau, statistieken, prestaties, verzameling en het klassement van deze telefoon worden gewist. Dit kan niet ongedaan worden gemaakt.
+147	Alles wissen
+148	Resetten
+149	Wist je voortgang op deze telefoon.
+150	Alcoholwaarschuwing
+151	Opnieuw tonen bij de volgende start.
+152	Opnieuw bekijken
+153	Woestijn
+154	Maximaal {0} spelers met {1} verdiepingen: de laatsten op de lijst spelen niet mee.
+155	{0} verdiepingen · {1} kaarten
+156	Regels bekijken
+157	Deze modus heeft minstens {0} spelers nodig. Tik op «Wijzigen» om er toe te voegen.
+158	Maken · {0} spelers
+159	Code van het potje
+160	Je bijnaam: {0}
+161	Je banner staat bovenaan je profiel.
+162	De Piramide is een feestspel. De versie met alcohol is alleen voor volwassenen.
+163	Het feestspel: er wordt gedronken en strafpunten uitgedeeld, in één keer op de top. Alleen voor volwassenen, met mate.
+164	De Piramide met punten, voor iedereen: wie de minste punten heeft, wint.
+165	Je verzameling is compleet
+166	Stoppen?
+167	De telefoon van de host reageert niet meer…
+168	Jij · nummer 1
+169	Nummer {0}
+170	een geheime missie
+171	of je de Ziener bent of niet
+172	: na het onthouden toont elke telefoon {0}. Iedereen kijkt voor zichzelf.
+173	+1 per verdieping
+174	Meedoen
+175	Iedereen opent de Piramide, gaat naar
+176	, tikt op
+177	, voert de code in en kiest zijn nummer. Iedereen speelt zijn 4 rondes op zijn eigen telefoon, daarna wordt de piramide op de jouwe gespeeld.
+178	Aas {0}
+179	♥ Rood
+180	harten of ruiten
+181	♠ Zwart
+182	schoppen of klaveren
+183	hoger dan {0}
+184	lager dan {0}
+185	tussen {0} en {1}
+186	buiten {0} – {1}
+188	De kaarten onthouden
+189	{0} is aan de beurt
+190	{0} Goed: je deelt 1 {1} uit. Fout: {2} 1 {3}.
+191	Goed gezien!
+192	Fout!
+193	Je deelt 1 {0} uit.
+194	{0} 1 {1}.
+195	Geef 1 {0} aan
+196	Niemand, we gaan verder
+197	Ronde {0}/4
+198	Speel in de volgorde van de tafel: iedereen doet ronde 1, dan ronde 2, enzovoort.
+199	Mijn geheime missie
+200	Mijn geheime rol
+201	Ik ben klaar
+202	De piramide neerleggen
+203	Onthouden
+204	dicht
+205	Onthoud jullie
+206	Onthoud je
+207	4 kaarten
+208	Je hebt nog een geheim te ontdekken vóór de piramide.
+209	Wacht tot iedereen zijn kaarten heeft omgedraaid en leg je telefoon in het midden van de tafel.
+210	Heb je ze op volgorde onthouden? Op naar de piramide.
+211	Op volgorde: als iemand «Leugenaar!» roept, moet je de juiste kaart laten zien.
+212	Onthouden
+213	Onthouden
+214	+15 s
+215	Je geheime missie
+216	Alleen de piramide telt. Gelukt: je deelt {0} {1} uit. Mislukt: {2} {3} {4}.
+217	Verdieping {0}
+218	Je geheime rol
+219	Jij bent de Ziener
+220	Deze 3 kaarten komen in de piramide. Wijs iemand aan bij
+221	minstens {0}
+222	ervan, echt of als bluff, zonder betrapt te worden.
+223	Als de tafel je ontmaskert, {0} voor jou. Zo niet, kies jij wie {1}.
+224	de telefoon van de host
+225	Jij bent niet de Ziener
+226	Iemand aan tafel kent 3 kaarten van de piramide. Als er een komt, meldt {0} het: let op wie er op dat moment iemand aanwijst.
+227	Doe een paar seconden alsof je leest, om de tafel niet te helpen.
+228	je rol
+229	mijn rol
+230	Geheim
+231	Het is
+232	onthouden
+233	Alleen
+234	voor jou
+235	Wacht tot iedereen zijn geheim heeft gezien en leg je telefoon in het midden van de tafel. Je kunt het niet nog eens bekijken.
+236	Je kunt het tijdens de piramide opnieuw bekijken op je telefoon.
+237	Scherm je scherm af voor de anderen en tik op de knop om {0} te zien.
+238	Verbergen
+239	{0} opnieuw bekijken
+240	{0} bekijken
+241	De piramide wordt gespeeld
+242	op de telefoon van de host
+243	Leg je telefoon neer: de piramide wordt omgedraaid op die van de host, in het midden van de tafel.
+244	Als iemand «Leugenaar!» roept
+245	Laat je kaart zien op de telefoon van de host
+246	Tik op zijn telefoon op de positie van je kaart: 1e, 2e, 3e of 4e. De top is {0} waard.
+247	Goede antwoorden
+248	in de rondes
+249	Uitgedeeld
+250	Einde van het potje
+252	Verdieping {0} · {1}
+253	+ {0} slokken
+254	Score
+255	De piramide is
+256	neergelegd
+257	Hij wordt omgedraaid van de basis naar de top, van links naar rechts. Wie dezelfde waarde heeft, of bluft, {0}.
+258	De 1e kaart omdraaien
+259	Wie is
+260	de Ziener?
+261	Alleen de top is nog over. Overleg, stem hardop en tik op de gekozen speler. Gelijk: opnieuw stemmen.
+262	Ziener ontmaskerd!
+263	Mis, het was {0}!
+264	✓ gespeeld
+265	✕ niet gespeeld
+266	{0} speelde {1} van zijn 3 kaarten zonder betrapt te worden, en kiest wie {2} {3}.
+267	Maar {0} speelde maar {1} {1|one:kaart|other:kaarten} van de 3, er waren er {3} nodig: {4} {5} {6}.
+268	De top omdraaien
+269	De top
+270	{0} om af te sluiten
+271	De stemming heeft al beslist: {0} {1} {2}.
+272	Samenvatting bekijken
+273	Laatste kaart · de top
+274	Kaart {0}/{1} · verdieping {2}
+275	De Ziener kende deze kaart. Let op wie er iemand aanwijst…
+276	Wie hem heeft, of bluft, {0}. De kleur telt niet.
+277	De missies
+278	Stemmen
+279	Volgende kaart
+280	Wie zegt te hebben
+281	{0}VS{1}
+282	, {0} zegt {1} te hebben.
+283	{0} {1}, of zeg je dat het bluf is?
+284	Ik {0}
+285	Leugenaar!
+286	kaart {0}
+287	Geen bluf!
+288	Bluf ontmaskerd!
+289	, laat {0} zien
+290	Welke van je kaarten is het? Tik op de positie.
+291	De piramide
+292	Kaart {0}/{1}
+293	Missie van {0}
+294	Missie {0}/{1}
+295	Onderweg bluf ontmaskerd
+296	Missie geslaagd!
+297	Missie mislukt
+298	{0} deelt {1} {2} uit: tik op een speler om hem er 1 te geven. Nog {3}.
+299	Alles is uitgedeeld.
+300	Opnieuw uitdelen
+301	De missie van {0}
+302	· +{0} XP
+303	Jouw kaarten
+304	De {0} van de piramide worden geteld op de telefoon van de host{1}.
+305	De {0} van de 4 rondes van je vrienden worden op hun telefoons geteld.
+306	Meeste punten
+307	{0} uitgedeeld
+308	{0} uitgedeeld
+309	In één keer op de top
+310	In één keer
+311	Gelukt
+312	Mislukt
+313	Deze keer niet gelukt.
+314	Goed gespeeld, {0} {1}.
+315	De Ziener:
+316	Terug naar de kamer
+317	De host kan een nieuw potje starten
+318	De kamer verlaten
+319	Nieuw online potje
+320	Piramide van {0} kaarten, {1} spelers{2}{3}.{4}
+321	Klassement (minste {0} eerst)
+322	De rondes
+323	Met {0} prestatiemedailles
+324	Niveaus 10, 20, 30…
+325	Door niveaus te stijgen
+326	Elk behaald niveau geeft je een object. De 3 dagelijkse uitdagingen ook, en de Platina-prestaties.
+327	Gedronken strafpunten (in één keer op de top = 3), alle potjes op deze telefoon
+328	Uitgedeelde strafpunten op deze telefoon
+329	Ontvangen punten in de alcoholvrije versie
+330	Speel een potje uit om in het klassement te verschijnen.
+331	{0} {0|one:potje|other:potjes}{2}
+332	📱 Deze telefoon
+333	De spelregels
+334	Iedereen op zijn telefoon
+335	De 4 rondes
+336	dan je 1e kaart?
+337	: tussen je eerste twee kaarten, of erbuiten?
+338	: schoppen, harten, ruiten of klaveren?
+339	Goed: je deelt 1 {0} uit. Fout: {1} 1 {2}. Gelijk, of een kaart precies op een grens, telt als fout.
+340	zijn waarde
+341	14 of 1
+342	Aas, naar keuze
+343	Het onthouden
+344	Je hebt 20 tot 45 seconden om je 4 kaarten te onthouden
+345	op volgorde
+346	. Daarna worden ze dichtgelegd.
+347	5 verdiepingen (15 kaarten) of 6 verdiepingen (21 kaarten), omgedraaid van de basis naar de top. Als er een kaart komt, {0} wie dezelfde waarde heeft, of bluft. De kleur telt niet.
+348	Verdieping 1
+349	Verdieping 2
+350	Verdieping 3 en hoger
+351	De aangewezen persoon {0} zonder discussie.
+352	Geen bluf
+353	Je laat de juiste kaart zien, op de juiste positie: de ander {0}.
+354	Bluf ontmaskerd
+355	Je hebt de kaart niet, of de positie klopt niet: jij {0}.
+356	Je 4 kaarten raden, ze op volgorde onthouden, en dan {0} als de piramide wordt omgedraaid, door de waarheid te zeggen of te bluffen.
+357	De live kamer
+358	In
+359	, kiest de host een modus: de kamer opent met een code van
+360	4 letters
+361	De anderen tikken op
+362	en voeren de code in. Ze verschijnen vanzelf in de lijst.
+363	De host stelt het potje in en start het als iedereen er is.
+364	In de rondes zet iedereen tegelijk in. Het gaat verder als iedereen klaar is.
+365	In de piramide draait de host de kaarten om. Tik op
+366	om iemand aan te wijzen: die antwoordt vanaf zijn telefoon.
+367	Er is een internetverbinding nodig. De host houdt het spel het hele potje open.
+368	Om zonder account te spelen. De host zet uit:
+369	, voert de namen in en geeft een code van
+370	6 letters
+371	. Iedereen speelt zijn 4 rondes op zijn eigen telefoon, daarna wordt de piramide gespeeld op die van de host, in het midden van de tafel.
+372	Modus Geheime missies
+373	Vanaf 3 spelers. Na het onthouden geeft elke telefoon een verborgen missie, bijvoorbeeld «Laat 2 bluffs slagen». Ze wordt tijdens de piramide gespeeld, en het spel controleert alles aan het eind.
+374	Missie geslaagd
+375	Je deelt {0} {1} uit
+376	{0} {1} {2}
+377	Modus De Ziener
+378	Vanaf 4 spelers. Een in het geheim gekozen speler ziet vooraf 3 kaarten van de piramide. Als er een komt, meldt het spel het: de Ziener moet iemand aanwijzen bij minstens {0} van de 3. De anderen mogen ook aanwijzen om te misleiden. Vóór de top stemt de tafel. In een live kamer is de stemming geheim en redt een gelijkspel de Ziener.
+379	Ziener ontmaskerd
+380	De Ziener {0} {1}
+381	Niet ontmaskerd
+382	De Ziener kiest wie {0} {1}
+383	Minder dan {0} kaarten gespeeld
+384	Tellen, zonder verbinding
+385	De {0} van de 4 rondes worden op ieders telefoon geteld, die van de piramide op die van de host.
+386	In een live kamer zijn de telefoons verbonden: iedereen zet in, wijst aan, antwoordt en stemt op zijn eigen scherm.
+387	+{0} XP{1}
+388	+150 XP + object
+389	voor niveau {0} · 🎁 een verzamelobject
+390	Ontmaskerde bluffs
+391	Betrapte leugenaars
+392	Ontvangen punten
+393	Slokken in één keer
+394	+{0} XP per ronde · +{1} per goed antwoord · +{2} per bewezen kaart · +{3} per geslaagde bluf · +{4} per potje
+395	goede antwoorden
+396	geslaagde bluffs
+397	Met je toegang kun je hier niet meedoen met een kamer.
+398	Deze telefoon kan geen verbinding maken met de kamer. Controleer je internetverbinding en probeer het opnieuw.
+399	Je toegang tot de pagina is gewijzigd.
+401	{0} is de kamer binnengekomen
+402	{0} {1} {2} zonder discussie.
+403	{0} {1} {2}: het was geen bluf.
+404	{0} {1} {2}: bluf ontmaskerd.
+405	Geen kamer gevonden met code {0}. Controleer de code, en of de host het spel open heeft.
+406	IN ÉÉN KEER
+407	{0} heeft jou gekozen!
+408	{0} gaf je {1}
+409	Proost!
+410	{0} en {1} anderen
+411	Wachten op {0}
+412	Doorgaan zonder te wachten
+413	vol
+414	bezig
+415	Kamer wordt gemaakt…
+416	Er zijn al {0} spelers. Je komt erin als er een plek vrijkomt.
+417	Je komt in de kamer zodra dit potje afgelopen is. Houd het spel open.
+418	We zoeken kamer {0}. Houd het spel open.
+419	Nog even geduld.
+420	Jij ·
+421	{0}niv. {1}
+422	Vanaf {0} spelers
+423	{0} verdiepingen
+424	Wachten · {0}/{1}
+425	Maximaal {0} spelers
+426	Doe je
+427	inzet
+428	Niemand
+429	De host ging door zonder te wachten.
+430	Je gaf 1 {0} aan {1}.
+431	Deze keer gaf je niets.
+432	Je kreeg 1 {0}.
+433	De volgende ronde begint als iedereen klaar is.
+434	Daarna onthoudt iedereen zijn 4 kaarten.
+435	genoteerd
+436	Je bent
+437	klaar
+438	De piramide wordt neergelegd als iedereen klaar is. Herhaal je 4 kaarten in je hoofd.
+439	Hij wordt omgedraaid van de basis naar de top. Heb je dezelfde waarde, of bluf je, dan wijs je iemand aan vanaf je telefoon.
+440	{0} draait de 1e kaart om
+441	Overleg en stem dan in het geheim op je telefoon. Bij gelijkspel wordt de Ziener niet ontmaskerd.
+442	Je stemde op {0}.
+443	Nu de stemmen tellen
+444	Stemmen: {0}
+445	{0} kiest
+446	Voor hem kiezen
+447	We draaien de top om
+448	{0} toont de samenvatting
+449	Je zegt te hebben
+450	Echt of als bluf. Wie {0} {1}?
+451	wijst jou aan
+452	{0} zegt {1} te hebben. {2} {3}, of zeg je dat het bluf is?
+453	Je wijst aan
+454	wijst {0} aan
+455	Je zegt {0} te hebben.
+456	{0} zegt {1} te hebben.
+457	{0} Antwoord komt zo.
+458	{0} antwoordt
+459	Deze aanval annuleren
+460	Laat zien
+461	: «Leugenaar!»
+462	Ze geloven je niet. Welke van je kaarten is het? Tik op de positie.
+463	{0} moet {1} laten zien.
+464	We gaan zo verder
+465	{0} zoekt zijn kaart
+466	Jouw missie
+467	Je deelt {0} {1} uit: tik op een speler om hem er 1 te geven. Nog {2}.
+468	{0} deelt {1} {2} uit.{3}
+469	{0} {1} {2}.
+470	{0} deelt uit
+471	Het vervolg komt eraan
+472	Naar het vervolg
+473	{0} uitgerust
+474	Voortgang gewist
+475	🔥 Dag {0}: +{1} XP
+476	en {0}
+477	🎯 Uitdaging gehaald: +{0} XP
+478	🎁 De 3 uitdagingen: {0} komt bij je verzameling!
+479	🎁 Alle 3 uitdagingen gehaald!
+481	Roze
+482	Cyaan
+483	Paars
+484	Groen
+485	Oranje
+488	Regenboog
+489	Legende
+490	De echte regels
+491	Iedereen kiest de lengte van zijn wagon, van 5 tot 10 kaarten.
+492	Een wagon van 5 kaarten voor iedereen. Perfect om snel achter elkaar te spelen.
+493	ONLINE
+494	Race
+495	Iedereen op zijn telefoon. Wie als eerste zijn wagon af heeft, wint.
+496	Iedereen tot het einde
+497	krijgt {0} punten
+498	Iedereen maakt zijn wagon af. De eerste wint, de laatste {0}.
+499	De 1e stopt alles
+500	Zodra iemand klaar is, is het voorbij. De anderen {0} hun resterende kaarten.
+501	BONUSKAARTEN
+502	De chaos
+503	Zoals Klassiek, met speciale kaarten: de vervloekte Schoppenvrouw, de Hartenkoning en een joker.
+504	ROOD OF ZWART
+505	Extra inzet
+506	Zoals Klassiek, maar je kunt ook inzetten op de kleur van de getrokken kaart.
+507	2 tot 8 telefoons
+508	{0} tot {1} kaarten
+509	{0} / fout
+510	Zwartrijder
+511	Passagier
+512	Reiziger
+513	Vaste perrongast
+514	Conducteur
+515	Wisselwachter
+516	Stationschef
+517	Machinist
+518	Monteur
+519	Meester van de wagon
+520	Koning van het spoor
+521	Legende van de Wagon
+522	Groen laken
+523	Pruim
+524	Fluweel
+525	Oceaan
+526	Mat zwart
+527	Gloeiende kolen
+529	Karamel
+531	Kobalt
+533	Casino
+535	Kers
+537	IJs
+539	Nachttrein
+540	Tropen
+541	Harten
+542	Stippen
+543	Middernacht
+544	Zebra
+545	achterkant «{0}»
+546	laken «{0}»
+547	achtergrond «{0}»
+548	avatarkleur «{0}»
+549	titel «{0}»
+550	Eerste reis
+551	Je eerste wagon doorkruisen
+552	10 wagons doorkruisen
+553	Abonnee
+554	50 wagons doorkruisen
+555	Een wagon doorkruisen zonder fout
+556	Perfectionist
+557	Grote reiziger
+558	Een wagon van 10 kaarten doorkruisen
+559	Legende van het spoor
+560	Een wagon van 10 kaarten zonder fouten
+561	Arendsoog
+562	100 goede antwoorden
+563	10 rondes spelen
+564	Ontspoord
+565	50 keer fout zitten
+566	Eerste op het station
+567	Een online race winnen
+568	Vervloekt
+569	De vervloekte kaart trekken (Schoppenvrouw)
+570	Jokerspeler
+571	10 jokers gebruiken
+572	20 kleuren goed raden in Rood of zwart
+573	Cadeau: {0}
+574	Prestatie ontgrendeld
+575	{0} · +{1} XP
+576	Achtergrond
+577	Avatar
+578	Titel
+579	Klaar
+580	voor niveau {0}{1}
+581	Mislukte pogingen
+582	Foutloze wagons
+583	Langste wagon
+584	Goed geraden kleuren
+585	Gewonnen races
+586	⚙ Instellingen
+587	+{0} XP per goed antwoord · +{1} per wagon · +{2} foutloos · +{3} per ronde · +{4} per gewonnen race · +{5} per prestatie
+588	{0} van {1} prestaties
+589	+{0} XP per ontgrendelde prestatie
+590	goede antwoorden
+591	wagons
+592	In het spel ben je altijd speler 1 met deze bijnaam, en jij verdient de XP.
+593	Speel BLACKOUT, de blackjack voor avonden met vrienden
+594	Blackjack met vrienden · zelfde account, zelfde vrienden
+595	{0} pt{1}
+596	Ik
+597	Zonder alcohol: je speelt met punten
+598	Met alcohol: je speelt met strafpunten
+599	Laken «{0}»: ontgrendeld op niveau {1}
+600	Laken «{0}» uitgerust
+601	Achtergrond «{0}»: ontgrendeld op niveau {1}
+602	Achtergrond «{0}» uitgerust
+603	Kleur «{0}»: ontgrendeld op niveau {1}
+604	Foto verwijderd
+605	Achterkant «{0}»: ontgrendeld op niveau {1}
+606	Achterkant «{0}» uitgerust
+607	Voeg minstens één speler toe
+608	Terug naar het begin
+609	Statistieken gereset
+613	Kleur + Hartenkoning
+614	Hartenkoning
+615	· Kleur goed!
+616	· Kleur goed: {0} om uit te delen
+617	· Kleur fout: +{0}
+618	{0} heeft de wagon doorkruist!
+619	Gelijk, door!
+620	Fout. {0} {1} {2}.
+621	Statistieken
+622	{0} kaarten
+623	5 tot 10 kaarten
+624	1 tot {0} spelers
+626	Avatars
+627	{0} / {1} objecten · niveau {2}
+628	{0}Niveau {1}
+629	Een cadeau bij elk niveau, tot niveau {0}
+630	Geen spelers
+631	Voeg de spelers van vanavond toe
+632	won met {0}
+633	dronk het meest, {0}
+634	Laatste ronde:
+635	Niv. {0} · {1}
+636	Instellingen
+637	Hoger of lager voor avonden met vrienden
+638	{0} · op deze telefoon
+639	Nog geen potjes
+640	Speel een ronde en je statistieken verschijnen hier.
+641	Strafpunten
+642	De voorzichtigsten
+643	De dorstigsten
+644	Laatste rondes
+645	Doorkruiste wagons
+646	Grootste fout ({0})
+647	De punten
+648	, de Aas helemaal onderaan
+649	, A (de Aas is het hoogst)
+650	door
+651	Met mate. Drink water tussen de wagons.
+652	Hoger of lager, kaart na kaart.
+653	Doorkruis je wagon met kaarten tot het einde door goed te raden. Elke fout stuurt je terug naar het begin… en dat kost je.
+654	Je kiest de lengte van je wagon:
+655	. De eerste ligt open, de rest is verborgen.
+656	Je zegt of de kaart die je gaat
+657	trekken
+658	zal zijn
+659	hoger
+660	lager
+661	dan de kaart van de wagon. Hij wordt erop gelegd.
+662	Goed: je gaat naar de volgende kaart van de wagon, en die wordt omgedraaid.
+663	Fout: {0} het gekozen aantal {1} en je begint opnieuw. De getrokken kaarten blijven liggen.
+664	Je beurt eindigt als je het einde bereikt. Dan is de volgende aan de beurt.
+665	Elke fout kost
+666	, in alle modi, en je begint opnieuw. Bij Rood of zwart wordt de kleurinzet apart betaald (nu:
+667	De modi
+668	: iedereen kiest de lengte van zijn wagon.
+669	Express
+670	: 5 kaarten voor iedereen.
+671	Online · Marathon
+672	: iedereen op zijn telefoon, tegelijk, hetzelfde aantal kaarten. Iedereen gaat tot het einde: de eerste wint, de laatste {0}.
+673	Online · Sprint
+674	: hetzelfde, maar zodra iemand klaar is, stopt de race. De anderen {0} 1 per kaart die ze nog hadden.
+675	Bonuskaarten
+676	: zoals Klassiek, met de vervloekte Schoppenvrouw, de Hartenkoning en één joker per wagon (details hieronder).
+677	: zoals Klassiek, en bij elke kaart kun je inzetten op de kleur van de getrokken kaart (♥♦ rood, ♠♣ zwart). Kleur goed: {0} {1} aan wie je wilt. Kleur fout: {2} er evenveel (1 tot 5). De inzet is vrij, je kunt ook zonder spelen.
+678	De bonuskaarten
+679	Alleen in de modus
+680	: als iemand de
+681	Schoppenvrouw
+682	trekt, {0} iedereen {1}.
+683	: wie hem trekt {0} {1} aan wie hij wil.
+684	: één per wagon. Maakt een fout ongedaan: geen {0}, en je blijft op je kaart in plaats van opnieuw te beginnen.
+685	De kaarten
+686	Volgorde: 2, 3 … 10, J, Q, K{0}. Gelijke kaart:
+687	. Je kunt dit wijzigen in de instellingen.
+688	De kleurinzet (Rood of zwart) is waard…
+689	Versie
+690	🍺 Alcohol
+691	Telefoon
+692	Trillen
+693	Ja
+694	Nee
+695	Als app gebruiken: in de browser, Delen en dan «Zet op beginscherm». Daarna werkt het zonder verbinding.
+696	Statistieken resetten {0}
+697	LE VAGON · uit dezelfde familie als BLACKOUT
+698	Iedereen {0} {1}
+699	{0} {1} aan wie je wilt
+700	Eén per wagon: maakt een fout ongedaan
+701	Extra: zet in op de kleur
+702	Vóór elke kaart, als je wilt. Kleur goed: {0}. Fout: {1}.
+703	Hoger of lager?
+704	dan de omgedraaide kaart
+705	Fout: {0}
+706	en terug naar het begin
+707	Trek je dezelfde waarde?
+708	Dat is fout
+709	{0} en opnieuw beginnen
+710	Door
+711	Je gaat door met de volgende kaart
+712	De Aas is…
+713	De hoogste
+714	Boven de Koning
+715	De laagste
+716	Onder de 2
+717	De kleurinzet is waard…
+718	Kleur goed: {0}
+719	· Fout: {0}
+720	Deze speler verwijderen
+721	In de volgorde waarin jullie spelen. Jij bent altijd speler 1.
+722	Dat ben jij · niveau {0}
+723	In de wagon stappen
+724	Het potje verlaten
+725	Het lopende potje wordt gestopt. Al verdiende statistieken blijven.
+726	Verder spelen
+727	Reset
+728	Alle statistieken {0} van deze telefoon worden gewist.
+729	LE VAGON is een feestspel. De versie met alcohol is alleen voor volwassenen.
+730	☁️ Voortgang teruggehaald van je account
+731	Je gaat uitloggen. Je voortgang blijft bewaard in je account: je krijgt hem terug als je weer inlogt. Deze telefoon begint met een nieuw profiel.
+732	Je huidige profiel, niveau en verzameling worden aan dit account gekoppeld.
+733	Je haalt de voortgang van je account terug. Is deze telefoon verder, dan blijft die van de telefoon.
+734	Heb je een BLACKOUT-account? Die werkt hier ook.
+735	Je voortgang is nu gekoppeld aan deze telefoon. Maak een account met je e-mail om hem op elke telefoon terug te vinden.
+736	Ik heb al een account
+737	Er bestaat al een account met dit e-mailadres (misschien je BLACKOUT-account): kies «Ik heb al een account».
+738	De server vraagt je e-mail te bevestigen: open de ontvangen link en kies dan «Ik heb al een account».
+739	Ingelogd! Welkom terug {0}: niveau {1} teruggehaald.
+740	Ingelogd! De voortgang van deze telefoon staat nu in je account.
+742	In een kamer van LE VAGON
+743	Op LE VAGON
+744	Speelt LE VAGON
+747	🚂 Uitnodiging voor LE VAGON
+748	🚂 Uitnodiging · kamer {0}
+749	🎲 Uitnodiging voor BLACKOUT · kamer {0}
+751	Gelijk met het podium
+752	Je mist {0} {1} voor het podium
+753	Je score wordt naar de server gestuurd…
+754	zonder een strafpunt te krijgen
+755	zonder een strafpunt te drinken
+756	Wagon van {0} kaarten
+757	Grootte van de wagon
+758	Meeste wagons doorkruist {0}
+759	jij bent aan de beurt
+760	Het klassement komt binnenkort
+761	Het is nog niet geactiveerd op de server. Je wagons tellen al mee: ze verschijnen zodra het opent.
+762	Controleer je internetverbinding.
+763	Doorkruis een wagon van {0} kaarten {1} om 1e te worden
+764	{0}!
+765	Verschijn in het klassement
+766	Maak je account zodat je wagons meetellen.
+767	Maken
+768	Je vrienden, je berichten en het klassement
+769	Om vrienden toe te voegen en te chatten heb je een account met je e-mail nodig. Heb je een BLACKOUT-account? Log daarmee in: je vindt je vrienden terug.
+770	wil je toevoegen
+771	Deel je code of voer die van een vriend in.
+772	🚂 Uitnodigen
+773	verzonden
+774	uitgedeeld
+775	Op BLACKOUT
+776	Jullie twee
+777	🚂 Uitnodiging voor de Wagon
+778	{0} in kamer {1}
+779	BLACKOUT openen · kamer {0}
+780	🎲 Uitnodiging voor BLACKOUT
+781	{0} in een kamer van BLACKOUT
+782	🚂 Uitnodigen in mijn kamer
+783	Voeg me toe op LE VAGON 🚂 Mijn vriendcode: {0} https://lecureurl-max.github.io/blackout/vagon/
+784	Gemeld vanuit LE VAGON
+785	Uitgenodigd ✓
+786	Met of zonder alcohol
+787	Hoe spelen we vanavond?
+788	Je kunt het altijd veranderen.
+789	Elke fout: strafpunten. Jij kiest hoeveel.
+790	Er worden strafpunten geteld. Wie de minste punten heeft, wint.
+791	{0} · ronde {1}
+792	Rustig
+793	Het wordt pittig
+794	Voor gekken
+795	Geef de telefoon door
+796	Kom op
+797	Expresswagon
+798	Jouw wagon
+799	Hoeveel kaarten?
+800	{0} · {1} kaarten
+801	{0} kaarten delen
+802	, {0} kaarten gestapeld
+803	{0} kaarten gestapeld
+804	Kaart {0} van de wagon{1}
+805	Delen…
+806	Wagon doorkruist!
+807	Kaart
+808	gebruikt
+809	🃏 Joker {0}
+810	Gelijk: {0}
+811	Stapel: {0} kaarten
+812	: {0} om uit te delen
+813	Kleur goed{0}!
+814	Kleur fout: +{0}
+815	Kleur goed
+816	Aan wie geef je {0}
+817	Aan wie deel je {0} uit
+818	gelijk aan de
+819	🃏 Mijn joker gebruiken · deze fout ongedaan maken
+820	Je trok de
+821	Na {0} {0|one:fout|other:fouten}
+822	In één keer, zonder fouten
+823	+{0} XP voor je profiel
+824	De race bekijken
+825	Volgende speler
+826	Totaal: {0}
+827	Hoger of lager dan de {0}?
+828	Fout:
+829	Inzetten op de kleur
+830	Geen inzet
+831	Rood
+832	Zwart
+833	Hoger dan de {0}
+834	dan de {0}
+835	Lager dan de {0}
+836	Ronde {0} afgelopen
+837	Ronde {0} · winnaar
+838	Ronde {0}
+839	Niemand heeft gedronken
+840	Ronde {0} · dronk het meest
+841	{0} {0|one:fout|other:fouten}
+842	Nieuw potje
+843	Terug naar het begin
+844	Schoppenvrouw! Iedereen {0} {1}.
+845	{0} {1} aan wie je wilt.
+846	{0} aan {1} om je heen.
+847	Joker!
+848	Fout ongedaan: geen strafpunten, je blijft op deze kaart.
+852	Kan de onlinemodus niet laden
+853	Geen verbinding. Controleer je internet.
+854	Kan geen verbinding maken. Probeer het zo opnieuw.
+855	De race is al begonnen. Wacht op de volgende.
+856	Het potje is vol (8 spelers).
+857	{0} doet mee aan het potje
+858	{0} heeft het potje verlaten
+859	De code heeft 4 letters
+860	Geen antwoord. Controleer de code en je internet.
+861	Kan niet meedoen
+862	Potje afgelopen: de host is weg
+863	Geen potje met code {0}
+864	Er zijn minstens 2 spelers nodig
+865	Doe mee aan mijn race op LE VAGON met code {0}
+866	Link gekopieerd
+867	Sprint
+868	Je vrienden openen LE VAGON, kiezen
+869	en voeren deze code in.
+870	Je zit in het potje. De host start zo de race.
+871	De code delen
+872	Wachten op minstens één andere speler…
+873	· ingesteld door de host
+874	Wachten op spelers
+875	De race starten
+876	Spelers · {0}/{1}
+877	Race{0}
+878	Kaarten in de wagon
+879	Wie als eerste het einde haalt, wint
+880	· elke fout =
+881	+ terug naar het begin.
+882	zodra iemand klaar is, is het voorbij. De anderen {0} 1 per resterende kaart.
+883	iedereen gaat tot het einde, de laatste {0}.
+884	Iedereen tegelijk
+885	Wagon van {0} kaarten · wie als eerste het einde haalt, wint
+886	Fout! +{0}
+887	jij
+888	kaart {0} van {1}
+889	De live wagons
+890	Race afgelopen
+891	Je hebt gewonnen!
+892	Race afgelopen · winnaar
+893	Je bent {0} geëindigd
+894	Race bezig
+895	Wachten op
+896	de anderen
+897	+{0} (resterende kaarten)
+898	+{0} punten (laatste)
+899	In één keer 🍺 (laatste)
+900	is weg
+901	{0}/{1} kaarten
+902	Revanche
+903	De host kan een revanche starten…
+904	De race verlaten
+905	Sprint · de 1e stopt alles
+906	Zodra iemand zijn wagon af heeft
+907	, stopt de race voor iedereen.
+908	De anderen {0}
+909	die ze nog hadden.
+910	Bijv.: je had nog 3 kaarten →
+911	+3 {0}
+912	Marathon · iedereen tot het einde
+913	Iedereen maakt zijn wagon af
+914	, ook na de eerste.
+915	Er komt een klassement: 1e, 2e, 3e…
+916	krijgt
+917	+{0} punten
+918	drinkt een
+919	slok in één keer
+920	De laatste {0}.
+921	De laatste die aankomt:
+922	in één keer 🍺
+923	Einde van de race
+924	Hier kan de verbinding geblokkeerd zijn. Open om online te spelen allemaal het spel op
+926	Voer zijn code van 4 letters in
+927	Heeft een vriend een kamer gemaakt?
+928	Of maak je eigen kamer: kies de modus
+929	Iedereen speelt op zijn telefoon · tot {0} spelers per kamer · je bijnaam: {1}
+930	De 1e die klaar is, stopt alles
+931	De race stopt voor iedereen zodra er een wagon doorkruist is.
+932	De anderen {0} hun resterende kaarten
+933	1 {0} per kaart. Bijv.: je had nog 3 kaarten → +3 {1}.
+934	Iedereen gaat tot het einde
+935	Ook na de eerste: er komt een klassement 1e, 2e, 3e…
+936	De laatste {0}
+937	Wie als eerste aankomt, wint de race.
+938	Eén code
+939	je vrienden komen in je kamer
+940	Iedereen tegelijk
+941	iedereen op zijn telefoon
+942	Het einde van de race
+943	Hoeveel kaarten in de wagon?
+944	Dezelfde wagon voor iedereen · {0}
+945	Jij + je vrienden
+946	2 tot {0} telefoons · je speelt als {1}
+947	Voer de code van 4 letters in die je van de host kreeg.
+948	Je speelt met de bijnaam
+949	Meedoen met het potje
+950	🎁 Alles ontgrendeld: niveau {0}!
+951	drinkt
+952	drinkt
+953	krijgt
+954	een slok in één keer
+955	5 punten
+956	de anderen laten drinken
+957	de anderen punten geven
+958	verloren
+959	drinkt in één keer
+960	Volgorde: 2, 3 … 10, J, Q, K, A (de Aas is het hoogst). Gelijke kaart:
+961	Volgorde: 2, 3 … 10, J, Q, K, de Aas helemaal onderaan. Gelijke kaart:
+962	Het andere spel van de avond
