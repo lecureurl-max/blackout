@@ -3661,7 +3661,7 @@ function otherGamesHTML(){
 const GF={frames:{},snap:{},KEYS:['blackout.profile.v1','blackout.wallet.v1','blackout.lang','blackout.univ','blackout.sober','blackout.warn']};
 const GF_SRC={pyr:'pyramide/index.html?embed=1',vag:'vagon/index.html?embed=1'};
 /* onglet de la barre commune -> onglet du jeu (les autres onglets sont ceux de BLACKOUT) */
-const GF_TABS={pyr:{setup:'setup',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',social:'social',rules:'rules',profile:'profile'}};
+const GF_TABS={pyr:{setup:'setup',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',social:'social',rank:'rank',rules:'rules',profile:'profile'}};
 S.game='bo';
 function gfSnap(){const o={};for(const k of GF.KEYS){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
 function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);const h=d.offsetHeight;d.remove();return h}
@@ -3716,7 +3716,7 @@ function gogame(g){
 /* la barre du bas, telle que l'affichent la Pyramide et le Vagon (cur = onglet du jeu, gb = pastilles du jeu) */
 function shellTabbar(g,cur,gb){
   const M=GF_TABS[g]||{},inv={};for(const k in M)inv[M[k]]=k;
-  const soc=window.BLKSOC||g==='vag';
+  const soc=!!window.BLKSOC;
   const t=[['setup','Jouer',ICON.play],['shop','Boutique',ICON.bag],['collection','Collection',ICON.stack],soc?['social','Social',ICON.users]:['rank','Classement',ICON.cup],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
   const on=inv[cur]||(cur==='rank'||cur==='stats'?'profile':'setup');
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>{const gt=M[k],b=gt?(gb?gb(gt):''):tbBadge(k);
