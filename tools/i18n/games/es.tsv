@@ -1,0 +1,939 @@
+0	Rojo o negro
+1	¿Rojo o negro?
+2	Mayor o menor
+3	¿Mayor o menor que tu 1.ª carta?
+4	Dentro o fuera
+5	¿Entre tus dos primeras cartas, o fuera?
+6	El palo
+7	¿Qué palo?
+8	GRAN PIRÁMIDE
+9	Las reglas básicas, pero nadie ve tus cartas.
+10	Las reglas de siempre, cada uno con sus cartas en su móvil.
+11	Misiones secretas
+12	Cada uno recibe un objetivo oculto que cumplir durante la pirámide.
+13	Cada móvil da una misión oculta que cumplir durante la pirámide. El juego lo comprueba todo al final.
+14	El Vidente
+15	Uno de vosotros conoce 3 cartas de antemano. ¡Desenmascaradlo!
+16	Un jugador conoce 3 cartas de la pirámide de antemano. La mesa vota para desenmascararlo antes de la cima.
+17	Dar los puntos
+18	da los puntos a alguien
+19	¿a quién da los puntos?
+20	Hacer beber
+21	hace beber a alguien
+22	¿a quién hace beber?
+23	Turista
+24	Cargador de piedras
+25	Escriba
+26	Arquitecto
+27	Sumo sacerdote
+28	Visir
+29	Faraón
+30	Leyenda de la Pirámide
+31	Partidas terminadas
+32	Adivino
+33	Respuestas correctas en las rondas
+34	Sin fallos
+35	Partidas con 4 de 4
+36	Honesto
+37	Cartas demostradas
+38	Farolero
+39	Faroles que pasaron sin ser cuestionados
+40	Detector de mentiras
+41	Mentirosos desenmascarados
+42	¡De un trago!
+43	De un trago en la cima
+44	Objetos de colección
+45	Nivel del perfil
+46	Gran pirámide
+47	Terminar una partida de 6 pisos
+48	Rey de la cima
+49	Colar un farol en la carta de la cima
+50	Jugar una partida con 9 jugadores
+51	Color
+52	Tener 4 cartas del mismo palo
+53	Nivel {0} alcanzado
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Termina una partida
+57	Termina 2 partidas
+58	Acierta 4 respuestas
+59	Acierta 8 respuestas
+60	Reparte 5 castigos
+61	Cuela un farol
+62	Desenmascara a un mentiroso
+63	Demuestra que tienes la carta
+64	Haz 4 de 4 en las rondas
+65	Objeto
+66	Objeto recogido ✓
+67	Un objeto de colección de regalo al recoger los 3
+68	un {0}
+69	{0}.º
+70	Cuela 2 faroles
+71	Di que tienes la carta sin tenerla, y que nadie te lo discuta.
+72	Haz beber a 3 jugadores distintos
+73	Da puntos a 3 jugadores distintos
+74	Verdad o farol, da igual, mientras no te desenmascaren.
+75	Desenmascara a 1 mentiroso
+76	Responde «¡Mientes!» a alguien que de verdad va de farol.
+77	Demuestra 1 carta
+78	Te dicen «¡Mientes!», y enseñas la carta correcta.
+79	Haz beber 3 veces a la misma persona
+80	Da puntos 3 veces a la misma persona
+81	Elige tu objetivo, pero sé discreto.
+82	Haz beber en 3 pisos distintos
+83	Da puntos en 3 pisos distintos
+84	Una vez por piso basta.
+85	Señala a alguien 3 veces sin que te desenmascaren
+86	Un solo farol desenmascarado y la misión está perdida.
+87	Di «¡Mientes!» 2 veces
+88	Tengas razón o no.
+89	Haz beber en 2 cartas seguidas
+90	Da puntos en 2 cartas seguidas
+91	Dos cartas consecutivas en la pirámide.
+92	Haz beber 4 veces
+93	Da puntos 4 veces
+94	A quien quieras, en las cartas que quieras.
+95	Empate, pierdes.
+96	Justo en un límite, pierdes.
+97	Puede que tu partida siga abierta
+98	Reanudar
+99	Sin conexión
+100	Sala en directo
+101	Sin cuenta. La pirámide se juega en tu móvil.
+102	Todo se juega en cada móvil, conectados por internet.
+103	De {0} a {1} jugadores
+104	Hasta {0} jugadores por sala · tu apodo: {1}
+105	Partida con código, sin cuenta · hasta {0} jugadores
+106	Unirse a una partida
+107	¿Un amigo ha creado una partida?
+108	Introduce su código
+109	O crea tu partida: elige tu modo
+110	5 pisos, 15 cartas. Adivina tus cartas, memorízalas y luego tira de farol.
+111	Más larga
+112	6 pisos, 21 cartas. Más cartas, más faroles, {0} en la cima.
+113	De 2 a 7 jugadores
+114	Versión sin alcohol: se juega a puntos.
+115	El abuso del alcohol es perjudicial para la salud, bebe con moderación.
+116	Volver a BLACKOUT y a los otros juegos
+117	La pirámide de las fiestas con amigos
+118	Eres el jugador 1, con el apodo de tu perfil. Añade hasta {0} amigos: el orden de la lista es el orden de juego alrededor de la mesa.
+119	Pirámide
+120	5 pisos
+121	6 pisos
+122	{0} por carta
+123	Va subiendo
+124	Siempre 1
+125	El As
+126	Alto
+127	Bajo
+128	Para memorizar
+129	{0} s
+130	De abajo arriba: {0} {1}
+131	1 {0} por carta
+132	{0}, luego
+133	en la cima.
+134	Sala en directo: toca
+135	, y apareces en la lista del anfitrión.
+136	Un código de 4 letras es una sala en directo, y este móvil no puede conectarse. Revisa tu conexión a internet, o pide una partida sin conexión (código de 6 letras).
+137	4 letras para una sala en directo, 6 letras para una partida sin conexión.
+138	Este código no funciona. Revisa las letras.
+139	🥤 sin alcohol
+140	🍺 con alcohol
+141	Tu número · mira la lista en el móvil del anfitrión
+142	· {0} · {1} jugadores · {2} pisos · As {3} · {4} s para memorizar
+143	Se juega a puntos: fallas +1 punto, aciertas y das 1 punto. Gana quien tenga menos puntos.
+144	Se juega con castigos: fallas y bebes, aciertas y repartes.
+145	¿Borrar tu progreso?
+146	Se borrarán tu nivel, tus estadísticas, tus logros, tu colección y la clasificación de este móvil. No se puede deshacer.
+147	Borrarlo todo
+148	Reiniciar
+149	Borra tu progreso en este móvil.
+150	Aviso sobre el alcohol
+151	Volver a verlo en el próximo inicio.
+152	Volver a ver
+153	Desierto
+154	Máximo {0} jugadores con {1} pisos: los últimos de la lista no jugarán.
+155	{0} pisos · {1} cartas
+156	Ver las reglas
+157	Este modo necesita al menos {0} jugadores. Toca «Modificar» para añadir.
+158	Crear · {0} jugadores
+159	Código de la partida
+160	Tu apodo: {0}
+161	Tu banner aparece arriba en tu perfil.
+162	La Pirámide es un juego de fiesta. La versión con alcohol es solo para mayores de edad.
+163	El juego de fiesta: se bebe y se reparten castigos, de un trago en la cima. Solo para adultos, con moderación.
+164	La Pirámide a puntos, para todos: gana quien tenga menos puntos.
+165	Tu colección está completa
+166	¿Parar?
+167	El móvil del anfitrión ya no responde…
+168	Tú · número 1
+169	Número {0}
+170	una misión secreta
+171	si eres el Vidente o no
+172	: tras memorizar, cada móvil muestra {0}. Miradlo cada uno por su lado.
+173	+1 por piso
+174	Para unirse
+175	Cada uno abre la Pirámide, va a
+176	, toca
+177	, introduce el código y elige su número. Cada uno juega sus 4 rondas en su móvil, y luego la pirámide se juega en el tuyo.
+178	As {0}
+179	♥ Rojo
+180	corazones o diamantes
+181	♠ Negro
+182	picas o tréboles
+183	mayor que {0}
+184	menor que {0}
+185	entre {0} y {1}
+186	fuera de {0} – {1}
+188	Memorizar las cartas
+189	Turno de {0}
+190	{0} Acierto: repartes 1 {1}. Fallo: {2} 1 {3}.
+191	¡Bien visto!
+192	¡Fallaste!
+193	Repartes 1 {0}.
+194	{0} 1 {1}.
+195	Da 1 {0} a
+196	A nadie, seguimos
+197	Ronda {0}/4
+198	Jugad en el orden de la mesa: todos hacen la ronda 1, luego la 2, y así sucesivamente.
+199	Mi misión secreta
+200	Mi rol secreto
+201	Estoy listo
+202	Colocar la pirámide
+203	Memorización
+204	boca abajo
+205	Memorizad vuestras
+206	Memoriza tus
+207	4 cartas
+208	Te queda un secreto por descubrir antes de la pirámide.
+209	Espera a que todos hayan girado sus cartas y deja tu móvil en el centro de la mesa.
+210	¿Las tienes memorizadas en orden? Vamos a la pirámide.
+211	En orden: si te dicen «¡Mientes!», tendrás que enseñar la carta correcta.
+212	Memorizado
+213	Memorizado
+214	+15 s
+215	Tu misión secreta
+216	Solo cuenta la pirámide. Cumplida: repartes {0} {1}. Fallida: {2} {3} {4}.
+217	Piso {0}
+218	Tu rol secreto
+219	Eres el Vidente
+220	Estas 3 cartas saldrán en la pirámide. Señala a alguien en
+221	al menos {0}
+222	de ellas, de verdad o de farol, sin que te pillen.
+223	Si la mesa te desenmascara, {0} para ti. Si no, eliges quién lo {1}.
+224	el móvil del anfitrión
+225	No eres el Vidente
+226	Alguien en la mesa conoce 3 cartas de la pirámide. Cuando salga una, {0} lo avisa: fíjate en quién señala en ese momento.
+227	Haz como que lees unos segundos, para no ayudar a la mesa.
+228	tu rol
+229	mi rol
+230	Secreto
+231	Está
+232	memorizado
+233	Solo
+234	para ti
+235	Espera a que todos hayan visto su secreto y deja tu móvil en el centro de la mesa. No podrás volver a verlo.
+236	Podrás volver a verlo en tu móvil durante la pirámide.
+237	Tapa tu pantalla a los demás y toca el botón para ver {0}.
+238	Ocultar
+239	Volver a ver {0}
+240	Ver {0}
+241	La pirámide se juega
+242	en el móvil del anfitrión
+243	Deja tu móvil: la pirámide se gira en el del anfitrión, en el centro de la mesa.
+244	Si te dicen «¡Mientes!»
+245	Enseña tu carta en el móvil del anfitrión
+246	En su móvil, toca la posición de tu carta: 1.ª, 2.ª, 3.ª o 4.ª. La cima vale {0}.
+247	Aciertos
+248	en las rondas
+249	Repartidos
+250	Fin de la partida
+252	Piso {0} · {1}
+253	+ {0} tragos
+254	Puntuación
+255	La pirámide está
+256	colocada
+257	Se gira de la base a la cima, de izquierda a derecha. Quien tenga el mismo valor, o vaya de farol, {0}.
+258	Girar la 1.ª carta
+259	¿Quién es
+260	el Vidente?
+261	Solo queda la cima. Hablad, votad en voz alta y tocad al jugador elegido. Empate: se vuelve a votar.
+262	¡Vidente desenmascarado!
+263	¡Fallo, era {0}!
+264	✓ jugada
+265	✕ no jugada
+266	{0} jugó {1} de sus 3 cartas sin que lo pillaran, y elige quién {2} {3}.
+267	Pero {0} solo jugó {1} carta{2} de 3, hacían falta {3}: {4} {5} {6}.
+268	Girar la cima
+269	La cima
+270	{0} para terminar
+271	La votación ya ha decidido: {0} {1} {2}.
+272	Ver el resumen
+273	Última carta · la cima
+274	Carta {0}/{1} · piso {2}
+275	El Vidente conocía esta carta. Fijaos en quién señala…
+276	Quien la tenga, o vaya de farol, {0}. El palo no cuenta.
+277	Las misiones
+278	Votar
+279	Carta siguiente
+280	¿Quién dice tener
+281	{0}VS{1}
+282	, {0} dice tener {1}.
+283	¿{0} {1}, o dices que es un farol?
+284	Yo {0}
+285	¡Mientes!
+286	carta {0}
+287	¡No es farol!
+288	¡Farol desenmascarado!
+289	, enseña {0}
+290	¿Cuál de tus cartas es? Toca su posición.
+291	La pirámide
+292	Carta {0}/{1}
+293	Misión de {0}
+294	Misión {0}/{1}
+295	Farol desenmascarado por el camino
+296	¡Misión cumplida!
+297	Misión fallida
+298	{0} reparte {1} {2}: toca a un jugador para darle 1. Quedan {3}.
+299	Todo está repartido.
+300	Volver a repartir
+301	La misión de {0}
+302	· +{0} XP
+303	Tus cartas
+304	Los {0} de la pirámide se cuentan en el móvil del anfitrión{1}.
+305	Los {0} de las 4 rondas de tus amigos se cuentan en sus móviles.
+306	Más puntos
+307	{0} repartido
+308	{0} repartidos
+309	De un trago en la cima
+310	De un trago
+311	Cumplida
+312	Fallida
+313	No ha habido suerte esta vez.
+314	Bien jugado, es {0} quien {1}.
+315	El Vidente:
+316	Volver a la sala
+317	El anfitrión puede empezar otra partida
+318	Salir de la sala
+319	Nueva partida en línea
+320	Pirámide de {0} cartas, {1} jugadores{2}{3}.{4}
+321	Clasificación (menos {0} primero)
+322	Las rondas
+323	Con {0} medallas de logros
+324	Niveles 10, 20, 30…
+325	Subiendo de nivel
+326	Cada nivel que ganas te regala un objeto. Los 3 retos del día también, y los logros Platino.
+327	Castigos bebidos (de un trago en la cima = 3), todas las partidas en este móvil
+328	Castigos repartidos en este móvil
+329	Puntos recibidos en la versión sin alcohol
+330	Termina una partida para aparecer en la clasificación.
+331	{0} partida{1}{2}
+332	📱 Este móvil
+333	Las reglas del juego
+334	Cada uno en su móvil
+335	Las 4 rondas
+336	que tu 1.ª carta?
+337	: ¿entre tus dos primeras cartas, o fuera?
+338	: ¿picas, corazones, diamantes o tréboles?
+339	Acierto: repartes 1 {0}. Fallo: {1} 1 {2}. Un empate, o una carta justo en un límite, cuenta como fallo.
+340	su valor
+341	14 o 1
+342	As, a elegir
+343	La memorización
+344	Tienes de 20 a 45 segundos para memorizar tus 4 cartas
+345	en orden
+346	. Después se giran boca abajo.
+347	5 pisos (15 cartas) o 6 pisos (21 cartas), girados de la base a la cima. Cuando sale una carta, quien tenga el mismo valor, o vaya de farol, {0}. El palo no cuenta.
+348	Piso 1
+349	Piso 2
+350	Piso 3 y más
+351	La persona señalada {0} sin discutir.
+352	No es farol
+353	Enseñas la carta correcta, en la posición correcta: es ella quien {0}.
+354	Farol desenmascarado
+355	No tienes la carta, o te equivocas de posición: eres tú quien {0}.
+356	Adivinar tus 4 cartas, memorizarlas en orden y luego {0} cuando se gira la pirámide, diciendo la verdad o tirando de farol.
+357	La sala en directo
+358	En
+359	, el anfitrión elige un modo: la sala se abre con un código de
+360	4 letras
+361	Los demás tocan
+362	e introducen el código. Aparecen solos en la lista.
+363	El anfitrión configura la partida y la empieza cuando están todos.
+364	En las rondas, todos apuestan a la vez. Se sigue cuando todos han terminado.
+365	En la pirámide, el anfitrión gira las cartas. Toca
+366	para señalar a alguien: responde desde su móvil.
+367	Hace falta conexión a internet. El anfitrión mantiene el juego abierto durante toda la partida.
+368	Para jugar sin cuenta. El anfitrión desactiva
+369	, introduce los nombres y da un código de
+370	6 letras
+371	. Cada uno juega sus 4 rondas en su móvil, y luego la pirámide se juega en el del anfitrión, en el centro de la mesa.
+372	Modo Misiones secretas
+373	Desde 3 jugadores. Tras memorizar, cada móvil da una misión oculta, por ejemplo «Cuela 2 faroles». Se juega durante la pirámide, y el juego lo comprueba todo al final.
+374	Misión cumplida
+375	Repartes {0} {1}
+376	{0} {1} {2}
+377	Modo El Vidente
+378	Desde 4 jugadores. Un jugador elegido en secreto ve 3 cartas de la pirámide de antemano. Cuando sale una, el juego lo avisa: el Vidente debe señalar a alguien en al menos {0} de las 3. Los demás también pueden señalar para despistar. Antes de la cima, la mesa vota. En una sala en directo, el voto es secreto y un empate salva al Vidente.
+379	Vidente desenmascarado
+380	El Vidente {0} {1}
+381	No desenmascarado
+382	El Vidente elige quién {0} {1}
+383	Menos de {0} cartas jugadas
+384	La cuenta, sin conexión
+385	Los {0} de las 4 rondas se cuentan en el móvil de cada uno, los de la pirámide en el del anfitrión.
+386	En una sala en directo, los móviles están conectados: cada uno apuesta, señala, responde y vota en su pantalla.
+387	+{0} XP{1}
+388	+150 XP + objeto
+389	para el nivel {0} · 🎁 un objeto de colección
+390	Faroles desenmascarados
+391	Mentirosos pillados
+392	Puntos recibidos
+393	Tragos de golpe
+394	+{0} XP por ronda · +{1} por acierto · +{2} por carta demostrada · +{3} por farol colado · +{4} por partida
+395	aciertos
+396	faroles colados
+397	Tu acceso no permite unirse a una sala aquí.
+398	Este móvil no puede conectarse a la sala. Revisa tu conexión a internet e inténtalo de nuevo.
+399	Tu acceso a la página ha cambiado.
+401	{0} se ha unido a la sala
+402	{0} {1} {2} sin discutir.
+403	{0} {1} {2}: no era un farol.
+404	{0} {1} {2}: farol desenmascarado.
+405	No se ha encontrado ninguna sala con el código {0}. Revisa el código, y que el anfitrión tenga el juego abierto.
+406	DE UN TRAGO
+407	¡{0} te ha elegido!
+408	{0} te ha dado {1}
+409	¡Salud!
+410	{0} y {1} más
+411	Esperando a {0}
+412	Seguir sin esperar
+413	llena
+414	en curso
+415	Creando la sala…
+416	Ya hay {0} jugadores. Entrarás si queda un sitio libre.
+417	Entrarás en la sala en cuanto termine esta partida. Mantén el juego abierto.
+418	Buscando la sala {0}. Mantén el juego abierto.
+419	Un momento más.
+420	Tú ·
+421	{0}niv. {1}
+422	Desde {0} jugadores
+423	{0} pisos
+424	En espera · {0}/{1}
+425	Máximo {0} jugadores
+426	Haz tu
+427	apuesta
+428	Nadie
+429	El anfitrión siguió sin esperar.
+430	Diste 1 {0} a {1}.
+431	Esta vez no diste nada.
+432	Recibiste 1 {0}.
+433	La siguiente ronda empieza cuando todos hayan terminado.
+434	Después, cada uno memoriza sus 4 cartas.
+435	anotado
+436	Estás
+437	listo
+438	La pirámide se coloca cuando todos hayan terminado. Repite tus 4 cartas en la cabeza.
+439	Se gira de la base a la cima. Si tienes el mismo valor, o vas de farol, señalas a alguien desde tu móvil.
+440	{0} gira la 1.ª carta
+441	Hablad y luego votad en secreto en vuestro móvil. En caso de empate, el Vidente no queda desenmascarado.
+442	Has votado a {0}.
+443	Contar los votos ahora
+444	Votos: {0}
+445	{0} elige
+446	Elegir por él
+447	Vamos a girar la cima
+448	{0} muestra el resumen
+449	Dices tener
+450	De verdad o de farol. ¿Quién {0} {1}?
+451	te señala
+452	{0} dice tener {1}. ¿{2} {3}, o dices que es un farol?
+453	Señalas a
+454	señala a {0}
+455	Dices tener {0}.
+456	{0} dice tener {1}.
+457	{0} Respuesta en un momento.
+458	{0} responde
+459	Cancelar este ataque
+460	Enseña
+461	: «¡Mientes!»
+462	No te creen. ¿Cuál de tus cartas es? Toca su posición.
+463	{0} tiene que enseñar {1}.
+464	Seguimos en un momento
+465	{0} busca su carta
+466	Tu misión
+467	Repartes {0} {1}: toca a un jugador para darle 1. Quedan {2}.
+468	{0} reparte {1} {2}.{3}
+469	{0} {1} {2}.
+470	{0} reparte
+471	Ya viene lo siguiente
+472	Pasar a lo siguiente
+473	{0} equipado
+474	Progreso borrado
+475	🔥 Día {0}: +{1} XP
+476	y {0}
+477	🎯 Reto conseguido: +{0} XP
+478	🎁 Los 3 retos: ¡{0} se une a tu colección!
+479	🎁 ¡Los 3 retos conseguidos!
+481	Rosa
+482	Cian
+483	Violeta
+484	Verde
+485	Naranja
+488	Arcoíris
+489	Leyenda
+490	Las reglas de verdad
+491	Cada uno elige la longitud de su vagón, de 5 a 10 cartas.
+492	Un vagón de 5 cartas para todos. Perfecto para encadenar.
+493	EN LÍNEA
+494	Carrera
+495	Cada uno en su móvil. Gana el primero que termina su vagón.
+496	Todos hasta el final
+497	recibe {0} puntos
+498	Cada uno termina su vagón. Gana el primero, el último {0}.
+499	El 1.º lo para todo
+500	En cuanto alguien termina, se acabó. Los demás {0} sus cartas restantes.
+501	CARTAS BONUS
+502	El caos
+503	Como el Clásico, con cartas especiales: la Dama de picas maldita, el Rey de corazones y un comodín.
+504	ROJO O NEGRO
+505	Apuesta extra
+506	Como el Clásico, pero también puedes apostar por el color de la carta robada.
+507	De 2 a 8 móviles
+508	De {0} a {1} cartas
+509	{0} / fallo
+510	Sin billete
+511	Pasajero
+512	Viajero
+513	Habitual del andén
+514	Revisor
+515	Guardagujas
+516	Jefe de estación
+517	Maquinista
+518	Mecánico
+519	Maestro del vagón
+520	Rey del raíl
+521	Leyenda del Vagón
+522	Tapete verde
+523	Ciruela
+524	Terciopelo
+525	Océano
+526	Negro mate
+527	Brasas
+529	Caramelo
+531	Cobalto
+533	Casino
+535	Cereza
+537	Hielo
+539	Tren nocturno
+540	Trópicos
+541	Corazones
+542	Lunares
+543	Medianoche
+544	Cebra
+545	reverso «{0}»
+546	tapete «{0}»
+547	fondo «{0}»
+548	color de avatar «{0}»
+549	título «{0}»
+550	Primer viaje
+551	Cruzar tu primer vagón
+552	Cruzar 10 vagones
+553	Abonado
+554	Cruzar 50 vagones
+555	Cruzar un vagón sin equivocarte
+556	Perfeccionista
+557	Gran viajero
+558	Cruzar un vagón de 10 cartas
+559	Leyenda del raíl
+560	Un vagón de 10 cartas sin fallos
+561	Ojo de lince
+562	100 aciertos
+563	Jugar 10 rondas
+564	Descarrilado
+565	Equivocarte 50 veces
+566	Primero en la estación
+567	Ganar una carrera en línea
+568	Maldito
+569	Robar la carta maldita (Dama de picas)
+570	Jugador de comodín
+571	Usar 10 comodines
+572	Acertar 20 colores en Rojo o negro
+573	Regalo: {0}
+574	Logro desbloqueado
+575	{0} · +{1} XP
+576	Fondo
+577	Avatar
+578	Título
+579	Hecho
+580	para el nivel {0}{1}
+581	Intentos fallidos
+582	Vagones sin fallos
+583	Vagón más largo
+584	Colores acertados
+585	Carreras ganadas
+586	⚙ Ajustes
+587	+{0} XP por acierto · +{1} por vagón · +{2} sin fallos · +{3} por ronda · +{4} por carrera ganada · +{5} por logro
+588	{0} logros de {1}
+589	+{0} XP por cada logro desbloqueado
+590	aciertos
+591	vagones
+592	En partida, siempre eres el jugador 1 con este apodo, y eres tú quien gana la XP.
+593	Jugar a BLACKOUT, el blackjack de las fiestas con amigos
+594	El blackjack con amigos · misma cuenta, mismos amigos
+595	{0} pt{1}
+596	Yo
+597	Sin alcohol: se juega a puntos
+598	Con alcohol: se juega con castigos
+599	Tapete «{0}»: se desbloquea en el nivel {1}
+600	Tapete «{0}» equipado
+601	Fondo «{0}»: se desbloquea en el nivel {1}
+602	Fondo «{0}» equipado
+603	Color «{0}»: se desbloquea en el nivel {1}
+604	Foto eliminada
+605	Reverso «{0}»: se desbloquea en el nivel {1}
+606	Reverso «{0}» equipado
+607	Añade al menos un jugador
+608	Volver al principio
+609	Estadísticas reiniciadas
+613	Color + Rey de corazones
+614	Rey de corazones
+615	· ¡Color acertado!
+616	· Color acertado: {0} para repartir
+617	· Color fallado: +{0}
+618	¡{0} ha cruzado el vagón!
+619	¡Empate, pasa!
+620	Fallo. {0} {1} {2}.
+621	Estadísticas
+622	{0} cartas
+623	De 5 a 10 cartas
+624	De 1 a {0} jugadores
+626	Avatares
+627	{0} / {1} objetos · nivel {2}
+628	{0}Nivel {1}
+629	Un regalo en cada nivel, hasta el nivel {0}
+630	Ningún jugador
+631	Añade a los jugadores de la noche
+632	ganó con {0}
+633	bebió más, {0}
+634	Última ronda:
+635	Niv. {0} · {1}
+636	Ajustes
+637	El mayor o menor de las fiestas con amigos
+638	{0} · en este móvil
+639	Aún no hay partidas
+640	Juega una ronda y tus estadísticas aparecerán aquí.
+641	Puntos de castigo
+642	Los más prudentes
+643	Los más sedientos
+644	Últimas rondas
+645	Vagones cruzados
+646	Mayor fallo ({0})
+647	Los puntos
+648	, el As abajo del todo
+649	, A (el As es la más alta)
+650	pasa
+651	Con moderación. Bebed agua entre vagones.
+652	Mayor o menor, carta tras carta.
+653	Cruza tu vagón de cartas hasta el final acertando. Cada error te devuelve al principio… y se paga.
+654	Eliges la longitud de tu vagón:
+655	. La primera está boca arriba, las demás ocultas.
+656	Dices si la carta que vas a
+657	robar
+658	será
+659	mayor
+660	menor
+661	que la carta del vagón. Se coloca encima.
+662	Acierto: pasas a la siguiente carta del vagón, y se gira.
+663	Fallo: {0} el número de {1} elegido y vuelves a empezar. Las cartas robadas se quedan puestas.
+664	Tu turno termina cuando llegas al final. Luego le toca al siguiente.
+665	Cada fallo cuesta
+666	, en todos los modos, y se vuelve a empezar. En Rojo o negro, la apuesta de color se paga aparte (ahora mismo:
+667	Los modos
+668	: cada uno elige la longitud de su vagón.
+669	Exprés
+670	: 5 cartas para todos.
+671	En línea · Maratón
+672	: cada uno en su móvil, a la vez, el mismo número de cartas. Todos van hasta el final: gana el primero, el último {0}.
+673	En línea · Sprint
+674	: igual, pero en cuanto alguien termina, la carrera se acaba. Los demás {0} 1 por cada carta que les quedaba.
+675	Cartas bonus
+676	: como el Clásico, con la Dama de picas maldita, el Rey de corazones y un comodín por vagón (detalles justo debajo).
+677	: como el Clásico, y en cada carta puedes apostar por el color de la carta robada (♥♦ rojo, ♠♣ negro). Color acertado: {0} {1} a quien quieras. Color fallado: {2} otros tantos (de 1 a 5). La apuesta es libre, puedes jugar sin ella.
+678	Las cartas bonus
+679	Solo en el modo
+680	: si alguien roba la
+681	Dama de picas
+682	, todos {0} {1}.
+683	: quien lo roba {0} {1} a quien quiera.
+684	: uno por vagón. Anula un fallo: sin {0}, y te quedas en tu carta en vez de volver a empezar.
+685	Las cartas
+686	Orden: 2, 3 … 10, J, Q, K{0}. Carta igual:
+687	. Puedes cambiarlo en los ajustes.
+688	La apuesta de color (Rojo o negro) vale…
+689	Versión
+690	🍺 Alcohol
+691	Móvil
+692	Vibración
+693	Sí
+694	No
+695	Para tenerla como una app: en el navegador, Compartir y luego «Añadir a pantalla de inicio». Después funciona sin conexión.
+696	Reiniciar las estadísticas {0}
+697	LE VAGON · de la misma familia que BLACKOUT
+698	Todos {0} {1}
+699	{0} {1} a quien quieras
+700	Uno por vagón: anula un fallo
+701	Además: apuesta por el color
+702	Antes de cada carta, si quieres. Color acertado: {0}. Fallado: {1}.
+703	¿Mayor o menor?
+704	que la carta girada
+705	Fallo: {0}
+706	y vuelta al principio
+707	¿Robas el mismo valor?
+708	Es fallo
+709	{0} y vuelves a empezar
+710	Pasa
+711	Sigues con la carta siguiente
+712	El As vale…
+713	La más alta
+714	Por encima del Rey
+715	La más baja
+716	Por debajo del 2
+717	La apuesta de color vale…
+718	Color acertado: {0}
+719	· Fallado: {0}
+720	Quitar a este jugador
+721	En el orden en que vais a jugar. Siempre eres el jugador 1.
+722	Eres tú · nivel {0}
+723	Subir al vagón
+724	Salir de la partida
+725	La partida en curso se detendrá. Las estadísticas ya ganadas se quedan.
+726	Seguir jugando
+727	Reinicio
+728	Se borrarán todas las estadísticas {0} de este móvil.
+729	LE VAGON es un juego de fiesta. La versión con alcohol es solo para mayores de edad.
+730	☁️ Progreso recuperado de tu cuenta
+731	Vas a cerrar sesión. Tu progreso sigue guardado en tu cuenta: lo recuperarás al volver a iniciar sesión. Este móvil empezará con un perfil nuevo.
+732	Tu perfil, tu nivel y tu colección actuales se vincularán a esta cuenta.
+733	Recuperas el progreso de tu cuenta. Si este móvil va más avanzado, se conserva el suyo.
+734	¿Tienes una cuenta de BLACKOUT? También funciona aquí.
+735	De momento, tu progreso está ligado a este móvil. Crea una cuenta con tu e-mail para recuperarlo en cualquier móvil.
+736	Ya tengo una cuenta
+737	Ya existe una cuenta con este e-mail (quizá tu cuenta de BLACKOUT): elige «Ya tengo una cuenta».
+738	El servidor pide confirmar tu e-mail: abre el enlace recibido y luego elige «Ya tengo una cuenta».
+739	¡Conectado! Bienvenido de nuevo, {0}: nivel {1} recuperado.
+740	¡Conectado! El progreso de este móvil ya está en tu cuenta.
+742	En una sala de LE VAGON
+743	En LE VAGON
+744	Jugando a LE VAGON
+747	🚂 Invitación a LE VAGON
+748	🚂 Invitación · sala {0}
+749	🎲 Invitación a BLACKOUT · sala {0}
+751	Empatado con el podio
+752	Te faltan {0} {1} para el podio
+753	Tu puntuación se está enviando al servidor…
+754	sin recibir un castigo
+755	sin beber un castigo
+756	Vagón de {0} cartas
+757	Tamaño del vagón
+758	Más vagones cruzados {0}
+759	te toca
+760	La clasificación llegará pronto
+761	Aún no está activada en el servidor. Tus vagones ya se cuentan: aparecerán en cuanto se abra.
+762	Revisa tu conexión a internet.
+763	Cruza un vagón de {0} cartas {1} para quedar 1.º
+764	{0}!
+765	Aparece en la clasificación
+766	Crea tu cuenta para que tus vagones cuenten.
+767	Crear
+768	Tus amigos, tus mensajes y la clasificación
+769	Para añadir amigos y chatear, necesitas una cuenta con tu e-mail. ¿Tienes una cuenta de BLACKOUT? Inicia sesión con ella: recuperarás a tus amigos.
+770	quiere añadirte
+771	Comparte tu código o escribe el de un amigo.
+772	🚂 Invitar
+773	enviados
+774	repartidos
+775	En BLACKOUT
+776	Vosotros dos
+777	🚂 Invitación al Vagón
+778	{0} en la sala {1}
+779	Abrir BLACKOUT · sala {0}
+780	🎲 Invitación a BLACKOUT
+781	{0} en una sala de BLACKOUT
+782	🚂 Invitar a mi sala
+783	Añádeme en LE VAGON 🚂 Mi código de amigo: {0} https://lecureurl-max.github.io/blackout/vagon/
+784	Denunciado desde LE VAGON
+785	Invitado ✓
+786	Con o sin alcohol
+787	¿Cómo jugamos esta noche?
+788	Podrás cambiarlo en cualquier momento.
+789	Cada fallo: castigos. Tú eliges cuántos.
+790	Se cuentan puntos de castigo. Gana quien tenga menos puntos.
+791	{0} · ronda {1}
+792	Tranquilo
+793	Se pone caliente
+794	Para locos
+795	Pasa el móvil
+796	Vamos
+797	Vagón exprés
+798	Tu vagón
+799	¿Cuántas cartas?
+800	{0} · {1} cartas
+801	Repartir {0} cartas
+802	, {0} cartas apiladas
+803	{0} cartas apiladas
+804	Carta {0} del vagón{1}
+805	Repartiendo…
+806	¡Vagón cruzado!
+807	Carta
+808	usado
+809	🃏 Comodín {0}
+810	Empate: {0}
+811	Mazo: {0} cartas
+812	: {0} para repartir
+813	¡Color acertado{0}!
+814	Color fallado: +{0}
+815	Color acertado
+816	A quién das {0}
+817	A quién repartes {0}
+818	igual al
+819	🃏 Usar mi comodín · anula este fallo
+820	Has robado el
+821	Tras {0} fallo{1}
+822	A la primera, sin fallos
+823	+{0} XP para tu perfil
+824	Ver la carrera
+825	Siguiente jugador
+826	Total: {0}
+827	¿Mayor o menor que el {0}?
+828	Fallo:
+829	Apuesta al color
+830	Sin apuesta
+831	Rojo
+832	Negro
+833	Mayor que el {0}
+834	que el {0}
+835	Menor que el {0}
+836	Ronda {0} terminada
+837	Ronda {0} · ganador
+838	Ronda {0}
+839	Nadie ha bebido
+840	Ronda {0} · bebió más
+841	{0} fallo{1}
+842	Nueva partida
+843	Volver al inicio
+844	¡Dama de picas! Todos {0} {1}.
+845	{0} {1} a quien quieras.
+846	{0} a {1} a tu alrededor.
+847	¡Comodín!
+848	Fallo anulado: sin castigos, te quedas en esta carta.
+852	No se pudo cargar el modo en línea
+853	Sin conexión. Revisa tu internet.
+854	No se puede conectar. Inténtalo de nuevo en un momento.
+855	La carrera ya ha empezado. Espera a la siguiente.
+856	La partida está llena (8 jugadores).
+857	{0} se ha unido a la partida
+858	{0} ha salido de la partida
+859	El código tiene 4 letras
+860	Sin respuesta. Revisa el código y tu internet.
+861	No se puede unir
+862	La partida ha terminado: el anfitrión se ha ido
+863	No hay ninguna partida con el código {0}
+864	Hacen falta al menos 2 jugadores
+865	Únete a mi carrera en LE VAGON con el código {0}
+866	Enlace copiado
+867	Sprint
+868	Tus amigos abren LE VAGON, eligen
+869	e introducen este código.
+870	Estás en la partida. El anfitrión va a empezar la carrera.
+871	Compartir el código
+872	Esperando al menos a otro jugador…
+873	· ajustado por el anfitrión
+874	Esperando jugadores
+875	Empezar la carrera
+876	Jugadores · {0}/{1}
+877	Carrera{0}
+878	Cartas en el vagón
+879	Gana el primero en llegar al final
+880	· cada fallo =
+881	+ vuelta al principio.
+882	en cuanto alguien termina, se acabó. Los demás {0} 1 por carta restante.
+883	todos van hasta el final, el último {0}.
+884	Todos a la vez
+885	Vagón de {0} cartas · gana el primero en llegar al final
+886	¡Fallo! +{0}
+887	tú
+888	carta {0} de {1}
+889	Los vagones en directo
+890	Carrera terminada
+891	¡Has ganado!
+892	Carrera terminada · ganador
+893	Has terminado {0}
+894	Carrera en curso
+895	Esperando a
+896	los demás
+897	+{0} (cartas restantes)
+898	+{0} puntos (último)
+899	De un trago 🍺 (último)
+900	se fue
+901	{0}/{1} cartas
+902	Revancha
+903	El anfitrión puede lanzar una revancha…
+904	Salir de la carrera
+905	Sprint · el 1.º lo para todo
+906	En cuanto alguien termina su vagón
+907	, la carrera se acaba para todos.
+908	Los demás {0}
+909	que les quedaba.
+910	Ej.: te quedaban 3 cartas →
+911	+3 {0}
+912	Maratón · todos hasta el final
+913	Todos terminan su vagón
+914	, incluso después del primero.
+915	Se hace una clasificación: 1.º, 2.º, 3.º…
+916	recibe
+917	+{0} puntos
+918	bebe un
+919	trago de golpe
+920	El último {0}.
+921	El último en llegar:
+922	de un trago 🍺
+923	Fin de la carrera
+924	Aquí la conexión puede estar bloqueada. Para jugar en línea, abrid todos el juego en
+926	Introduce su código de 4 letras
+927	¿Un amigo ha creado una sala?
+928	O crea tu sala: elige el modo
+929	Cada uno juega en su móvil · hasta {0} jugadores por sala · tu apodo: {1}
+930	El 1.º que termina lo para todo
+931	La carrera se acaba para todos en cuanto se cruza un vagón.
+932	Los demás {0} sus cartas restantes
+933	1 {0} por carta. Ej.: te quedaban 3 cartas → +3 {1}.
+934	Todos van hasta el final
+935	Incluso después del primero: se hace una clasificación 1.º, 2.º, 3.º…
+936	El último {0}
+937	Gana la carrera el primero en llegar.
+938	Un código
+939	tus amigos se unen a tu sala
+940	Todos a la vez
+941	cada uno en su móvil
+942	El final de la carrera
+943	¿Cuántas cartas en el vagón?
+944	El mismo vagón para todos · {0}
+945	Tú + tus amigos
+946	De 2 a {0} móviles · juegas como {1}
+947	Introduce el código de 4 letras que te dio el anfitrión.
+948	Jugarás con el apodo
+949	Unirse a la partida
+950	🎁 ¡Todo desbloqueado: nivel {0}!
+951	bebes
+952	bebe
+953	recibes
+954	un trago de golpe
+955	5 puntos
+956	hacer beber a los demás
+957	dar puntos a los demás
+958	pierdes
+959	bebe de un trago
+960	Orden: 2, 3 … 10, J, Q, K, A (el As es la más alta). Carta igual:
+961	Orden: 2, 3 … 10, J, Q, K, el As abajo del todo. Carta igual:
+962	El otro juego de la noche

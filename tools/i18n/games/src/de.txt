@@ -1,0 +1,939 @@
+0	Rot oder Schwarz
+1	Rot oder Schwarz?
+2	Höher oder tiefer
+3	Höher oder tiefer als deine 1. Karte?
+4	Innen oder außen
+5	Zwischen deinen ersten zwei Karten oder außerhalb?
+6	Die Farbe
+7	Welche Farbe?
+8	GROSSE PYRAMIDE
+9	Die Grundregeln, aber niemand sieht deine Karten.
+10	Die üblichen Regeln, jeder mit seinen Karten auf dem eigenen Handy.
+11	Geheime Missionen
+12	Jeder bekommt ein verstecktes Ziel, das er während der Pyramide erfüllen muss.
+13	Jedes Handy gibt eine geheime Mission für die Pyramide. Das Spiel prüft am Ende alles.
+14	Der Seher
+15	Einer von euch kennt 3 Karten im Voraus. Entlarvt ihn!
+16	Ein Spieler kennt 3 Karten der Pyramide im Voraus. Der Tisch stimmt ab, um ihn vor der Spitze zu entlarven.
+17	Punkte geben
+18	gibt jemandem die Punkte
+19	gibt wem die Punkte?
+20	Trinken lassen
+21	lässt jemanden trinken
+22	lässt wen trinken?
+23	Tourist
+24	Steinträger
+25	Schreiber
+26	Architekt
+27	Hohepriester
+28	Wesir
+29	Pharao
+30	Legende der Pyramide
+31	Beendete Spiele
+32	Hellseher
+33	Richtige Antworten in den Runden
+34	Fehlerfrei
+35	Spiele mit 4 von 4
+36	Ehrlich
+37	Bewiesene Karten
+38	Bluffer
+39	Bluffs ohne Widerspruch
+40	Lügendetektor
+41	Entlarvte Lügner
+42	Ex!
+43	Ex an der Spitze
+44	Sammelobjekte im Besitz
+45	Profillevel
+46	Große Pyramide
+47	Ein Spiel mit 6 Etagen beenden
+48	König der Spitze
+49	Einen Bluff auf der Spitzenkarte durchbringen
+50	Ein Spiel mit 9 Spielern spielen
+51	Flush
+52	4 Karten derselben Farbe haben
+53	Level {0} erreicht
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Beende ein Spiel
+57	Beende 2 Spiele
+58	Finde 4 richtige Antworten
+59	Finde 8 richtige Antworten
+60	Verteile 5 Strafpunkte
+61	Bring einen Bluff durch
+62	Entlarve einen Lügner
+63	Beweise, dass du die Karte hast
+64	Schaffe 4 von 4 in den Runden
+65	Objekt
+66	Objekt abgeholt ✓
+67	Ein Sammelobjekt als Geschenk, wenn alle 3 abgeholt sind
+68	ein {0}
+69	{0}.
+70	Bring 2 Bluffs durch
+71	Sag, dass du die Karte hast, obwohl du sie nicht hast, und niemand widerspricht.
+72	Lass 3 verschiedene Spieler trinken
+73	Gib 3 verschiedenen Spielern Punkte
+74	Wahrheit oder Bluff, egal, solange dich niemand entlarvt.
+75	Entlarve 1 Lügner
+76	Sag „Du lügst!“ zu jemandem, der wirklich blufft.
+77	Beweise 1 Karte
+78	Jemand sagt „Du lügst!“, und du zeigst die richtige Karte.
+79	Lass dieselbe Person 3-mal trinken
+80	Gib derselben Person 3-mal Punkte
+81	Wähle dein Ziel, aber bleib unauffällig.
+82	Lass auf 3 verschiedenen Etagen trinken
+83	Gib auf 3 verschiedenen Etagen Punkte
+84	Einmal pro Etage reicht.
+85	Zeig 3-mal auf jemanden, ohne entlarvt zu werden
+86	Ein einziger entlarvter Bluff, und die Mission ist verloren.
+87	Sag 2-mal „Du lügst!“
+88	Egal, ob du recht hast oder nicht.
+89	Lass auf 2 Karten hintereinander trinken
+90	Gib auf 2 Karten hintereinander Punkte
+91	Zwei aufeinanderfolgende Karten in der Pyramide.
+92	Lass 4-mal trinken
+93	Gib 4-mal Punkte
+94	Wem du willst, auf den Karten, die du willst.
+95	Gleichstand verliert.
+96	Genau auf einer Grenze verliert.
+97	Dein Spiel ist vielleicht noch offen
+98	Fortsetzen
+99	Ohne Verbindung
+100	Live-Raum
+101	Ohne Konto. Die Pyramide wird auf deinem Handy gespielt.
+103	{0} bis {1} Spieler
+104	Bis zu {0} Spieler pro Raum · dein Name: {1}
+105	Spiel mit Code, ohne Konto · bis zu {0} Spieler
+106	Einem Spiel beitreten
+107	Hat ein Freund ein Spiel erstellt?
+108	Gib seinen Code ein
+109	Oder erstelle dein Spiel: wähle deinen Modus
+110	5 Etagen, 15 Karten. Errate deine Karten, merk sie dir und bluffe.
+111	Länger
+112	6 Etagen, 21 Karten. Mehr Karten, mehr Bluffs, {0} an der Spitze.
+113	2 bis 7 Spieler
+114	Version ohne Alkohol: Wir spielen um Punkte.
+115	Zu viel Alkohol schadet der Gesundheit. Bitte in Maßen genießen.
+116	Zurück zu BLACKOUT und den anderen Spielen
+117	Die Pyramide für Partys mit Freunden
+118	Du bist Spieler 1, mit deinem Profilnamen. Füge bis zu {0} Freunde hinzu: Die Reihenfolge der Liste ist die Spielreihenfolge am Tisch.
+119	Pyramide
+120	5 Etagen
+121	6 Etagen
+122	{0} pro Karte
+123	Steigend
+124	Immer 1
+125	Das Ass
+126	Hoch
+127	Niedrig
+128	Zum Merken
+129	{0} s
+130	Von unten nach oben: {0} {1}
+131	1 {0} pro Karte
+132	{0}, dann
+133	an der Spitze.
+134	Live-Raum: tippe auf
+135	, und du erscheinst in der Liste des Gastgebers.
+137	4 Buchstaben für einen Live-Raum, 6 Buchstaben für ein Spiel ohne Verbindung.
+138	Dieser Code funktioniert nicht. Prüfe die Buchstaben.
+139	🥤 ohne Alkohol
+140	🍺 mit Alkohol
+141	Deine Nummer · sieh in der Liste beim Gastgeber nach
+142	· {0} · {1} Spieler · {2} Etagen · Ass {3} · {4} s zum Merken
+143	Wir spielen um Punkte: daneben +1 Punkt, richtig und du gibst 1 Punkt. Die wenigsten Punkte gewinnen.
+144	Wir spielen mit Strafpunkten: daneben und du trinkst, richtig und du verteilst.
+145	Deinen Fortschritt löschen?
+146	Dein Level, deine Statistiken, Erfolge, deine Sammlung und die Rangliste dieses Handys werden gelöscht. Das kann nicht rückgängig gemacht werden.
+147	Alles löschen
+148	Zurücksetzen
+149	Löscht deinen Fortschritt auf diesem Handy.
+150	Alkoholwarnung
+151	Beim nächsten Start wieder anzeigen.
+152	Erneut anzeigen
+153	Wüste
+154	Höchstens {0} Spieler mit {1} Etagen: Die letzten auf der Liste spielen nicht mit.
+155	{0} Etagen · {1} Karten
+156	Regeln ansehen
+157	Für diesen Modus braucht es mindestens {0} Spieler. Tippe auf „Ändern“, um welche hinzuzufügen.
+158	Erstellen · {0} Spieler
+159	Spielcode
+160	Dein Name: {0}
+161	Dein Banner erscheint oben in deinem Profil.
+162	Die Pyramide ist ein Partyspiel. Die Version mit Alkohol ist nur für Erwachsene.
+163	Das Partyspiel: trinken und Strafpunkte verteilen, ex an der Spitze. Nur für Erwachsene, bitte in Maßen.
+164	Die Pyramide um Punkte, für alle: Die wenigsten Punkte gewinnen.
+165	Deine Sammlung ist vollständig
+166	Aufhören?
+167	Das Handy des Gastgebers antwortet nicht mehr…
+168	Du · Nummer 1
+169	Nummer {0}
+170	eine geheime Mission
+171	ob man der Seher ist oder nicht
+172	: Nach dem Merken zeigt jedes Handy {0}. Schaut es euch jeder für sich an.
+173	+1 pro Etage
+174	Zum Beitreten
+175	Jeder öffnet die Pyramide, geht zu
+176	, tippt auf
+177	, gibt den Code ein und wählt seine Nummer. Jeder spielt seine 4 Runden auf seinem Handy, dann wird die Pyramide auf deinem gespielt.
+178	Ass {0}
+179	♥ Rot
+180	Herz oder Karo
+181	♠ Schwarz
+182	Pik oder Kreuz
+183	höher als {0}
+184	tiefer als {0}
+185	zwischen {0} und {1}
+186	außerhalb von {0} – {1}
+188	Karten merken
+189	{0} ist dran
+190	{0} Richtig: du verteilst 1 {1}. Daneben: du {2} 1 {3}.
+191	Gut erkannt!
+192	Daneben!
+193	Du verteilst 1 {0}.
+194	Du {0} 1 {1}.
+195	Gib 1 {0} an
+196	Niemanden, weiter geht’s
+197	Runde {0}/4
+198	Spielt in der Reihenfolge am Tisch: Alle spielen Runde 1, dann Runde 2 und so weiter.
+199	Meine geheime Mission
+200	Meine geheime Rolle
+201	Ich bin bereit
+202	Pyramide auslegen
+203	Merken
+204	umgedreht
+205	Merkt euch eure
+206	Merk dir deine
+207	4 Karten
+208	Du hast vor der Pyramide noch ein Geheimnis zu entdecken.
+209	Warte, bis alle ihre Karten umgedreht haben, und leg dann dein Handy in die Mitte des Tisches.
+210	Hast du sie dir in der richtigen Reihenfolge gemerkt? Auf zur Pyramide.
+211	In der richtigen Reihenfolge: Wenn jemand „Du lügst!“ sagt, musst du die richtige Karte zeigen.
+212	Gemerkt
+213	Gemerkt
+214	+15 s
+215	Deine geheime Mission
+216	Nur die Pyramide zählt. Geschafft: du verteilst {0} {1}. Nicht geschafft: du {2} {3} {4}.
+217	Etage {0}
+218	Deine geheime Rolle
+219	Du bist der Seher
+220	Diese 3 Karten kommen in der Pyramide vor. Zeig auf jemanden bei
+221	mindestens {0}
+222	davon, ehrlich oder geblufft, ohne aufzufallen.
+223	Wenn dich der Tisch entlarvt, {0} für dich. Sonst wählst du, wer {1}.
+224	das Handy des Gastgebers
+225	Du bist nicht der Seher
+226	Jemand am Tisch kennt 3 Karten der Pyramide. Wenn eine davon kommt, sagt {0} es an: Achte darauf, wer in diesem Moment zeigt.
+227	Tu ein paar Sekunden so, als würdest du lesen, damit du dem Tisch nicht hilfst.
+228	deine Rolle
+229	meine Rolle
+230	Geheim
+231	Es ist
+232	gemerkt
+233	Nur
+234	für dich
+235	Warte, bis alle ihr Geheimnis gesehen haben, und leg dann dein Handy in die Mitte des Tisches. Du kannst es nicht noch einmal sehen.
+236	Du kannst es während der Pyramide auf deinem Handy noch einmal sehen.
+237	Verdeck deinen Bildschirm vor den anderen und tippe auf den Knopf, um {0} zu sehen.
+238	Verbergen
+239	{0} erneut ansehen
+240	{0} ansehen
+241	Die Pyramide wird gespielt
+242	beim Gastgeber
+243	Leg dein Handy hin: Die Pyramide wird auf dem Handy des Gastgebers in der Mitte des Tisches aufgedeckt.
+244	Wenn jemand „Du lügst!“ sagt
+245	Zeig deine Karte beim Gastgeber
+246	Tippe auf seinem Handy auf die Position deiner Karte: 1., 2., 3. oder 4. Die Spitze zählt {0}.
+247	Richtige Antworten
+248	in den Runden
+249	Verteilt
+250	Spielende
+252	Etage {0} · {1}
+253	+ {0} Ex
+254	Punktzahl
+255	Die Pyramide ist
+256	ausgelegt
+257	Wir decken sie von unten nach oben auf, von links nach rechts. Wer denselben Wert hat oder blufft, {0}.
+258	1. Karte aufdecken
+259	Wer ist
+260	der Seher
+261	Nur noch die Spitze ist übrig. Diskutiert, stimmt laut ab und tippt dann auf den gewählten Spieler. Gleichstand: neu abstimmen.
+262	Seher entlarvt!
+263	Daneben, es war {0}!
+264	✓ gespielt
+265	✕ nicht gespielt
+266	{0} hat {1} seiner 3 Karten gespielt, ohne aufzufallen, und wählt, wer {2} {3}.
+267	Aber {0} hat nur {1} Karte{2} von 3 gespielt, nötig waren {3}: {4} {5} {6}.
+268	Spitze aufdecken
+269	Die Spitze
+270	{0} zum Schluss
+271	Die Abstimmung hat schon entschieden: {0} {1} {2}.
+272	Bilanz ansehen
+273	Letzte Karte · die Spitze
+274	Karte {0}/{1} · Etage {2}
+275	Der Seher kannte diese Karte. Achtet darauf, wer zeigt…
+276	Wer sie hat oder blufft, {0}. Die Farbe zählt nicht.
+277	Die Missionen
+278	Abstimmen
+279	Nächste Karte
+280	Wer behauptet
+281	{0}VS{1}
+282	, {0} behauptet, {1} zu haben.
+283	Du {0} {1}, oder sagst du, es ist ein Bluff?
+284	Ich {0}
+285	Du lügst!
+286	{0} Karte
+287	Kein Bluff!
+288	Bluff entlarvt!
+289	, zeig {0}
+290	Welche deiner Karten ist es? Tippe auf ihre Position.
+291	Die Pyramide
+292	Karte {0}/{1}
+293	Mission von {0}
+294	Mission {0}/{1}
+295	Unterwegs ein Bluff entlarvt
+296	Mission erfüllt!
+297	Mission gescheitert
+298	{0} verteilt {1} {2}: tippe auf einen Spieler, um ihm 1 zu geben. Noch {3}.
+299	Alles ist verteilt.
+300	Verteilen neu starten
+301	Die Mission von {0}
+302	· +{0} XP
+303	Deine Karten
+304	Die {0} der Pyramide werden auf dem Handy des Gastgebers gezählt{1}.
+305	Die {0} der 4 Runden deiner Freunde werden auf ihren Handys gezählt.
+306	Die meisten Punkte
+307	{0} verteilt
+308	{0} verteilt
+309	Ex an der Spitze
+310	Ex
+311	Geschafft
+312	Gescheitert
+313	Diesmal kein Glück.
+314	Gut gespielt, {0} ist es, der {1}.
+315	Der Seher:
+316	Zurück in den Raum
+317	Der Gastgeber kann ein neues Spiel starten
+318	Raum verlassen
+319	Neues Online-Spiel
+320	Pyramide mit {0} Karten, {1} Spieler{2}{3}.{4}
+321	Rangliste (die wenigsten {0} zuerst)
+322	Die Runden
+323	Mit {0} Erfolgsmedaillen
+324	Level 10, 20, 30…
+325	Durch Levelaufstieg
+326	Jedes Level schenkt dir ein Objekt. Die 3 Tagesaufgaben auch, und die Platin-Erfolge.
+327	Getrunkene Strafpunkte (Ex an der Spitze = 3), alle Spiele auf diesem Handy
+328	Verteilte Strafpunkte auf diesem Handy
+329	Erhaltene Punkte in der Version ohne Alkohol
+330	Beende ein Spiel, um in der Rangliste zu erscheinen.
+331	{0} Spiel{1}{2}
+332	📱 Dieses Handy
+333	Die Spielregeln
+334	Jeder auf seinem Handy
+335	Die 4 Runden
+336	als deine 1. Karte?
+337	: zwischen deinen ersten zwei Karten oder außerhalb?
+338	: Pik, Herz, Karo oder Kreuz?
+339	Richtig: du verteilst 1 {0}. Daneben: du {1} 1 {2}. Ein Gleichstand oder eine Karte genau auf einer Grenze zählt als daneben.
+340	ihr Wert
+341	14 oder 1
+342	Ass, nach Wahl
+343	Das Merken
+344	Du hast 20 bis 45 Sekunden, um dir deine 4 Karten zu merken
+345	in der richtigen Reihenfolge
+346	. Danach werden sie verdeckt umgedreht.
+347	5 Etagen (15 Karten) oder 6 Etagen (21 Karten), von unten nach oben aufgedeckt. Wenn eine Karte kommt, {0}, wer denselben Wert hat oder blufft. Die Farbe zählt nicht.
+348	Etage 1
+349	Etage 2
+350	Etage 3 und höher
+351	Die angezielte Person {0}, ohne zu widersprechen.
+352	Kein Bluff
+353	Du zeigst die richtige Karte an der richtigen Position: Sie ist es, die {0}.
+354	Bluff entlarvt
+355	Du hast die Karte nicht oder irrst dich in der Position: Du {0} selbst.
+356	Deine 4 Karten erraten, sie dir in der richtigen Reihenfolge merken und dann {0}, wenn die Pyramide aufgedeckt wird, ehrlich oder geblufft.
+357	Der Live-Raum
+358	In
+359	wählt der Gastgeber einen Modus: Der Raum öffnet sich mit einem Code aus
+360	4 Buchstaben
+361	Die anderen tippen auf
+362	und geben den Code ein. Sie erscheinen automatisch in der Liste.
+363	Der Gastgeber stellt das Spiel ein und startet es, wenn alle da sind.
+364	In den Runden setzen alle gleichzeitig. Es geht weiter, wenn alle fertig sind.
+365	Bei der Pyramide deckt der Gastgeber die Karten auf. Tippe auf
+366	, um auf jemanden zu zielen: Die Antwort kommt von seinem Handy.
+368	Zum Spielen ohne Konto. Der Gastgeber schaltet aus:
+369	, gibt die Namen ein und gibt einen Code aus
+370	6 Buchstaben
+371	. Jeder spielt seine 4 Runden auf seinem Handy, dann wird die Pyramide auf dem Handy des Gastgebers in der Mitte des Tisches gespielt.
+372	Modus Geheime Missionen
+373	Ab 3 Spielern. Nach dem Merken gibt jedes Handy eine geheime Mission, zum Beispiel „Bring 2 Bluffs durch“. Sie wird während der Pyramide gespielt, und das Spiel prüft am Ende alles.
+374	Mission erfüllt
+375	Du verteilst {0} {1}
+376	Du {0} {1} {2}
+377	Modus Der Seher
+378	Ab 4 Spielern. Ein geheim ausgeloster Spieler sieht 3 Karten der Pyramide im Voraus. Wenn eine davon kommt, sagt das Spiel es an: Der Seher muss bei mindestens {0} der 3 auf jemanden zeigen. Die anderen können auch zeigen, um zu verwirren. Vor der Spitze stimmt der Tisch ab. Im Live-Raum ist die Abstimmung geheim, und ein Gleichstand rettet den Seher.
+379	Seher entlarvt
+380	Der Seher {0} {1}
+381	Nicht entlarvt
+382	Der Seher wählt, wer {0} {1}
+383	Weniger als {0} Karten gespielt
+384	Die Zählung, ohne Verbindung
+385	Die {0} der 4 Runden werden auf dem Handy jedes Spielers gezählt, die der Pyramide auf dem des Gastgebers.
+386	Im Live-Raum sind die Handys verbunden: Jeder setzt, zeigt, antwortet und stimmt auf seinem Bildschirm ab.
+387	+{0} XP{1}
+388	+150 XP + Objekt
+389	für Level {0} · 🎁 ein Sammelobjekt
+390	Entlarvte Bluffs
+391	Erwischte Lügner
+392	Erhaltene Punkte
+393	Ex
+394	+{0} XP pro Runde · +{1} pro richtiger Antwort · +{2} pro bewiesener Karte · +{3} pro durchgebrachtem Bluff · +{4} pro Spiel
+395	richtige Antworten
+396	durchgebrachte Bluffs
+397	Dein Zugang erlaubt es nicht, hier einem Raum beizutreten.
+398	Dieses Handy kann sich nicht mit dem Raum verbinden. Prüfe deine Internetverbindung und versuch es noch mal.
+399	Dein Zugang zur Seite hat sich geändert.
+401	{0} ist dem Raum beigetreten
+402	{0} {1} {2}, ohne zu widersprechen.
+403	{0} {1} {2}: Es war kein Bluff.
+404	{0} {1} {2}: Bluff entlarvt.
+406	EX
+407	{0} hat dich gewählt!
+408	{0} hat dir {1} gegeben
+409	Prost!
+410	{0} und {1} andere
+411	Warten auf {0}
+412	Ohne Warten weiter
+413	voll
+414	läuft
+415	Raum wird erstellt…
+416	Es sind schon {0} Spieler da. Du kommst rein, wenn ein Platz frei wird.
+418	Noch einen Moment.
+419	Du ·
+420	{0}Lvl {1}
+421	Ab {0} Spielern
+422	{0} Etagen
+423	Warten · {0}/{1}
+424	Höchstens {0} Spieler
+425	Gib deinen
+426	Tipp ab
+427	Niemand
+428	Der Gastgeber hat ohne Warten weitergemacht.
+429	Du hast {1} 1 {0} gegeben.
+430	Du hast diesmal nichts gegeben.
+431	Du hast 1 {0} bekommen.
+432	Die nächste Runde beginnt, wenn alle fertig sind.
+433	Danach merkt sich jeder seine 4 Karten.
+434	notiert
+435	Du bist
+436	bereit
+437	Die Pyramide wird ausgelegt, wenn alle fertig sind. Wiederhole deine 4 Karten im Kopf.
+438	Wir decken sie von unten nach oben auf. Wenn du denselben Wert hast oder bluffst, zeigst du von deinem Handy aus auf jemanden.
+439	{0} deckt die 1. Karte auf
+440	Diskutiert und stimmt dann geheim auf eurem Handy ab. Bei Gleichstand ist der Seher nicht entlarvt.
+441	Du hast für {0} gestimmt.
+442	Stimmen jetzt zählen
+443	Stimmen: {0}
+444	{0} wählt
+445	Für ihn wählen
+446	Gleich wird die Spitze aufgedeckt
+447	{0} zeigt die Bilanz
+448	Du behauptest
+449	Ehrlich oder geblufft. Wer {0} {1}?
+450	zielt auf dich
+451	{0} behauptet, {1} zu haben. Du {2} {3}, oder sagst du, es ist ein Bluff?
+452	Du zielst auf
+453	zielt auf {0}
+454	Du behauptest, {0} zu haben.
+455	{0} behauptet, {1} zu haben.
+456	{0} Antwort gleich.
+457	{0} antwortet
+458	Diesen Angriff abbrechen
+459	Zeig
+460	: „Du lügst!“
+461	Man glaubt dir nicht. Welche deiner Karten ist es? Tippe auf ihre Position.
+462	{0} muss {1} zeigen.
+463	Gleich geht’s weiter
+464	{0} sucht seine Karte
+465	Deine Mission
+466	Du verteilst {0} {1}: tippe auf einen Spieler, um ihm 1 zu geben. Noch {2}.
+467	{0} verteilt {1} {2}.{3}
+468	Du {0} {1} {2}.
+469	{0} verteilt
+470	Gleich geht’s weiter
+471	Weiter
+472	{0} ausgerüstet
+473	Fortschritt gelöscht
+474	🔥 Tag {0}: +{1} XP
+475	und {0}
+476	🎯 Aufgabe geschafft: +{0} XP
+477	🎁 Alle 3 Aufgaben: {0} kommt in deine Sammlung!
+478	🎁 Alle 3 Aufgaben geschafft!
+480	Rosa
+481	Cyan
+482	Violett
+483	Grün
+484	Orange
+487	Regenbogen
+488	Legende
+489	Die echten Regeln
+490	Jeder wählt die Länge seines Waggons, von 5 bis 10 Karten.
+491	Ein Waggon mit 5 Karten für alle. Perfekt für schnelle Runden.
+492	ONLINE
+493	Rennen
+494	Jeder auf seinem Handy. Wer zuerst seinen Waggon schafft, gewinnt.
+495	Alle bis ans Ende
+496	bekommt {0} Punkte
+497	Jeder beendet seinen Waggon. Der Erste gewinnt, der Letzte {0}.
+498	Der 1. beendet alles
+499	Sobald jemand fertig ist, ist Schluss. Die anderen {0} ihre restlichen Karten.
+500	BONUSKARTEN
+501	Chaos
+502	Wie Klassisch, mit Spezialkarten: die verfluchte Pik-Dame, der Herz-König und ein Joker.
+503	ROT ODER SCHWARZ
+504	Zusatzwette
+505	Wie Klassisch, aber du kannst auch auf die Farbe der gezogenen Karte wetten.
+506	2 bis 8 Handys
+507	{0} bis {1} Karten
+508	{0} / Fehler
+509	Ohne Ticket
+510	Fahrgast
+511	Reisender
+512	Stammgast am Bahnsteig
+513	Kontrolleur
+514	Weichensteller
+515	Bahnhofsvorsteher
+516	Lokführer
+517	Maschinist
+518	Meister des Waggons
+519	König der Schienen
+520	Legende des Vagon
+521	Grüner Filz
+522	Pflaume
+523	Samt
+524	Ozean
+525	Mattschwarz
+526	Glut
+528	Bonbon
+530	Kobalt
+532	Casino
+534	Kirsche
+536	Eis
+538	Nachtzug
+539	Tropen
+540	Herzen
+541	Punkte
+542	Mitternacht
+543	Zebra
+544	Rückseite „{0}“
+545	Filz „{0}“
+546	Hintergrund „{0}“
+547	Avatarfarbe „{0}“
+548	Titel „{0}“
+549	Erste Reise
+550	Deinen ersten Waggon schaffen
+551	10 Waggons schaffen
+552	Dauerkunde
+553	50 Waggons schaffen
+554	Einen Waggon ohne Fehler schaffen
+555	Perfektionist
+556	Vielreisender
+557	Einen Waggon mit 10 Karten schaffen
+558	Legende der Schienen
+559	Ein Waggon mit 10 Karten ohne Fehler
+560	Adlerauge
+561	100 richtige Antworten
+562	10 Runden spielen
+563	Entgleist
+564	50-mal danebenliegen
+565	Erster am Bahnhof
+566	Ein Online-Rennen gewinnen
+567	Verflucht
+568	Die verfluchte Karte ziehen (Pik-Dame)
+569	Joker-Spieler
+570	10 Joker benutzen
+571	20 Farben bei Rot oder Schwarz erraten
+572	Geschenk: {0}
+573	Erfolg freigeschaltet
+574	{0} · +{1} XP
+575	Hintergrund
+576	Avatar
+577	Titel
+578	Erledigt
+579	für Level {0}{1}
+580	Fehlversuche
+581	Fehlerfreie Waggons
+582	Längster Waggon
+583	Richtige Farben
+584	Gewonnene Rennen
+585	⚙ Einstellungen
+586	+{0} XP pro richtiger Antwort · +{1} pro Waggon · +{2} fehlerfrei · +{3} pro Runde · +{4} pro gewonnenem Rennen · +{5} pro Erfolg
+587	{0} Erfolge von {1}
+588	+{0} XP für jeden freigeschalteten Erfolg
+589	Trefferquote
+590	Waggons
+591	Im Spiel bist du immer Spieler 1 mit diesem Namen, und du bekommst die XP.
+592	BLACKOUT spielen, das Blackjack für Partys mit Freunden
+593	Blackjack mit Freunden · gleiches Konto, gleiche Freunde
+594	{0} Pkt{1}
+595	Ich
+596	Ohne Alkohol: Wir spielen um Punkte
+597	Mit Alkohol: Wir spielen mit Strafpunkten
+598	Filz „{0}“: ab Level {1} freigeschaltet
+599	Filz „{0}“ ausgerüstet
+600	Hintergrund „{0}“: ab Level {1} freigeschaltet
+601	Hintergrund „{0}“ ausgerüstet
+602	Farbe „{0}“: ab Level {1} freigeschaltet
+603	Foto entfernt
+604	Rückseite „{0}“: ab Level {1} freigeschaltet
+605	Rückseite „{0}“ ausgerüstet
+606	Füge mindestens einen Spieler hinzu
+607	Zurück zum Anfang
+608	Statistiken zurückgesetzt
+612	Farbe + Herz-König
+613	Herz-König
+614	· Richtige Farbe!
+615	· Richtige Farbe: {0} zu verteilen
+616	· Falsche Farbe: +{0}
+617	{0} hat den Waggon geschafft!
+618	Gleichstand, das geht durch!
+619	Daneben. {0} {1} {2}.
+620	Statistik
+621	{0} Karten
+622	5 bis 10 Karten
+623	1 bis {0} Spieler
+625	Avatare
+626	{0} / {1} Objekte · Level {2}
+627	{0}Level {1}
+628	Ein Geschenk bei jedem Level, bis Level {0}
+629	Keine Spieler
+630	Füge die Spieler des Abends hinzu
+631	hat mit {0} gewonnen
+632	hat am meisten getrunken, {0}
+633	Letzte Runde:
+634	Lvl {0} · {1}
+635	Einstellungen
+636	Höher oder tiefer, das Partyspiel für Freunde
+637	{0} · auf diesem Handy
+638	Noch kein Spiel
+639	Spiel eine Runde, dann erscheinen hier deine Statistiken.
+640	Strafpunkte
+641	Die Vernünftigsten
+642	Die Durstigsten
+643	Letzte Runden
+644	Geschaffte Waggons
+645	Größter Fehler ({0})
+646	Die Punkte
+647	, das Ass ganz unten
+648	, A (das Ass ist am höchsten)
+649	geht durch
+650	Bitte in Maßen genießen. Trinkt Wasser zwischen den Waggons.
+651	Höher oder tiefer, Karte für Karte.
+652	Schaffe deinen Kartenwaggon bis zum Ende, indem du richtig rätst. Jeder Fehler schickt dich zurück an den Anfang… und kostet dich.
+653	Du wählst die Länge deines Waggons:
+654	. Die erste Karte liegt offen, die anderen sind verdeckt.
+655	Du sagst, ob die Karte, die du gleich
+656	ziehst
+657	,
+658	höher
+659	tiefer
+660	ist als die Waggonkarte. Sie wird darauf gelegt.
+661	Richtige Antwort: Du gehst zur nächsten Karte des Waggons, sie wird aufgedeckt.
+662	Falsche Antwort: Du {0} die gewählte Anzahl {1} und fängst von vorn an. Die gezogenen Karten bleiben liegen.
+663	Dein Zug endet, wenn du am Ende ankommst. Dann ist der Nächste dran.
+664	Jeder Fehler kostet
+665	, in allen Modi, und es geht von vorn los. Bei Rot oder Schwarz wird die Farbwette extra abgerechnet (gerade:
+666	Die Modi
+667	: Jeder wählt die Länge seines Waggons.
+668	Express
+669	: 5 Karten für alle.
+670	Online · Marathon
+671	: jeder auf seinem Handy, gleichzeitig, gleiche Kartenzahl. Alle gehen bis zum Ende: Der Erste gewinnt, der Letzte {0}.
+672	Online · Sprint
+673	: genauso, aber sobald jemand fertig ist, endet das Rennen. Die anderen {0} 1 pro Karte, die ihnen noch blieb.
+674	Bonuskarten
+675	: wie Klassisch, mit der verfluchten Pik-Dame, dem Herz-König und einem Joker pro Waggon (Details gleich darunter).
+676	: wie Klassisch, und bei jeder Karte kannst du auf die Farbe der gezogenen Karte wetten (♥♦ rot, ♠♣ schwarz). Richtige Farbe: Du {0} {1} an wen du willst. Falsche Farbe: Du {2} genauso viele zusätzlich (von 1 bis 5 einstellbar). Die Wette ist freiwillig, du kannst ohne spielen.
+677	Die Bonuskarten
+678	Nur im Modus
+679	: Wenn jemand die
+680	Pik-Dame
+681	zieht, {0} alle {1}.
+682	: Wer ihn zieht, {0} {1} an wen er will.
+683	: einer pro Waggon. Er hebt einen Fehler auf: keine {0}, und du bleibst auf deiner Karte, statt von vorn anzufangen.
+684	Die Karten
+685	Reihenfolge: 2, 3 … 10, J, Q, K{0}. Gleiche Karte:
+686	. Das kannst du in den Einstellungen ändern.
+687	Die Farbwette (Rot oder Schwarz) zählt…
+688	Version
+689	🍺 Alkohol
+690	Handy
+691	Vibration
+692	Ja
+693	Nein
+694	Als App nutzen: im Browser auf Teilen und dann „Zum Home-Bildschirm“. Danach funktioniert es auch offline.
+695	Statistiken {0} zurücksetzen
+696	LE VAGON · aus der Familie von BLACKOUT
+697	Alle {0} {1}
+698	Du {0} {1} an wen du willst
+699	Einer pro Waggon: Er hebt einen Fehler auf
+700	Extra: Wette auf die Farbe
+701	Vor jeder Karte, wenn du willst. Richtige Farbe: Du {0}. Falsche: Du {1}.
+702	Höher oder tiefer?
+703	als die offene Karte
+704	Daneben: {0}
+705	und zurück zum Anfang
+706	Du ziehst denselben Wert?
+707	Das ist daneben
+708	Du {0} und fängst von vorn an
+709	Das geht durch
+710	Du machst mit der nächsten Karte weiter
+711	Das Ass zählt…
+712	Am höchsten
+713	Über dem König
+714	Am niedrigsten
+715	Unter der 2
+716	Die Farbwette zählt…
+717	Richtige Farbe: Du {0}
+718	· Falsche: Du {0}
+719	Diesen Spieler entfernen
+720	In der Reihenfolge, in der ihr spielt. Du bist immer Spieler 1.
+721	Das bist du · Level {0}
+722	In den Waggon steigen
+723	Spiel verlassen
+724	Das laufende Spiel wird beendet. Bereits erhaltene Statistiken bleiben.
+725	Weiterspielen
+726	Zurücksetzen
+727	Alle Statistiken {0} auf diesem Handy werden gelöscht.
+728	LE VAGON ist ein Partyspiel. Die Version mit Alkohol ist nur für Erwachsene.
+729	☁️ Fortschritt aus deinem Konto wiederhergestellt
+730	Du meldest dich gleich ab. Dein Fortschritt bleibt in deinem Konto gespeichert: Du bekommst ihn zurück, wenn du dich wieder anmeldest. Dieses Handy startet mit einem neuen Profil.
+731	Dein aktuelles Profil, Level und deine Sammlung werden mit diesem Konto verknüpft.
+732	Du bekommst den Fortschritt deines Kontos zurück. Ist dieses Handy weiter, wird dieser behalten.
+733	Du hast ein BLACKOUT-Konto? Es funktioniert auch hier.
+734	Im Moment ist dein Fortschritt an dieses Handy gebunden. Erstelle ein Konto mit deiner E-Mail, um ihn auf jedem Handy wiederzufinden.
+735	Ich habe schon ein Konto
+736	Mit dieser E-Mail gibt es schon ein Konto (vielleicht dein BLACKOUT-Konto): Wähle „Ich habe schon ein Konto“.
+737	Der Server bittet dich, deine E-Mail zu bestätigen: Öffne den erhaltenen Link und wähle dann „Ich habe schon ein Konto“.
+738	Angemeldet! Willkommen zurück, {0}: Level {1} wiederhergestellt.
+739	Angemeldet! Der Fortschritt dieses Handys ist jetzt in deinem Konto.
+741	In einem LE VAGON-Raum
+742	Auf LE VAGON
+743	Im Spiel auf LE VAGON
+746	🚂 Einladung zu LE VAGON
+747	🚂 Einladung · Raum {0}
+748	🎲 Einladung zu BLACKOUT · Raum {0}
+750	Gleichauf mit dem Podium
+751	Noch {0} {1} bis zum Podium
+752	Deine Punktzahl wird an den Server gesendet…
+753	ohne einen Strafpunkt zu bekommen
+754	ohne einen Strafpunkt zu trinken
+755	Waggon mit {0} Karten
+756	Waggongröße
+757	Die meisten geschafften Waggons {0}
+758	du bist dran
+759	Die Rangliste kommt bald
+760	Sie ist auf dem Server noch nicht aktiviert. Deine Waggons werden schon gezählt: Sie erscheinen, sobald sie öffnet.
+761	Prüfe deine Internetverbindung.
+762	Schaffe einen Waggon mit {0} Karten {1}, um Platz 1
+763	zu holen{0}!
+764	Erscheine in der Rangliste
+765	Erstelle dein Konto, damit deine Waggons zählen.
+766	Erstellen
+767	Deine Freunde, deine Nachrichten und die Rangliste
+768	Um Freunde hinzuzufügen und zu chatten, brauchst du ein Konto mit deiner E-Mail. Du hast ein BLACKOUT-Konto? Melde dich damit an: Du findest deine Freunde wieder.
+769	möchte dich hinzufügen
+770	Teile deinen Code oder gib den eines Freundes ein.
+771	🚂 Einladen
+772	gesendet
+773	verteilt
+774	Auf BLACKOUT
+775	Ihr zwei
+776	🚂 Einladung zum Vagon
+777	{0} im Raum {1}
+778	BLACKOUT öffnen · Raum {0}
+779	🎲 Einladung zu BLACKOUT
+780	{0} in einem BLACKOUT-Raum
+781	🚂 In meinen Raum einladen
+782	Füg mich auf LE VAGON hinzu 🚂 Mein Freundescode: {0} https://lecureurl-max.github.io/blackout/vagon/
+783	Gemeldet von LE VAGON
+784	Eingeladen ✓
+785	Mit oder ohne Alkohol
+786	Wie spielen wir heute Abend?
+787	Du kannst das jederzeit ändern.
+788	Jeder Fehler: Strafpunkte. Du wählst, wie viele.
+789	Wir zählen Strafpunkte. Die wenigsten Punkte gewinnen.
+790	{0} · Runde {1}
+791	Entspannt
+792	Es wird heiß
+793	Für Verrückte
+794	Gib das Handy weiter
+795	Los geht’s
+796	Express-Waggon
+797	Dein Waggon
+798	Wie viele Karten?
+799	{0} · {1} Karten
+800	{0} Karten austeilen
+801	, {0} Karten gestapelt
+802	{0} Karten gestapelt
+803	Karte {0} des Waggons{1}
+804	Austeilen…
+805	Waggon geschafft!
+806	Karte
+807	benutzt
+808	🃏 Joker {0}
+809	Gleichstand: {0}
+810	Stapel: {0} Karten
+811	: {0} zu verteilen
+812	Richtige Farbe{0}!
+813	Falsche Farbe: +{0}
+814	Richtige Farbe
+815	Wem gibst du {0}
+816	An wen verteilst du {0}
+817	gleich wie
+818	🃏 Meinen Joker benutzen · hebt diesen Fehler auf
+819	Du hast gezogen:
+820	Nach {0} Fehler{1}
+821	Auf Anhieb, fehlerfrei
+822	+{0} XP für dein Profil
+823	Rennen ansehen
+824	Nächster Spieler
+825	Gesamt: {0}
+826	Höher oder tiefer als die {0}?
+827	Daneben:
+828	Wette auf die Farbe
+829	Ohne Wette
+830	Rot
+831	Schwarz
+832	Höher als die {0}
+833	als die {0}
+834	Tiefer als die {0}
+835	Runde {0} beendet
+836	Runde {0} · Gewinner
+837	Runde {0}
+838	Niemand hat getrunken
+839	Runde {0} · hat am meisten getrunken
+840	{0} Fehler{1}
+841	Neues Spiel
+842	Zurück zum Start
+843	Pik-Dame! Alle {0} {1}.
+844	Du {0} {1} an wen du willst.
+845	{0} an {1} um dich herum.
+846	Joker!
+847	Fehler aufgehoben: keine Strafpunkte, du bleibst auf dieser Karte.
+851	Online-Modus konnte nicht geladen werden
+852	Keine Verbindung. Prüfe dein Internet.
+853	Verbindung nicht möglich. Versuch es gleich noch mal.
+854	Das Rennen hat schon begonnen. Warte auf das nächste.
+855	Das Spiel ist voll (8 Spieler).
+856	{0} ist dem Spiel beigetreten
+857	{0} hat das Spiel verlassen
+858	Der Code hat 4 Buchstaben
+859	Keine Antwort. Prüfe den Code und dein Internet.
+860	Beitreten nicht möglich
+861	Das Spiel ist vorbei: Der Gastgeber ist gegangen
+862	Kein Spiel mit dem Code {0}
+863	Es braucht mindestens 2 Spieler
+864	Mach mit bei meinem Rennen auf LE VAGON mit dem Code {0}
+865	Link kopiert
+866	Sprint
+867	Deine Freunde öffnen LE VAGON, wählen
+868	und geben diesen Code ein.
+869	Du bist im Spiel. Der Gastgeber startet gleich das Rennen.
+870	Code teilen
+871	Warten auf mindestens einen weiteren Spieler…
+872	· vom Gastgeber eingestellt
+873	Warten auf Spieler
+874	Rennen starten
+875	Spieler · {0}/{1}
+876	Rennen{0}
+877	Karten im Waggon
+878	Wer zuerst am Ende ist, gewinnt
+879	· jeder Fehler =
+880	+ zurück zum Anfang.
+881	sobald jemand fertig ist, ist Schluss. Die anderen {0} 1 pro übriger Karte.
+882	alle gehen bis zum Ende, der Letzte {0}.
+883	Alle gleichzeitig
+884	Waggon mit {0} Karten · wer zuerst am Ende ist, gewinnt
+885	Daneben! +{0}
+886	du
+887	Karte {0} von {1}
+888	Die Waggons live
+889	Rennen beendet
+890	Du hast gewonnen!
+891	Rennen beendet · Gewinner
+892	Du bist {0} geworden
+893	Rennen läuft
+894	Warten auf
+895	die anderen
+896	+{0} (übrige Karten)
+897	+{0} Punkte (Letzter)
+898	Ex 🍺 (Letzter)
+899	ist gegangen
+900	{0}/{1} Karten
+901	Revanche
+902	Der Gastgeber kann eine Revanche starten…
+903	Rennen verlassen
+904	Sprint · der 1. beendet alles
+905	Sobald jemand seinen Waggon schafft
+906	, endet das Rennen für alle.
+907	Die anderen {0}
+908	die ihnen noch blieb.
+909	Bsp.: Dir blieben 3 Karten →
+910	+3 {0}
+911	Marathon · alle bis ans Ende
+912	Jeder beendet seinen Waggon
+913	, auch nach dem Ersten.
+914	Es gibt eine Rangliste: 1., 2., 3.…
+915	bekommt
+916	+{0} Punkte
+917	trinkt ein
+918	Ex
+919	Der Letzte {0}.
+920	Der Letzte im Ziel:
+921	Ex 🍺
+922	Ende des Rennens
+923	Hier kann die Verbindung blockiert sein. Um online zu spielen, öffnet alle das Spiel auf
+925	Gib seinen Code mit 4 Buchstaben ein
+926	Hat ein Freund einen Raum erstellt?
+927	Oder erstelle deinen Raum: wähle den Modus
+928	Jeder spielt auf seinem Handy · bis zu {0} Spieler pro Raum · dein Name: {1}
+929	Der 1., der fertig ist, beendet alles
+930	Das Rennen endet für alle, sobald ein Waggon geschafft ist.
+931	Die anderen {0} ihre restlichen Karten
+932	1 {0} pro Karte. Bsp.: Dir blieben 3 Karten → +3 {1}.
+933	Alle gehen bis zum Ende
+934	Auch nach dem Ersten: Es gibt eine Rangliste 1., 2., 3.…
+935	Der Letzte {0}
+936	Wer zuerst ankommt, gewinnt das Rennen.
+937	Ein Code
+938	Deine Freunde treten deinem Raum bei
+939	Alle gleichzeitig
+940	jeder auf seinem Handy
+941	Das Ende des Rennens
+942	Wie viele Karten im Waggon?
+943	Derselbe Waggon für alle · {0}
+944	Du + deine Freunde
+945	2 bis {0} Handys · du spielst als {1}
+946	Gib den Code mit 4 Buchstaben ein, den dir der Gastgeber gegeben hat.
+947	Du spielst unter dem Namen
+948	Dem Spiel beitreten
+949	🎁 Alles ist freigeschaltet: Level {0}!
+Tout se joue sur chaque téléphone, reliés par internet.	Alles wird auf jedem Handy gespielt, über das Internet verbunden.
+Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).	Ein Code mit 4 Buchstaben ist ein Live-Raum, und dieses Handy kann sich nicht verbinden. Prüfe deine Internetverbindung oder frag nach einem Spiel ohne Verbindung (Code mit 6 Buchstaben).
+Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.	Es braucht eine Internetverbindung. Der Gastgeber lässt das Spiel die ganze Partie über offen.
+Aucun salon trouvé avec le code {0}. Vérifie le code, et que l’hôte a bien le jeu ouvert.	Kein Raum mit dem Code {0} gefunden. Prüfe den Code und ob der Gastgeber das Spiel offen hat.
+Tu entreras dans le salon dès que cette partie sera finie. Garde le jeu ouvert.	Du kommst in den Raum, sobald dieses Spiel vorbei ist. Lass das Spiel offen.
+On cherche le salon {0}. Garde le jeu ouvert.	Wir suchen den Raum {0}. Lass das Spiel offen.
+bois	trinkst
+boit	trinkt
+prends	bekommst
+un cul sec	ein Ex
+5 points	5 Punkte
+faire boire les autres	die anderen trinken lassen
+donner des points aux autres	den anderen Punkte geben
+perdu	verloren
+boit un cul-sec	trinkt ein Ex
+L’autre jeu de la soirée	Das andere Partyspiel
+Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Reihenfolge: 2, 3 … 10, J, Q, K, A (das Ass ist am höchsten). Gleiche Karte:
+Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Reihenfolge: 2, 3 … 10, J, Q, K, das Ass ganz unten. Gleiche Karte:
