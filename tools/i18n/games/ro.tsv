@@ -1,0 +1,939 @@
+0	Roșu sau negru
+1	Roșu sau negru?
+2	Mai mare sau mai mică
+3	Mai mare sau mai mică decât prima ta carte?
+4	Înăuntru sau în afară
+5	Între primele tale două cărți, sau în afară?
+6	Culoarea
+7	Ce culoare?
+8	MAREA PIRAMIDĂ
+9	Regulile de bază, dar nimeni nu-ți vede cărțile.
+10	Regulile obișnuite, fiecare cu cărțile lui pe telefon.
+11	Misiuni secrete
+12	Fiecare primește un obiectiv ascuns de îndeplinit în timpul piramidei.
+13	Fiecare telefon dă o misiune ascunsă de îndeplinit în timpul piramidei. Jocul verifică totul la final.
+14	Clarvăzătorul
+15	Unul dintre voi știe 3 cărți dinainte. Demascați-l!
+16	Un jucător știe dinainte 3 cărți din piramidă. Masa votează ca să-l demaște înainte de vârf.
+17	A da puncte
+18	dă puncte cuiva
+19	cui dă punctele?
+20	A pune la băut
+21	pune pe cineva să bea
+22	pe cine pune să bea?
+23	Turist
+24	Cărăuș de pietre
+25	Scrib
+26	Arhitect
+27	Mare preot
+28	Vizir
+29	Faraon
+30	Legenda Piramidei
+31	Partide terminate
+32	Ghicitor
+33	Răspunsuri corecte în runde
+34	Fără greșeală
+35	Partide cu 4 din 4
+36	Cinstit
+37	Cărți dovedite
+38	Cacealmagiu
+39	Cacealmale trecute fără să fie contestate
+40	Detector de minciuni
+41	Mincinoși demascați
+42	Dintr-o suflare!
+43	Dintr-o suflare în vârf
+44	Obiecte de colecție
+45	Nivelul profilului
+46	Marea piramidă
+47	Termină o partidă cu 6 etaje
+48	Regele vârfului
+49	Trece o cacealma pe cartea din vârf
+50	Joacă o partidă cu 9 jucători
+51	Culoare
+52	Ai 4 cărți de aceeași culoare
+53	Nivelul {0} atins
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Termină o partidă
+57	Termină 2 partide
+58	Răspunde corect de 4 ori
+59	Răspunde corect de 8 ori
+60	Împarte 5 pedepse
+61	Trece o cacealma
+62	Demască un mincinos
+63	Dovedește că ai cartea
+64	Fă 4 din 4 în runde
+65	Obiect
+66	Obiect ridicat ✓
+67	Un obiect de colecție cadou când le ridici pe toate 3
+68	un {0}
+69	al {0}-lea
+70	Trece 2 cacealmale
+71	Spune că ai cartea fără s-o ai, și nimeni să nu te conteste.
+72	Pune 3 jucători diferiți să bea
+73	Dă puncte la 3 jucători diferiți
+74	Adevăr sau cacealma, nu contează, cât timp nu ești demascat.
+75	Demască 1 mincinos
+76	Răspunde «Minți!» cuiva care chiar dă cacealma.
+77	Dovedește 1 carte
+78	Ți se spune «Minți!», și arăți cartea corectă.
+79	Pune aceeași persoană să bea de 3 ori
+80	Dă puncte aceleiași persoane de 3 ori
+81	Alege-ți ținta, dar fii discret.
+82	Pune la băut pe 3 etaje diferite
+83	Dă puncte pe 3 etaje diferite
+84	O dată pe etaj e de ajuns.
+85	Arată spre cineva de 3 ori fără să fii demascat
+86	O singură cacealma demascată și misiunea e pierdută.
+87	Spune «Minți!» de 2 ori
+88	Fie că ai dreptate sau nu.
+89	Pune la băut pe 2 cărți la rând
+90	Dă puncte pe 2 cărți la rând
+91	Două cărți consecutive în piramidă.
+92	Pune la băut de 4 ori
+93	Dă puncte de 4 ori
+94	Cui vrei, pe cărțile pe care vrei.
+95	Egalitate, ai pierdut.
+96	Exact la limită, ai pierdut.
+97	Partida ta poate fi încă deschisă
+98	Reia
+99	Fără conexiune
+100	Cameră live
+101	Fără cont. Piramida se joacă pe telefonul tău.
+102	Totul se joacă pe fiecare telefon, conectate prin internet.
+103	De la {0} la {1} jucători
+104	Până la {0} jucători pe cameră · porecla ta: {1}
+105	Partidă cu cod, fără cont · până la {0} jucători
+106	Intră într-o partidă
+107	Un prieten a creat o partidă?
+108	Introdu codul lui
+109	Sau creează-ți partida: alege modul
+110	5 etaje, 15 cărți. Ghicește-ți cărțile, memorează-le, apoi dă cacealma.
+111	Mai lungă
+112	6 etaje, 21 de cărți. Mai multe cărți, mai multe cacealmale, {0} în vârf.
+113	De la 2 la 7 jucători
+114	Versiune fără alcool: se joacă pe puncte.
+115	Consumul excesiv de alcool dăunează sănătății, consumă cu moderație.
+116	Înapoi la BLACKOUT și la celelalte jocuri
+117	Piramida serilor cu prietenii
+118	Ești jucătorul 1, cu porecla din profil. Adaugă până la {0} prieteni: ordinea listei este ordinea de joc în jurul mesei.
+119	Piramidă
+120	5 etaje
+121	6 etaje
+122	{0} pe carte
+123	Crește
+124	Mereu 1
+125	Asul
+126	Mare
+127	Mic
+128	Pentru memorare
+129	{0} s
+130	De jos în sus: {0} {1}
+131	1 {0} pe carte
+132	{0}, apoi
+133	în vârf.
+134	Cameră live: atinge
+135	, și apari în lista gazdei.
+136	Un cod de 4 litere e o cameră live, iar acest telefon nu se poate conecta la ea. Verifică internetul, sau cere o partidă fără conexiune (cod de 6 litere).
+137	4 litere pentru o cameră live, 6 litere pentru o partidă fără conexiune.
+138	Codul nu merge. Verifică literele.
+139	🥤 fără alcool
+140	🍺 cu alcool
+141	Numărul tău · vezi lista pe telefonul gazdei
+142	· {0} · {1} jucători · {2} etaje · As {3} · {4} s pentru memorare
+143	Se joacă pe puncte: greșești +1 punct, ghicești și dai 1 punct. Câștigă cine are cele mai puține puncte.
+144	Se joacă cu pedepse: greșești și bei, ghicești și împarți.
+145	Ștergi progresul?
+146	Nivelul, statisticile, realizările, colecția și clasamentul de pe acest telefon vor fi șterse. Nu se poate anula.
+147	Șterge tot
+148	Resetează
+149	Șterge progresul tău pe acest telefon.
+150	Avertisment despre alcool
+151	Arată din nou la următoarea pornire.
+152	Revezi
+153	Deșert
+154	Maximum {0} jucători cu {1} etaje: ultimii de pe listă nu vor juca.
+155	{0} etaje · {1} cărți
+156	Vezi regulile
+157	Acest mod are nevoie de cel puțin {0} jucători. Atinge «Modifică» ca să adaugi.
+158	Creează · {0} jucători
+159	Codul partidei
+160	Porecla ta: {0}
+161	Bannerul tău apare sus în profil.
+162	Piramida e un joc de petrecere. Versiunea cu alcool e doar pentru majori.
+163	Jocul de petrecere: se bea și se împart pedepse, dintr-o suflare în vârf. Doar pentru adulți, cu moderație.
+164	Piramida pe puncte, pentru toată lumea: câștigă cine are cele mai puține puncte.
+165	Colecția ta e completă
+166	Te oprești?
+167	Telefonul gazdei nu mai răspunde…
+168	Tu · numărul 1
+169	Numărul {0}
+170	o misiune secretă
+171	dacă ești Clarvăzătorul sau nu
+172	: după memorare, fiecare telefon arată {0}. Fiecare se uită singur.
+173	+1 pe etaj
+174	Ca să intri
+175	Fiecare deschide Piramida, merge la
+176	, atinge
+177	, introduce codul și își alege numărul. Fiecare își joacă cele 4 runde pe telefonul lui, apoi piramida se joacă pe al tău.
+178	As {0}
+179	♥ Roșu
+180	inimă roșie sau romb
+181	♠ Negru
+182	pică sau treflă
+183	mai mare decât {0}
+184	mai mică decât {0}
+185	între {0} și {1}
+186	în afara {0} – {1}
+188	Memorează cărțile
+189	Rândul lui {0}
+190	{0} Corect: împarți 1 {1}. Greșit: {2} 1 {3}.
+191	Bine văzut!
+192	Ratat!
+193	Împarți 1 {0}.
+194	{0} 1 {1}.
+195	Dă 1 {0} lui
+196	Nimănui, continuăm
+197	Runda {0}/4
+198	Jucați în ordinea mesei: toți fac runda 1, apoi runda 2 și tot așa.
+199	Misiunea mea secretă
+200	Rolul meu secret
+201	Sunt gata
+202	Așază piramida
+203	Memorare
+204	cu fața în jos
+205	Memorați-vă cele
+206	Memorează-ți cele
+207	4 cărți
+208	Mai ai un secret de descoperit înainte de piramidă.
+209	Așteaptă ca toți să-și întoarcă cărțile și lasă telefonul în mijlocul mesei.
+210	Le-ai memorat în ordine? Hai la piramidă.
+211	În ordine: dacă ți se spune «Minți!», va trebui să arăți cartea corectă.
+212	Memorat
+213	Memorat
+214	+15 s
+215	Misiunea ta secretă
+216	Contează doar piramida. Reușită: împarți {0} {1}. Ratată: {2} {3} {4}.
+217	Etajul {0}
+218	Rolul tău secret
+219	Tu ești Clarvăzătorul
+220	Aceste 3 cărți vor ieși în piramidă. Arată spre cineva pe
+221	cel puțin {0}
+222	dintre ele, pe bune sau din cacealma, fără să fii prins.
+223	Dacă masa te demască, {0} pentru tine. Altfel, alegi cine {1}.
+224	telefonul gazdei
+225	Nu ești Clarvăzătorul
+226	Cineva de la masă știe 3 cărți din piramidă. Când iese una, {0} anunță: fii atent cine arată spre cineva atunci.
+227	Prefă-te că citești câteva secunde, ca să nu ajuți masa.
+228	rolul tău
+229	rolul meu
+230	Secret
+231	E
+232	memorat
+233	Doar
+234	pentru tine
+235	Așteaptă ca toți să-și fi văzut secretul și lasă telefonul în mijlocul mesei. Nu-l vei mai putea vedea.
+236	Îl poți revedea pe telefon în timpul piramidei.
+237	Ascunde ecranul de ceilalți și atinge butonul ca să vezi {0}.
+238	Ascunde
+239	Revezi {0}
+240	Vezi {0}
+241	Piramida se joacă
+242	pe telefonul gazdei
+243	Lasă telefonul jos: piramida se întoarce pe al gazdei, în mijlocul mesei.
+244	Dacă ți se spune «Minți!»
+245	Arată-ți cartea pe telefonul gazdei
+246	Pe telefonul lui, atinge poziția cărții tale: a 1-a, a 2-a, a 3-a sau a 4-a. Vârful valorează {0}.
+247	Răspunsuri corecte
+248	în runde
+249	Împărțite
+250	Sfârșitul partidei
+252	Etajul {0} · {1}
+253	+ {0} înghițituri
+254	Scor
+255	Piramida e
+256	așezată
+257	Se întoarce de la bază spre vârf, de la stânga la dreapta. Cine are aceeași valoare, sau dă cacealma, {0}.
+258	Întoarce prima carte
+259	Cine e
+260	Clarvăzătorul?
+261	A mai rămas doar vârful. Discutați, votați cu voce tare și atingeți jucătorul ales. Egalitate: se votează din nou.
+262	Clarvăzător demascat!
+263	Ratat, era {0}!
+264	✓ jucată
+265	✕ nejucată
+266	{0} a jucat {1} din cele 3 cărți ale lui fără să fie prins, și alege cine {2} {3}.
+267	Dar {0} a jucat doar {1} {1|one:carte|other:cărți} din 3, trebuiau {3}: {4} {5} {6}.
+268	Întoarce vârful
+269	Vârful
+270	{0} la final
+271	Votul a decis deja: {0} {1} {2}.
+272	Vezi rezumatul
+273	Ultima carte · vârful
+274	Cartea {0}/{1} · etajul {2}
+275	Clarvăzătorul știa această carte. Fiți atenți cine arată…
+276	Cine o are, sau dă cacealma, {0}. Culoarea nu contează.
+277	Misiunile
+278	Votează
+279	Cartea următoare
+280	Cine spune că are
+281	{0}VS{1}
+282	, {0} spune că are {1}.
+283	{0} {1}, sau zici că e cacealma?
+284	{0}
+285	Minți!
+286	cartea {0}
+287	Nu e cacealma!
+288	Cacealma demascată!
+289	, arată {0}
+290	Care dintre cărțile tale e? Atinge poziția ei.
+291	Piramida
+292	Cartea {0}/{1}
+293	Misiunea lui {0}
+294	Misiunea {0}/{1}
+295	Cacealma demascată pe parcurs
+296	Misiune reușită!
+297	Misiune ratată
+298	{0} împarte {1} {2}: atinge un jucător ca să-i dai 1. Mai sunt {3}.
+299	Totul e împărțit.
+300	Împarte din nou
+301	Misiunea lui {0}
+302	· +{0} XP
+303	Cărțile tale
+304	{0} din piramidă se numără pe telefonul gazdei{1}.
+305	{0} din cele 4 runde ale prietenilor tăi se numără pe telefoanele lor.
+306	Cele mai multe puncte
+307	{0} împărțit
+308	{0} împărțite
+309	Dintr-o suflare în vârf
+310	Dintr-o suflare
+311	Reușită
+312	Ratată
+313	N-a mers de data asta.
+314	Bine jucat, {0} e cel care {1}.
+315	Clarvăzătorul:
+316	Înapoi în cameră
+317	Gazda poate începe o nouă partidă
+318	Ieși din cameră
+319	Partidă online nouă
+320	Piramidă de {0} cărți, {1} jucători{2}{3}.{4}
+321	Clasament (cele mai puține {0} primele)
+322	Rundele
+323	Cu {0} medalii din realizări
+324	Nivelurile 10, 20, 30…
+325	Urcând în nivel
+326	Fiecare nivel câștigat îți dă un obiect. La fel cele 3 provocări ale zilei, și realizările Platină.
+327	Pedepse băute (dintr-o suflare în vârf = 3), toate partidele de pe acest telefon
+328	Pedepse împărțite pe acest telefon
+329	Puncte primite în versiunea fără alcool
+330	Termină o partidă ca să apari în clasament.
+331	{0} {0|one:partidă|few:partide|other:de partide}{2}
+332	📱 Acest telefon
+333	Regulile jocului
+334	Fiecare pe telefonul lui
+335	Cele 4 runde
+336	decât prima ta carte?
+337	: între primele tale două cărți, sau în afară?
+338	: pică, inimă roșie, romb sau treflă?
+339	Corect: împarți 1 {0}. Greșit: {1} 1 {2}. O egalitate, sau o carte exact la limită, contează ca greșeală.
+340	valoarea lui
+341	14 sau 1
+342	As, la alegere
+343	Memorarea
+344	Ai 20 până la 45 de secunde să-ți memorezi cele 4 cărți
+345	în ordine
+346	. Apoi sunt întoarse cu fața în jos.
+347	5 etaje (15 cărți) sau 6 etaje (21 de cărți), întoarse de la bază spre vârf. Când iese o carte, cine are aceeași valoare, sau dă cacealma, {0}. Culoarea nu contează.
+348	Etajul 1
+349	Etajul 2
+350	Etajul 3 și peste
+351	Persoana arătată {0} fără discuție.
+352	Nu e cacealma
+353	Arăți cartea corectă, în poziția corectă: ea e cea care {0}.
+354	Cacealma demascată
+355	Nu ai cartea, sau greșești poziția: tu ești cel care {0}.
+356	Să-ți ghicești cele 4 cărți, să le memorezi în ordine, apoi să {0} când se întoarce piramida, spunând adevărul sau dând cacealma.
+357	Camera live
+358	În
+359	, gazda alege un mod: camera se deschide cu un cod de
+360	4 litere
+361	Ceilalți ating
+362	și introduc codul. Apar singuri în listă.
+363	Gazda setează partida și o pornește când sunt toți.
+364	În runde, toți pariază odată. Se continuă când toți au terminat.
+365	În piramidă, gazda întoarce cărțile. Atinge
+366	ca să arăți spre cineva: răspunde de pe telefonul lui.
+367	E nevoie de internet. Gazda ține jocul deschis toată partida.
+368	Ca să joci fără cont. Gazda dezactivează
+369	, introduce numele și dă un cod de
+370	6 litere
+371	. Fiecare își joacă cele 4 runde pe telefonul lui, apoi piramida se joacă pe cel al gazdei, în mijlocul mesei.
+372	Modul Misiuni secrete
+373	De la 3 jucători. După memorare, fiecare telefon dă o misiune ascunsă, de exemplu «Trece 2 cacealmale». Se joacă în timpul piramidei, iar jocul verifică totul la final.
+374	Misiune reușită
+375	Împarți {0} {1}
+376	{0} {1} {2}
+377	Modul Clarvăzătorul
+378	De la 4 jucători. Un jucător ales în secret vede dinainte 3 cărți din piramidă. Când iese una, jocul anunță: Clarvăzătorul trebuie să arate spre cineva la cel puțin {0} din cele 3. Ceilalți pot arăta și ei ca să încurce. Înainte de vârf, masa votează. Într-o cameră live, votul e secret și o egalitate îl salvează pe Clarvăzător.
+379	Clarvăzător demascat
+380	Clarvăzătorul {0} {1}
+381	Nedemascat
+382	Clarvăzătorul alege cine {0} {1}
+383	Mai puțin de {0} cărți jucate
+384	Socoteala, fără conexiune
+385	{0} din cele 4 runde se numără pe telefonul fiecăruia, cele din piramidă pe cel al gazdei.
+386	Într-o cameră live, telefoanele sunt conectate: fiecare pariază, arată, răspunde și votează pe ecranul lui.
+387	+{0} XP{1}
+388	+150 XP + obiect
+389	pentru nivelul {0} · 🎁 un obiect de colecție
+390	Cacealmale demascate
+391	Mincinoși prinși
+392	Puncte primite
+393	Înghițituri dintr-o suflare
+394	+{0} XP pe rundă · +{1} pe răspuns corect · +{2} pe carte dovedită · +{3} pe cacealma trecută · +{4} pe partidă
+395	răspunsuri corecte
+396	cacealmale trecute
+397	Accesul tău nu permite intrarea într-o cameră aici.
+398	Acest telefon nu se poate conecta la cameră. Verifică internetul și încearcă din nou.
+399	Accesul tău la pagină s-a schimbat.
+401	{0} a intrat în cameră
+402	{0} {1} {2} fără discuție.
+403	{0} {1} {2}: nu era cacealma.
+404	{0} {1} {2}: cacealma demascată.
+405	Nicio cameră găsită cu codul {0}. Verifică codul, și dacă gazda are jocul deschis.
+406	DINTR-O SUFLARE
+407	{0} te-a ales!
+408	{0} ți-a dat {1}
+409	Noroc!
+410	{0} și încă {1}
+411	Se așteaptă {0}
+412	Continuă fără să aștepți
+413	plină
+414	în desfășurare
+415	Se creează camera…
+416	Sunt deja {0} jucători. Intri dacă se eliberează un loc.
+417	Intri în cameră imediat ce se termină această partidă. Ține jocul deschis.
+418	Căutăm camera {0}. Ține jocul deschis.
+419	Încă puțin.
+420	Tu ·
+421	{0}niv. {1}
+422	De la {0} jucători
+423	{0} etaje
+424	În așteptare · {0}/{1}
+425	Maximum {0} jucători
+426	Pune-ți
+427	pariul
+428	Nimeni
+429	Gazda a continuat fără să aștepte.
+430	I-ai dat 1 {0} lui {1}.
+431	De data asta n-ai dat nimic.
+432	Ai primit 1 {0}.
+433	Runda următoare începe când toți au terminat.
+434	Apoi fiecare își memorează cele 4 cărți.
+435	înregistrat
+436	Ești
+437	gata
+438	Piramida se așază când toți au terminat. Repetă-ți în minte cele 4 cărți.
+439	Se întoarce de la bază spre vârf. Dacă ai aceeași valoare, sau dai cacealma, arăți spre cineva de pe telefonul tău.
+440	{0} întoarce prima carte
+441	Discutați, apoi votați în secret pe telefon. La egalitate, Clarvăzătorul nu e demascat.
+442	Ai votat pentru {0}.
+443	Numără voturile acum
+444	Voturi: {0}
+445	{0} alege
+446	Alege în locul lui
+447	Întoarcem vârful
+448	{0} arată rezumatul
+449	Spui că ai
+450	Pe bune sau din cacealma. Cine {0} {1}?
+451	arată spre tine
+452	{0} spune că are {1}. {2} {3}, sau zici că e cacealma?
+453	Arăți spre
+454	arată spre {0}
+455	Spui că ai {0}.
+456	{0} spune că are {1}.
+457	{0} Răspunsul vine imediat.
+458	{0} răspunde
+459	Anulează acest atac
+460	Arată
+461	: «Minți!»
+462	Nu te cred. Care dintre cărțile tale e? Atinge poziția ei.
+463	{0} trebuie să arate {1}.
+464	Continuăm imediat
+465	{0} își caută cartea
+466	Misiunea ta
+467	Împarți {0} {1}: atinge un jucător ca să-i dai 1. Mai sunt {2}.
+468	{0} împarte {1} {2}.{3}
+469	{0} {1} {2}.
+470	{0} împarte
+471	Urmează imediat
+472	Treci mai departe
+473	{0} echipat
+474	Progres șters
+475	🔥 Ziua {0}: +{1} XP
+476	și {0}
+477	🎯 Provocare reușită: +{0} XP
+478	🎁 Cele 3 provocări: {0} intră în colecția ta!
+479	🎁 Toate cele 3 provocări reușite!
+481	Roz
+482	Cyan
+483	Violet
+484	Verde
+485	Portocaliu
+488	Curcubeu
+489	Legendă
+490	Regulile adevărate
+491	Fiecare își alege lungimea vagonului, de la 5 la 10 cărți.
+492	Un vagon de 5 cărți pentru toți. Perfect pentru a juca în serie.
+493	ONLINE
+494	Cursă
+495	Fiecare pe telefonul lui. Câștigă primul care își termină vagonul.
+496	Toți până la capăt
+497	primește {0} puncte
+498	Fiecare își termină vagonul. Câștigă primul, ultimul {0}.
+499	Primul oprește tot
+500	Imediat ce cineva termină, gata. Ceilalți {0} cărțile rămase.
+501	CĂRȚI BONUS
+502	Haosul
+503	Ca la Clasic, cu cărți speciale: Dama de pică blestemată, Regele de inimă roșie și un joker.
+504	ROȘU SAU NEGRU
+505	Pariu extra
+506	Ca la Clasic, dar poți paria și pe culoarea cărții trase.
+507	De la 2 la 8 telefoane
+508	De la {0} la {1} cărți
+509	{0} / greșeală
+510	Fără bilet
+511	Pasager
+512	Călător
+513	Obișnuit al peronului
+514	Controlor
+515	Acar
+516	Șef de gară
+517	Mecanic de locomotivă
+518	Mecanic
+519	Maestrul vagonului
+520	Regele șinelor
+521	Legenda Vagonului
+522	Postav verde
+523	Prună
+524	Catifea
+525	Ocean
+526	Negru mat
+527	Jar
+529	Caramel
+531	Cobalt
+533	Cazino
+535	Cireașă
+537	Gheață
+539	Tren de noapte
+540	Tropice
+541	Inimi
+542	Buline
+543	Miezul nopții
+544	Zebră
+545	spate «{0}»
+546	postav «{0}»
+547	fundal «{0}»
+548	culoare avatar «{0}»
+549	titlu «{0}»
+550	Prima călătorie
+551	Traversează primul tău vagon
+552	Traversează 10 vagoane
+553	Abonat
+554	Traversează 50 de vagoane
+555	Traversează un vagon fără greșeală
+556	Perfecționist
+557	Mare călător
+558	Traversează un vagon de 10 cărți
+559	Legenda șinelor
+560	Un vagon de 10 cărți fără greșeli
+561	Ochi de vultur
+562	100 de răspunsuri corecte
+563	Joacă 10 runde
+564	Deraiat
+565	Greșește de 50 de ori
+566	Primul în gară
+567	Câștigă o cursă online
+568	Blestemat
+569	Trage cartea blestemată (Dama de pică)
+570	Jucător de joker
+571	Folosește 10 jokeri
+572	Ghicește 20 de culori la Roșu sau negru
+573	Cadou: {0}
+574	Realizare deblocată
+575	{0} · +{1} XP
+576	Fundal
+577	Avatar
+578	Titlu
+579	Gata
+580	pentru nivelul {0}{1}
+581	Încercări ratate
+582	Vagoane fără greșeli
+583	Cel mai lung vagon
+584	Culori ghicite
+585	Curse câștigate
+586	⚙ Setări
+587	+{0} XP pe răspuns corect · +{1} pe vagon · +{2} fără greșeli · +{3} pe rundă · +{4} pe cursă câștigată · +{5} pe realizare
+588	{0} realizări din {1}
+589	+{0} XP pentru fiecare realizare deblocată
+590	răspunsuri corecte
+591	vagoane
+592	În joc, ești mereu jucătorul 1 cu această poreclă, și tu câștigi XP-ul.
+593	Joacă BLACKOUT, blackjackul serilor cu prietenii
+594	Blackjack cu prietenii · același cont, aceiași prieteni
+595	{0} pct{1}
+596	Eu
+597	Fără alcool: se joacă pe puncte
+598	Cu alcool: se joacă cu pedepse
+599	Postav «{0}»: se deblochează la nivelul {1}
+600	Postav «{0}» echipat
+601	Fundal «{0}»: se deblochează la nivelul {1}
+602	Fundal «{0}» echipat
+603	Culoare «{0}»: se deblochează la nivelul {1}
+604	Poză ștearsă
+605	Spate «{0}»: se deblochează la nivelul {1}
+606	Spate «{0}» echipat
+607	Adaugă cel puțin un jucător
+608	Înapoi la început
+609	Statistici resetate
+613	Culoare + Regele de inimă roșie
+614	Regele de inimă roșie
+615	· Culoare ghicită!
+616	· Culoare ghicită: {0} de împărțit
+617	· Culoare ratată: +{0}
+618	{0} a traversat vagonul!
+619	Egalitate, trece!
+620	Greșit. {0} {1} {2}.
+621	Statistici
+622	{0} cărți
+623	De la 5 la 10 cărți
+624	De la 1 la {0} jucători
+626	Avatare
+627	{0} / {1} obiecte · nivelul {2}
+628	{0}Nivelul {1}
+629	Un cadou la fiecare nivel, până la nivelul {0}
+630	Niciun jucător
+631	Adaugă jucătorii serii
+632	a câștigat cu {0}
+633	a băut cel mai mult, {0}
+634	Ultima rundă:
+635	Niv. {0} · {1}
+636	Setări
+637	Mai mare sau mai mică pentru serile cu prietenii
+638	{0} · pe acest telefon
+639	Încă nicio partidă
+640	Joacă o rundă și statisticile tale apar aici.
+641	Puncte de pedeapsă
+642	Cei mai prudenți
+643	Cei mai însetați
+644	Ultimele runde
+645	Vagoane traversate
+646	Cea mai mare greșeală ({0})
+647	Punctele
+648	, Asul tocmai jos
+649	, A (Asul e cea mai mare)
+650	trece
+651	Cu moderație. Beți apă între vagoane.
+652	Mai mare sau mai mică, carte după carte.
+653	Traversează-ți vagonul de cărți până la capăt ghicind. Fiecare greșeală te trimite înapoi la început… și se plătește.
+654	Îți alegi lungimea vagonului:
+655	. Prima e cu fața în sus, celelalte ascunse.
+656	Spui dacă cartea pe care o vei
+657	trage
+658	va fi
+659	mai mare
+660	mai mică
+661	decât cartea vagonului. Se pune deasupra.
+662	Corect: treci la următoarea carte a vagonului, iar ea se întoarce.
+663	Greșit: {0} numărul de {1} ales și o iei de la capăt. Cărțile trase rămân pe masă.
+664	Tura ta se termină când ajungi la capăt. Apoi e rândul următorului.
+665	Fiecare greșeală costă
+666	, în toate modurile, și o iei de la capăt. La Roșu sau negru, pariul pe culoare se plătește separat (acum:
+667	Modurile
+668	: fiecare își alege lungimea vagonului.
+669	Expres
+670	: 5 cărți pentru toți.
+671	Online · Maraton
+672	: fiecare pe telefonul lui, în același timp, același număr de cărți. Toți merg până la capăt: câștigă primul, ultimul {0}.
+673	Online · Sprint
+674	: la fel, dar imediat ce cineva termină, cursa se oprește. Ceilalți {0} 1 pentru fiecare carte rămasă.
+675	Cărți bonus
+676	: ca la Clasic, cu Dama de pică blestemată, Regele de inimă roșie și un joker pe vagon (detalii mai jos).
+677	: ca la Clasic, și la fiecare carte poți paria pe culoarea cărții trase (♥♦ roșu, ♠♣ negru). Culoare ghicită: {0} {1} cui vrei. Culoare ratată: {2} tot atâtea (de la 1 la 5). Pariul e liber, poți juca fără el.
+678	Cărțile bonus
+679	Doar în modul
+680	: dacă cineva trage
+681	Dama de pică
+682	, toți {0} {1}.
+683	: cine îl trage {0} {1} cui vrea.
+684	: unul pe vagon. Anulează o greșeală: fără {0}, și rămâi pe cartea ta în loc s-o iei de la capăt.
+685	Cărțile
+686	Ordine: 2, 3 … 10, J, Q, K{0}. Carte egală:
+687	. Poți schimba asta în setări.
+688	Pariul pe culoare (Roșu sau negru) valorează…
+689	Versiune
+690	🍺 Alcool
+691	Telefon
+692	Vibrații
+693	Da
+694	Nu
+695	Ca s-o ai ca aplicație: în browser, Partajează apoi «Adaugă pe ecranul de pornire». Apoi merge fără conexiune.
+696	Resetează statisticile {0}
+697	LE VAGON · din aceeași familie cu BLACKOUT
+698	Toți {0} {1}
+699	{0} {1} cui vrei
+700	Unul pe vagon: anulează o greșeală
+701	În plus: pariază pe culoare
+702	Înainte de fiecare carte, dacă vrei. Culoare ghicită: {0}. Ratată: {1}.
+703	Mai mare sau mai mică?
+704	decât cartea întoarsă
+705	Greșit: {0}
+706	și înapoi la început
+707	Tragi aceeași valoare?
+708	E greșeală
+709	{0} și o iei de la capăt
+710	Trece
+711	Continui cu cartea următoare
+712	Asul valorează…
+713	Cea mai mare
+714	Peste Rege
+715	Cea mai mică
+716	Sub 2
+717	Pariul pe culoare valorează…
+718	Culoare ghicită: {0}
+719	· Ratată: {0}
+720	Scoate acest jucător
+721	În ordinea în care veți juca. Ești mereu jucătorul 1.
+722	Ești tu · nivelul {0}
+723	Urcă în vagon
+724	Ieși din partidă
+725	Partida în curs va fi oprită. Statisticile câștigate rămân.
+726	Continuă să joci
+727	Resetare
+728	Toate statisticile {0} de pe acest telefon vor fi șterse.
+729	LE VAGON e un joc de petrecere. Versiunea cu alcool e doar pentru majori.
+730	☁️ Progres recuperat din contul tău
+731	Te deconectezi. Progresul rămâne salvat în cont: îl recuperezi când te reconectezi. Acest telefon va porni cu un profil nou.
+732	Profilul, nivelul și colecția ta actuale vor fi legate de acest cont.
+733	Recuperezi progresul din cont. Dacă acest telefon e mai avansat, se păstrează al lui.
+734	Ai un cont BLACKOUT? Merge și aici.
+735	Deocamdată progresul tău e legat de acest telefon. Creează un cont cu e-mailul ca să-l regăsești pe orice telefon.
+736	Am deja un cont
+737	Există deja un cont cu acest e-mail (poate contul tău BLACKOUT): alege «Am deja un cont».
+738	Serverul cere confirmarea e-mailului: deschide linkul primit, apoi alege «Am deja un cont».
+739	Conectat! Bine ai revenit, {0}: nivelul {1} recuperat.
+740	Conectat! Progresul acestui telefon e acum în contul tău.
+742	Într-o cameră LE VAGON
+743	Pe LE VAGON
+744	Joacă LE VAGON
+747	🚂 Invitație la LE VAGON
+748	🚂 Invitație · camera {0}
+749	🎲 Invitație la BLACKOUT · camera {0}
+751	La egalitate cu podiumul
+752	Îți mai trebuie {0} {1} pentru podium
+753	Scorul tău se trimite la server…
+754	fără să primești o pedeapsă
+755	fără să bei o pedeapsă
+756	Vagon de {0} cărți
+757	Mărimea vagonului
+758	Cele mai multe vagoane traversate {0}
+759	e rândul tău
+760	Clasamentul vine curând
+761	Nu e încă activat pe server. Vagoanele tale se numără deja: vor apărea imediat ce se deschide.
+762	Verifică-ți conexiunea la internet.
+763	Traversează un vagon de {0} cărți {1} ca să fii primul
+764	{0}!
+765	Apari în clasament
+766	Creează-ți contul ca vagoanele tale să conteze.
+767	Creează
+768	Prietenii, mesajele și clasamentul
+769	Ca să adaugi prieteni și să vorbești cu ei, ai nevoie de un cont cu e-mailul tău. Ai un cont BLACKOUT? Conectează-te cu el: îți regăsești prietenii.
+770	vrea să te adauge
+771	Partajează-ți codul sau scrie-l pe al unui prieten.
+772	🚂 Invită
+773	trimise
+774	împărțite
+775	Pe BLACKOUT
+776	Voi doi
+777	🚂 Invitație la Vagon
+778	{0} în camera {1}
+779	Deschide BLACKOUT · camera {0}
+780	🎲 Invitație la BLACKOUT
+781	{0} într-o cameră BLACKOUT
+782	🚂 Invită în camera mea
+783	Adaugă-mă pe LE VAGON 🚂 Codul meu de prieten: {0} https://lecureurl-max.github.io/blackout/vagon/
+784	Raportat din LE VAGON
+785	Invitat ✓
+786	Cu sau fără alcool
+787	Cum jucăm în seara asta?
+788	Poți schimba oricând.
+789	Fiecare greșeală: pedepse. Tu alegi câte.
+790	Se numără puncte de pedeapsă. Câștigă cine are cele mai puține puncte.
+791	{0} · runda {1}
+792	Liniștit
+793	Se încinge
+794	Pentru nebuni
+795	Dă telefonul mai departe
+796	Hai
+797	Vagon expres
+798	Vagonul tău
+799	Câte cărți?
+800	{0} · {1} cărți
+801	Împarte {0} cărți
+802	, {0} cărți stivuite
+803	{0} cărți stivuite
+804	Cartea {0} a vagonului{1}
+805	Se împart cărțile…
+806	Vagon traversat!
+807	Carte
+808	folosit
+809	🃏 Joker {0}
+810	Egalitate: {0}
+811	Pachet: {0} cărți
+812	: {0} de împărțit
+813	Culoare ghicită{0}!
+814	Culoare ratată: +{0}
+815	Culoare ghicită
+816	Cui îi dai {0}
+817	Cui împarți {0}
+818	egală cu
+819	🃏 Folosește jokerul · anulează această greșeală
+820	Ai tras
+821	După {0} {0|one:greșeală|other:greșeli}
+822	Din prima, fără greșeli
+823	+{0} XP pentru profilul tău
+824	Vezi cursa
+825	Jucătorul următor
+826	Total: {0}
+827	Mai mare sau mai mică decât {0}?
+828	Greșeală:
+829	Pariază pe culoare
+830	Fără pariu
+831	Roșu
+832	Negru
+833	Mai mare decât {0}
+834	decât {0}
+835	Mai mică decât {0}
+836	Runda {0} terminată
+837	Runda {0} · câștigător
+838	Runda {0}
+839	Nimeni n-a băut
+840	Runda {0} · a băut cel mai mult
+841	{0} {0|one:greșeală|other:greșeli}
+842	Partidă nouă
+843	Înapoi la început
+844	Dama de pică! Toți {0} {1}.
+845	{0} {1} cui vrei.
+846	{0} pentru {1} din jurul tău.
+847	Joker!
+848	Greșeală anulată: fără pedepse, rămâi pe această carte.
+852	Modul online nu s-a putut încărca
+853	Fără conexiune. Verifică internetul.
+854	Nu se poate conecta. Încearcă din nou puțin mai târziu.
+855	Cursa a început deja. Așteaptă-o pe următoarea.
+856	Partida e plină (8 jucători).
+857	{0} a intrat în partidă
+858	{0} a ieșit din partidă
+859	Codul are 4 litere
+860	Niciun răspuns. Verifică codul și internetul.
+861	Nu se poate intra
+862	Partidă încheiată: gazda a plecat
+863	Nicio partidă cu codul {0}
+864	E nevoie de cel puțin 2 jucători
+865	Intră în cursa mea pe LE VAGON cu codul {0}
+866	Link copiat
+867	Sprint
+868	Prietenii tăi deschid LE VAGON, aleg
+869	și introduc acest cod.
+870	Ești în partidă. Gazda va porni cursa.
+871	Partajează codul
+872	Se așteaptă cel puțin încă un jucător…
+873	· setat de gazdă
+874	Se așteaptă jucătorii
+875	Pornește cursa
+876	Jucători · {0}/{1}
+877	Cursă{0}
+878	Cărți în vagon
+879	Câștigă primul care ajunge la capăt
+880	· fiecare greșeală =
+881	+ înapoi la început.
+882	imediat ce cineva termină, gata. Ceilalți {0} 1 pe carte rămasă.
+883	toți merg până la capăt, ultimul {0}.
+884	Toți odată
+885	Vagon de {0} cărți · câștigă primul care ajunge la capăt
+886	Greșit! +{0}
+887	tu
+888	cartea {0} din {1}
+889	Vagoanele live
+890	Cursă terminată
+891	Ai câștigat!
+892	Cursă terminată · câștigător
+893	Ai terminat {0}
+894	Cursă în desfășurare
+895	Se așteaptă
+896	ceilalți
+897	+{0} (cărți rămase)
+898	+{0} puncte (ultimul)
+899	Dintr-o suflare 🍺 (ultimul)
+900	a plecat
+901	{0}/{1} cărți
+902	Revanșă
+903	Gazda poate porni o revanșă…
+904	Ieși din cursă
+905	Sprint · primul oprește tot
+906	Imediat ce cineva își termină vagonul
+907	, cursa se oprește pentru toți.
+908	Ceilalți {0}
+909	care le-a rămas.
+910	Ex.: îți mai rămăseseră 3 cărți →
+911	+3 {0}
+912	Maraton · toți până la capăt
+913	Toți își termină vagonul
+914	, chiar și după primul.
+915	Se face un clasament: 1, 2, 3…
+916	primește
+917	+{0} puncte
+918	bea o
+919	înghițitură dintr-o suflare
+920	Ultimul {0}.
+921	Ultimul sosit:
+922	dintr-o suflare 🍺
+923	Sfârșitul cursei
+924	Aici conexiunea poate fi blocată. Ca să jucați online, deschideți toți jocul pe
+926	Introdu codul lui de 4 litere
+927	Un prieten a creat o cameră?
+928	Sau creează-ți camera: alege modul
+929	Fiecare joacă pe telefonul lui · până la {0} jucători pe cameră · porecla ta: {1}
+930	Primul care termină oprește tot
+931	Cursa se oprește pentru toți imediat ce un vagon e traversat.
+932	Ceilalți {0} cărțile rămase
+933	1 {0} pe carte. Ex.: îți mai rămăseseră 3 cărți → +3 {1}.
+934	Toți merg până la capăt
+935	Chiar și după primul: se face un clasament 1, 2, 3…
+936	Ultimul {0}
+937	Câștigă cursa primul care ajunge.
+938	Un cod
+939	prietenii tăi intră în camera ta
+940	Toți odată
+941	fiecare pe telefonul lui
+942	Sfârșitul cursei
+943	Câte cărți în vagon?
+944	Același vagon pentru toți · {0}
+945	Tu + prietenii tăi
+946	De la 2 la {0} telefoane · joci ca {1}
+947	Introdu codul de 4 litere primit de la gazdă.
+948	Vei juca cu porecla
+949	Intră în partidă
+950	🎁 Totul deblocat: nivelul {0}!
+951	bei
+952	bea
+953	primești
+954	o înghițitură dintr-o suflare
+955	5 puncte
+956	să-i pui pe ceilalți să bea
+957	să dai puncte celorlalți
+958	ai pierdut
+959	bea dintr-o suflare
+960	Ordine: 2, 3 … 10, J, Q, K, A (Asul e cea mai mare). Carte egală:
+961	Ordine: 2, 3 … 10, J, Q, K, Asul tocmai jos. Carte egală:
+962	Celălalt joc al serii
