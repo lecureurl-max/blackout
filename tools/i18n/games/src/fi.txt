@@ -1,0 +1,939 @@
+0	Punainen vai musta
+1	Punainen vai musta?
+2	Isompi vai pienempi
+3	Isompi vai pienempi kuin 1. korttisi?
+4	Sisällä vai ulkona
+5	Kahden ensimmäisen korttisi välissä, vai ulkopuolella?
+6	Maa
+7	Mikä maa?
+8	SUURI PYRAMIDI
+9	Perussäännöt, mutta kukaan ei näe korttejasi.
+10	Tutut säännöt, jokaisella omat kortit puhelimessa.
+11	Salaiset tehtävät
+12	Jokainen saa piilotetun tavoitteen pyramidin ajaksi.
+13	Jokainen puhelin antaa piilotetun tehtävän pyramidin ajaksi. Peli tarkistaa kaiken lopussa.
+14	Näkijä
+15	Yksi teistä tietää 3 korttia etukäteen. Paljastakaa hänet!
+16	Yksi pelaaja tietää etukäteen 3 pyramidin korttia. Pöytä äänestää paljastaakseen hänet ennen huippua.
+17	Pisteiden antaminen
+18	antaa jollekulle pisteitä
+19	kenelle hän antaa pisteet?
+20	Juottaminen
+21	juottaa jotakuta
+22	ketä hän juottaa?
+23	Turisti
+24	Kivenkantaja
+25	Kirjuri
+26	Arkkitehti
+27	Ylipappi
+28	Visiiri
+29	Farao
+30	Pyramidin legenda
+31	Pelatut pelit
+32	Ennustaja
+33	Oikeat vastaukset kierroksilla
+34	Virheetön
+35	Pelit tuloksella 4/4
+36	Rehellinen
+37	Todistetut kortit
+38	Bluffari
+39	Bluffit, joita kukaan ei kyseenalaistanut
+40	Valheenpaljastin
+41	Paljastetut valehtelijat
+42	Pohjanmaan kautta!
+43	Pohjanmaan kautta huipulla
+44	Keräilyesineet
+45	Profiilin taso
+46	Suuri pyramidi
+47	Pelaa 6-kerroksinen peli loppuun
+48	Huipun kuningas
+49	Vie bluffi läpi huipun kortilla
+50	Pelaa peli 9 pelaajalla
+51	Väri
+52	Saa 4 saman maan korttia
+53	Taso {0} saavutettu
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Pelaa peli loppuun
+57	Pelaa 2 peliä loppuun
+58	Vastaa oikein 4 kertaa
+59	Vastaa oikein 8 kertaa
+60	Jaa 5 sakkoa
+61	Vie bluffi läpi
+62	Paljasta valehtelija
+63	Todista, että sinulla on kortti
+64	Saa 4/4 kierroksilla
+65	Esine
+66	Esine noudettu ✓
+67	Keräilyesine lahjaksi, kun noudat kaikki 3
+68	{0}
+69	{0}.
+70	Vie 2 bluffia läpi
+71	Väitä, että sinulla on kortti, vaikkei ole, eikä kukaan kyseenalaista.
+72	Juota 3 eri pelaajaa
+73	Anna pisteitä 3 eri pelaajalle
+74	Totta tai bluffia, ihan sama, kunhan et paljastu.
+75	Paljasta 1 valehtelija
+76	Vastaa «Valehtelet!» jollekulle, joka oikeasti bluffaa.
+77	Todista 1 kortti
+78	Joku sanoo «Valehtelet!», ja näytät oikean kortin.
+79	Juota samaa ihmistä 3 kertaa
+80	Anna samalle ihmiselle pisteitä 3 kertaa
+81	Valitse kohteesi, mutta ole huomaamaton.
+82	Juota 3 eri kerroksessa
+83	Anna pisteitä 3 eri kerroksessa
+84	Kerran kerrosta kohden riittää.
+85	Osoita jotakuta 3 kertaa paljastumatta
+86	Yksikin paljastunut bluffi, ja tehtävä on menetetty.
+87	Sano «Valehtelet!» 2 kertaa
+88	Olitpa oikeassa tai et.
+89	Juota 2 peräkkäisellä kortilla
+90	Anna pisteitä 2 peräkkäisellä kortilla
+91	Kaksi peräkkäistä korttia pyramidissa.
+92	Juota 4 kertaa
+93	Anna pisteitä 4 kertaa
+94	Kenelle haluat, millä korteilla haluat.
+95	Tasapeli, hävisit.
+96	Juuri rajalla, hävisit.
+97	Pelisi saattaa olla vielä auki
+98	Jatka
+99	Ilman yhteyttä
+100	Live-huone
+101	Ei tiliä. Pyramidi pelataan sinun puhelimellasi.
+103	{0}–{1} pelaajaa
+104	Enintään {0} pelaajaa huoneessa · nimimerkkisi: {1}
+105	Peli koodilla, ilman tiliä · enintään {0} pelaajaa
+106	Liity peliin
+107	Onko kaverisi luonut pelin?
+108	Syötä hänen koodinsa
+109	Tai luo oma pelisi: valitse tila
+110	5 kerrosta, 15 korttia. Arvaa korttisi, painaa ne mieleen ja bluffaa sitten.
+111	Pidempi
+112	6 kerrosta, 21 korttia. Enemmän kortteja, enemmän bluffeja, {0} huipulla.
+113	2–7 pelaajaa
+114	Alkoholiton versio: pelataan pisteillä.
+115	Alkoholin liikakäyttö on haitallista terveydelle, juo kohtuudella.
+116	Takaisin BLACKOUTiin ja muihin peleihin
+117	Pyramidi kaveri-iltoihin
+118	Olet pelaaja 1 profiilisi nimimerkillä. Lisää enintään {0} kaveria: listan järjestys on pelijärjestys pöydän ympäri.
+119	Pyramidi
+120	5 kerrosta
+121	6 kerrosta
+122	{0} korttia kohden
+123	Kasvaa
+124	Aina 1
+125	Ässä
+126	Korkea
+127	Matala
+128	Mieleen painamiseen
+129	{0} s
+130	Alhaalta ylös: {0} {1}
+131	1 {0} korttia kohden
+132	{0}, sitten
+133	huipulla.
+134	Live-huone: napauta
+135	, niin näyt isännän listalla.
+137	4 kirjainta live-huoneelle, 6 kirjainta peliin ilman yhteyttä.
+138	Koodi ei toimi. Tarkista kirjaimet.
+139	🥤 alkoholiton
+140	🍺 alkoholilla
+141	Numerosi · katso lista isännän puhelimesta
+142	· {0} · {1} pelaajaa · {2} kerrosta · Ässä {3} · {4} s mieleen painamiseen
+143	Pelataan pisteillä: väärin +1 piste, oikein ja annat 1 pisteen. Vähiten pisteitä saanut voittaa.
+144	Pelataan sakoilla: väärin ja juot, oikein ja jaat.
+145	Poistetaanko edistymisesi?
+146	Tasosi, tilastosi, saavutuksesi, kokoelmasi ja tämän puhelimen tulostaulu poistetaan. Tätä ei voi perua.
+147	Poista kaikki
+148	Nollaa
+149	Poistaa edistymisesi tästä puhelimesta.
+150	Varoitus alkoholista
+151	Näytä uudelleen seuraavalla käynnistyskerralla.
+152	Näytä uudelleen
+153	Aavikko
+154	Enintään {0} pelaajaa {1} kerroksella: listan viimeiset eivät pelaa.
+155	{0} kerrosta · {1} korttia
+156	Katso säännöt
+157	Tämä tila vaatii vähintään {0} pelaajaa. Lisää napauttamalla «Muokkaa».
+158	Luo · {0} pelaajaa
+159	Pelin koodi
+160	Nimimerkkisi: {0}
+161	Bannerisi näkyy profiilisi yläosassa.
+162	Pyramidi on juhlapeli. Alkoholiversio on vain täysi-ikäisille.
+163	Juhlapeli: juodaan ja jaetaan sakkoja, pohjanmaan kautta huipulla. Vain aikuisille, kohtuudella.
+164	Pyramidi pisteillä, kaikille: vähiten pisteitä saanut voittaa.
+165	Kokoelmasi on täydellinen
+166	Lopetetaanko?
+167	Isännän puhelin ei enää vastaa…
+168	Sinä · numero 1
+169	Numero {0}
+170	salaisen tehtävän
+171	oletko Näkijä vai et
+172	: mieleen painamisen jälkeen jokainen puhelin näyttää {0}. Kukin katsoo omansa yksin.
+173	+1 kerrosta kohden
+174	Liittyminen
+175	Jokainen avaa Pyramidin, menee kohtaan
+176	, napauttaa
+177	, syöttää koodin ja valitsee numeronsa. Jokainen pelaa 4 kierrostaan omalla puhelimellaan, sitten pyramidi pelataan sinun puhelimellasi.
+178	Ässä {0}
+179	♥ Punainen
+180	hertta tai ruutu
+181	♠ Musta
+182	pata tai risti
+183	isompi kuin {0}
+184	pienempi kuin {0}
+185	{0} ja {1} välillä
+186	välin {0} – {1} ulkopuolella
+188	Paina kortit mieleen
+189	Vuorossa: {0}
+190	{0} Oikein: jaat 1 {1}. Väärin: {2} 1 {3}.
+191	Hyvin nähty!
+192	Ohi!
+193	Jaat 1 {0}.
+194	{0} 1 {1}.
+195	Anna 1 {0} pelaajalle
+196	Ei kenellekään, jatketaan
+197	Kierros {0}/4
+198	Pelatkaa pöydän järjestyksessä: kaikki pelaavat kierroksen 1, sitten 2 ja niin edelleen.
+199	Salainen tehtäväni
+200	Salainen roolini
+201	Olen valmis
+202	Rakenna pyramidi
+203	Mieleen painaminen
+204	kuvapuoli alaspäin
+205	Painakaa mieleen
+206	Paina mieleen
+207	4 korttiasi
+208	Sinulla on vielä salaisuus selvitettävänä ennen pyramidia.
+209	Odota, että kaikki ovat kääntäneet korttinsa, ja laita puhelin pöydän keskelle.
+210	Muistatko ne järjestyksessä? Pyramidin pariin.
+211	Järjestyksessä: jos joku sanoo «Valehtelet!», sinun pitää näyttää oikea kortti.
+212	Muistettu
+213	Muistettu
+214	+15 s
+215	Salainen tehtäväsi
+216	Vain pyramidi lasketaan. Onnistui: jaat {0} {1}. Epäonnistui: {2} {3} {4}.
+217	Kerros {0}
+218	Salainen roolisi
+219	Olet Näkijä
+220	Nämä 3 korttia tulevat pyramidissa. Osoita jotakuta
+221	vähintään {0}
+222	niistä, oikeasti tai bluffaten, jäämättä kiinni.
+223	Jos pöytä paljastaa sinut, {0} sinulle. Muuten valitset, kuka {1}.
+224	isännän puhelin
+225	Et ole Näkijä
+226	Joku pöydässä tietää 3 pyramidin korttia. Kun yksi tulee, {0} ilmoittaa: katso, kuka osoittaa jotakuta juuri silloin.
+227	Esitä lukevasi muutama sekunti, ettet auta pöytää.
+228	roolisi
+229	roolini
+230	Salainen
+231	Se on
+232	muistettu
+233	Vain
+234	sinulle
+235	Odota, että kaikki ovat nähneet salaisuutensa, ja laita puhelin pöydän keskelle. Et voi nähdä sitä uudelleen.
+236	Voit katsoa sen uudelleen puhelimestasi pyramidin aikana.
+237	Peitä näyttö muilta ja napauta painiketta nähdäksesi {0}.
+238	Piilota
+239	Näytä {0} uudelleen
+240	Näytä {0}
+241	Pyramidi pelataan
+242	isännän puhelimella
+243	Laske puhelimesi: pyramidi käännetään isännän puhelimessa, pöydän keskellä.
+244	Jos joku sanoo «Valehtelet!»
+245	Näytä korttisi isännän puhelimessa
+246	Napauta hänen puhelimessaan korttisi paikkaa: 1., 2., 3. tai 4. Huippu on {0} arvoinen.
+247	Oikeat vastaukset
+248	kierroksilla
+249	Jaetut
+250	Peli päättyi
+252	Kerros {0} · {1}
+253	+ {0} hörppyä
+254	Pisteet
+255	Pyramidi on
+256	rakennettu
+257	Se käännetään pohjalta huipulle, vasemmalta oikealle. Kenellä on sama arvo, tai joka bluffaa, {0}.
+258	Käännä 1. kortti
+259	Kuka on
+260	Näkijä?
+261	Vain huippu on jäljellä. Keskustelkaa, äänestäkää ääneen ja napauttakaa valittua pelaajaa. Tasapeli: äänestetään uudelleen.
+262	Näkijä paljastui!
+263	Väärin, se oli {0}!
+264	✓ pelattu
+265	✕ ei pelattu
+266	{0} pelasi {1} kolmesta kortistaan jäämättä kiinni ja valitsee, kuka {2} {3}.
+267	Mutta {0} pelasi vain {1} {1|one:kortin|other:korttia} kolmesta, tarvittiin {3}: {4} {5} {6}.
+268	Käännä huippu
+269	Huippu
+270	{0} lopuksi
+271	Äänestys on jo ratkaissut: {0} {1} {2}.
+272	Näytä yhteenveto
+273	Viimeinen kortti · huippu
+274	Kortti {0}/{1} · kerros {2}
+275	Näkijä tiesi tämän kortin. Katsokaa, kuka osoittaa…
+276	Kenellä se on, tai joka bluffaa, {0}. Maa ei ratkaise.
+277	Tehtävät
+278	Äänestä
+279	Seuraava kortti
+280	Kuka väittää omistavansa
+281	{0}VS{1}
+282	, {0} väittää omistavansa {1}.
+283	{0} {1}, vai sanotko, että se on bluffia?
+284	{0}
+285	Valehtelet!
+286	kortti {0}
+287	Ei bluffia!
+288	Bluffi paljastui!
+289	, näytä {0}
+290	Mikä korteistasi se on? Napauta sen paikkaa.
+291	Pyramidi
+292	Kortti {0}/{1}
+293	Tehtävä: {0}
+294	Tehtävä {0}/{1}
+295	Bluffi paljastui matkalla
+296	Tehtävä onnistui!
+297	Tehtävä epäonnistui
+298	{0} jakaa {1} {2}: napauta pelaajaa antaaksesi hänelle 1. Jäljellä {3}.
+299	Kaikki on jaettu.
+300	Jaa uudelleen
+301	Tehtävä: {0}
+302	· +{0} XP
+303	Korttisi
+304	Pyramidin {0} lasketaan isännän puhelimessa{1}.
+305	Kavereidesi 4 kierroksen {0} lasketaan heidän puhelimissaan.
+306	Eniten pisteitä
+307	{0} jaettu
+308	{0} jaettu
+309	Pohjanmaan kautta huipulla
+310	Pohjanmaan kautta
+311	Onnistui
+312	Epäonnistui
+313	Ei onnistunut tällä kertaa.
+314	Hyvin pelattu, {0} {1}.
+315	Näkijä:
+316	Takaisin huoneeseen
+317	Isäntä voi aloittaa uuden pelin
+318	Poistu huoneesta
+319	Uusi verkkopeli
+320	{0} kortin pyramidi, {1} pelaajaa{2}{3}.{4}
+321	Tulostaulu (vähiten {0} ensin)
+322	Kierrokset
+323	{0} saavutusmitalilla
+324	Tasot 10, 20, 30…
+325	Tasoja nousemalla
+326	Jokainen saavutettu taso antaa esineen. Myös päivän 3 haastetta ja Platina-saavutukset.
+327	Juodut sakot (pohjanmaan kautta huipulla = 3), kaikki pelit tällä puhelimella
+328	Jaetut sakot tällä puhelimella
+329	Saadut pisteet alkoholittomassa versiossa
+330	Pelaa peli loppuun päästäksesi tulostaululle.
+331	{0} {0|one:peli|other:peliä}{2}
+332	📱 Tämä puhelin
+333	Pelin säännöt
+334	Jokainen omalla puhelimellaan
+335	4 kierrosta
+336	kuin 1. korttisi?
+337	: kahden ensimmäisen korttisi välissä, vai ulkopuolella?
+338	: pata, hertta, ruutu vai risti?
+339	Oikein: jaat 1 {0}. Väärin: {1} 1 {2}. Tasapeli, tai kortti juuri rajalla, lasketaan virheeksi.
+340	sen arvon
+341	14 tai 1
+342	Ässä, valinnan mukaan
+343	Mieleen painaminen
+344	Sinulla on 20–45 sekuntia painaa mieleen 4 korttiasi
+345	järjestyksessä
+346	. Sitten ne käännetään kuvapuoli alaspäin.
+347	5 kerrosta (15 korttia) tai 6 kerrosta (21 korttia), käännetään pohjalta huipulle. Kun kortti tulee, kenellä on sama arvo, tai joka bluffaa, {0}. Maa ei ratkaise.
+348	Kerros 1
+349	Kerros 2
+350	Kerros 3 ja ylempänä
+351	Osoitettu henkilö {0} väittelemättä.
+352	Ei bluffia
+353	Näytät oikean kortin oikeassa paikassa: toinen {0}.
+354	Bluffi paljastui
+355	Sinulla ei ole korttia, tai paikka on väärä: sinä {0}.
+356	Arvata 4 korttiasi, painaa ne mieleen järjestyksessä ja sitten {0}, kun pyramidi käännetään, totuutta puhuen tai bluffaten.
+357	Live-huone
+358	Kohdassa
+359	isäntä valitsee tilan: huone avautuu koodilla, jossa on
+360	4 kirjainta
+361	Muut napauttavat
+362	ja syöttävät koodin. He ilmestyvät listalle itsestään.
+363	Isäntä säätää pelin ja aloittaa sen, kun kaikki ovat paikalla.
+364	Kierroksilla kaikki veikkaavat yhtä aikaa. Jatketaan, kun kaikki ovat valmiita.
+365	Pyramidissa isäntä kääntää kortit. Napauta
+366	osoittaaksesi jotakuta: hän vastaa omalta puhelimeltaan.
+368	Pelaamiseen ilman tiliä. Isäntä kytkee pois
+369	, syöttää nimet ja antaa koodin, jossa on
+370	6 kirjainta
+371	. Jokainen pelaa 4 kierrostaan omalla puhelimellaan, sitten pyramidi pelataan isännän puhelimella, pöydän keskellä.
+372	Tila Salaiset tehtävät
+373	3 pelaajasta alkaen. Mieleen painamisen jälkeen jokainen puhelin antaa piilotetun tehtävän, esimerkiksi «Vie 2 bluffia läpi». Se suoritetaan pyramidin aikana, ja peli tarkistaa kaiken lopussa.
+374	Tehtävä onnistui
+375	Jaat {0} {1}
+376	{0} {1} {2}
+377	Tila Näkijä
+378	4 pelaajasta alkaen. Salaa valittu pelaaja näkee etukäteen 3 pyramidin korttia. Kun yksi tulee, peli ilmoittaa: Näkijän on osoitettava jotakuta vähintään {0} kortissa kolmesta. Muutkin voivat osoittaa hämätäkseen. Ennen huippua pöytä äänestää. Live-huoneessa äänestys on salainen ja tasapeli pelastaa Näkijän.
+379	Näkijä paljastui
+380	Näkijä {0} {1}
+381	Ei paljastunut
+382	Näkijä valitsee, kuka {0} {1}
+383	Alle {0} korttia pelattu
+384	Laskeminen, ilman yhteyttä
+385	4 kierroksen {0} lasketaan kunkin puhelimessa, pyramidin isännän puhelimessa.
+386	Live-huoneessa puhelimet ovat yhteydessä: jokainen veikkaa, osoittaa, vastaa ja äänestää omalla näytöllään.
+387	+{0} XP{1}
+388	+150 XP + esine
+389	tasolle {0} · 🎁 keräilyesine
+390	Paljastetut bluffit
+391	Kiinni jääneet valehtelijat
+392	Saadut pisteet
+393	Hörpyt pohjanmaan kautta
+394	+{0} XP kierrokselta · +{1} oikeasta vastauksesta · +{2} todistetusta kortista · +{3} läpi menneestä bluffista · +{4} pelistä
+395	oikeaa vastausta
+396	läpi mennyttä bluffia
+397	Käyttöoikeutesi ei salli huoneeseen liittymistä täällä.
+398	Tämä puhelin ei saa yhteyttä huoneeseen. Tarkista internetyhteys ja yritä uudelleen.
+399	Käyttöoikeutesi sivulle on muuttunut.
+401	{0} tuli huoneeseen
+402	{0} {1} {2} väittelemättä.
+403	{0} {1} {2}: se ei ollut bluffia.
+404	{0} {1} {2}: bluffi paljastui.
+406	POHJANMAAN KAUTTA
+407	{0} valitsi sinut!
+408	{0} antoi sinulle {1}
+409	Kippis!
+410	{0} ja {1} muuta
+411	Odotetaan: {0}
+412	Jatka odottamatta
+413	täynnä
+414	käynnissä
+415	Luodaan huonetta…
+416	Pelaajia on jo {0}. Pääset sisään, jos paikka vapautuu.
+418	Hetki vielä.
+419	Sinä ·
+420	{0}taso {1}
+421	{0} pelaajasta alkaen
+422	{0} kerrosta
+423	Odotetaan · {0}/{1}
+424	Enintään {0} pelaajaa
+425	Tee
+426	veikkauksesi
+427	Ei kukaan
+428	Isäntä jatkoi odottamatta.
+429	Annoit 1 {0} pelaajalle {1}.
+430	Tällä kertaa et antanut mitään.
+431	Sait 1 {0}.
+432	Seuraava kierros alkaa, kun kaikki ovat valmiita.
+433	Sitten jokainen painaa mieleen 4 korttiaan.
+434	tallennettu
+435	Olet
+436	valmis
+437	Pyramidi rakennetaan, kun kaikki ovat valmiita. Toista 4 korttiasi mielessäsi.
+438	Se käännetään pohjalta huipulle. Jos sinulla on sama arvo, tai bluffaat, osoitat jotakuta puhelimestasi.
+439	{0} kääntää 1. kortin
+440	Keskustelkaa ja äänestäkää sitten salaa puhelimellanne. Tasapelissä Näkijä ei paljastu.
+441	Äänestit: {0}.
+442	Laske äänet nyt
+443	Äänet: {0}
+444	{0} valitsee
+445	Valitse hänen puolestaan
+446	Käännämme huipun
+447	{0} näyttää yhteenvedon
+448	Väität omistavasi
+449	Oikeasti tai bluffaten. Kuka {0} {1}?
+450	osoittaa sinua
+451	{0} väittää omistavansa {1}. {2} {3}, vai sanotko, että se on bluffia?
+452	Osoitat
+453	osoittaa: {0}
+454	Väität omistavasi {0}.
+455	{0} väittää omistavansa {1}.
+456	{0} Vastaus tulee hetken päästä.
+457	{0} vastaa
+458	Peru tämä hyökkäys
+459	Näytä
+460	: «Valehtelet!»
+461	Sinua ei uskota. Mikä korteistasi se on? Napauta sen paikkaa.
+462	{0} joutuu näyttämään {1}.
+463	Jatketaan hetken päästä
+464	{0} etsii korttiaan
+465	Tehtäväsi
+466	Jaat {0} {1}: napauta pelaajaa antaaksesi hänelle 1. Jäljellä {2}.
+467	{0} jakaa {1} {2}.{3}
+468	{0} {1} {2}.
+469	{0} jakaa
+470	Jatko tulossa
+471	Siirry eteenpäin
+472	{0} käytössä
+473	Edistyminen poistettu
+474	🔥 Päivä {0}: +{1} XP
+475	ja {0}
+476	🎯 Haaste suoritettu: +{0} XP
+477	🎁 3 haastetta: {0} liittyy kokoelmaasi!
+478	🎁 Kaikki 3 haastetta suoritettu!
+480	Pinkki
+481	Syaani
+482	Violetti
+483	Vihreä
+484	Oranssi
+487	Sateenkaari
+488	Legenda
+489	Oikeat säännöt
+490	Jokainen valitsee vaununsa pituuden, 5–10 korttia.
+491	5 kortin vaunu kaikille. Täydellinen nopeisiin sarjoihin.
+492	VERKKO
+493	Kilpa
+494	Jokainen omalla puhelimellaan. Ensimmäisenä vaununsa läpäissyt voittaa.
+495	Kaikki loppuun asti
+496	saa {0} pistettä
+497	Jokainen läpäisee vaununsa. Ensimmäinen voittaa, viimeinen {0}.
+498	1. pysäyttää kaiken
+499	Heti kun joku on valmis, peli loppuu. Muut {0} jäljellä olevista korteistaan.
+500	BONUSKORTIT
+501	Kaaos
+502	Kuten Klassinen, erikoiskorteilla: kirottu pataakka, herttakuningas ja jokeri.
+503	PUNAINEN VAI MUSTA
+504	Lisäveto
+505	Kuten Klassinen, mutta voit lyödä vetoa myös nostetun kortin väristä.
+506	2–8 puhelinta
+507	{0}–{1} korttia
+508	{0} / virhe
+509	Jänis
+510	Matkustaja
+511	Reissaaja
+512	Laiturin vakiokasvo
+513	Konduktööri
+514	Vaihdemies
+515	Asemapäällikkö
+516	Veturinkuljettaja
+517	Mekaanikko
+518	Vaunun mestari
+519	Raiteiden kuningas
+520	Vaunun legenda
+521	Vihreä veralla
+522	Luumu
+523	Sametti
+524	Valtameri
+525	Mattamusta
+526	Hiilos
+528	Karamelli
+530	Koboltti
+532	Kasino
+534	Kirsikka
+536	Jää
+538	Yöjuna
+539	Tropiikki
+540	Sydämet
+541	Pilkut
+542	Keskiyö
+543	Seepra
+544	selkä «{0}»
+545	veralla «{0}»
+546	tausta «{0}»
+547	avatarin väri «{0}»
+548	titteli «{0}»
+549	Ensimmäinen matka
+550	Läpäise ensimmäinen vaunusi
+551	Läpäise 10 vaunua
+552	Kanta-asiakas
+553	Läpäise 50 vaunua
+554	Läpäise vaunu virheettä
+555	Perfektionisti
+556	Suurmatkaaja
+557	Läpäise 10 kortin vaunu
+558	Raiteiden legenda
+559	10 kortin vaunu virheettä
+560	Haukansilmä
+561	100 oikeaa vastausta
+562	Pelaa 10 kierrosta
+563	Raiteilta suistunut
+564	Erehdy 50 kertaa
+565	Ensimmäisenä asemalla
+566	Voita verkkokilpa
+567	Kirottu
+568	Nosta kirottu kortti (pataakka)
+569	Jokeripelaaja
+570	Käytä 10 jokeria
+571	Arvaa oikein 20 väriä Punainen vai musta -tilassa
+572	Lahja: {0}
+573	Saavutus avattu
+574	{0} · +{1} XP
+575	Tausta
+576	Avatar
+577	Titteli
+578	Valmis
+579	tasolle {0}{1}
+580	Epäonnistuneet yritykset
+581	Virheettömät vaunut
+582	Pisin vaunu
+583	Oikein arvatut värit
+584	Voitetut kilvat
+585	⚙ Asetukset
+586	+{0} XP oikeasta vastauksesta · +{1} vaunusta · +{2} virheettömästä · +{3} kierrokselta · +{4} voitetusta kilvasta · +{5} saavutuksesta
+587	{0}/{1} saavutusta
+588	+{0} XP jokaisesta avatusta saavutuksesta
+589	oikeaa vastausta
+590	vaunua
+591	Pelissä olet aina pelaaja 1 tällä nimimerkillä, ja sinä saat XP:n.
+592	Pelaa BLACKOUTia, kaveri-iltojen blackjackia
+593	Blackjack kavereiden kanssa · sama tili, samat kaverit
+594	{0} p{1}
+595	Minä
+596	Ilman alkoholia: pelataan pisteillä
+597	Alkoholilla: pelataan sakoilla
+598	Veralla «{0}»: avautuu tasolla {1}
+599	Veralla «{0}» käytössä
+600	Tausta «{0}»: avautuu tasolla {1}
+601	Tausta «{0}» käytössä
+602	Väri «{0}»: avautuu tasolla {1}
+603	Kuva poistettu
+604	Selkä «{0}»: avautuu tasolla {1}
+605	Selkä «{0}» käytössä
+606	Lisää vähintään yksi pelaaja
+607	Takaisin alkuun
+608	Tilastot nollattu
+612	Väri + herttakuningas
+613	Herttakuningas
+614	· Väri oikein!
+615	· Väri oikein: {0} jaettavaksi
+616	· Väri väärin: +{0}
+617	{0} läpäisi vaunun!
+618	Tasapeli, menee läpi!
+619	Väärin. {0} {1} {2}.
+620	Tilastot
+621	{0} korttia
+622	5–10 korttia
+623	1–{0} pelaajaa
+625	Avatarit
+626	{0} / {1} esinettä · taso {2}
+627	{0}Taso {1}
+628	Lahja jokaisella tasolla, tasolle {0} asti
+629	Ei pelaajia
+630	Lisää illan pelaajat
+631	voitti tuloksella {0}
+632	joi eniten, {0}
+633	Viimeisin kierros:
+634	Taso {0} · {1}
+635	Asetukset
+636	Isompi vai pienempi kaveri-iltoihin
+637	{0} · tällä puhelimella
+638	Ei vielä pelejä
+639	Pelaa kierros, niin tilastosi näkyvät tässä.
+640	Sakkopisteet
+641	Varovaisimmat
+642	Janoisimmat
+643	Viimeisimmät kierrokset
+644	Läpäistyt vaunut
+645	Suurin moka ({0})
+646	Pisteet
+647	, ässä pohjalla
+648	, A (ässä on suurin)
+649	menee läpi
+650	Kohtuudella. Juokaa vettä vaunujen välillä.
+651	Isompi vai pienempi, kortti kerrallaan.
+652	Läpäise korttivaunusi loppuun arvaamalla oikein. Jokainen virhe palauttaa sinut alkuun… ja siitä maksetaan.
+653	Valitset vaunusi pituuden:
+654	. Ensimmäinen on kuvapuoli ylöspäin, muut piilossa.
+655	Sanot, onko kortti, jonka
+656	nostat
+657	oleva
+658	isompi
+659	pienempi
+660	kuin vaunun kortti. Se asetetaan päälle.
+661	Oikein: siirryt vaunun seuraavaan korttiin, ja se käännetään.
+662	Väärin: {0} valitun määrän {1} ja aloitat alusta. Nostetut kortit jäävät paikoilleen.
+663	Vuorosi päättyy, kun pääset loppuun. Sitten on seuraavan vuoro.
+664	Jokainen virhe maksaa
+665	kaikissa tiloissa, ja aloitetaan alusta. Punainen vai musta -tilassa väriveto maksetaan erikseen (nyt:
+666	Tilat
+667	: jokainen valitsee vaununsa pituuden.
+668	Pikavaunu
+669	: 5 korttia kaikille.
+670	Verkko · Maraton
+671	: jokainen omalla puhelimellaan, samaan aikaan, sama määrä kortteja. Kaikki ajavat loppuun: ensimmäinen voittaa, viimeinen {0}.
+672	Verkko · Sprintti
+673	: sama, mutta heti kun joku on valmis, kilpa pysähtyy. Muut {0} 1 jokaisesta jäljelle jääneestä kortista.
+674	Bonuskortit
+675	: kuten Klassinen, kirotulla pataakalla, herttakuninkaalla ja yhdellä jokerilla vaunua kohden (yksityiskohdat alla).
+676	: kuten Klassinen, ja joka kortilla voit lyödä vetoa nostetun kortin väristä (♥♦ punainen, ♠♣ musta). Väri oikein: {0} {1} kenelle haluat. Väri väärin: {2} saman verran (1–5). Veto on vapaaehtoinen, voit pelata ilmankin.
+677	Bonuskortit
+678	Vain tilassa
+679	: jos joku nostaa
+680	pataakan
+681	, kaikki {0} {1}.
+682	: sen nostaja {0} {1} kenelle haluaa.
+683	: yksi vaunua kohden. Kumoaa virheen: ei {0}, ja jäät korttiisi sen sijaan, että aloittaisit alusta.
+684	Kortit
+685	Järjestys: 2, 3 … 10, J, Q, K{0}. Sama kortti:
+686	. Voit muuttaa tätä asetuksista.
+687	Väriveto (Punainen vai musta) on arvoltaan…
+688	Versio
+689	🍺 Alkoholi
+690	Puhelin
+691	Värinä
+692	Kyllä
+693	Ei
+694	Sovelluksena: selaimessa Jaa ja sitten «Lisää Koti-valikkoon». Sen jälkeen toimii ilman yhteyttä.
+695	Nollaa tilastot {0}
+696	LE VAGON · samaa perhettä kuin BLACKOUT
+697	Kaikki {0} {1}
+698	{0} {1} kenelle haluat
+699	Yksi vaunua kohden: kumoaa virheen
+700	Lisäksi: lyö vetoa väristä
+701	Ennen jokaista korttia, jos haluat. Väri oikein: {0}. Väärin: {1}.
+702	Isompi vai pienempi?
+703	kuin käännetty kortti
+704	Väärin: {0}
+705	ja takaisin alkuun
+706	Nostatko saman arvon?
+707	Se on virhe
+708	{0} ja aloitat alusta
+709	Menee läpi
+710	Jatkat seuraavalla kortilla
+711	Ässä on arvoltaan…
+712	Suurin
+713	Kuninkaan yläpuolella
+714	Pienin
+715	Kakkosen alapuolella
+716	Väriveto on arvoltaan…
+717	Väri oikein: {0}
+718	· Väärin: {0}
+719	Poista tämä pelaaja
+720	Siinä järjestyksessä, jossa pelaatte. Olet aina pelaaja 1.
+721	Sinä · taso {0}
+722	Nouse vaunuun
+723	Poistu pelistä
+724	Käynnissä oleva peli pysäytetään. Jo ansaitut tilastot säilyvät.
+725	Jatka pelaamista
+726	Nollaus
+727	Kaikki {0}-tilastot tällä puhelimella poistetaan.
+728	LE VAGON on juhlapeli. Alkoholiversio on vain täysi-ikäisille.
+729	☁️ Edistyminen palautettu tililtäsi
+730	Kirjaudut ulos. Edistymisesi säilyy tililläsi: saat sen takaisin, kun kirjaudut uudelleen. Tämä puhelin aloittaa uudella profiililla.
+731	Nykyinen profiilisi, tasosi ja kokoelmasi liitetään tähän tiliin.
+732	Palautat tilisi edistymisen. Jos tämä puhelin on pidemmällä, sen edistyminen säilyy.
+733	Onko sinulla BLACKOUT-tili? Se toimii myös täällä.
+734	Toistaiseksi edistymisesi on sidottu tähän puhelimeen. Luo tili sähköpostillasi löytääksesi sen millä tahansa puhelimella.
+735	Minulla on jo tili
+736	Tällä sähköpostilla on jo tili (ehkä BLACKOUT-tilisi): valitse «Minulla on jo tili».
+737	Palvelin pyytää vahvistamaan sähköpostisi: avaa saamasi linkki ja valitse sitten «Minulla on jo tili».
+738	Kirjauduttu! Tervetuloa takaisin {0}: taso {1} palautettu.
+739	Kirjauduttu! Tämän puhelimen edistyminen on nyt tililläsi.
+741	LE VAGON -huoneessa
+742	LE VAGONissa
+743	Pelaa LE VAGONia
+746	🚂 Kutsu LE VAGONiin
+747	🚂 Kutsu · huone {0}
+748	🎲 Kutsu BLACKOUTiin · huone {0}
+750	Tasoissa palkintopallin kanssa
+751	Palkintopallille puuttuu {0} {1}
+752	Pisteitäsi lähetetään palvelimelle…
+753	saamatta sakkoa
+754	juomatta sakkoa
+755	{0} kortin vaunu
+756	Vaunun koko
+757	Eniten läpäistyjä vaunuja {0}
+758	sinun vuorosi
+759	Tulostaulu tulossa pian
+760	Sitä ei ole vielä otettu käyttöön palvelimella. Vaunusi lasketaan jo: ne näkyvät heti, kun se avautuu.
+761	Tarkista internetyhteytesi.
+762	Läpäise {0} kortin vaunu {1} ollaksesi 1.
+763	{0}!
+764	Pääse tulostaululle
+765	Luo tili, jotta vaunusi lasketaan.
+766	Luo
+767	Kaverisi, viestisi ja tulostaulu
+768	Kavereiden lisäämiseen ja chattiin tarvitset tilin sähköpostillasi. Onko sinulla BLACKOUT-tili? Kirjaudu sillä: löydät kaverisi.
+769	haluaa lisätä sinut
+770	Jaa koodisi tai kirjoita kaverin koodi.
+771	🚂 Kutsu
+772	lähetetty
+773	jaettu
+774	BLACKOUTissa
+775	Te kaksi
+776	🚂 Kutsu Vaunuun
+777	{0} huoneessa {1}
+778	Avaa BLACKOUT · huone {0}
+779	🎲 Kutsu BLACKOUTiin
+780	{0} BLACKOUT-huoneessa
+781	🚂 Kutsu huoneeseeni
+782	Lisää minut LE VAGONissa 🚂 Kaverikoodini: {0} https://lecureurl-max.github.io/blackout/vagon/
+783	Ilmoitettu LE VAGONista
+784	Kutsuttu ✓
+785	Alkoholilla vai ilman
+786	Miten pelataan tänä iltana?
+787	Voit muuttaa sitä milloin tahansa.
+788	Jokainen virhe: sakkoja. Sinä päätät kuinka monta.
+789	Lasketaan sakkopisteitä. Vähiten pisteitä saanut voittaa.
+790	{0} · kierros {1}
+791	Rauhallinen
+792	Alkaa kuumeta
+793	Hulluille
+794	Anna puhelin eteenpäin
+795	Mennään
+796	Pikavaunu
+797	Vaunusi
+798	Montako korttia?
+799	{0} · {1} korttia
+800	Jaa {0} korttia
+801	, {0} korttia pinossa
+802	{0} korttia pinossa
+803	Vaunun kortti {0}{1}
+804	Jaetaan…
+805	Vaunu läpäisty!
+806	Kortti
+807	käytetty
+808	🃏 Jokeri {0}
+809	Tasapeli: {0}
+810	Pakka: {0} korttia
+811	: {0} jaettavaksi
+812	Väri oikein{0}!
+813	Väri väärin: +{0}
+814	Väri oikein
+815	Kenelle annat {0}
+816	Kenelle jaat {0}
+817	sama kuin
+818	🃏 Käytä jokeri · kumoaa tämän virheen
+819	Nostit
+820	{0} virheen jälkeen
+821	Ensimmäisellä, virheettä
+822	+{0} XP profiiliisi
+823	Katso kilpa
+824	Seuraava pelaaja
+825	Yhteensä: {0}
+826	Isompi vai pienempi kuin {0}?
+827	Virhe:
+828	Lyö vetoa väristä
+829	Ei vetoa
+830	Punainen
+831	Musta
+832	Isompi kuin {0}
+833	kuin {0}
+834	Pienempi kuin {0}
+835	Kierros {0} päättyi
+836	Kierros {0} · voittaja
+837	Kierros {0}
+838	Kukaan ei juonut
+839	Kierros {0} · joi eniten
+840	{0} {0|one:virhe|other:virhettä}
+841	Uusi peli
+842	Takaisin alkuun
+843	Pataakka! Kaikki {0} {1}.
+844	{0} {1} kenelle haluat.
+845	{0} {1} ympärilläsi olevalle.
+846	Jokeri!
+847	Virhe kumottu: ei sakkoja, jäät tähän korttiin.
+851	Verkkotilaa ei voitu ladata
+852	Ei yhteyttä. Tarkista internet.
+853	Yhteyttä ei saada. Yritä hetken päästä uudelleen.
+854	Kilpa on jo alkanut. Odota seuraavaa.
+855	Peli on täynnä (8 pelaajaa).
+856	{0} liittyi peliin
+857	{0} poistui pelistä
+858	Koodissa on 4 kirjainta
+859	Ei vastausta. Tarkista koodi ja internet.
+860	Liittyminen ei onnistu
+861	Peli päättyi: isäntä lähti
+862	Ei peliä koodilla {0}
+863	Tarvitaan vähintään 2 pelaajaa
+864	Liity kilpaani LE VAGONissa koodilla {0}
+865	Linkki kopioitu
+866	Sprintti
+867	Kaverisi avaavat LE VAGONin, valitsevat
+868	ja syöttävät tämän koodin.
+869	Olet pelissä. Isäntä aloittaa kilvan pian.
+870	Jaa koodi
+871	Odotetaan vähintään yhtä pelaajaa lisää…
+872	· isännän asettama
+873	Odotetaan pelaajia
+874	Aloita kilpa
+875	Pelaajat · {0}/{1}
+876	Kilpa{0}
+877	Kortit vaunussa
+878	Ensimmäisenä maaliin ehtinyt voittaa
+879	· jokainen virhe =
+880	+ takaisin alkuun.
+881	heti kun joku on valmis, peli loppuu. Muut {0} 1 jokaisesta jäljellä olevasta kortista.
+882	kaikki ajavat loppuun, viimeinen {0}.
+883	Kaikki yhtä aikaa
+884	{0} kortin vaunu · ensimmäisenä maaliin ehtinyt voittaa
+885	Väärin! +{0}
+886	sinä
+887	kortti {0}/{1}
+888	Live-vaunut
+889	Kilpa päättyi
+890	Voitit!
+891	Kilpa päättyi · voittaja
+892	Sijoituit {0}
+893	Kilpa käynnissä
+894	Odotetaan
+895	muita
+896	+{0} (jäljellä olevat kortit)
+897	+{0} pistettä (viimeinen)
+898	Pohjanmaan kautta 🍺 (viimeinen)
+899	lähti
+900	{0}/{1} korttia
+901	Uusintaottelu
+902	Isäntä voi aloittaa uusintaottelun…
+903	Poistu kilvasta
+904	Sprintti · 1. pysäyttää kaiken
+905	Heti kun joku läpäisee vaununsa
+906	, kilpa päättyy kaikille.
+907	Muut {0}
+908	jäljellä olevasta kortista.
+909	Esim.: sinulla oli 3 korttia jäljellä →
+910	+3 {0}
+911	Maraton · kaikki loppuun asti
+912	Kaikki läpäisevät vaununsa
+913	, myös ensimmäisen jälkeen.
+914	Tehdään järjestys: 1., 2., 3.…
+915	saa
+916	+{0} pistettä
+917	juo
+918	hörpyn pohjanmaan kautta
+919	Viimeinen {0}.
+920	Viimeisenä saapunut:
+921	pohjanmaan kautta 🍺
+922	Kilvan loppu
+923	Täällä yhteys voi olla estetty. Pelataksenne verkossa avatkaa kaikki peli osoitteessa
+925	Syötä hänen 4-kirjaiminen koodinsa
+926	Onko kaverisi luonut huoneen?
+927	Tai luo oma huoneesi: valitse tila
+928	Jokainen pelaa omalla puhelimellaan · enintään {0} pelaajaa huoneessa · nimimerkkisi: {1}
+929	1. valmistunut pysäyttää kaiken
+930	Kilpa päättyy kaikille heti, kun vaunu on läpäisty.
+931	Muut {0} jäljellä olevista korteistaan
+932	1 {0} korttia kohden. Esim.: sinulla oli 3 korttia jäljellä → +3 {1}.
+933	Kaikki ajavat loppuun
+934	Myös ensimmäisen jälkeen: tehdään järjestys 1., 2., 3.…
+935	Viimeinen {0}
+936	Ensimmäisenä saapunut voittaa kilvan.
+937	Yksi koodi
+938	kaverisi liittyvät huoneeseesi
+939	Kaikki yhtä aikaa
+940	jokainen omalla puhelimellaan
+941	Kilvan loppu
+942	Montako korttia vaunuun?
+943	Sama vaunu kaikille · {0}
+944	Sinä + kaverisi
+945	2–{0} puhelinta · pelaat nimellä {1}
+946	Syötä isännältä saamasi 4-kirjaiminen koodi.
+947	Pelaat nimimerkillä
+948	Liity peliin
+949	🎁 Kaikki avattu: taso {0}!
+Tout se joue sur chaque téléphone, reliés par internet.	Kaikki pelataan jokaisella puhelimella, internetin kautta yhdistettyinä.
+Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).	4 kirjaimen koodi on live-huone, eikä tämä puhelin saa siihen yhteyttä. Tarkista internetyhteys tai pyydä peliä ilman yhteyttä (6 kirjaimen koodi).
+Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.	Tarvitaan internetyhteys. Isäntä pitää pelin auki koko pelin ajan.
+Aucun salon trouvé avec le code {0}. Vérifie le code, et que l’hôte a bien le jeu ouvert.	Huonetta koodilla {0} ei löytynyt. Tarkista koodi ja että isännällä on peli auki.
+Tu entreras dans le salon dès que cette partie sera finie. Garde le jeu ouvert.	Pääset huoneeseen heti, kun tämä peli päättyy. Pidä peli auki.
+On cherche le salon {0}. Garde le jeu ouvert.	Etsitään huonetta {0}. Pidä peli auki.
+bois	juot
+boit	juo
+prends	saat
+un cul sec	hörpyn pohjanmaan kautta
+5 points	5 pistettä
+faire boire les autres	juottaa muita
+donner des points aux autres	antaa muille pisteitä
+perdu	hävisit
+boit un cul-sec	juo pohjanmaan kautta
+L’autre jeu de la soirée	Illan toinen peli
+Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Järjestys: 2, 3 … 10, J, Q, K, A (ässä on suurin). Sama kortti:
+Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Järjestys: 2, 3 … 10, J, Q, K, ässä pohjalla. Sama kortti:
