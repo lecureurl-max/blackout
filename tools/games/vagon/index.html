@@ -1495,6 +1495,11 @@ button.end-c.on:disabled{opacity:1}
 .xg-go i{font-style:normal}
 @media (max-width:380px){.xg{gap:10px;padding:14px 12px}.xg-art{width:66px;transform:scale(.82);transform-origin:left center}.xg-go{padding:8px 10px}.xg-logo{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.xg::after{animation:none}}
+.gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
+.gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
+.gsw-b img{display:block;width:100%;height:100%}
+.gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
+.gsw-b:active{transform:scale(.92)}
 .g-back{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 12px;box-sizing:border-box;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font:800 13px var(--body,sans-serif);white-space:nowrap}.g-back b{font-family:var(--display,sans-serif);font-weight:400;font-size:11px;letter-spacing:.02em}.g-back b span{color:var(--pink)}.g-back i{font-style:normal;font-size:18px;line-height:1;color:var(--muted)}
 </style>
 </head>
@@ -1504,6 +1509,10 @@ button.end-c.on:disabled{opacity:1}
 <div id="over"></div>
 <div class="sr" aria-live="polite" id="live"></div>
 <script>
+/* sélecteur de jeu (BLACKOUT, Pyramide, Le Vagon) en haut de l'accueil */
+const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html']];
+function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='vag'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
+
 /* LE VAGON : une rangée de cartes, la première visible. On pioche, on devine plus ou moins, on avance jusqu'au bout. */
 const SUITS=['♠','♥','♦','♣'], RANKS=['2','3','4','5','6','7','8','9','10','J','Q','K','A'];
 const KEY='vagon:v2', MIN_LEN=5, MAX_LEN=10, MAX_PLAYERS=12;
@@ -1686,7 +1695,7 @@ function profileHTML(){
     <div class="pf-titles">${TITLES.map(([l,tt],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${tt}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
   ${accountHTML()}
   <p class="note">En partie, tu es toujours le joueur 1 avec ce pseudo, et c’est toi qui gagnes l’XP.</p>
-  <a class="xg xg-bo" href="../" aria-label="Jouer à BLACKOUT, le blackjack des soirées entre potes">
+  <a class="xg xg-bo" href="../index.html#blackout" aria-label="Jouer à BLACKOUT, le blackjack des soirées entre potes">
     <div class="xg-art" aria-hidden="true"><span class="xg-c c1">A<i>♠</i></span><span class="xg-c c2 red">K<i>♥</i></span><span class="xg-chip">21</span></div>
     <div class="xg-tx"><span class="xg-k">L’autre jeu de la soirée</span><b class="xg-logo">BLACK<span>OUT</span></b><small>Le blackjack entre potes · même compte, mêmes amis</small></div>
     <span class="xg-go">Jouer<i aria-hidden="true">›</i></span></a>`;
@@ -2092,7 +2101,7 @@ function homeHTML(){
   const mode=modeCard;
   const L=levelOf(S.profile.xp);
   return `<div class="home">
-  <div class="hm-top"><a class="g-back" href="../" aria-label="Retour à BLACKOUT et aux autres jeux"><i aria-hidden="true">‹</i><b>BLACK<span>OUT</span></b></a><div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span></button><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${ICON.gear}</button></div></div>
+  <div class="hm-top">${gswHTML()}<div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span></button><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${ICON.gear}</button></div></div>
   <header class="hero">${LOGO}<p>Le plus ou moins des soirées entre potes</p></header>
   <div class="seg hm-where" role="group" aria-label="Où jouer"><button class="${S.where!=='online'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where!=='online'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober()?'🥤 Sans alcool':'🍺 Avec alcool'} · changer</button>

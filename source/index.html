@@ -2087,6 +2087,11 @@ details.list li b{color:var(--gold)}
 .hub-meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;font-weight:700;opacity:.85}
 .hub-go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1)}
 .hm-hub{display:inline-flex;align-items:center;gap:4px;height:42px;padding:0 14px 0 10px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font-weight:800;font-size:14px}
+.gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
+.gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
+.gsw-b img{display:block;width:100%;height:100%}
+.gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
+.gsw-b:active{transform:scale(.92)}
 .og-art img{display:block;width:100%;height:100%;object-fit:cover}
 </style>
 
@@ -3604,7 +3609,7 @@ function renderSetup(){
   const names=cleanNames(),n=names.length;
   const avs=names.slice(0,3).map((nm,i)=>i===0&&photoOK()?`<span class="hm-av" style="${photoStyle()}"></span>`:`<span class="hm-av" style="background:${AV_COLS[(i===0?S.profile.color:i)%6]}">${esc(nm[0].toUpperCase())}</span>`).join('')+(n>3?`<span class="hm-av more">+${n-3}</span>`:'');
   return `<div class="hm-top">
-    <button class="hm-hub" data-action="hub" aria-label="Choisis ton jeu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Jeux</button>
+    ${gswHTML()}
     <div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${myLevel()}">${avatarHTML(42)}</button>${coinsHTML(S.wallet.coins)}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div></div>
   <header class="hm-logo"><h1 class="logo lg-card" aria-label="BLACKOUT"><b class="lw">BLACK</b><b class="lc"><i class="lb"></i><b class="lf"><em class="tl">21<br>♠</em>OUT<em class="br">21<br>♠</em></b></b></h1><p>Le blackjack des soirées entre potes</p></header>
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where==='local'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where==='local'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
@@ -3631,21 +3636,24 @@ function renderSetup(){
 }
 /* Les autres jeux de l'appli : Pyramide et Le Vagon (dans l'appli, ou sur le site depuis claude.ai) */
 function otherGamesHTML(){
-  const inApp=!!window.BLKPUB,base=inApp?'./':'https://lecureurl-max.github.io/blackout/',tgt=inApp?'':' target="_blank" rel="noopener"';
+  const base='./',tgt='';
   const go='<span class="og-go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>';
   return `<section class="og" aria-labelledby="og-t">
   <div class="og-head"><span class="og-line"></span><h2 class="og-title" id="og-t">Autres jeux</h2><span class="og-line"></span></div>
   <div class="og-list">
-    <a class="og-card g-pyr" href="${base}pyramide/"${tgt}><span class="og-art"><img src="${base}pyramide/logo.png" alt="" width="66" height="66" loading="lazy"></span>
+    <a class="og-card g-pyr" href="${base}pyramide/index.html"${tgt}><span class="og-art"><img src="${base}pyramide/logo.png" alt="" width="66" height="66" loading="lazy"></span>
       <span class="og-txt"><span class="og-name"><span class="og-n">PYRAMIDE</span><span class="og-new">Nouveau</span></span><span class="og-desc">Mémorise tes cartes, bluffe et distribue les pénalités. Gare au « Menteur ! ».</span><span class="og-meta"><span>2 à 9 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
-    <a class="og-card g-vag" href="${base}vagon/"${tgt}><span class="og-art"><img src="${base}vagon/logo.png" alt="" width="66" height="66" loading="lazy"></span>
+    <a class="og-card g-vag" href="${base}vagon/index.html"${tgt}><span class="og-art"><img src="${base}vagon/logo.png" alt="" width="66" height="66" loading="lazy"></span>
       <span class="og-txt"><span class="og-name"><span class="og-n">LE VAGON</span><span class="og-new">Nouveau</span></span><span class="og-desc">Plus ou moins ? Va au bout de ton wagon sans te tromper.</span><span class="og-meta"><span>2 à 8 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
   </div>
 </section>`;
 }
+/* sélecteur de jeu en haut de l'accueil : les 3 logos, le jeu en cours en surbrillance */
+const GSW=[['bo','BLACKOUT','icons/icon-192.png','index.html'],['pyr','PYRAMIDE','pyramide/logo.png','pyramide/index.html'],['vag','LE VAGON','vagon/logo.png','vagon/index.html']];
+function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='bo'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
 /* écran de lancement : on choisit entre BLACKOUT, la Pyramide et Le Vagon */
 function renderHub(){
-  const inApp=!!window.BLKPUB,base=inApp?'./':'https://lecureurl-max.github.io/blackout/',tgt=inApp?'':' target="_blank" rel="noopener"';
+  const base='./',tgt='';
   const go='<span class="hub-go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>';
   const card=(cls,tag,attrs,img,name,desc,meta)=>`<${tag} class="hub-card ${cls}" ${attrs}><span class="hub-art"><img src="${img}" alt="" width="84" height="84"></span>
     <span class="hub-txt"><span class="hub-name notr">${name}</span><span class="hub-desc">${desc}</span><span class="hub-meta"><span>${meta}</span><span>🌐 En ligne aussi</span></span></span>${go}</${tag}>`;
@@ -3653,8 +3661,8 @@ function renderHub(){
   <header class="hub-head"><span class="hub-dots" aria-hidden="true"><i></i><i></i><i></i></span><h1 class="hub-title">Choisis ton jeu</h1></header>
   <div class="hub-list">
     ${card('hc-bo','button','data-action="hubGo"',base+'icons/icon-192.png','BLACKOUT','Le blackjack des soirées entre potes','1 à 6 joueurs')}
-    ${card('hc-pyr','a',`href="${base}pyramide/"${tgt}`,base+'pyramide/logo.png','PYRAMIDE','La pyramide des soirées entre potes','2 à 9 joueurs')}
-    ${card('hc-vag','a',`href="${base}vagon/"${tgt}`,base+'vagon/logo.png','LE VAGON','Le plus ou moins des soirées entre potes','2 à 8 joueurs')}
+    ${card('hc-pyr','a',`href="${base}pyramide/index.html"`,base+'pyramide/logo.png','PYRAMIDE','La pyramide des soirées entre potes','2 à 9 joueurs')}
+    ${card('hc-vag','a',`href="${base}vagon/index.html"`,base+'vagon/logo.png','LE VAGON','Le plus ou moins des soirées entre potes','2 à 8 joueurs')}
   </div>
   <p class="hm-legal">Jetons virtuels, aucun argent réel. L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
 </div>`;
@@ -5093,7 +5101,8 @@ function handleAction(a,ds){
   }
 }
 /* au lancement : l'écran de choix du jeu (sauf lien d'invitation vers un salon) */
-if(S.phase==='setup'&&!S.joinCode)S.phase='hub';
+if(location.hash==='#blackout'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+else if(S.phase==='setup'&&!S.joinCode)S.phase='hub';
 render();
 BOOTED=true; /* les sauvegardes faites au démarrage ne comptent pas comme une modification */
 </script>
