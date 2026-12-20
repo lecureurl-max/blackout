@@ -2096,7 +2096,10 @@ details.list li b{color:var(--gold)}
 body.gf-on #gframes{display:block}
 body.gf-on{overflow:hidden}
 #gframes iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:none;background:var(--bg)}
-#gframes iframe.on{display:block}
+#gframes iframe.on{display:block;animation:gfIn .16s ease-out}
+@keyframes gfIn{from{opacity:0}}
+/* fond animé de BLACKOUT en pause quand un autre jeu est affiché */
+body.gf-on #appbg{display:none}
 button.og-card,button.hub-card{font:inherit;cursor:pointer;width:100%;box-sizing:border-box;text-align:left}
 .og-art img{display:block;width:100%;height:100%;object-fit:cover}
 </style>
@@ -3658,12 +3661,21 @@ function otherGamesHTML(){
    La Pyramide et Le Vagon tournent dans des cadres gardés ouverts (on passe de l'un à l'autre sans recharger).
    La barre du bas est la même partout : Jouer, Collection, Règles et Profil sont ceux du jeu choisi,
    la Boutique (et le Social pour la Pyramide) sont ceux de BLACKOUT, communs aux 3 jeux. */
-const GF={frames:{},snap:{},KEYS:['blackout.profile.v1','blackout.wallet.v1','blackout.lang','blackout.univ','blackout.sober','blackout.warn']};
+/* HARD : réglages qui demandent de recharger le jeu ; SOFT : profil et collection, que le jeu relit sans se recharger */
+const GF={frames:{},snap:{},soft:{},HARD:['blackout.lang','blackout.univ','blackout.sober','blackout.warn'],SOFT:['blackout.profile.v1','blackout.wallet.v1']};
 const GF_SRC={pyr:'pyramide/index.html?embed=1',vag:'vagon/index.html?embed=1'};
 /* onglet de la barre commune -> onglet du jeu (les autres onglets sont ceux de BLACKOUT) */
 const GF_TABS={pyr:{setup:'setup',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',social:'social',rank:'rank',rules:'rules',profile:'profile'}};
 S.game='bo';
-function gfSnap(){const o={};for(const k of GF.KEYS){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
+function gfSnap(keys){const o={};for(const k of keys||GF.HARD){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
+/* crée le cadre d'un jeu (caché) : utilisé au préchargement et à la première ouverture */
+function gfLoad(g){if(GF.frames[g])return GF.frames[g];let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
+  const f=document.createElement('iframe');f.title=g==='pyr'?'PYRAMIDE':'LE VAGON';f.setAttribute('allow','clipboard-read; clipboard-write; web-share; fullscreen');
+  f.addEventListener('load',()=>{gfPrep(f);if(f._tab){const t=f._tab;f._tab=null;gfTab(f,t)}});f.src=GF_SRC[g];box.appendChild(f);GF.frames[g]=f;
+  GF.snap[g]=gfSnap();GF.soft[g]=gfSnap(GF.SOFT);return f}
+/* les deux jeux se chargent en arrière-plan peu après le lancement : ensuite, changer de jeu est immédiat */
+function gfPreload(){const idle=window.requestIdleCallback||(cb=>setTimeout(cb,200));
+  setTimeout(()=>idle(()=>{gfLoad('pyr');setTimeout(()=>idle(()=>gfLoad('vag')),2500)}),2500)}
 function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);const h=d.offsetHeight;d.remove();return h}
 /* marge du bas de la barre de BLACKOUT, encoche comprise */
 function gfTabPad(){const d=document.createElement('div');d.className='hm-tabbar';d.style.visibility='hidden';document.body.appendChild(d);const v=getComputedStyle(d).paddingBottom;d.remove();return v}
@@ -3689,13 +3701,14 @@ function gfPrep(f){/* dans un cadre, les marges de l'encoche valent 0 : on les d
     st.textContent=gfShellCSS()+(f===GF.frames.vag?gfLookCSS():'')+`html.embed body{margin:0}.hm-tabbar{padding-bottom:${gfTabPad()}!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
 function gfShow(g,tab){
   let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
-  const now=gfSnap(),wasOn=document.body.classList.contains('gf-on');
-  if(wasOn&&S.game!==g&&GF.frames[S.game])GF.snap[S.game]=now;
+  const now=gfSnap(),soft=gfSnap(GF.SOFT),wasOn=document.body.classList.contains('gf-on');
+  if(wasOn&&S.game!==g&&GF.frames[S.game]){GF.snap[S.game]=now;GF.soft[S.game]=soft}
   let f=GF.frames[g];
-  if(!f){f=document.createElement('iframe');f.title=g==='pyr'?'PYRAMIDE':'LE VAGON';f.setAttribute('allow','clipboard-read; clipboard-write; web-share; fullscreen');
-    f.addEventListener('load',()=>{gfPrep(f);if(f._tab){const t=f._tab;f._tab=null;gfTab(f,t)}});f.src=GF_SRC[g];box.appendChild(f);GF.frames[g]=f}
+  if(!f)f=gfLoad(g);
+  /* langue ou mode alcool changés : on recharge ; profil ou collection changés : le jeu les relit, sans recharger */
   else if(GF.snap[g]&&GF.snap[g]!==now){try{f.contentWindow.location.reload()}catch(e){f.src=GF_SRC[g]}}
-  GF.snap[g]=null;
+  else if(GF.soft[g]&&GF.soft[g]!==soft){try{f.contentWindow.BLKEMBED.refresh()}catch(e){}}
+  GF.snap[g]=null;GF.soft[g]=null;
   for(const k in GF.frames)GF.frames[k].classList.toggle('on',k===g);
   S.game=g;S.sheet=null;S.phase='gframe';document.body.classList.add('gf-on');
   if(tab)gfTab(f,tab);
@@ -3706,7 +3719,7 @@ function gfTab(f,tab){try{const w=f.contentWindow;if(w&&w.BLKEMBED&&f.contentDoc
 function gfHide(){
   if(!document.body.classList.contains('gf-on'))return;
   document.body.classList.remove('gf-on');
-  if(GF.frames[S.game])GF.snap[S.game]=gfSnap();
+  if(GF.frames[S.game]){GF.snap[S.game]=gfSnap();GF.soft[S.game]=gfSnap(GF.SOFT)}
   try{S.profile=loadProfile();S.wallet=loadWallet();S.names[0]=S.profile.name}catch(e){}
 }
 function gogame(g){
@@ -5190,5 +5203,6 @@ function handleAction(a,ds){
 if(location.hash==='#blackout'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
 else if(S.phase==='setup'&&!S.joinCode)S.phase='hub';
 render();
+gfPreload();
 BOOTED=true; /* les sauvegardes faites au démarrage ne comptent pas comme une modification */
 </script>

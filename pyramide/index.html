@@ -1680,7 +1680,11 @@ function act(a, v, ds) {
 }
 
 /* la coquille BLACKOUT change d'onglet (seulement depuis un écran qui a la barre du bas) */
-window.BLKEMBED = { tab(v) { if (!document.querySelector('.hm-tabbar')) return; act('tab', v, {}); scrollTo(0, 0); } };
+window.BLKEMBED = { tab(v) { if (!document.querySelector('.hm-tabbar')) return; act('tab', v, {}); scrollTo(0, 0); },
+  /* profil ou collection changés dans BLACKOUT : on les relit sans recharger la page */
+  refresh() { try { const id = BLKID.get(); if (id) { if (id.name) S.profile.name = id.name.slice(0, 14); S.profile.color = id.color; S.profile.photo = id.photo || ''; S.names[0] = S.profile.name; }
+    const c = BLKCOL.get(); if (c) { S.wallet.owned = Array.from(new Set([...S.wallet.owned, ...c.owned])); for (const [k, v] of Object.entries(c.eq)) if (ITEMS.some(i => i.cat === k && i.id === v && S.wallet.owned.includes(k + ':' + v))) S.wallet.eq[k] = v; }
+    if (document.querySelector('.hm-tabbar')) render(); else applyBg(); } catch (e) {} } };
 $app.addEventListener('click', e => {
   const b = e.target.closest('[data-action]'); if (!b || b.disabled) return;
   SND.ac && SND.pref.sfx && SND.ac();

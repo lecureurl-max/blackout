@@ -1832,7 +1832,10 @@ const A={
   wipe(){S.stats[sober()?'s':'a']=newStats();S.sheet=S.ret||null;S.ret=null;render();hsay('Statistiques remises à zéro')},
 };
 /* la coquille BLACKOUT change d'onglet (seulement depuis un écran qui a la barre du bas) */
-window.BLKEMBED={tab(v){if(!document.querySelector('.hm-tabbar'))return;A.tab({dataset:{v}})}};
+window.BLKEMBED={tab(v){if(!document.querySelector('.hm-tabbar'))return;A.tab({dataset:{v}})},
+  /* profil ou collection changés dans BLACKOUT : on les relit sans recharger la page */
+  refresh(){try{const id=BLKID.get();if(id){if(id.name){S.profile.name=id.name.slice(0,14);S.profile.named=true}S.profile.color=id.color;if(id.photo)photo=id.photo}
+    if(document.querySelector('.hm-tabbar'))render();else embLook()}catch(e){}}};
 document.addEventListener('click',e=>{
   if(e.target.classList.contains('hm-sheet-bg')){A.closeSheet();return}
   const b=e.target.closest('[data-action]');if(!b||b.disabled)return;if(/^soc/.test(b.dataset.action)&&!A[b.dataset.action]){socAction(b.dataset.action,b.dataset);return}A[b.dataset.action]?.(b)});
