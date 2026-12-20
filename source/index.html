@@ -2041,11 +2041,28 @@ details.list li b{color:var(--gold)}
 @media (max-width:380px){.xg{gap:10px;padding:14px 12px}.xg-art{width:66px;transform:scale(.82);transform-origin:left center}.xg-go{padding:8px 10px}.xg-logo{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.xg::after{animation:none}}
 
-/* autres jeux sur l'accueil */
-a.hm-mode{color:#fff;text-decoration:none}
-.hm-mode.g-pyr{background:linear-gradient(135deg,#f2b84b,#c0641c 55%,#5a1d2e);box-shadow:0 12px 30px -14px #f2b84b}
-.hm-mode.g-vag{background:linear-gradient(135deg,#4fd8ff,#2a6fd1 55%,#3a1d8f);box-shadow:0 12px 30px -14px #4fd8ff}
-.hm-mode.g-pyr .hm-tag.hot,.hm-mode.g-vag .hm-tag.hot{background:#fff;color:#1b1030}
+/* autres jeux sur l'accueil : un bloc à part, cartes en liste compacte */
+.og{margin-top:14px;padding:16px 12px 12px;border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1.5px dashed rgba(255,255,255,.16)}
+.og-head{display:flex;align-items:center;gap:10px;margin:0 4px 12px}
+.og-line{flex:1;height:1.5px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent)}
+.og-title{margin:0;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.og-list{display:grid;gap:10px}
+.og-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:10px 12px 10px 10px;border-radius:18px;background:rgba(10,8,20,.55);border:1.5px solid rgba(255,255,255,.08);color:var(--ink);text-decoration:none;transition:transform .15s ease}
+.og-card:active{transform:scale(.98)}
+.og-art{position:relative;flex:none;width:66px;height:66px;border-radius:16px;overflow:hidden}
+.og-card.g-pyr .og-art{background:linear-gradient(135deg,#f2b84b,#c0641c 55%,#5a1d2e)}
+.og-card.g-vag .og-art{background:linear-gradient(135deg,#4fd8ff,#2a6fd1 55%,#3a1d8f)}
+.og-art .hm-fan{position:absolute;left:50%;top:50%;margin:-50px 0 0 -46px;transform:scale(.6)}
+.og-art .g-pyr-fan{margin-top:-53px}
+.og-txt{display:grid;gap:3px;min-width:0}
+.og-name{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-family:var(--display);font-size:17px;line-height:1.1}
+.og-n{white-space:nowrap}
+.og-new{font-family:var(--body,inherit);font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:3px 6px;border-radius:999px;background:var(--gold);color:var(--gold-ink)}
+.og-desc{font-size:12px;line-height:1.35;color:var(--muted)}
+.og-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:11px;font-weight:700;color:var(--ink);opacity:.8}
+.og-card.g-pyr .og-name{color:#ffd27a}
+.og-card.g-vag .og-name{color:#8fe6ff}
+.og-go{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);color:var(--ink)}
 .g-pyr-fan .hm-c:nth-child(1){left:6px;top:40px;transform:none}
 .g-pyr-fan .hm-c:nth-child(2){left:52px;top:40px;transform:none}
 .g-pyr-fan .hm-c:nth-child(3){left:29px;top:-4px;transform:none;z-index:1}
@@ -3593,15 +3610,16 @@ function renderSetup(){
 /* Les autres jeux de l'appli : Pyramide et Le Vagon (dans l'appli, ou sur le site depuis claude.ai) */
 function otherGamesHTML(){
   const inApp=!!window.BLKPUB,base=inApp?'./':'https://lecureurl-max.github.io/blackout/',tgt=inApp?'':' target="_blank" rel="noopener"';
-  return `<p class="label">Autres jeux</p>
-  <section class="hm-modes hm-games">
-    <a class="hm-mode g-pyr" href="${base}pyramide/"${tgt}><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px"></span>
-      <span class="hm-txt"><span class="hm-tag hot">Nouveau</span><h2>PYRAMIDE</h2><p>Mémorise tes cartes, bluffe et distribue les pénalités. Gare au « Menteur ! ».</p><span class="hm-meta"><span>2 à 9 joueurs</span><span>🌐 En ligne aussi</span></span></span>
-      <span class="hm-fan g-pyr-fan" aria-hidden="true"><span class="hm-c back"></span><span class="hm-c back"></span><span class="hm-c red"><b>7</b><i>♥</i></span></span></a>
-    <a class="hm-mode g-vag" href="${base}vagon/"${tgt}><span class="hm-blob" style="width:140px;height:140px;right:-40px;bottom:-70px"></span>
-      <span class="hm-txt"><span class="hm-tag hot">Nouveau</span><h2>LE VAGON</h2><p>Plus ou moins ? Va au bout de ton wagon sans te tromper.</p><span class="hm-meta"><span>2 à 8 joueurs</span><span>🌐 En ligne aussi</span></span></span>
-      ${fanHTML([['9','♠'],['back'],['back']],'<em class="hm-chip g-pm"><i>+/−</i></em>')}</a>
-  </section>`;
+  const go='<span class="og-go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>';
+  return `<section class="og" aria-labelledby="og-t">
+  <div class="og-head"><span class="og-line"></span><h2 class="og-title" id="og-t">Autres jeux</h2><span class="og-line"></span></div>
+  <div class="og-list">
+    <a class="og-card g-pyr" href="${base}pyramide/"${tgt}><span class="og-art"><span class="hm-fan g-pyr-fan" aria-hidden="true"><span class="hm-c back"></span><span class="hm-c back"></span><span class="hm-c red"><b>7</b><i>♥</i></span></span></span>
+      <span class="og-txt"><span class="og-name"><span class="og-n">PYRAMIDE</span><span class="og-new">Nouveau</span></span><span class="og-desc">Mémorise tes cartes, bluffe et distribue les pénalités. Gare au « Menteur ! ».</span><span class="og-meta"><span>2 à 9 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
+    <a class="og-card g-vag" href="${base}vagon/"${tgt}><span class="og-art">${fanHTML([['9','♠'],['back'],['back']],'<em class="hm-chip g-pm"><i>+/−</i></em>')}</span>
+      <span class="og-txt"><span class="og-name"><span class="og-n">LE VAGON</span><span class="og-new">Nouveau</span></span><span class="og-desc">Plus ou moins ? Va au bout de ton wagon sans te tromper.</span><span class="og-meta"><span>2 à 8 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
+  </div>
+</section>`;
 }
 function renderPlayers(){
   return `<div class="topbar"><button class="small-btn" data-action="playersDone">← Retour</button><span class="t">Joueurs</span><span class="badge">${S.names.length}/6</span></div>
