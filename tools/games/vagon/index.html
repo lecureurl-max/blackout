@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script src="../games-i18n.js"></script>
 <title>LE VAGON</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f0a1d">
@@ -1679,7 +1680,7 @@ function profileHTML(){
   <section class="pf-card">
     <div class="pf-head"><p class="label">Statistiques</p><div class="pf-sw" role="tablist"><button class="${sb?'':'on'}" data-action="statTab" data-v="a" aria-pressed="${!sb}">🍺 Avec</button><button class="${sb?'on':''}" data-action="statTab" data-v="s" aria-pressed="${sb}">🥤 Sans</button></div></div>
     <div class="pf-keys"><div><b>${x.games}</b><span>parties</span></div><div><b>${rate}<small>%</small></b><span>réussite</span></div><div><b>${x.wagons}</b><span>wagons</span></div></div>
-    <ul class="pf-lines">${line('Manches jouées',x.rounds)}${line('Bonnes réponses',x.good)}${line('Essais ratés',x.fails)}${line('Wagons sans faute',x.perfect)}${line('Plus long wagon',x.longest||'–')}${line('Bonnes couleurs',x.colors)}${line('Courses gagnées',x.raceWins)}${line(sb?'Points pris':'Gorgées bues',x.sips)}</ul>
+    <ul class="pf-lines">${line('Manches jouées',x.rounds)}${line('Bonnes réponses',x.good)}${line('Essais ratés',x.fails)}${line('Wagons sans faute',x.perfect)}${line('Plus long wagon',x.longest||'–')}${line('Bonnes couleurs',x.colors)}${line('Courses gagnées',x.raceWins)}${line(sb?'Points pris':'Pénalités bues',x.sips)}</ul>
   </section>
   <section class="pf-card"><p class="label">Titres</p>
     <div class="pf-titles">${TITLES.map(([l,tt],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${tt}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
@@ -1724,7 +1725,7 @@ function load(){
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(window.BLKID&&S.profile)BLKID.set({name:S.profile.name,color:S.profile.color});accPush()}
 const sober=()=>S.univ==='s';
 const ST=()=>S.stats[sober()?'s':'a'];
-/* un raté coûte toujours 1 gorgée (1 point sans alcool) : ce n'est plus réglable */
+/* un raté coûte toujours 1 pénalité (1 point sans alcool) : ce n'est plus réglable */
 const stake=()=>1;
 const colN=()=>Math.min(5,Math.max(1,+S.colorN||2));
 
@@ -1738,8 +1739,8 @@ const cname=c=>c.r+c.s;
 function cardFace(c,cls=''){return `<div class="card${isRed(c)?' red':''} ${cls}" aria-label="${cname(c)}"><span class="cr">${c.r}<br>${c.s}</span><span class="cs">${c.s}</span><span class="cr b">${c.r}<br>${c.s}</span></div>`}
 
 /* --- mots --- */
-const unit=n=>sober()?`${n} point${n>1?'s':''}`:`${n} gorgée${n>1?'s':''}`;
-const unitW=n=>sober()?(n>1?'points':'point'):(n>1?'gorgées':'gorgée');
+const unit=n=>sober()?`${n} point${n>1?'s':''}`:`${n} pénalité${n>1?'s':''}`;
+const unitW=n=>sober()?(n>1?'points':'point'):(n>1?'pénalités':'pénalité');
 const short=n=>sober()?`${n} pt${n>1?'s':''}`:`${n} 🍺`;
 const verb=()=>sober()?'prend':'boit';
 const plural=(n,w)=>`${n} ${w}${n>1?'s':''}`;
@@ -1765,7 +1766,7 @@ const A={
   sheet(e){readNames();const v=e.dataset.v;S.ret=(v==='players'&&S.sheet&&S.sheet.startsWith('mode-'))||(v==='wipe'&&S.sheet==='settings')?S.sheet:null;S.sheet=v;sheetAnim=!S.ret;render();if(v==='join')setTimeout(()=>$('#join-code')?.focus(),250)},
   closeSheet(){readNames();S.sheet=S.ret||null;S.ret=null;render()},
   univOpen(){univOpen=true;render()},
-  univ(e){const ni=$('#univ-name');if(ni){const v=ni.value.trim().slice(0,14);if(v)S.profile.name=v;S.profile.named=true;S.names[0]=meName()}S.univ=e.dataset.v;univOpen=false;render();hsay(sober()?'Sans alcool : on joue aux points':'Avec alcool : on joue aux gorgées')},
+  univ(e){const ni=$('#univ-name');if(ni){const v=ni.value.trim().slice(0,14);if(v)S.profile.name=v;S.profile.named=true;S.names[0]=meName()}S.univ=e.dataset.v;univOpen=false;render();hsay(sober()?'Sans alcool : on joue aux points':'Avec alcool : on joue aux pénalités')},
   set(e){const b=$('.hm-sheet-body'),y=b?b.scrollTop:0;S[e.dataset.k]=e.dataset.v;render();const nb=$('.hm-sheet-body');if(nb)nb.scrollTop=y},
   vibe(e){S.vibe=e.dataset.v==='1';render();if(S.vibe)buzz(60)},
   addPlayer(){readNames();if(S.names.length<MAX_PLAYERS){S.names.push('');render();const ins=document.querySelectorAll('.prow input');ins[ins.length-1]?.focus()}},
@@ -2117,7 +2118,7 @@ function statsHTML(){
   return `${head}
   <section class="tiles">
     <div class="tile"><b>${st.wagons}</b><small>Wagons traversés</small></div>
-    <div class="tile pink"><b>${st.sips}</b><small>${sober()?'Points de pénalité':'Gorgées bues'}</small></div>
+    <div class="tile pink"><b>${st.sips}</b><small>${sober()?'Points de pénalité':'Pénalités bues'}</small></div>
     <div class="tile cyan"><b>${st.biggest}</b><small>Plus gros raté (${unitW(st.biggest)})</small></div>
     <div class="tile green"><b>${st.perfect}</b><small>Wagons sans faute</small></div>
     <div class="tile"><b>${st.rounds}</b><small>Manches jouées</small></div>
@@ -2135,14 +2136,14 @@ function rulesHTML(){
       <li>Tu choisis la longueur de ton wagon : <b>5 à 10 cartes</b>. La première est retournée, les autres sont cachées.</li>
       <li>Tu dis si la carte que tu vas <b>piocher</b> sera <b>plus</b> ou <b>moins</b> forte que la carte du wagon. Elle est posée dessus.</li>
       <li>Bonne réponse : tu passes à la carte suivante du wagon, on la retourne.</li>
-      <li>Mauvaise réponse : tu ${sober()?'prends':'bois'} le nombre de ${sober()?'points':'gorgées'} choisi, puis tu repars du début. Les cartes piochées restent posées.</li>
+      <li>Mauvaise réponse : tu ${sober()?'prends':'bois'} le nombre de ${sober()?'points':'pénalités'} choisi, puis tu repars du début. Les cartes piochées restent posées.</li>
       <li>Ton tour s’arrête quand tu arrives au bout. Puis c’est au suivant.</li></ol></section>
-    <section class="panel"><h3>${sober()?'Les points':'Les gorgées'}</h3><p>Chaque raté coûte <b style="color:var(--pink)">${unit(1)}</b>, dans tous les modes, et on repart du début. Dans Rouge ou noir, le pari couleur se règle à part (en ce moment : <b style="color:var(--gold)">${unit(colN())}</b>).</p></section>
-    <section class="panel"><h3>Les modes</h3><ul><li><b>Classique</b> : chacun choisit la longueur de son wagon.</li><li><b>Express</b> : 5 cartes pour tout le monde.</li><li><b>En ligne · Marathon</b> : chacun sur son téléphone, en même temps, même nombre de cartes. Tout le monde va au bout : le premier gagne, le dernier ${sober()?`prend ${CS_PTS} points`:'boit un cul-sec'}.</li><li><b>En ligne · Sprint</b> : pareil, mais dès que quelqu’un finit, la course s’arrête. Les autres ${sober()?'prennent':'boivent'} 1 par carte qu’il leur restait.</li><li><b>Cartes bonus</b> : comme le Classique, avec la Dame de pique maudite, le Roi de cœur et un joker par wagon (détails juste en dessous).</li><li><b>Rouge ou noir</b> : comme le Classique, et à chaque carte tu peux parier sur la couleur de la carte piochée (♥♦ rouge, ♠♣ noir). Bonne couleur : tu ${sober()?'donnes':'distribues'} des ${sober()?'points':'gorgées'} à qui tu veux. Mauvaise couleur : tu en ${sober()?'prends':'bois'} autant de plus (réglable de 1 à 5). Le pari est libre, tu peux jouer sans.</li></ul></section>
+    <section class="panel"><h3>${sober()?'Les points':'Les pénalités'}</h3><p>Chaque raté coûte <b style="color:var(--pink)">${unit(1)}</b>, dans tous les modes, et on repart du début. Dans Rouge ou noir, le pari couleur se règle à part (en ce moment : <b style="color:var(--gold)">${unit(colN())}</b>).</p></section>
+    <section class="panel"><h3>Les modes</h3><ul><li><b>Classique</b> : chacun choisit la longueur de son wagon.</li><li><b>Express</b> : 5 cartes pour tout le monde.</li><li><b>En ligne · Marathon</b> : chacun sur son téléphone, en même temps, même nombre de cartes. Tout le monde va au bout : le premier gagne, le dernier ${sober()?`prend ${CS_PTS} points`:'boit un cul-sec'}.</li><li><b>En ligne · Sprint</b> : pareil, mais dès que quelqu’un finit, la course s’arrête. Les autres ${sober()?'prennent':'boivent'} 1 par carte qu’il leur restait.</li><li><b>Cartes bonus</b> : comme le Classique, avec la Dame de pique maudite, le Roi de cœur et un joker par wagon (détails juste en dessous).</li><li><b>Rouge ou noir</b> : comme le Classique, et à chaque carte tu peux parier sur la couleur de la carte piochée (♥♦ rouge, ♠♣ noir). Bonne couleur : tu ${sober()?'donnes':'distribues'} des ${sober()?'points':'pénalités'} à qui tu veux. Mauvaise couleur : tu en ${sober()?'prends':'bois'} autant de plus (réglable de 1 à 5). Le pari est libre, tu peux jouer sans.</li></ul></section>
     <section class="panel"><h3>Les cartes bonus</h3><p>Seulement dans le mode <b>Cartes bonus</b>.</p><ul class="bonus-l">
       <li><span>💀</span><span><b>Carte maudite</b> : si quelqu’un pioche la <b>Dame de pique</b>, tout le monde ${sober()?'prend':'boit'} ${unit(CURSE_N)}.</span></li>
       <li><span>👑</span><span><b>Roi de cœur</b> : celui qui le pioche ${sober()?'donne':'distribue'} ${unit(KING_N)} à qui il veut.</span></li>
-      <li><span>🃏</span><span><b>Joker</b> : un par wagon. Il annule un raté : pas de ${sober()?'points':'gorgées'}, et tu restes sur ta carte au lieu de repartir du début.</span></li></ul></section>
+      <li><span>🃏</span><span><b>Joker</b> : un par wagon. Il annule un raté : pas de ${sober()?'points':'pénalités'}, et tu restes sur ta carte au lieu de repartir du début.</span></li></ul></section>
     <section class="panel"><h3>Les cartes</h3><p>Ordre : 2, 3 … 10, J, Q, K${S.ace==='low'?', l’As tout en bas':', A (l’As est la plus forte)'}. Carte égale : <b>${S.tie==='lose'?'perdu':'ça passe'}</b>. Tu peux changer ça dans les réglages.</p></section>
     ${sober()?'':'<p class="foot">À consommer avec modération. Buvez de l’eau entre les wagons.</p>'}
   </div>`;
@@ -2454,7 +2455,7 @@ function lbBoard(E,myV){
 function lbHTML(){
   const f=LB.f,fr=LB.scope==='friends'&&!!SOC.model,key=(fr?'f':'w')+f,rows=LB.rows[key];
   if((!LB.at[key]||Date.now()-LB.at[key]>20000)&&!LB.busy)setTimeout(lbLoad,0);
-  const myV=lbMine()['w'+f],how=sober()?'sans prendre une pénalité':'sans boire une gorgée';
+  const myV=lbMine()['w'+f],how=sober()?'sans prendre une pénalité':'sans boire une pénalité';
   const scope=SOC.model?`<div class="vr-scope" role="tablist">${[['world','🌍 Mondial'],['friends','👥 Entre amis']].map(([k,l])=>`<button class="${(fr?'friends':'world')===k?'on':''}" data-action="socLbScope" data-v="${k}" role="tab" aria-selected="${(fr?'friends':'world')===k}">${l}</button>`).join('')}</div>`:'';
   const tabs=`<nav class="vr-tabs" role="tablist" aria-label="Taille du wagon">${LB_LENS.map(n=>`<button class="${n===f?'on':''}" data-action="socLbLen" data-v="${n}" role="tab" aria-selected="${n===f}" aria-label="Wagon de ${n} cartes"><b>${n}</b><small>cartes</small></button>`).join('')}</nav>`;
   const hero=`<div class="vr-hero"><div><span class="vr-k">Wagon de ${f} cartes</span><b>Le plus de wagons traversés ${how}</b></div><div class="vr-mine"><b>${myV}</b><small>à toi</small></div></div>`;
@@ -2565,7 +2566,7 @@ function lobbyInviteHTML(){
 
 function univHTML(){
   return `<div class="univ" role="dialog" aria-modal="true" aria-label="Avec ou sans alcool"><div class="univ-box">${LOGO}${S.profile.named?'':`<label class="univ-name"><span class="label" style="margin:0">Ton pseudo</span><input class="txt" id="univ-name" maxlength="14" placeholder="Ton pseudo" autocomplete="nickname" value="${esc(S.profile.name)}"></label>`}<h2>Ce soir, on joue comment&nbsp;?</h2><p>Tu pourras changer à tout moment.</p>
-    <button class="univ-opt alc" data-action="univ" data-v="a"><span>🍺</span><b>Avec alcool</b><small>Chaque raté : des gorgées. Tu choisis combien.</small></button>
+    <button class="univ-opt alc" data-action="univ" data-v="a"><span>🍺</span><b>Avec alcool</b><small>Chaque raté : des pénalités. Tu choisis combien.</small></button>
     <button class="univ-opt sob" data-action="univ" data-v="s"><span>🥤</span><b>Sans alcool</b><small>On compte des points de pénalité. Le moins de points gagne.</small></button></div></div>`;
 }
 
@@ -2658,7 +2659,7 @@ function endHTML(){
 function evPop(k){
   const E={curse:['💀','Carte maudite',`Dame de pique ! Tout le monde ${sober()?'prend':'boit'} ${unit(CURSE_N)}.`,'curse'],
     king:['👑','Roi de cœur',S.players.length>1?`Tu ${sober()?'donnes':'distribues'} ${unit(KING_N)} à qui tu veux.`:`${unit(KING_N)} à ${sober()?'donner':'distribuer'} autour de toi.`,'king'],
-    joker:['🃏','Joker !','Raté annulé : pas de gorgées, tu restes sur cette carte.','joker']}[k];
+    joker:['🃏','Joker !','Raté annulé : pas de pénalités, tu restes sur cette carte.','joker']}[k];
   if(!E)return;document.querySelectorAll('.evpop').forEach(x=>x.remove());
   const d=document.createElement('div');d.className='evpop '+E[3];d.setAttribute('role','status');
   d.innerHTML=`<span class="ev-ic">${E[0]}</span><b>${E[1]}</b><p>${E[2]}</p>`;
@@ -2944,7 +2945,7 @@ const onGh=()=>/github\.io$|^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 
 /* les deux fins de course, bien expliquées (page En ligne, salon, compte à rebours) */
 function endInfo(k,len){
-  const u=sober()?'point':'gorgée', b=sober()?'prennent':'boivent';
+  const u=sober()?'point':'pénalité', b=sober()?'prennent':'boivent';
   return k==='first'
     ?{ic:'⚡',name:'Sprint · le 1ᵉʳ arrête tout',li:[`<strong>Dès que quelqu’un finit son wagon</strong>, la course s’arrête pour tout le monde.`,`Les autres ${b} <strong>1 ${u} par carte</strong> qu’il leur restait.`],
       ex:`Ex. : il te restait 3 cartes → <strong>+3 ${u}s</strong>.`}
@@ -2973,7 +2974,7 @@ function onlinePanel(){
 }
 /* fiche d'un mode en ligne : les étapes en images, la fin de course, le nombre de cartes */
 function onlineStepsHTML(m){
-  const u=sober()?'point':'gorgée', b=sober()?'prend':'boit', bb=sober()?'prennent':'boivent', first=m.end==='first';
+  const u=sober()?'point':'pénalité', b=sober()?'prend':'boit', bb=sober()?'prennent':'boivent', first=m.end==='first';
   return `<div class="rs" aria-label="Comment on joue">
     <div class="rs-s"><span class="rs-n">1</span><span class="rs-ic rs-codes">${mc('A')}${mc('B',1)}${mc('C')}${mc('D',1)}</span><b>Un code</b><small>tes potes rejoignent ton salon</small></div>
     <div class="rs-s"><span class="rs-n">2</span><span class="rs-ic rs-pm"><i>▲</i><i>▼</i></span><b>Tous en même temps</b><small>chacun sur son téléphone</small></div>

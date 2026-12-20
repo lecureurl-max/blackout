@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script src="../games-i18n.js"></script>
 <title>Pyramide</title>
 <meta name="claude:search" content="La Pyramide est un jeu de soirée avec des cartes, dans le style de BLACKOUT : accueil avec cartes de modes, onglets Jouer, Collection, Classement, Règles et Profil. On joue sur un seul téléphone ou en ligne, dans un salon en direct ou avec un code de partie (modes Classique, Missions secrètes et Le Voyant), avec ou sans alcool : quatre paris sur ses cartes, mémorisation, puis une pyramide de 15 ou 21 cartes où l'on bluffe, avec un cul sec au sommet. Niveaux, succès, défis du jour et objets à collectionner.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -239,7 +240,7 @@ const S = { phase: 'setup', where: 'local', sheet: null, sheetFresh: false, name
 const PK = 'pyramide.profile', WK = 'pyramide.wallet', GK = 'pyramide.game', BK = 'pyramide.board';
 S.warnOk = !!ls('pyramide.warn'); S.univ = ls('pyramide.univ') || ''; S.sober = S.univ === 's';
 const sober = () => S.G ? !!S.G.sober : NET.on && NET.role === 'client' && NET.lob ? NET.lob.sb : !!S.sober; // en partie, c'est la version choisie par l'hôte qui compte
-const U = () => sober() ? { one: 'point', many: 'points', cs: '5 points', v2: 'prends', v3: 'prend', btn: 'Donner les points', one3: 'donne les points à quelqu’un', who3: 'donne les points à qui ?', all: 'donner des points aux autres' } : { one: 'gorgée', many: 'gorgées', cs: 'un cul sec', v2: 'bois', v3: 'boit', btn: 'Faire boire', one3: 'fait boire quelqu’un', who3: 'fait boire qui ?', all: 'faire boire les autres' };
+const U = () => sober() ? { one: 'point', many: 'points', cs: '5 points', v2: 'prends', v3: 'prend', btn: 'Donner les points', one3: 'donne les points à quelqu’un', who3: 'donne les points à qui ?', all: 'donner des points aux autres' } : { one: 'pénalité', many: 'pénalités', cs: 'un cul sec', v2: 'bois', v3: 'boit', btn: 'Faire boire', one3: 'fait boire quelqu’un', who3: 'fait boire qui ?', all: 'faire boire les autres' };
 const g = n => `${n} ${n > 1 ? U().many : U().one}`;
 
 /* ---------- profil, niveaux, titres (comme BLACKOUT) ---------- */
@@ -424,8 +425,8 @@ const ACH = [
   { id: 'vrai', cat: 'Jeu', ic: '✅', n: 'Honnête', d: 'Cartes prouvées', T: [5, 25, 100, 400], v: P => stAll(P, 'vrai') },
   { id: 'bluff', cat: 'Jeu', ic: '😏', n: 'Bluffeur', d: 'Bluffs passés sans être contesté', T: [3, 15, 60, 250], v: P => stAll(P, 'bluffOk') },
   { id: 'caught', cat: 'Jeu', ic: '🕵️', n: 'Détecteur de mensonges', d: 'Menteurs démasqués', T: [3, 15, 60, 250], v: P => stAll(P, 'caught') },
-  { id: 'drank', cat: 'Soirée', ic: '🍺', n: 'Assoiffé', d: 'Gorgées bues', T: [25, 150, 600, 2500], v: P => P.stats.drank },
-  { id: 'given', cat: 'Soirée', ic: '🎁', n: 'Généreux', d: 'Gorgées distribuées', T: [25, 150, 600, 2500], v: P => P.stats.given },
+  { id: 'drank', cat: 'Soirée', ic: '🍺', n: 'Assoiffé', d: 'Pénalités bues', T: [25, 150, 600, 2500], v: P => P.stats.drank },
+  { id: 'given', cat: 'Soirée', ic: '🎁', n: 'Généreux', d: 'Pénalités distribuées', T: [25, 150, 600, 2500], v: P => P.stats.given },
   { id: 'cs', cat: 'Soirée', ic: '🥃', n: 'Cul sec !', d: 'Culs secs du sommet', T: [1, 5, 20, 75], v: P => P.stats.cs },
   { id: 'online', cat: 'Soirée', ic: '🌐', n: 'Fêtard en ligne', d: 'Parties en ligne', T: [3, 15, 60, 250], v: P => stAll(P, 'online') },
   { id: 'items', cat: 'Collection', ic: '🎴', n: 'Collectionneur', d: 'Objets de collection possédés', T: [5, 15, 30, 'all'], v: () => ITEMS.filter(i => !i.def && !i.excl && owns(i)).length },
@@ -478,7 +479,7 @@ const QUESTS = [
   { id: 'game2', ic: '🎲', t: 'Termine 2 parties', k: 'games', n: 2, x: 80 },
   { id: 'good4', ic: '🎯', t: 'Trouve 4 bonnes réponses', k: 'good', n: 4, x: 50 },
   { id: 'good8', ic: '🎯', t: 'Trouve 8 bonnes réponses', k: 'good', n: 8, x: 90 },
-  { id: 'given5', ic: '🎁', t: 'Distribue 5 gorgées', k: 'given', n: 5, x: 60, a: 1 },
+  { id: 'given5', ic: '🎁', t: 'Distribue 5 pénalités', k: 'given', n: 5, x: 60, a: 1 },
   { id: 'bluff1', ic: '😏', t: 'Fais passer un bluff', k: 'bluffOk', n: 1, x: 70 },
   { id: 'catch1', ic: '🕵️', t: 'Démasque un menteur', k: 'caught', n: 1, x: 70 },
   { id: 'vrai1', ic: '✅', t: 'Prouve que tu as la carte', k: 'vrai', n: 1, x: 60 },
@@ -509,7 +510,7 @@ function dailyCardHTML() {
 function dailyBodyHTML() {
   const P = S.profile, D = P.daily, day = (D.streak - 1) % 7;
   const track = STREAK.map((r, i) => `<div class="dq-day${i < day ? ' past' : i === day ? ' now' : ''}"><small>J${i + 1}</small><b>${r.item ? '🎁' : '⭐'}</b><span>${r.item ? 'Objet' : r.x + ' XP'}</span></div>`).join('');
-  const rows = D.quests.map(id => { const q = questOf(id), pr = questProg(P, id), ok = pr >= q.n, got = D.claimed.includes(id), t = sober() ? q.t.replace('gorgées', 'points') : q.t;
+  const rows = D.quests.map(id => { const q = questOf(id), pr = questProg(P, id), ok = pr >= q.n, got = D.claimed.includes(id), t = sober() ? q.t.replace('pénalités', 'points') : q.t;
     return `<div class="dq-row${got ? ' got' : ok ? ' ok' : ''}"><span class="dq-qi">${q.ic}</span><div><b>${t}</b><div class="ach-bar"><i style="width:${Math.round(pr / q.n * 100)}%;--m:${ok ? '#5fd39a' : '#f2b84b'}"></i></div><small>${pr} / ${q.n}</small></div>
       ${got ? '<span class="dq-done">✓ Récupéré</span>' : ok ? `<button class="primary dq-btn" data-action="questClaim" data-v="${id}">+${q.x} XP</button>` : `<span class="dq-rw">+${q.x} XP</span>`}</div>`; }).join('');
   const allDone = D.quests.every(id => D.claimed.includes(id));
@@ -692,11 +693,11 @@ function renderSetup() {
     <button class="hm-edit" data-action="sheet" data-v="join">Rejoindre</button></section>
   ${S.resume ? `<section class="hm-players"><span class="on-ic py-jic" aria-hidden="true">↻</span><div class="hm-ptxt"><b>Salon ${esc(S.resume.code)}</b><small>Ta partie est peut-être encore ouverte</small></div><button class="hm-edit" data-action="resumeNet">Reprendre</button></section>` : ''}
   ${NET.err ? `<p class="shop-msg">${esc(NET.err)}</p>` : ''}
-  ${ROOM !== null ? `<button class="pub-sw py-link${S.unlinked ? '' : ' on'}" data-action="linkSet" aria-pressed="${!S.unlinked}"><span><b>${S.unlinked ? 'Sans liaison' : 'Salon en direct'}</b><small>${S.unlinked ? 'Sans compte. La pyramide se joue sur ton téléphone.' : 'Tout se joue sur chaque téléphone. Il faut un compte Claude invité.'}</small></span><i class="sw"><i></i></i></button>` : ''}
+  ${ROOM !== null ? `<button class="pub-sw py-link${S.unlinked ? '' : ' on'}" data-action="linkSet" aria-pressed="${!S.unlinked}"><span><b>${S.unlinked ? 'Sans liaison' : 'Salon en direct'}</b><small>${S.unlinked ? 'Sans compte. La pyramide se joue sur ton téléphone.' : 'Tout se joue sur chaque téléphone, reliés par internet.'}</small></span><i class="sw"><i></i></i></button>` : ''}
   <p class="label">Ou crée ta partie : choisis ton mode</p>
   <section class="hm-modes">${GMK.map(k => { const m = GM[k]; return `
     <button class="hm-mode ${m.card}" data-action="hostMode" data-v="${k}"><span class="hm-blob" style="${m.blob}"></span>
-      <span class="hm-txt"><span class="hm-tag${k === 'pyr' ? ' hot' : ''}">${m.lab}</span><h2>${m.n === 'Classique' ? 'PYRAMIDE' : m.n.toUpperCase()}</h2><p>${m.home}</p><span class="hm-meta"><span>${m.min} à ${MAX_P} joueurs</span><span>${sober() ? 'Points' : 'Gorgées'}</span></span></span>
+      <span class="hm-txt"><span class="hm-tag${k === 'pyr' ? ' hot' : ''}">${m.lab}</span><h2>${m.n === 'Classique' ? 'PYRAMIDE' : m.n.toUpperCase()}</h2><p>${m.home}</p><span class="hm-meta"><span>${m.min} à ${MAX_P} joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML(m.fan)}</button>`; }).join('')}
   </section>
   <p class="on-note">${linked() ? `Jusqu’à ${MAX_P} joueurs par salon · ton pseudo : ${esc(meName())}` : `Partie avec un code, sans compte · jusqu’à ${MAX_P} joueurs`}</p>`
@@ -706,10 +707,10 @@ function renderSetup() {
   <p class="label">Choisis ton mode</p>
   <section class="hm-modes">
     <button class="hm-mode party" data-action="sheet" data-v="m15"><span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
-      <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PYRAMIDE</h2><p>5 étages, 15 cartes. Devine tes cartes, retiens-les, puis bluffe.</p><span class="hm-meta"><span>2 à 9 joueurs</span><span>${sober() ? 'Points' : 'Gorgées'}</span></span></span>
+      <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PYRAMIDE</h2><p>5 étages, 15 cartes. Devine tes cartes, retiens-les, puis bluffe.</p><span class="hm-meta"><span>2 à 9 joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML([['A', '♥'], ['7', '♠'], ['D', '♦']])}</button>
     <button class="hm-mode blackout" data-action="sheet" data-v="m21"><span class="hm-blob" style="width:150px;height:150px;right:-50px;top:-60px;background:rgba(226,80,74,.18)"></span>
-      <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Plus long</span><h2>GRANDE PYRAMIDE</h2><p>6 étages, 21 cartes. Plus de cartes, plus de bluffs, ${sober() ? '5 points' : 'un cul sec'} au sommet.</p><span class="hm-meta"><span>2 à 7 joueurs</span><span>${sober() ? 'Points' : 'Gorgées'}</span></span></span>
+      <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Plus long</span><h2>GRANDE PYRAMIDE</h2><p>6 étages, 21 cartes. Plus de cartes, plus de bluffs, ${sober() ? '5 points' : 'un cul sec'} au sommet.</p><span class="hm-meta"><span>2 à 7 joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML([['R', '♣'], ['V', '♥'], ['back']])}</button>
   </section>`}
   <p class="hm-legal">${sober() ? 'Version sans alcool : on joue aux points.' : 'L’abus d’alcool est dangereux pour la santé, à consommer avec modération.'}</p>
@@ -739,7 +740,7 @@ function gameOpts(size, withSize) {
 const seatOK = () => { if (S.join.code.length === 4) return ROOM !== null; const d = dec(S.join.code); return !!d && S.join.seat >= 1 && S.join.seat < d.n; };
 function seatsHTML() {
   const c = cleanCode(S.join.code);
-  if (c.length === 4) return ROOM !== null ? `<p class="note">Salon en direct : touche <b>Rejoindre</b>, et tu apparais dans la liste de l’hôte.</p>` : `<p class="shop-msg">Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Connecte-toi à claude.ai avec un compte invité sur la page, ou demande une partie sans liaison (code de 6 lettres).</p>`;
+  if (c.length === 4) return ROOM !== null ? `<p class="note">Salon en direct : touche <b>Rejoindre</b>, et tu apparais dans la liste de l’hôte.</p>` : `<p class="shop-msg">Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).</p>`;
   if (c.length < 6) return `<p class="note">4 lettres pour un salon en direct, 6 lettres pour une partie sans liaison.</p>`;
   const d = dec(c); if (!d) return `<p class="shop-msg">Ce code ne marche pas. Vérifie les lettres.</p>`;
   return `<p class="label">Ton numéro · regarde la liste chez l’hôte</p><div class="py-seatpick">${Array.from({ length: d.n - 1 }, (_, k) => k + 1).map(i => `<button class="opt${S.join.seat === i ? ' on' : ''}" data-action="seat" data-v="${i}">${i + 1}</button>`).join('')}</div>
@@ -750,7 +751,7 @@ function settingsHTML() {
   const ic = (e, c) => `<span class="st-ic" style="--c:${c}">${e}</span>`;
   const seg = (act, opts) => `<div class="st-seg">${opts.map(([v, l, on]) => `<button class="${on ? 'on' : ''}" data-action="${act}" data-v="${v}" aria-pressed="${on}">${l}</button>`).join('')}</div>`;
   return `<section class="st-group"><p class="label">Général</p><div class="st-card">
-      <div class="st-row st-col">${ic(sober() ? '🥤' : '🍺', sober() ? '#5fd39a' : '#f2b84b')}<span class="st-tx"><b>Version du jeu</b><small>${sober() ? 'On joue aux points : raté +1 point, gagné tu donnes 1 point. Le moins de points gagne.' : 'On joue aux gorgées : raté tu bois, gagné tu distribues.'}</small></span>
+      <div class="st-row st-col">${ic(sober() ? '🥤' : '🍺', sober() ? '#5fd39a' : '#f2b84b')}<span class="st-tx"><b>Version du jeu</b><small>${sober() ? 'On joue aux points : raté +1 point, gagné tu donnes 1 point. Le moins de points gagne.' : 'On joue aux pénalités : raté tu bois, gagné tu distribues.'}</small></span>
         ${seg('soberSet', [['0', '🍺 Avec alcool', !sober()], ['1', '🥤 Sans alcool', sober()]])}</div>
     </div></section>
     <section class="st-group"><p class="label">Son</p><div class="st-card">
@@ -833,7 +834,7 @@ function warnHTML() {
 function univHTML() {
   return `<div class="univ" role="dialog" aria-modal="true" aria-label="Comment veux-tu jouer ?"><div class="univ-box">
     <h2>Comment tu joues ?</h2><p class="status">Tu pourras changer à tout moment dans les Paramètres.</p>
-    <button class="univ-opt alc" data-action="univSet" data-v="a"><span>🍺</span><b>Avec alcool</b><small>Le jeu de soirée : on boit et on distribue des gorgées, cul sec au sommet. Réservé aux adultes, à consommer avec modération.</small></button>
+    <button class="univ-opt alc" data-action="univSet" data-v="a"><span>🍺</span><b>Avec alcool</b><small>Le jeu de soirée : on boit et on distribue des pénalités, cul sec au sommet. Réservé aux adultes, à consommer avec modération.</small></button>
     <button class="univ-opt sob" data-action="univSet" data-v="s"><span>🥤</span><b>Sans alcool</b><small>La Pyramide aux points, pour tout le monde : le moins de points gagne.</small></button>
   </div></div>`;
 }
@@ -1051,11 +1052,11 @@ function renderCollection() {
 function rkAv(r, cls) { return `<span class="hm-av ${cls || ''}" style="background:${AV_COLS[Math.abs(r.color | 0) % 6]};${r.ph || ''}">${esc(((r.name || '?')[0] || '?').toUpperCase())}</span>`; }
 function renderRank() {
   const f = ['given', 'points'].includes(S.rankTab) ? S.rankTab : 'drank';
-  const unit = v => f === 'points' ? (v > 1 ? 'points' : 'point') : (v > 1 ? 'gorgées' : 'gorgée');
+  const unit = v => f === 'points' ? (v > 1 ? 'points' : 'point') : (v > 1 ? 'pénalités' : 'pénalité');
   const tabs = `<nav class="rk2-tabs" role="tablist">${[['drank', '🍺', 'Assoiffés'], ['given', '🎁', 'Généreux'], ['points', '🥤', 'Sans alcool']].map(([k, e, l]) => `<button class="${f === k ? 'on' : ''}" data-action="rankTab" data-v="${k}" role="tab" aria-selected="${f === k}"><span>${e}</span>${l}</button>`).join('')}</nav>`;
   const meKey = meName().toLowerCase();
   const E = Object.values(S.board).map(r => { const me = r.name.toLowerCase() === meKey; return { ...r, me, v: r[f] | 0, color: me ? S.profile.color : r.color, ph: me && photoOK() ? photoStyle() : '' }; }).filter(r => r.v > 0).sort((a, b) => b.v - a.v);
-  const cap2 = f === 'drank' ? 'Gorgées bues (cul sec du sommet = 3), toutes parties sur ce téléphone' : f === 'given' ? 'Gorgées distribuées sur ce téléphone' : 'Points pris en version sans alcool';
+  const cap2 = f === 'drank' ? 'Pénalités bues (cul sec du sommet = 3), toutes parties sur ce téléphone' : f === 'given' ? 'Pénalités distribuées sur ce téléphone' : 'Points pris en version sans alcool';
   let body;
   if (!E.length) body = `<section class="focus"><h2>Personne n’est encore classé</h2><p class="status">Termine une partie pour apparaître dans le classement.</p></section>`;
   else {
@@ -1084,7 +1085,7 @@ function renderRulesPage() {
       <div class="rl-pay"><div class="p-win"><span>Étage 1</span><b>1 ${u.one}</b></div><div class="p-push"><span>Étage 2</span><b>2 ${u.many}</b></div><div class="p-bj"><span>Étage 3 et plus</span><b>+1 par étage</b></div><div class="p-lose"><span>Le sommet</span><b>${u.cs}</b></div></div>`)}
     ${rlSec('Tu mens !', `<div class="rl-res"><div class="rl-r r-push"><span class="rl-tag">Je ${u.v2}</span><p>La personne visée ${u.v3} sans contester.</p></div><div class="rl-r r-win"><span class="rl-tag">Pas de bluff</span><p>Tu montres la bonne carte, à la bonne position : c’est elle qui ${u.v3}.</p></div><div class="rl-r r-lose"><span class="rl-tag">Bluff démasqué</span><p>Tu n’as pas la carte, ou tu te trompes de position : c’est toi qui ${u.v2}.</p></div></div>`)}`
     : `<div class="rl-hero"><div class="rl-21" aria-hidden="true">#</div><div><h3>Chacun son téléphone</h3><p>Dans un salon en direct, les téléphones sont reliés : chacun parie, désigne, répond et vote sur son écran.</p></div></div>
-    ${rlSec('Le salon en direct', `<ol class="rl-steps">${['Dans <b>En ligne</b>, l’hôte choisit un mode : le salon s’ouvre avec un code de <b>4 lettres</b>.', 'Les autres touchent <b>Rejoindre</b> et entrent le code. Ils apparaissent tout seuls dans la liste.', 'L’hôte règle la partie, puis la lance quand tout le monde est là.', 'Aux manches, tout le monde parie en même temps. On passe à la suite quand chacun a fini.', 'Sur la pyramide, l’hôte retourne les cartes. Touche <b>' + u.btn + '</b> pour viser quelqu’un : la réponse se fait sur son téléphone.'].map((t, i) => `<li><span class="rl-n">${i + 1}</span><p>${t}</p></li>`).join('')}</ol><p class="rl-tip">Il faut un compte Claude invité sur la page. L’hôte garde sa page ouverte pendant toute la partie.</p>`)}
+    ${rlSec('Le salon en direct', `<ol class="rl-steps">${['Dans <b>En ligne</b>, l’hôte choisit un mode : le salon s’ouvre avec un code de <b>4 lettres</b>.', 'Les autres touchent <b>Rejoindre</b> et entrent le code. Ils apparaissent tout seuls dans la liste.', 'L’hôte règle la partie, puis la lance quand tout le monde est là.', 'Aux manches, tout le monde parie en même temps. On passe à la suite quand chacun a fini.', 'Sur la pyramide, l’hôte retourne les cartes. Touche <b>' + u.btn + '</b> pour viser quelqu’un : la réponse se fait sur son téléphone.'].map((t, i) => `<li><span class="rl-n">${i + 1}</span><p>${t}</p></li>`).join('')}</ol><p class="rl-tip">Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.</p>`)}
     ${rlSec('Sans liaison', `<p class="rl-tip">Pour jouer sans compte. L’hôte coupe <b>Salon en direct</b>, entre les prénoms, et donne un code de <b>6 lettres</b>. Chacun fait ses 4 manches sur son téléphone, puis la pyramide se joue sur celui de l’hôte, au milieu de la table.</p>`)}
     ${rlSec('Mode Missions secrètes', `<p class="rl-tip">Dès 3 joueurs. Après la mémorisation, chaque téléphone donne une mission cachée, par exemple « Fais passer 2 bluffs ». Elle se joue pendant la pyramide, et le jeu vérifie tout à la fin.</p><div class="rl-pay"><div class="p-win"><span>Mission réussie</span><b>Tu distribues ${MIS_WIN} ${u.many}</b></div><div class="p-lose"><span>Mission ratée</span><b>Tu ${u.v2} ${MIS_LOSE} ${u.many}</b></div></div>`)}
     ${rlSec('Mode Le Voyant', `<p class="rl-tip">Dès 4 joueurs. Un joueur tiré au sort en secret voit 3 cartes de la pyramide à l’avance. Quand l’une d’elles sort, le jeu le signale : le Voyant doit désigner quelqu’un sur au moins ${VOY_GOAL} des 3. Les autres peuvent désigner aussi pour brouiller les pistes. Avant le sommet, la table vote. Dans un salon en direct, le vote est secret, et une égalité sauve le Voyant.</p><div class="rl-pay"><div class="p-win"><span>Voyant démasqué</span><b>Le Voyant ${u.v3} ${u.cs}</b></div><div class="p-bj"><span>Pas démasqué</span><b>Le Voyant choisit qui ${u.v3} ${u.cs}</b></div><div class="p-lose"><span>Moins de ${VOY_GOAL} cartes jouées</span><b>Le Voyant ${u.v3} ${u.cs}</b></div></div>`)}
@@ -1144,7 +1145,7 @@ function renderProfile() {
   <section class="pf-card">
     <div class="pf-head"><p class="label">Statistiques</p><div class="pf-sw" role="tablist"><button class="${sb ? '' : 'on'}" data-action="statTab" data-v="a">🍺 Avec</button><button class="${sb ? 'on' : ''}" data-action="statTab" data-v="s">🥤 Sans</button></div></div>
     <div class="pf-keys"><div><b class="num">${fmt(x.games)}</b><span>parties</span></div><div><b class="num">${rt}<small>%</small></b><span>bonnes réponses</span></div><div><b class="num">${fmt(x.bluffOk)}</b><span>bluffs passés</span></div></div>
-    <ul class="pf-lines">${line('Manches jouées', fmt(x.rounds))}${line('Parties à 4 sur 4', fmt(x.perfect))}${line('Cartes prouvées', fmt(x.vrai))}${line('Bluffs démasqués', fmt(x.bluffKo))}${line('Menteurs attrapés', fmt(x.caught))}${line('Parties en ligne', fmt(x.online))}${sb ? line('Points pris', fmt(x.drank)) : line('Gorgées bues', fmt(x.drank)) + line('Gorgées distribuées', fmt(x.given)) + line('Culs secs', fmt(x.cs))}</ul>
+    <ul class="pf-lines">${line('Manches jouées', fmt(x.rounds))}${line('Parties à 4 sur 4', fmt(x.perfect))}${line('Cartes prouvées', fmt(x.vrai))}${line('Bluffs démasqués', fmt(x.bluffKo))}${line('Menteurs attrapés', fmt(x.caught))}${line('Parties en ligne', fmt(x.online))}${sb ? line('Points pris', fmt(x.drank)) : line('Pénalités bues', fmt(x.drank)) + line('Pénalités distribuées', fmt(x.given)) + line('Culs secs', fmt(x.cs))}</ul>
     <p class="pf-cap">${sb ? '🥤 Sans alcool' : '🍺 Avec alcool'}</p>
   </section>
   <section class="pf-card"><p class="label">Titres</p>
@@ -1338,7 +1339,7 @@ async function netJoin(code, old) {
     const nr = await netRoom(code);
     NET.role = 'client'; NET.busy = false; if (old) { S.L = old.L; NET.loc = old.loc; NET.sid = old.sid; }
     nr.onPeers(clientPeers, netLost); push(); render();
-    if (!old) NET.joinT = setTimeout(() => { if (NET.on && !NET.host) netFail(`Aucun salon trouvé avec le code ${code}. Vérifie le code, et que l’hôte a bien la page ouverte.`); }, 12000);
+    if (!old) NET.joinT = setTimeout(() => { if (NET.on && !NET.host) netFail(`Aucun salon trouvé avec le code ${code}. Vérifie le code, et que l’hôte a bien le jeu ouvert.`); }, 12000);
   } catch (e) { netFail(netMsg(e)); }
 }
 function clientPeers(ch) {
@@ -1366,7 +1367,7 @@ function applySnap(d, force) {
 }
 function send(a, v) { if (NET.q.length && a !== 'revGive') return; NET.n++; NET.q.push([NET.n, a, v == null ? '' : String(v)]); NET.q = NET.q.slice(-10); push(); }
 
-/* ----- ce que ce téléphone découvre : animations, sons, gorgées reçues, statistiques ----- */
+/* ----- ce que ce téléphone découvre : animations, sons, pénalités reçues, statistiques ----- */
 function liveSeen() {
   const G = S.G, me = G.me, last = G.ev.length ? G.ev[G.ev.length - 1].id : 0;
   if (!S.L || S.L.gid !== G.gid) {
@@ -1430,7 +1431,7 @@ const liveChips = mark => `<div class="py-scores" aria-label="Joueurs">${S.G.pla
 function renderNetWait() {
   const mid = NET.on && NET.lob && NET.me < 0 && (NET.lob.ph !== 'lobby' || NET.seats.length >= MAX_P), full = mid && NET.lob.ph === 'lobby';
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${mid ? 'Quitter' : 'Annuler'}</button><span class="t">Salon ${esc(NET.code)}</span><span></span></div>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}
-  <section class="focus"><h2>${full ? 'Salon <em>plein</em>' : mid ? 'Partie <em>en cours</em>' : NET.code ? 'Connexion…' : 'Création du salon…'}</h2><p class="status">${full ? `Il y a déjà ${MAX_P} joueurs. Tu entreras si une place se libère.` : mid ? 'Tu entreras dans le salon dès que cette partie sera finie. Garde cette page ouverte.' : NET.code ? `On cherche le salon ${esc(NET.code)}. Garde cette page ouverte.` : 'Encore un instant.'}</p></section>`;
+  <section class="focus"><h2>${full ? 'Salon <em>plein</em>' : mid ? 'Partie <em>en cours</em>' : NET.code ? 'Connexion…' : 'Création du salon…'}</h2><p class="status">${full ? `Il y a déjà ${MAX_P} joueurs. Tu entreras si une place se libère.` : mid ? 'Tu entreras dans le salon dès que cette partie sera finie. Garde le jeu ouvert.' : NET.code ? `On cherche le salon ${esc(NET.code)}. Garde le jeu ouvert.` : 'Encore un instant.'}</p></section>`;
 }
 function renderLiveLobby() {
   const host = NET.role === 'host', o = host ? S.opt : NET.lob.opt, gm = host ? S.opt.gm : NET.lob.gm, n = NET.seats.length, mx = maxP(o.size), mn = GM[gm].min;
