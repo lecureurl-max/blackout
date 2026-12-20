@@ -1,0 +1,939 @@
+0	Rött eller svart
+1	Rött eller svart?
+2	Högre eller lägre
+3	Högre eller lägre än ditt 1:a kort?
+4	Innanför eller utanför
+5	Mellan dina två första kort, eller utanför?
+6	Färgen
+7	Vilken färg?
+8	STORA PYRAMIDEN
+9	Grundreglerna, men ingen ser dina kort.
+10	De vanliga reglerna, alla har sina kort i mobilen.
+11	Hemliga uppdrag
+12	Alla får ett dolt mål att klara under pyramiden.
+13	Varje mobil ger ett dolt uppdrag under pyramiden. Spelet kontrollerar allt i slutet.
+14	Siaren
+15	En av er känner till 3 kort i förväg. Avslöja hen!
+16	En spelare känner till 3 av pyramidens kort i förväg. Bordet röstar för att avslöja hen före toppen.
+17	Ge poäng
+18	ger någon poäng
+19	vem ger hen poäng?
+20	Låta dricka
+21	låter någon dricka
+22	vem låter hen dricka?
+23	Turist
+24	Stenbärare
+25	Skrivare
+26	Arkitekt
+27	Överstepräst
+28	Vesir
+29	Farao
+30	Pyramidens legend
+31	Avslutade spel
+32	Spåman
+33	Rätta svar i rundorna
+34	Felfri
+35	Spel med 4 av 4
+36	Ärlig
+37	Bevisade kort
+38	Bluffare
+39	Bluffar som gick igenom utan att ifrågasättas
+40	Lögndetektor
+41	Avslöjade lögnare
+42	Svep!
+43	Svep på toppen
+44	Samlarföremål
+45	Profilnivå
+46	Stora pyramiden
+47	Spela klart ett spel med 6 våningar
+48	Kung av toppen
+49	Få igenom en bluff på toppkortet
+50	Spela ett spel med 9 spelare
+51	Färg
+52	Ha 4 kort i samma färg
+53	Nivå {0} nådd
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Spela klart ett spel
+57	Spela klart 2 spel
+58	Svara rätt 4 gånger
+59	Svara rätt 8 gånger
+60	Dela ut 5 straffpoäng
+61	Få igenom en bluff
+62	Avslöja en lögnare
+63	Bevisa att du har kortet
+64	Få 4 av 4 i rundorna
+65	Föremål
+66	Föremål hämtat ✓
+67	Ett samlarföremål i present när du hämtat alla 3
+68	en {0}
+69	{0}:e
+70	Få igenom 2 bluffar
+71	Säg att du har kortet fast du inte har det, och ingen ifrågasätter.
+72	Låt 3 olika spelare dricka
+73	Ge poäng till 3 olika spelare
+74	Sanning eller bluff, spelar ingen roll, bara du inte blir avslöjad.
+75	Avslöja 1 lögnare
+76	Svara «Du ljuger!» till någon som verkligen bluffar.
+77	Bevisa 1 kort
+78	Någon säger «Du ljuger!», och du visar rätt kort.
+79	Låt samma person dricka 3 gånger
+80	Ge samma person poäng 3 gånger
+81	Välj ditt mål, men var diskret.
+82	Låt dricka på 3 olika våningar
+83	Ge poäng på 3 olika våningar
+84	En gång per våning räcker.
+85	Peka ut någon 3 gånger utan att bli avslöjad
+86	En enda avslöjad bluff och uppdraget är förlorat.
+87	Säg «Du ljuger!» 2 gånger
+88	Oavsett om du har rätt eller inte.
+89	Låt dricka på 2 kort i rad
+90	Ge poäng på 2 kort i rad
+91	Två kort i följd i pyramiden.
+92	Låt dricka 4 gånger
+93	Ge poäng 4 gånger
+94	Till vem du vill, på de kort du vill.
+95	Oavgjort, du förlorar.
+96	Precis på gränsen, du förlorar.
+97	Ditt spel kan fortfarande vara öppet
+98	Fortsätt
+99	Utan anslutning
+100	Live-rum
+101	Inget konto. Pyramiden spelas på din mobil.
+103	{0} till {1} spelare
+104	Upp till {0} spelare per rum · ditt smeknamn: {1}
+105	Spel med kod, utan konto · upp till {0} spelare
+106	Gå med i ett spel
+107	Har en vän skapat ett spel?
+108	Ange hens kod
+109	Eller skapa ditt eget spel: välj läge
+110	5 våningar, 15 kort. Gissa dina kort, memorera dem, och bluffa sedan.
+111	Längre
+112	6 våningar, 21 kort. Fler kort, fler bluffar, {0} på toppen.
+113	2 till 7 spelare
+114	Alkoholfri version: man spelar om poäng.
+115	Överdriven alkoholkonsumtion skadar hälsan, drick med måtta.
+116	Tillbaka till BLACKOUT och de andra spelen
+117	Pyramiden för kvällar med vänner
+118	Du är spelare 1, med smeknamnet från din profil. Lägg till upp till {0} vänner: listans ordning är spelordningen runt bordet.
+119	Pyramid
+120	5 våningar
+121	6 våningar
+122	{0} per kort
+123	Ökar
+124	Alltid 1
+125	Esset
+126	Högt
+127	Lågt
+128	Att memorera
+129	{0} s
+130	Nerifrån och upp: {0} {1}
+131	1 {0} per kort
+132	{0}, sedan
+133	på toppen.
+134	Live-rum: tryck på
+135	, så syns du i värdens lista.
+137	4 bokstäver för ett live-rum, 6 bokstäver för ett spel utan anslutning.
+138	Koden fungerar inte. Kontrollera bokstäverna.
+139	🥤 utan alkohol
+140	🍺 med alkohol
+141	Ditt nummer · se listan på värdens mobil
+142	· {0} · {1} spelare · {2} våningar · Ess {3} · {4} s att memorera
+143	Man spelar om poäng: fel ger +1 poäng, rätt och du ger 1 poäng. Den med minst poäng vinner.
+144	Man spelar med straffpoäng: fel och du dricker, rätt och du delar ut.
+145	Radera dina framsteg?
+146	Din nivå, statistik, prestationer, samling och topplistan på den här mobilen raderas. Det går inte att ångra.
+147	Radera allt
+148	Återställ
+149	Raderar dina framsteg på den här mobilen.
+150	Varning om alkohol
+151	Visa igen vid nästa start.
+152	Visa igen
+153	Öken
+154	Högst {0} spelare med {1} våningar: de sista på listan får inte spela.
+155	{0} våningar · {1} kort
+156	Visa reglerna
+157	Det här läget kräver minst {0} spelare. Tryck på «Ändra» för att lägga till.
+158	Skapa · {0} spelare
+159	Spelets kod
+160	Ditt smeknamn: {0}
+161	Din banner visas högst upp i profilen.
+162	Pyramiden är ett festspel. Versionen med alkohol är bara för vuxna.
+163	Festspelet: man dricker och delar ut straffpoäng, svep på toppen. Bara för vuxna, med måtta.
+164	Pyramiden med poäng, för alla: den med minst poäng vinner.
+165	Din samling är komplett
+166	Avsluta?
+167	Värdens mobil svarar inte längre…
+168	Du · nummer 1
+169	Nummer {0}
+170	ett hemligt uppdrag
+171	om du är Siaren eller inte
+172	: efter memoreringen visar varje mobil {0}. Var och en tittar för sig själv.
+173	+1 per våning
+174	För att gå med
+175	Alla öppnar Pyramiden, går till
+176	, trycker på
+177	, anger koden och väljer sitt nummer. Alla spelar sina 4 rundor på sin mobil, sedan spelas pyramiden på din.
+178	Ess {0}
+179	♥ Rött
+180	hjärter eller ruter
+181	♠ Svart
+182	spader eller klöver
+183	högre än {0}
+184	lägre än {0}
+185	mellan {0} och {1}
+186	utanför {0} – {1}
+188	Memorera korten
+189	{0}s tur
+190	{0} Rätt: du delar ut 1 {1}. Fel: {2} 1 {3}.
+191	Snyggt!
+192	Miss!
+193	Du delar ut 1 {0}.
+194	{0} 1 {1}.
+195	Ge 1 {0} till
+196	Ingen, vi fortsätter
+197	Runda {0}/4
+198	Spela i bordets ordning: alla gör runda 1, sedan 2, och så vidare.
+199	Mitt hemliga uppdrag
+200	Min hemliga roll
+201	Jag är redo
+202	Bygg pyramiden
+203	Memorering
+204	med baksidan upp
+205	Memorera era
+206	Memorera dina
+207	4 kort
+208	Du har en hemlighet kvar att upptäcka före pyramiden.
+209	Vänta tills alla har vänt sina kort och lägg mobilen mitt på bordet.
+210	Har du memorerat dem i ordning? Dags för pyramiden.
+211	I ordning: om någon säger «Du ljuger!» måste du visa rätt kort.
+212	Memorerat
+213	Memorerat
+214	+15 s
+215	Ditt hemliga uppdrag
+216	Bara pyramiden räknas. Klarat: du delar ut {0} {1}. Misslyckat: {2} {3} {4}.
+217	Våning {0}
+218	Din hemliga roll
+219	Du är Siaren
+220	Dessa 3 kort kommer i pyramiden. Peka ut någon på
+221	minst {0}
+222	av dem, på riktigt eller som bluff, utan att åka fast.
+223	Om bordet avslöjar dig, {0} för dig. Annars väljer du vem som {1}.
+224	värdens mobil
+225	Du är inte Siaren
+226	Någon vid bordet känner till 3 av pyramidens kort. När ett kommer meddelar {0} det: håll koll på vem som pekar ut någon just då.
+227	Låtsas läsa några sekunder, så att du inte hjälper bordet.
+228	din roll
+229	min roll
+230	Hemligt
+231	Det är
+232	memorerat
+233	Bara
+234	för dig
+235	Vänta tills alla sett sin hemlighet och lägg mobilen mitt på bordet. Du kan inte se den igen.
+236	Du kan se den igen på mobilen under pyramiden.
+237	Dölj skärmen för de andra och tryck på knappen för att se {0}.
+238	Dölj
+239	Visa {0} igen
+240	Visa {0}
+241	Pyramiden spelas
+242	på värdens mobil
+243	Lägg ner mobilen: pyramiden vänds på värdens, mitt på bordet.
+244	Om någon säger «Du ljuger!»
+245	Visa ditt kort på värdens mobil
+246	Tryck på kortets position på hens mobil: 1:a, 2:a, 3:e eller 4:e. Toppen är värd {0}.
+247	Rätt svar
+248	i rundorna
+249	Utdelade
+250	Spelet är slut
+252	Våning {0} · {1}
+253	+ {0} klunkar
+254	Poäng
+255	Pyramiden är
+256	byggd
+257	Den vänds från basen till toppen, från vänster till höger. Den som har samma valör, eller bluffar, {0}.
+258	Vänd 1:a kortet
+259	Vem är
+260	Siaren?
+261	Bara toppen är kvar. Diskutera, rösta högt och tryck på den valda spelaren. Lika: man röstar igen.
+262	Siaren avslöjad!
+263	Fel, det var {0}!
+264	✓ spelat
+265	✕ inte spelat
+266	{0} spelade {1} av sina 3 kort utan att åka fast, och väljer vem som {2} {3}.
+267	Men {0} spelade bara {1} kort av 3, det behövdes {3}: {4} {5} {6}.
+268	Vänd toppen
+269	Toppen
+270	{0} på slutet
+271	Omröstningen har redan avgjort: {0} {1} {2}.
+272	Visa sammanfattningen
+273	Sista kortet · toppen
+274	Kort {0}/{1} · våning {2}
+275	Siaren kände till det här kortet. Håll koll på vem som pekar…
+276	Den som har det, eller bluffar, {0}. Färgen spelar ingen roll.
+277	Uppdragen
+278	Rösta
+279	Nästa kort
+280	Vem säger sig ha
+281	{0}VS{1}
+282	, {0} säger sig ha {1}.
+283	{0} {1}, eller säger du att det är bluff?
+284	Jag {0}
+285	Du ljuger!
+286	kort {0}
+287	Ingen bluff!
+288	Bluff avslöjad!
+289	, visa {0}
+290	Vilket av dina kort är det? Tryck på dess position.
+291	Pyramiden
+292	Kort {0}/{1}
+293	{0}s uppdrag
+294	Uppdrag {0}/{1}
+295	Bluff avslöjad på vägen
+296	Uppdraget klarat!
+297	Uppdraget misslyckades
+298	{0} delar ut {1} {2}: tryck på en spelare för att ge 1. {3} kvar.
+299	Allt är utdelat.
+300	Dela ut igen
+301	{0}s uppdrag
+302	· +{0} XP
+303	Dina kort
+304	Pyramidens {0} räknas på värdens mobil{1}.
+305	{0} från dina vänners 4 rundor räknas på deras mobiler.
+306	Mest poäng
+307	{0} utdelad
+308	{0} utdelade
+309	Svep på toppen
+310	Svep
+311	Klarat
+312	Misslyckat
+313	Det gick inte den här gången.
+314	Bra spelat, det är {0} som {1}.
+315	Siaren:
+316	Tillbaka till rummet
+317	Värden kan starta ett nytt spel
+318	Lämna rummet
+319	Nytt onlinespel
+320	Pyramid med {0} kort, {1} spelare{2}{3}.{4}
+321	Topplista (minst {0} först)
+322	Rundorna
+323	Med {0} prestationsmedaljer
+324	Nivå 10, 20, 30…
+325	Genom att gå upp i nivå
+326	Varje ny nivå ger dig ett föremål. Dagens 3 utmaningar också, och Platina-prestationerna.
+327	Druckna straffpoäng (svep på toppen = 3), alla spel på den här mobilen
+328	Utdelade straffpoäng på den här mobilen
+329	Fått poäng i den alkoholfria versionen
+330	Spela klart ett spel för att synas på topplistan.
+331	{0} spel{2}
+332	📱 Den här mobilen
+333	Spelets regler
+334	Var och en på sin mobil
+335	De 4 rundorna
+336	än ditt 1:a kort?
+337	: mellan dina två första kort, eller utanför?
+338	: spader, hjärter, ruter eller klöver?
+339	Rätt: du delar ut 1 {0}. Fel: {1} 1 {2}. Lika, eller ett kort precis på gränsen, räknas som fel.
+340	dess valör
+341	14 eller 1
+342	Ess, valfritt
+343	Memoreringen
+344	Du har 20 till 45 sekunder att memorera dina 4 kort
+345	i ordning
+346	. Sedan vänds de med baksidan upp.
+347	5 våningar (15 kort) eller 6 våningar (21 kort), vända från basen till toppen. När ett kort kommer {0} den som har samma valör, eller bluffar. Färgen spelar ingen roll.
+348	Våning 1
+349	Våning 2
+350	Våning 3 och uppåt
+351	Den utpekade {0} utan diskussion.
+352	Ingen bluff
+353	Du visar rätt kort, på rätt position: det är den andra som {0}.
+354	Bluff avslöjad
+355	Du har inte kortet, eller fel position: det är du som {0}.
+356	Gissa dina 4 kort, memorera dem i ordning, och sedan {0} när pyramiden vänds, genom att säga sanningen eller bluffa.
+357	Live-rummet
+358	I
+359	väljer värden ett läge: rummet öppnas med en kod på
+360	4 bokstäver
+361	De andra trycker på
+362	och anger koden. De dyker upp i listan av sig själva.
+363	Värden ställer in spelet och startar det när alla är där.
+364	I rundorna satsar alla samtidigt. Det fortsätter när alla är klara.
+365	I pyramiden vänder värden korten. Tryck på
+366	för att peka ut någon: hen svarar från sin mobil.
+368	För att spela utan konto. Värden stänger av
+369	, anger namnen och ger en kod på
+370	6 bokstäver
+371	. Alla spelar sina 4 rundor på sin mobil, sedan spelas pyramiden på värdens, mitt på bordet.
+372	Läget Hemliga uppdrag
+373	Från 3 spelare. Efter memoreringen ger varje mobil ett dolt uppdrag, till exempel «Få igenom 2 bluffar». Det spelas under pyramiden, och spelet kontrollerar allt i slutet.
+374	Uppdraget klarat
+375	Du delar ut {0} {1}
+376	{0} {1} {2}
+377	Läget Siaren
+378	Från 4 spelare. En hemligt vald spelare ser 3 av pyramidens kort i förväg. När ett kommer meddelar spelet det: Siaren måste peka ut någon på minst {0} av de 3. De andra får också peka för att vilseleda. Före toppen röstar bordet. I ett live-rum är omröstningen hemlig och lika röster räddar Siaren.
+379	Siaren avslöjad
+380	Siaren {0} {1}
+381	Inte avslöjad
+382	Siaren väljer vem som {0} {1}
+383	Färre än {0} kort spelade
+384	Räkningen, utan anslutning
+385	{0} från de 4 rundorna räknas på var och ens mobil, pyramidens på värdens.
+386	I ett live-rum är mobilerna anslutna: alla satsar, pekar, svarar och röstar på sin egen skärm.
+387	+{0} XP{1}
+388	+150 XP + föremål
+389	till nivå {0} · 🎁 ett samlarföremål
+390	Avslöjade bluffar
+391	Fångade lögnare
+392	Fått poäng
+393	Klunkar i ett svep
+394	+{0} XP per runda · +{1} per rätt svar · +{2} per bevisat kort · +{3} per lyckad bluff · +{4} per spel
+395	rätt svar
+396	lyckade bluffar
+397	Din åtkomst tillåter inte att gå med i ett rum här.
+398	Den här mobilen kan inte ansluta till rummet. Kontrollera internet och försök igen.
+399	Din åtkomst till sidan har ändrats.
+401	{0} gick in i rummet
+402	{0} {1} {2} utan diskussion.
+403	{0} {1} {2}: det var ingen bluff.
+404	{0} {1} {2}: bluff avslöjad.
+406	SVEP
+407	{0} valde dig!
+408	{0} gav dig {1}
+409	Skål!
+410	{0} och {1} till
+411	Väntar på {0}
+412	Fortsätt utan att vänta
+413	fullt
+414	pågår
+415	Skapar rummet…
+416	Det finns redan {0} spelare. Du kommer in om en plats blir ledig.
+418	Bara en stund till.
+419	Du ·
+420	{0}niv. {1}
+421	Från {0} spelare
+422	{0} våningar
+423	Väntar · {0}/{1}
+424	Högst {0} spelare
+425	Lägg din
+426	satsning
+427	Ingen
+428	Värden fortsatte utan att vänta.
+429	Du gav 1 {0} till {1}.
+430	Den här gången gav du inget.
+431	Du fick 1 {0}.
+432	Nästa runda börjar när alla är klara.
+433	Sedan memorerar alla sina 4 kort.
+434	sparat
+435	Du är
+436	redo
+437	Pyramiden byggs när alla är klara. Upprepa dina 4 kort i huvudet.
+438	Den vänds från basen till toppen. Om du har samma valör, eller bluffar, pekar du ut någon från din mobil.
+439	{0} vänder 1:a kortet
+440	Diskutera och rösta sedan hemligt på mobilen. Vid lika röster avslöjas inte Siaren.
+441	Du röstade på {0}.
+442	Räkna rösterna nu
+443	Röster: {0}
+444	{0} väljer
+445	Välj åt hen
+446	Vi vänder toppen
+447	{0} visar sammanfattningen
+448	Du säger dig ha
+449	På riktigt eller som bluff. Vem {0} {1}?
+450	pekar ut dig
+451	{0} säger sig ha {1}. {2} {3}, eller säger du att det är bluff?
+452	Du pekar ut
+453	pekar ut {0}
+454	Du säger dig ha {0}.
+455	{0} säger sig ha {1}.
+456	{0} Svar strax.
+457	{0} svarar
+458	Avbryt den här attacken
+459	Visa
+460	: «Du ljuger!»
+461	De tror dig inte. Vilket av dina kort är det? Tryck på dess position.
+462	{0} måste visa {1}.
+463	Vi fortsätter strax
+464	{0} letar efter sitt kort
+465	Ditt uppdrag
+466	Du delar ut {0} {1}: tryck på en spelare för att ge 1. {2} kvar.
+467	{0} delar ut {1} {2}.{3}
+468	{0} {1} {2}.
+469	{0} delar ut
+470	Fortsättning följer
+471	Gå vidare
+472	{0} utrustad
+473	Framsteg raderade
+474	🔥 Dag {0}: +{1} XP
+475	och {0}
+476	🎯 Utmaning klarad: +{0} XP
+477	🎁 De 3 utmaningarna: {0} läggs till i din samling!
+478	🎁 Alla 3 utmaningar klarade!
+480	Rosa
+481	Cyan
+482	Lila
+483	Grön
+484	Orange
+487	Regnbåge
+488	Legend
+489	De riktiga reglerna
+490	Alla väljer längden på sin vagn, från 5 till 10 kort.
+491	En vagn med 5 kort för alla. Perfekt för att köra flera i rad.
+492	ONLINE
+493	Lopp
+494	Alla på sin mobil. Den som först klarar sin vagn vinner.
+495	Alla till slutet
+496	får {0} poäng
+497	Alla klarar sin vagn. Den första vinner, den sista {0}.
+498	1:an stoppar allt
+499	Så fort någon är klar är det slut. De andra {0} för sina kvarvarande kort.
+500	BONUSKORT
+501	Kaoset
+502	Som Klassiskt, med specialkort: den förbannade spaderdamen, hjärterkungen och en joker.
+503	RÖTT ELLER SVART
+504	Extra satsning
+505	Som Klassiskt, men du kan också satsa på färgen på det dragna kortet.
+506	2 till 8 mobiler
+507	{0} till {1} kort
+508	{0} / miss
+509	Fripassagerare
+510	Passagerare
+511	Resenär
+512	Perrongstammis
+513	Konduktör
+514	Växlare
+515	Stationsföreståndare
+516	Lokförare
+517	Mekaniker
+518	Vagnens mästare
+519	Rälsens kung
+520	Vagnens legend
+521	Grönt filt
+522	Plommon
+523	Sammet
+524	Hav
+525	Mattsvart
+526	Glöd
+528	Kola
+530	Kobolt
+532	Kasino
+534	Körsbär
+536	Is
+538	Nattåg
+539	Tropikerna
+540	Hjärtan
+541	Prickar
+542	Midnatt
+543	Zebra
+544	baksida «{0}»
+545	filt «{0}»
+546	bakgrund «{0}»
+547	avatarfärg «{0}»
+548	titel «{0}»
+549	Första resan
+550	Klara din första vagn
+551	Klara 10 vagnar
+552	Prenumerant
+553	Klara 50 vagnar
+554	Klara en vagn utan att missa
+555	Perfektionist
+556	Storresenär
+557	Klara en vagn med 10 kort
+558	Rälsens legend
+559	En vagn med 10 kort utan miss
+560	Falköga
+561	100 rätt svar
+562	Spela 10 rundor
+563	Urspårad
+564	Missa 50 gånger
+565	Först på stationen
+566	Vinna ett onlinelopp
+567	Förbannad
+568	Dra det förbannade kortet (spaderdam)
+569	Jokerspelare
+570	Använda 10 jokrar
+571	Gissa rätt på 20 färger i Rött eller svart
+572	Present: {0}
+573	Prestation upplåst
+574	{0} · +{1} XP
+575	Bakgrund
+576	Avatar
+577	Titel
+578	Klar
+579	till nivå {0}{1}
+580	Misslyckade försök
+581	Felfria vagnar
+582	Längsta vagnen
+583	Rätt gissade färger
+584	Vunna lopp
+585	⚙ Inställningar
+586	+{0} XP per rätt svar · +{1} per vagn · +{2} felfritt · +{3} per runda · +{4} per vunnet lopp · +{5} per prestation
+587	{0} av {1} prestationer
+588	+{0} XP för varje upplåst prestation
+589	rätt svar
+590	vagnar
+591	I spelet är du alltid spelare 1 med det här smeknamnet, och det är du som får XP.
+592	Spela BLACKOUT, blackjacken för kvällar med vänner
+593	Blackjack med vänner · samma konto, samma vänner
+594	{0} p{1}
+595	Jag
+596	Utan alkohol: man spelar om poäng
+597	Med alkohol: man spelar med straffpoäng
+598	Filten «{0}»: låses upp på nivå {1}
+599	Filten «{0}» utrustad
+600	Bakgrunden «{0}»: låses upp på nivå {1}
+601	Bakgrunden «{0}» utrustad
+602	Färgen «{0}»: låses upp på nivå {1}
+603	Fotot borttaget
+604	Baksidan «{0}»: låses upp på nivå {1}
+605	Baksidan «{0}» utrustad
+606	Lägg till minst en spelare
+607	Tillbaka till början
+608	Statistiken nollställd
+612	Färg + hjärterkung
+613	Hjärterkung
+614	· Rätt färg!
+615	· Rätt färg: {0} att dela ut
+616	· Fel färg: +{0}
+617	{0} klarade vagnen!
+618	Lika, det går!
+619	Fel. {0} {1} {2}.
+620	Statistik
+621	{0} kort
+622	5 till 10 kort
+623	1 till {0} spelare
+625	Avatarer
+626	{0} / {1} föremål · nivå {2}
+627	{0}Nivå {1}
+628	En present på varje nivå, upp till nivå {0}
+629	Inga spelare
+630	Lägg till kvällens spelare
+631	vann med {0}
+632	drack mest, {0}
+633	Senaste rundan:
+634	Niv. {0} · {1}
+635	Inställningar
+636	Högre eller lägre för kvällar med vänner
+637	{0} · på den här mobilen
+638	Inga spel än
+639	Spela en runda så dyker din statistik upp här.
+640	Straffpoäng
+641	De försiktigaste
+642	De törstigaste
+643	Senaste rundorna
+644	Klarade vagnar
+645	Största missen ({0})
+646	Poängen
+647	, Esset längst ner
+648	, A (Esset är högst)
+649	det går
+650	Med måtta. Drick vatten mellan vagnarna.
+651	Högre eller lägre, kort för kort.
+652	Ta dig igenom din vagn av kort till slutet genom att gissa rätt. Varje miss skickar dig tillbaka till början… och det kostar.
+653	Du väljer längden på din vagn:
+654	. Det första ligger med framsidan upp, resten är dolda.
+655	Du säger om kortet du ska
+656	dra
+657	blir
+658	högre
+659	lägre
+660	än vagnens kort. Det läggs ovanpå.
+661	Rätt: du går vidare till vagnens nästa kort, och det vänds.
+662	Fel: {0} det valda antalet {1} och börjar om. De dragna korten ligger kvar.
+663	Din tur slutar när du når slutet. Sedan är det nästas tur.
+664	Varje miss kostar
+665	, i alla lägen, och man börjar om. I Rött eller svart betalas färgsatsningen separat (just nu:
+666	Lägena
+667	: alla väljer längden på sin vagn.
+668	Express
+669	: 5 kort för alla.
+670	Online · Maraton
+671	: alla på sin mobil, samtidigt, samma antal kort. Alla kör till slutet: den första vinner, den sista {0}.
+672	Online · Sprint
+673	: samma sak, men så fort någon är klar stoppas loppet. De andra {0} 1 för varje kort de hade kvar.
+674	Bonuskort
+675	: som Klassiskt, med den förbannade spaderdamen, hjärterkungen och en joker per vagn (detaljer nedan).
+676	: som Klassiskt, och på varje kort kan du satsa på det dragna kortets färg (♥♦ rött, ♠♣ svart). Rätt färg: {0} {1} till vem du vill. Fel färg: {2} lika många (1 till 5). Satsningen är frivillig, du kan spela utan.
+677	Bonuskorten
+678	Bara i läget
+679	: om någon drar
+680	spaderdamen
+681	, {0} alla {1}.
+682	: den som drar den {0} {1} till vem hen vill.
+683	: en per vagn. Tar bort en miss: inga {0}, och du stannar på ditt kort i stället för att börja om.
+684	Korten
+685	Ordning: 2, 3 … 10, J, Q, K{0}. Lika kort:
+686	. Du kan ändra det i inställningarna.
+687	Färgsatsningen (Rött eller svart) är värd…
+688	Version
+689	🍺 Alkohol
+690	Mobil
+691	Vibration
+692	Ja
+693	Nej
+694	För att ha den som app: i webbläsaren, Dela och sedan «Lägg till på hemskärmen». Sedan fungerar den utan anslutning.
+695	Nollställ statistiken {0}
+696	LE VAGON · från samma familj som BLACKOUT
+697	Alla {0} {1}
+698	{0} {1} till vem du vill
+699	En per vagn: tar bort en miss
+700	Dessutom: satsa på färgen
+701	Före varje kort, om du vill. Rätt färg: {0}. Fel: {1}.
+702	Högre eller lägre?
+703	än det vända kortet
+704	Fel: {0}
+705	och tillbaka till början
+706	Drar du samma valör?
+707	Det är fel
+708	{0} och börjar om
+709	Det går
+710	Du fortsätter med nästa kort
+711	Esset är värt…
+712	Det högsta
+713	Över kungen
+714	Det lägsta
+715	Under 2:an
+716	Färgsatsningen är värd…
+717	Rätt färg: {0}
+718	· Fel: {0}
+719	Ta bort spelaren
+720	I den ordning ni ska spela. Du är alltid spelare 1.
+721	Det är du · nivå {0}
+722	Kliv på vagnen
+723	Lämna spelet
+724	Det pågående spelet stoppas. Statistik du redan fått finns kvar.
+725	Fortsätt spela
+726	Nollställning
+727	All {0}-statistik på den här mobilen raderas.
+728	LE VAGON är ett festspel. Versionen med alkohol är bara för vuxna.
+729	☁️ Framsteg hämtade från ditt konto
+730	Du loggar ut. Dina framsteg finns kvar på ditt konto: du får tillbaka dem när du loggar in igen. Den här mobilen börjar med en ny profil.
+731	Din nuvarande profil, nivå och samling kopplas till det här kontot.
+732	Du hämtar framstegen från ditt konto. Om den här mobilen har kommit längre behålls dess.
+733	Har du ett BLACKOUT-konto? Det fungerar här också.
+734	Just nu är dina framsteg knutna till den här mobilen. Skapa ett konto med din e-post för att hitta dem på vilken mobil som helst.
+735	Jag har redan ett konto
+736	Det finns redan ett konto med den här e-posten (kanske ditt BLACKOUT-konto): välj «Jag har redan ett konto».
+737	Servern vill att du bekräftar din e-post: öppna länken du fått och välj sedan «Jag har redan ett konto».
+738	Inloggad! Välkommen tillbaka {0}: nivå {1} hämtad.
+739	Inloggad! Den här mobilens framsteg finns nu på ditt konto.
+741	I ett LE VAGON-rum
+742	På LE VAGON
+743	Spelar LE VAGON
+746	🚂 Inbjudan till LE VAGON
+747	🚂 Inbjudan · rum {0}
+748	🎲 Inbjudan till BLACKOUT · rum {0}
+750	Delad plats med pallen
+751	Du saknar {0} {1} till pallen
+752	Din poäng skickas till servern…
+753	utan att få en straffpoäng
+754	utan att dricka en straffpoäng
+755	Vagn med {0} kort
+756	Vagnens storlek
+757	Flest klarade vagnar {0}
+758	din tur
+759	Topplistan kommer snart
+760	Den är inte aktiverad på servern än. Dina vagnar räknas redan: de dyker upp så fort den öppnar.
+761	Kontrollera din internetanslutning.
+762	Klara en vagn med {0} kort {1} för att bli 1:a
+763	{0}!
+764	Syns på topplistan
+765	Skapa ditt konto så att dina vagnar räknas.
+766	Skapa
+767	Dina vänner, dina meddelanden och topplistan
+768	För att lägga till vänner och chatta behöver du ett konto med din e-post. Har du ett BLACKOUT-konto? Logga in med det: du hittar dina vänner.
+769	vill lägga till dig
+770	Dela din kod eller skriv in en väns.
+771	🚂 Bjud in
+772	skickade
+773	utdelade
+774	På BLACKOUT
+775	Ni två
+776	🚂 Inbjudan till Vagnen
+777	{0} i rum {1}
+778	Öppna BLACKOUT · rum {0}
+779	🎲 Inbjudan till BLACKOUT
+780	{0} i ett BLACKOUT-rum
+781	🚂 Bjud in till mitt rum
+782	Lägg till mig på LE VAGON 🚂 Min vänkod: {0} https://lecureurl-max.github.io/blackout/vagon/
+783	Anmäld från LE VAGON
+784	Inbjuden ✓
+785	Med eller utan alkohol
+786	Hur spelar vi i kväll?
+787	Du kan ändra det när som helst.
+788	Varje miss: straffpoäng. Du väljer hur många.
+789	Man räknar straffpoäng. Den med minst poäng vinner.
+790	{0} · runda {1}
+791	Lugnt
+792	Det hettar till
+793	För galningar
+794	Skicka mobilen vidare
+795	Kör
+796	Expressvagn
+797	Din vagn
+798	Hur många kort?
+799	{0} · {1} kort
+800	Dela ut {0} kort
+801	, {0} kort i högen
+802	{0} kort i högen
+803	Vagnens kort {0}{1}
+804	Delar ut…
+805	Vagnen klarad!
+806	Kort
+807	använd
+808	🃏 Joker {0}
+809	Lika: {0}
+810	Kortlek: {0} kort
+811	: {0} att dela ut
+812	Rätt färg{0}!
+813	Fel färg: +{0}
+814	Rätt färg
+815	Vem ger du {0}
+816	Vem delar du ut {0} till
+817	lika med
+818	🃏 Använd min joker · tar bort den här missen
+819	Du drog
+820	Efter {0} {0|one:miss|other:missar}
+821	På första försöket, utan miss
+822	+{0} XP till din profil
+823	Se loppet
+824	Nästa spelare
+825	Totalt: {0}
+826	Högre eller lägre än {0}?
+827	Miss:
+828	Satsa på färgen
+829	Ingen satsning
+830	Rött
+831	Svart
+832	Högre än {0}
+833	än {0}
+834	Lägre än {0}
+835	Runda {0} klar
+836	Runda {0} · vinnare
+837	Runda {0}
+838	Ingen drack
+839	Runda {0} · drack mest
+840	{0} {0|one:miss|other:missar}
+841	Nytt spel
+842	Tillbaka till början
+843	Spaderdam! Alla {0} {1}.
+844	{0} {1} till vem du vill.
+845	{0} till {1} runt dig.
+846	Joker!
+847	Missen borttagen: inga straffpoäng, du stannar på det här kortet.
+851	Kunde inte ladda onlineläget
+852	Ingen anslutning. Kontrollera internet.
+853	Kan inte ansluta. Försök igen om en stund.
+854	Loppet har redan börjat. Vänta på nästa.
+855	Spelet är fullt (8 spelare).
+856	{0} gick med i spelet
+857	{0} lämnade spelet
+858	Koden har 4 bokstäver
+859	Inget svar. Kontrollera koden och internet.
+860	Kan inte gå med
+861	Spelet slut: värden har gått
+862	Inget spel med koden {0}
+863	Det behövs minst 2 spelare
+864	Gå med i mitt lopp på LE VAGON med koden {0}
+865	Länken kopierad
+866	Sprint
+867	Dina vänner öppnar LE VAGON, väljer
+868	och anger den här koden.
+869	Du är med i spelet. Värden startar snart loppet.
+870	Dela koden
+871	Väntar på minst en spelare till…
+872	· inställt av värden
+873	Väntar på spelare
+874	Starta loppet
+875	Spelare · {0}/{1}
+876	Lopp{0}
+877	Kort i vagnen
+878	Den som först når slutet vinner
+879	· varje miss =
+880	+ tillbaka till början.
+881	så fort någon är klar är det slut. De andra {0} 1 per kvarvarande kort.
+882	alla kör till slutet, den sista {0}.
+883	Alla samtidigt
+884	Vagn med {0} kort · den som först når slutet vinner
+885	Miss! +{0}
+886	du
+887	kort {0} av {1}
+888	Live-vagnarna
+889	Loppet är slut
+890	Du vann!
+891	Loppet är slut · vinnare
+892	Du kom {0}
+893	Loppet pågår
+894	Väntar på
+895	de andra
+896	+{0} (kvarvarande kort)
+897	+{0} poäng (sist)
+898	Svep 🍺 (sist)
+899	har gått
+900	{0}/{1} kort
+901	Revansch
+902	Värden kan starta en revansch…
+903	Lämna loppet
+904	Sprint · 1:an stoppar allt
+905	Så fort någon klarar sin vagn
+906	, stoppas loppet för alla.
+907	De andra {0}
+908	de hade kvar.
+909	T.ex.: du hade 3 kort kvar →
+910	+3 {0}
+911	Maraton · alla till slutet
+912	Alla klarar sin vagn
+913	, även efter den första.
+914	Det blir en placering: 1:a, 2:a, 3:e…
+915	får
+916	+{0} poäng
+917	dricker en
+918	klunk i ett svep
+919	Den sista {0}.
+920	Den som kommer sist:
+921	svep 🍺
+922	Loppets slut
+923	Här kan anslutningen vara blockerad. För att spela online, öppna alla spelet på
+925	Ange hens kod på 4 bokstäver
+926	Har en vän skapat ett rum?
+927	Eller skapa ditt eget rum: välj läge
+928	Alla spelar på sin mobil · upp till {0} spelare per rum · ditt smeknamn: {1}
+929	Den 1:a som blir klar stoppar allt
+930	Loppet stoppas för alla så fort en vagn är klarad.
+931	De andra {0} för sina kvarvarande kort
+932	1 {0} per kort. T.ex.: du hade 3 kort kvar → +3 {1}.
+933	Alla kör till slutet
+934	Även efter den första: det blir en placering 1:a, 2:a, 3:e…
+935	Den sista {0}
+936	Den som kommer först vinner loppet.
+937	En kod
+938	dina vänner går in i ditt rum
+939	Alla samtidigt
+940	var och en på sin mobil
+941	Loppets slut
+942	Hur många kort i vagnen?
+943	Samma vagn för alla · {0}
+944	Du + dina vänner
+945	2 till {0} mobiler · du spelar som {1}
+946	Ange koden på 4 bokstäver som du fick av värden.
+947	Du spelar med smeknamnet
+948	Gå med i spelet
+949	🎁 Allt upplåst: nivå {0}!
+Tout se joue sur chaque téléphone, reliés par internet.	Allt spelas på varje mobil, anslutna via internet.
+Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).	En kod på 4 bokstäver är ett live-rum, och den här mobilen kan inte ansluta till det. Kontrollera internet, eller be om ett spel utan anslutning (kod på 6 bokstäver).
+Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.	Det krävs internet. Värden håller spelet öppet under hela spelet.
+Aucun salon trouvé avec le code {0}. Vérifie le code, et que l’hôte a bien le jeu ouvert.	Inget rum hittades med koden {0}. Kontrollera koden, och att värden har spelet öppet.
+Tu entreras dans le salon dès que cette partie sera finie. Garde le jeu ouvert.	Du kommer in i rummet så fort det här spelet är slut. Håll spelet öppet.
+On cherche le salon {0}. Garde le jeu ouvert.	Vi letar efter rum {0}. Håll spelet öppet.
+bois	dricker
+boit	dricker
+prends	får
+un cul sec	en klunk i ett svep
+5 points	5 poäng
+faire boire les autres	låta de andra dricka
+donner des points aux autres	ge de andra poäng
+perdu	du förlorar
+boit un cul-sec	sveper
+L’autre jeu de la soirée	Kvällens andra spel
+Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ordning: 2, 3 … 10, J, Q, K, A (Esset är högst). Lika kort:
+Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ordning: 2, 3 … 10, J, Q, K, Esset längst ner. Lika kort:

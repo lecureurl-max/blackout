@@ -1,0 +1,939 @@
+0	Piros vagy fekete
+1	Piros vagy fekete?
+2	Nagyobb vagy kisebb
+3	Nagyobb vagy kisebb, mint az 1. lapod?
+4	Belül vagy kívül
+5	Az első két lapod között, vagy kívül?
+6	A szín
+7	Melyik szín?
+8	NAGY PIRAMIS
+9	Az alapszabályok, de senki sem látja a lapjaidat.
+10	A megszokott szabályok, mindenki a saját telefonján látja a lapjait.
+11	Titkos küldetések
+12	Mindenki kap egy rejtett célt, amit a piramis alatt kell teljesítenie.
+13	Minden telefon ad egy rejtett küldetést a piramisra. A játék a végén mindent ellenőriz.
+14	A Látó
+15	Egyikőtök előre ismer 3 lapot. Leplezzétek le!
+16	Egy játékos előre ismer 3 lapot a piramisból. Az asztal szavaz, hogy leleplezze a csúcs előtt.
+17	Pontot adni
+18	pontot ad valakinek
+19	kinek ad pontot?
+20	Itatni
+21	itat valakit
+22	kit itat?
+23	Turista
+24	Kőhordó
+25	Írnok
+26	Építész
+27	Főpap
+28	Vezír
+29	Fáraó
+30	A Piramis legendája
+31	Befejezett játékok
+32	Jós
+33	Jó válaszok a körökben
+34	Hibátlan
+35	Játékok 4/4-gyel
+36	Becsületes
+37	Bizonyított lapok
+38	Blöffölő
+39	Megkérdőjelezés nélkül átment blöffök
+40	Hazugságvizsgáló
+41	Leleplezett hazugok
+42	Egy húzásra!
+43	Egy húzásra a csúcson
+44	Gyűjthető tárgyak
+45	Profilszint
+46	Nagy piramis
+47	Befejezni egy 6 emeletes játékot
+48	A csúcs királya
+49	Átvinni egy blöfföt a csúcs lapján
+50	Játszani egy 9 fős játékot
+51	Szín
+52	4 azonos színű lap
+53	Elérted a(z) {0}. szintet
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Fejezz be egy játékot
+57	Fejezz be 2 játékot
+58	Válaszolj jól 4-szer
+59	Válaszolj jól 8-szor
+60	Ossz ki 5 büntetőpontot
+61	Vigyél át egy blöfföt
+62	Leplezz le egy hazugot
+63	Bizonyítsd, hogy nálad van a lap
+64	Érj el 4/4-et a körökben
+65	Tárgy
+66	Tárgy átvéve ✓
+67	Egy gyűjthető tárgy ajándékba, ha mind a 3-at átveszed
+68	egy {0}
+69	{0}.
+70	Vigyél át 2 blöfföt
+71	Mondd, hogy nálad van a lap, pedig nincs, és senki se vitassa.
+72	Itass meg 3 különböző játékost
+73	Adj pontot 3 különböző játékosnak
+74	Igazság vagy blöff, mindegy, csak ne leplezzenek le.
+75	Leplezz le 1 hazugot
+76	Mondd azt: «Hazudsz!» valakinek, aki tényleg blöfföl.
+77	Bizonyíts 1 lapot
+78	Azt mondják: «Hazudsz!», te pedig megmutatod a jó lapot.
+79	Itasd meg ugyanazt az embert 3-szor
+80	Adj pontot ugyanannak 3-szor
+81	Válaszd ki a célpontod, de légy diszkrét.
+82	Itass 3 különböző emeleten
+83	Adj pontot 3 különböző emeleten
+84	Emeletenként egyszer elég.
+85	Mutass valakire 3-szor lelepleződés nélkül
+86	Egyetlen leleplezett blöff, és a küldetés elveszett.
+87	Mondd 2-szer: «Hazudsz!»
+88	Akár igazad van, akár nem.
+89	Itass 2 egymást követő lapon
+90	Adj pontot 2 egymást követő lapon
+91	Két egymást követő lap a piramisban.
+92	Itass 4-szer
+93	Adj pontot 4-szer
+94	Akinek akarsz, amelyik lapon akarsz.
+95	Döntetlen, vesztettél.
+96	Pont a határon, vesztettél.
+97	A játékod talán még nyitva van
+98	Folytatás
+99	Kapcsolat nélkül
+100	Élő szoba
+101	Fiók nélkül. A piramis a te telefonodon zajlik.
+102	Minden telefonon zajlik, interneten összekötve.
+103	{0}–{1} játékos
+104	Szobánként legfeljebb {0} játékos · a beceneved: {1}
+105	Játék kóddal, fiók nélkül · legfeljebb {0} játékos
+106	Csatlakozás játékhoz
+107	Egy barátod létrehozott egy játékot?
+108	Írd be a kódját
+109	Vagy hozd létre a sajátodat: válassz módot
+110	5 emelet, 15 lap. Találd ki a lapjaidat, jegyezd meg őket, aztán blöffölj.
+111	Hosszabb
+112	6 emelet, 21 lap. Több lap, több blöff, {0} a csúcson.
+113	2–7 játékos
+114	Alkoholmentes változat: pontokra megy.
+115	A túlzott alkoholfogyasztás árt az egészségnek, igyál mértékkel.
+116	Vissza a BLACKOUT-hoz és a többi játékhoz
+117	A piramis a baráti estékhez
+118	Te vagy az 1. játékos, a profilod becenevével. Adj hozzá legfeljebb {0} barátot: a lista sorrendje a játék sorrendje az asztal körül.
+119	Piramis
+120	5 emelet
+121	6 emelet
+122	{0} laponként
+123	Emelkedik
+124	Mindig 1
+125	Az ász
+126	Magas
+127	Alacsony
+128	Megjegyzésre
+129	{0} mp
+130	Alulról felfelé: {0} {1}
+131	1 {0} laponként
+132	{0}, aztán
+133	a csúcson.
+134	Élő szoba: koppints erre:
+135	, és megjelensz a házigazda listáján.
+136	A 4 betűs kód élő szobát jelent, és ez a telefon nem tud hozzá csatlakozni. Ellenőrizd az internetet, vagy kérj kapcsolat nélküli játékot (6 betűs kód).
+137	4 betű élő szobához, 6 betű kapcsolat nélküli játékhoz.
+138	Ez a kód nem működik. Ellenőrizd a betűket.
+139	🥤 alkohol nélkül
+140	🍺 alkohollal
+141	A számod · nézd meg a listát a házigazda telefonján
+142	· {0} · {1} játékos · {2} emelet · Ász {3} · {4} mp a megjegyzésre
+143	Pontokra megy: hiba +1 pont, talált és 1 pontot adsz. Az nyer, akinek a legkevesebb pontja van.
+144	Büntetőpontokra megy: hibázol és iszol, eltalálod és kiosztod.
+145	Törlöd a haladásodat?
+146	A szinted, statisztikáid, eredményeid, gyűjteményed és a rangsor ezen a telefonon törlődik. Nem vonható vissza.
+147	Minden törlése
+148	Visszaállítás
+149	Törli a haladásodat ezen a telefonon.
+150	Figyelmeztetés az alkoholról
+151	Mutasd újra a következő indításkor.
+152	Újra megnéz
+153	Sivatag
+154	Legfeljebb {0} játékos {1} emelettel: a lista utolsói nem játszanak.
+155	{0} emelet · {1} lap
+156	Szabályok megtekintése
+157	Ehhez a módhoz legalább {0} játékos kell. Koppints a «Módosítás» gombra a hozzáadáshoz.
+158	Létrehozás · {0} játékos
+159	A játék kódja
+160	A beceneved: {0}
+161	A bannered a profilod tetején jelenik meg.
+162	A Piramis bulijáték. Az alkoholos változat csak nagykorúaknak szól.
+163	A bulijáték: iszunk és büntetőpontokat osztunk, egy húzásra a csúcson. Csak felnőtteknek, mértékkel.
+164	A Piramis pontokra, mindenkinek: az nyer, akinek a legkevesebb pontja van.
+165	A gyűjteményed teljes
+166	Abbahagyod?
+167	A házigazda telefonja nem válaszol…
+168	Te · 1-es szám
+169	{0}-es szám
+170	egy titkos küldetést
+171	hogy te vagy-e a Látó
+172	: a megjegyzés után minden telefon megmutatja {0}. Mindenki egyedül nézi.
+173	+1 emeletenként
+174	Csatlakozás
+175	Mindenki megnyitja a Piramist, a
+176	menübe megy, rákoppint erre:
+177	, beírja a kódot és kiválasztja a számát. Mindenki a saját telefonján játssza a 4 körét, aztán a piramis a tiéden zajlik.
+178	Ász {0}
+179	♥ Piros
+180	kőr vagy káró
+181	♠ Fekete
+182	pikk vagy treff
+183	nagyobb, mint {0}
+184	kisebb, mint {0}
+185	{0} és {1} között
+186	{0} – {1} kívül
+188	Jegyezd meg a lapokat
+189	{0} következik
+190	{0} Jó: kiosztasz 1 {1}. Rossz: {2} 1 {3}.
+191	Ügyes!
+192	Mellé!
+193	Kiosztasz 1 {0}.
+194	{0} 1 {1}.
+195	Adj 1 {0}:
+196	Senkinek, megyünk tovább
+197	{0}/4. kör
+198	Az asztal sorrendjében játsszatok: mindenki megcsinálja az 1. kört, aztán a 2.-at és így tovább.
+199	A titkos küldetésem
+200	A titkos szerepem
+201	Kész vagyok
+202	Piramis felállítása
+203	Megjegyzés
+204	lefordítva
+205	Jegyezzétek meg a
+206	Jegyezd meg a
+207	4 lapot
+208	Még van egy titkod, amit fel kell fedned a piramis előtt.
+209	Várd meg, míg mindenki megfordítja a lapjait, és tedd a telefonod az asztal közepére.
+210	Sorrendben megjegyezted? Irány a piramis.
+211	Sorrendben: ha azt mondják «Hazudsz!», a jó lapot kell megmutatnod.
+212	Megjegyezve
+213	Megjegyezve
+214	+15 mp
+215	A titkos küldetésed
+216	Csak a piramis számít. Sikerült: kiosztasz {0} {1}. Nem sikerült: {2} {3} {4}.
+217	{0}. emelet
+218	A titkos szereped
+219	Te vagy a Látó
+220	Ez a 3 lap kijön a piramisban. Mutass rá valakire
+221	legalább {0}
+222	lapnál ezek közül, igazából vagy blöffből, lebukás nélkül.
+223	Ha az asztal leleplez, {0} neked. Ha nem, te választod ki, ki {1}.
+224	a házigazda telefonja
+225	Nem te vagy a Látó
+226	Valaki az asztalnál ismer 3 lapot a piramisból. Amikor kijön egy, {0} jelzi: figyeld, ki mutat éppen valakire.
+227	Tégy úgy pár másodpercig, mintha olvasnál, hogy ne segíts az asztalnak.
+228	a szerepedet
+229	a szerepem
+230	Titok
+231	Ez
+232	megjegyezve
+233	Csak
+234	neked
+235	Várd meg, míg mindenki látta a titkát, és tedd a telefonod az asztal közepére. Többé nem nézheted meg.
+236	A piramis alatt újra megnézheted a telefonodon.
+237	Takard el a képernyőt a többiek elől, és koppints a gombra, hogy lásd {0}.
+238	Elrejtés
+239	{0} újra
+240	{0} megtekintése
+241	A piramis
+242	a házigazda telefonján zajlik
+243	Tedd le a telefonod: a piramis a házigazdáén fordul, az asztal közepén.
+244	Ha azt mondják «Hazudsz!»
+245	Mutasd meg a lapod a házigazda telefonján
+246	Az ő telefonján koppints a lapod helyére: 1., 2., 3. vagy 4. A csúcs értéke {0}.
+247	Jó válaszok
+248	a körökben
+249	Kiosztva
+250	A játék vége
+252	{0}. emelet · {1}
+253	+ {0} korty
+254	Pontszám
+255	A piramis
+256	felállítva
+257	Az alaptól a csúcsig fordul, balról jobbra. Akinek ugyanaz az értéke van, vagy blöfföl, {0}.
+258	1. lap felfordítása
+259	Ki
+260	a Látó?
+261	Már csak a csúcs maradt. Beszéljétek meg, szavazzatok hangosan, és koppintsatok a kiválasztott játékosra. Döntetlen: újra szavazunk.
+262	A Látó lelepleződött!
+263	Mellé, {0} volt az!
+264	✓ kijátszva
+265	✕ nem kijátszva
+266	{0} kijátszott {1} lapot a 3-ból lebukás nélkül, és kiválasztja, ki {2} {3}.
+267	De {0} csak {1} lapot játszott ki a 3-ból, {3} kellett volna: {4} {5} {6}.
+268	A csúcs felfordítása
+269	A csúcs
+270	{0} a végén
+271	A szavazás már döntött: {0} {1} {2}.
+272	Összefoglaló
+273	Utolsó lap · a csúcs
+274	{0}/{1}. lap · {2}. emelet
+275	A Látó ismerte ezt a lapot. Figyeljétek, ki mutat valakire…
+276	Akinél van, vagy blöfföl, {0}. A szín nem számít.
+277	A küldetések
+278	Szavazás
+279	Következő lap
+280	Ki mondja, hogy nála van
+281	{0}VS{1}
+282	, {0} azt mondja, nála van: {1}.
+283	{0} {1}, vagy azt mondod, blöff?
+284	{0}
+285	Hazudsz!
+286	{0}. lap
+287	Nem blöff!
+288	Leleplezett blöff!
+289	, mutasd meg: {0}
+290	Melyik lapod az? Koppints a helyére.
+291	A piramis
+292	{0}/{1}. lap
+293	{0} küldetése
+294	{0}/{1}. küldetés
+295	Útközben leleplezett blöff
+296	Küldetés teljesítve!
+297	Küldetés sikertelen
+298	{0} kioszt {1} {2}: koppints egy játékosra, hogy adj neki 1-et. Még {3}.
+299	Minden ki van osztva.
+300	Újraosztás
+301	{0} küldetése
+302	· +{0} XP
+303	A lapjaid
+304	A piramis {0} a házigazda telefonján számolódnak{1}.
+305	A barátaid 4 körének {0} az ő telefonjukon számolódnak.
+306	A legtöbb pont
+307	{0} kiosztva
+308	{0} kiosztva
+309	Egy húzásra a csúcson
+310	Egy húzásra
+311	Teljesítve
+312	Sikertelen
+313	Ezúttal nem jött össze.
+314	Szép játék, {0} {1}.
+315	A Látó:
+316	Vissza a szobába
+317	A házigazda új játékot indíthat
+318	Kilépés a szobából
+319	Új online játék
+320	{0} lapos piramis, {1} játékos{2}{3}.{4}
+321	Rangsor (legkevesebb {0} elöl)
+322	A körök
+323	{0} eredményéremmel
+324	10., 20., 30. szint…
+325	Szintlépéssel
+326	Minden megszerzett szint ad egy tárgyat. A nap 3 kihívása is, és a Platina eredmények.
+327	Megivott büntetőpontok (egy húzásra a csúcson = 3), minden játék ezen a telefonon
+328	Kiosztott büntetőpontok ezen a telefonon
+329	Kapott pontok az alkoholmentes változatban
+330	Fejezz be egy játékot, hogy felkerülj a rangsorba.
+331	{0} játék{2}
+332	📱 Ez a telefon
+333	A játékszabályok
+334	Mindenki a saját telefonján
+335	A 4 kör
+336	, mint az 1. lapod?
+337	: az első két lapod között, vagy kívül?
+338	: pikk, kőr, káró vagy treff?
+339	Jó: kiosztasz 1 {0}. Rossz: {1} 1 {2}. A döntetlen vagy a pont határon lévő lap hibának számít.
+340	az értékét
+341	14 vagy 1
+342	Ász, választható
+343	A megjegyzés
+344	20–45 másodperced van, hogy megjegyezd a 4 lapod
+345	sorrendben
+346	. Aztán lefordítják őket.
+347	5 emelet (15 lap) vagy 6 emelet (21 lap), az alaptól a csúcsig fordítva. Amikor kijön egy lap, akinek ugyanaz az értéke van, vagy blöfföl, {0}. A szín nem számít.
+348	1. emelet
+349	2. emelet
+350	3. emelet és feljebb
+351	A megjelölt személy {0} vita nélkül.
+352	Nem blöff
+353	Megmutatod a jó lapot, a jó helyen: ő {0}.
+354	Leleplezett blöff
+355	Nincs nálad a lap, vagy rossz a hely: te {0}.
+356	Kitalálni a 4 lapod, sorrendben megjegyezni őket, aztán {0}, amikor a piramis fordul, igazat mondva vagy blöffölve.
+357	Az élő szoba
+358	A
+359	menüben a házigazda módot választ: a szoba egy
+360	4 betűs kóddal nyílik
+361	A többiek rákoppintanak erre:
+362	és beírják a kódot. Maguktól megjelennek a listán.
+363	A házigazda beállítja a játékot, és elindítja, amikor mindenki ott van.
+364	A körökben mindenki egyszerre tippel. Akkor megyünk tovább, ha mindenki végzett.
+365	A piramisban a házigazda fordítja a lapokat. Koppints erre:
+366	, hogy rámutass valakire: ő a saját telefonjáról válaszol.
+367	Internetkapcsolat kell. A házigazda végig nyitva tartja a játékot.
+368	Fiók nélküli játékhoz. A házigazda kikapcsolja ezt:
+369	, beírja a neveket és megad egy
+370	6 betűs kódot
+371	. Mindenki a saját telefonján játssza a 4 körét, aztán a piramis a házigazda telefonján zajlik, az asztal közepén.
+372	Titkos küldetések mód
+373	3 játékostól. A megjegyzés után minden telefon ad egy rejtett küldetést, például «Vigyél át 2 blöfföt». A piramis alatt kell teljesíteni, és a játék a végén mindent ellenőriz.
+374	Küldetés teljesítve
+375	Kiosztasz {0} {1}
+376	{0} {1} {2}
+377	A Látó mód
+378	4 játékostól. Egy titokban kiválasztott játékos előre lát 3 lapot a piramisból. Amikor kijön egy, a játék jelzi: a Látónak legalább {0} lapnál rá kell mutatnia valakire a 3-ból. A többiek is mutathatnak, hogy összezavarják. A csúcs előtt az asztal szavaz. Élő szobában a szavazás titkos, és a döntetlen megmenti a Látót.
+379	A Látó lelepleződött
+380	A Látó {0} {1}
+381	Nem lepleződött le
+382	A Látó választja ki, ki {0} {1}
+383	Kevesebb mint {0} kijátszott lap
+384	A számolás, kapcsolat nélkül
+385	A 4 kör {0} mindenkinek a saját telefonján számolódnak, a piramisé a házigazdáén.
+386	Élő szobában a telefonok össze vannak kötve: mindenki a saját képernyőjén tippel, mutat, válaszol és szavaz.
+387	+{0} XP{1}
+388	+150 XP + tárgy
+389	a(z) {0}. szintig · 🎁 egy gyűjthető tárgy
+390	Leleplezett blöffök
+391	Elkapott hazugok
+392	Kapott pontok
+393	Kortyok egy húzásra
+394	+{0} XP körönként · +{1} jó válaszonként · +{2} bizonyított laponként · +{3} sikeres blöffönként · +{4} játékonként
+395	jó válasz
+396	sikeres blöff
+397	A hozzáférésed itt nem enged szobához csatlakozni.
+398	Ez a telefon nem tud csatlakozni a szobához. Ellenőrizd az internetet, és próbáld újra.
+399	Megváltozott a hozzáférésed az oldalhoz.
+401	{0} belépett a szobába
+402	{0} {1} {2} vita nélkül.
+403	{0} {1} {2}: nem volt blöff.
+404	{0} {1} {2}: leleplezett blöff.
+405	Nincs szoba ezzel a kóddal: {0}. Ellenőrizd a kódot, és hogy a házigazdánál nyitva van-e a játék.
+406	EGY HÚZÁSRA
+407	{0} téged választott!
+408	{0} adott neked {1}
+409	Egészségedre!
+410	{0} és még {1}
+411	Várakozás: {0}
+412	Tovább várakozás nélkül
+413	tele
+414	folyamatban
+415	Szoba létrehozása…
+416	Már {0} játékos van bent. Bejutsz, ha felszabadul egy hely.
+417	Belépsz a szobába, amint ez a játék véget ér. Tartsd nyitva a játékot.
+418	Keressük a(z) {0} szobát. Tartsd nyitva a játékot.
+419	Még egy pillanat.
+420	Te ·
+421	{0}szint {1}
+422	{0} játékostól
+423	{0} emelet
+424	Várakozás · {0}/{1}
+425	Legfeljebb {0} játékos
+426	Tedd meg a
+427	tipped
+428	Senki
+429	A házigazda várakozás nélkül továbblépett.
+430	Adtál 1 {0} neki: {1}.
+431	Ezúttal nem adtál semmit.
+432	Kaptál 1 {0}.
+433	A következő kör akkor kezdődik, ha mindenki végzett.
+434	Aztán mindenki megjegyzi a 4 lapját.
+435	rögzítve
+436	Te
+437	kész vagy
+438	A piramis akkor áll fel, ha mindenki végzett. Ismételd fejben a 4 lapod.
+439	Az alaptól a csúcsig fordul. Ha ugyanaz az értéked, vagy blöffölsz, a telefonodról mutatsz rá valakire.
+440	{0} felfordítja az 1. lapot
+441	Beszéljétek meg, aztán szavazzatok titkosan a telefonotokon. Döntetlennél a Látó nem lepleződik le.
+442	Erre szavaztál: {0}.
+443	Szavazatok számolása most
+444	Szavazatok: {0}
+445	{0} választ
+446	Választás helyette
+447	Felfordítjuk a csúcsot
+448	{0} megmutatja az összefoglalót
+449	Azt mondod, nálad van
+450	Igazából vagy blöffből. Ki {0} {1}?
+451	rád mutat
+452	{0} azt mondja, nála van: {1}. {2} {3}, vagy azt mondod, blöff?
+453	Rámutatsz:
+454	rámutat: {0}
+455	Azt mondod, nálad van: {0}.
+456	{0} azt mondja, nála van: {1}.
+457	{0} Mindjárt jön a válasz.
+458	{0} válaszol
+459	Támadás visszavonása
+460	Mutasd meg
+461	: «Hazudsz!»
+462	Nem hisznek neked. Melyik lapod az? Koppints a helyére.
+463	{0} meg kell mutassa: {1}.
+464	Mindjárt folytatjuk
+465	{0} keresi a lapját
+466	A küldetésed
+467	Kiosztasz {0} {1}: koppints egy játékosra, hogy adj neki 1-et. Még {2}.
+468	{0} kioszt {1} {2}.{3}
+469	{0} {1} {2}.
+470	{0} kioszt
+471	Jön a folytatás
+472	Tovább
+473	{0} felszerelve
+474	Haladás törölve
+475	🔥 {0}. nap: +{1} XP
+476	és {0}
+477	🎯 Kihívás teljesítve: +{0} XP
+478	🎁 A 3 kihívás: {0} bekerül a gyűjteményedbe!
+479	🎁 Mind a 3 kihívás teljesítve!
+481	Rózsaszín
+482	Cián
+483	Lila
+484	Zöld
+485	Narancs
+488	Szivárvány
+489	Legenda
+490	Az igazi szabályok
+491	Mindenki maga választja a vagonja hosszát, 5 és 10 lap között.
+492	5 lapos vagon mindenkinek. Tökéletes a gyors körökhöz.
+493	ONLINE
+494	Verseny
+495	Mindenki a saját telefonján. Az nyer, aki elsőként végez a vagonjával.
+496	Mindenki a végéig
+497	{0} pontot kap
+498	Mindenki befejezi a vagonját. Az első nyer, az utolsó {0}.
+499	Az 1. mindent megállít
+500	Amint valaki végez, vége. A többiek {0} a maradék lapjaikért.
+501	BÓNUSZLAPOK
+502	A káosz
+503	Mint a Klasszikus, különleges lapokkal: az átkozott pikk Dáma, a kőr Király és egy joker.
+504	PIROS VAGY FEKETE
+505	Extra tét
+506	Mint a Klasszikus, de a húzott lap színére is fogadhatsz.
+507	2–8 telefon
+508	{0}–{1} lap
+509	{0} / hiba
+510	Bliccelő
+511	Utas
+512	Utazó
+513	Peron törzsvendége
+514	Kalauz
+515	Váltókezelő
+516	Állomásfőnök
+517	Mozdonyvezető
+518	Szerelő
+519	A vagon mestere
+520	A sínek királya
+521	A Vagon legendája
+522	Zöld posztó
+523	Szilva
+524	Bársony
+525	Óceán
+526	Matt fekete
+527	Parázs
+529	Karamell
+531	Kobalt
+533	Kaszinó
+535	Cseresznye
+537	Jég
+539	Éjszakai vonat
+540	Trópusok
+541	Szívek
+542	Pöttyök
+543	Éjfél
+544	Zebra
+545	hátlap «{0}»
+546	posztó «{0}»
+547	háttér «{0}»
+548	avatarszín «{0}»
+549	cím «{0}»
+550	Első út
+551	Átjutni az első vagonodon
+552	Átjutni 10 vagonon
+553	Bérletes
+554	Átjutni 50 vagonon
+555	Átjutni egy vagonon hiba nélkül
+556	Maximalista
+557	Nagy utazó
+558	Átjutni egy 10 lapos vagonon
+559	A sínek legendája
+560	Egy 10 lapos vagon hiba nélkül
+561	Sasszem
+562	100 jó válasz
+563	10 kört játszani
+564	Kisiklott
+565	50-szer hibázni
+566	Első az állomáson
+567	Nyerni egy online versenyt
+568	Átkozott
+569	Kihúzni az átkozott lapot (pikk Dáma)
+570	Jokeres
+571	10 jokert használni
+572	20 színt eltalálni a Piros vagy feketében
+573	Ajándék: {0}
+574	Eredmény feloldva
+575	{0} · +{1} XP
+576	Háttér
+577	Avatar
+578	Cím
+579	Kész
+580	a(z) {0}. szintig{1}
+581	Sikertelen próbák
+582	Hibátlan vagonok
+583	Leghosszabb vagon
+584	Eltalált színek
+585	Megnyert versenyek
+586	⚙ Beállítások
+587	+{0} XP jó válaszonként · +{1} vagononként · +{2} hibátlanul · +{3} körönként · +{4} megnyert versenyenként · +{5} eredményenként
+588	{0} / {1} eredmény
+589	+{0} XP minden feloldott eredményért
+590	jó válasz
+591	vagon
+592	A játékban mindig te vagy az 1. játékos ezzel a becenévvel, és te kapod az XP-t.
+593	Játssz a BLACKOUT-tal, a baráti esték blackjackjével
+594	Blackjack barátokkal · ugyanaz a fiók, ugyanazok a barátok
+595	{0} p{1}
+596	Én
+597	Alkohol nélkül: pontokra megy
+598	Alkohollal: büntetőpontokra megy
+599	«{0}» posztó: a(z) {1}. szinten nyílik
+600	«{0}» posztó felszerelve
+601	«{0}» háttér: a(z) {1}. szinten nyílik
+602	«{0}» háttér felszerelve
+603	«{0}» szín: a(z) {1}. szinten nyílik
+604	Fotó törölve
+605	«{0}» hátlap: a(z) {1}. szinten nyílik
+606	«{0}» hátlap felszerelve
+607	Adj hozzá legalább egy játékost
+608	Vissza az elejére
+609	Statisztikák nullázva
+613	Szín + kőr Király
+614	Kőr Király
+615	· Eltalált szín!
+616	· Eltalált szín: {0} kiosztásra
+617	· Elhibázott szín: +{0}
+618	{0} átjutott a vagonon!
+619	Döntetlen, átmegy!
+620	Hiba. {0} {1} {2}.
+621	Statisztikák
+622	{0} lap
+623	5–10 lap
+624	1–{0} játékos
+626	Avatarok
+627	{0} / {1} tárgy · {2}. szint
+628	{0}{1}. szint
+629	Ajándék minden szinten, a(z) {0}. szintig
+630	Nincs játékos
+631	Add hozzá az este játékosait
+632	nyert ezzel: {0}
+633	ivott a legtöbbet, {0}
+634	Utolsó kör:
+635	{0}. szint · {1}
+636	Beállítások
+637	A nagyobb vagy kisebb a baráti estékhez
+638	{0} · ezen a telefonon
+639	Még nincs játék
+640	Játssz egy kört, és itt jelennek meg a statisztikáid.
+641	Büntetőpontok
+642	A legóvatosabbak
+643	A legszomjasabbak
+644	Utolsó körök
+645	Megtett vagonok
+646	Legnagyobb hiba ({0})
+647	A pontok
+648	, az Ász legalul
+649	, A (az Ász a legnagyobb)
+650	átmegy
+651	Mértékkel. Igyatok vizet a vagonok között.
+652	Nagyobb vagy kisebb, lapról lapra.
+653	Juss végig a lapvagonodon jó tippekkel. Minden hiba visszaküld az elejére… és fizetni kell érte.
+654	Te választod a vagonod hosszát:
+655	. Az első fel van fordítva, a többi rejtett.
+656	Megmondod, hogy a lap, amit
+657	húzni fogsz
+658	lesz
+659	nagyobb
+660	kisebb
+661	, mint a vagon lapja. Rátesszük.
+662	Jó: továbblépsz a vagon következő lapjára, és az felfordul.
+663	Rossz: {0} a választott számú {1}, és kezded elölről. A húzott lapok a helyükön maradnak.
+664	A köröd akkor ér véget, amikor a végére érsz. Aztán a következő jön.
+665	Minden hiba ára
+666	, minden módban, és kezdheted elölről. A Piros vagy feketében a színtét külön fizetendő (most:
+667	A módok
+668	: mindenki maga választja a vagonja hosszát.
+669	Expressz
+670	: 5 lap mindenkinek.
+671	Online · Maraton
+672	: mindenki a saját telefonján, egyszerre, ugyanannyi lappal. Mindenki a végéig megy: az első nyer, az utolsó {0}.
+673	Online · Sprint
+674	: ugyanez, de amint valaki végez, a verseny leáll. A többiek {0} 1-et minden megmaradt lapért.
+675	Bónuszlapok
+676	: mint a Klasszikus, az átkozott pikk Dámával, a kőr Királlyal és vagononként egy jokerrel (részletek alább).
+677	: mint a Klasszikus, és minden lapnál fogadhatsz a húzott lap színére (♥♦ piros, ♠♣ fekete). Eltalált szín: {0} {1} akinek akarsz. Elhibázott szín: {2} ugyanannyit (1-től 5-ig). A tét szabadon választható, nélküle is játszhatsz.
+678	A bónuszlapok
+679	Csak ebben a módban:
+680	: ha valaki kihúzza a
+681	pikk Dámát
+682	, mindenki {0} {1}.
+683	: aki kihúzza, {0} {1} akinek akar.
+684	: vagononként egy. Érvénytelenít egy hibát: nincs {0}, és a lapodon maradsz ahelyett, hogy elölről kezdenéd.
+685	A lapok
+686	Sorrend: 2, 3 … 10, J, Q, K{0}. Egyező lap:
+687	. Ezt a beállításokban módosíthatod.
+688	A színtét (Piros vagy fekete) értéke…
+689	Változat
+690	🍺 Alkohol
+691	Telefon
+692	Rezgés
+693	Igen
+694	Nem
+695	Alkalmazásként: a böngészőben Megosztás, majd «Főképernyőhöz adás». Utána kapcsolat nélkül is működik.
+696	Statisztikák nullázása {0}
+697	LE VAGON · a BLACKOUT családjából
+698	Mindenki {0} {1}
+699	{0} {1} akinek akarsz
+700	Vagononként egy: érvénytelenít egy hibát
+701	Plusz: fogadj a színre
+702	Minden lap előtt, ha akarsz. Eltalált szín: {0}. Elhibázott: {1}.
+703	Nagyobb vagy kisebb?
+704	, mint a felfordított lap
+705	Hiba: {0}
+706	és vissza az elejére
+707	Ugyanazt az értéket húzod?
+708	Az hiba
+709	{0} és kezded elölről
+710	Átmegy
+711	Folytatod a következő lappal
+712	Az Ász értéke…
+713	A legnagyobb
+714	A Király felett
+715	A legkisebb
+716	A 2 alatt
+717	A színtét értéke…
+718	Eltalált szín: {0}
+719	· Elhibázott: {0}
+720	Játékos eltávolítása
+721	Abban a sorrendben, ahogy játszani fogtok. Mindig te vagy az 1. játékos.
+722	Ez te vagy · {0}. szint
+723	Beszállás a vagonba
+724	Kilépés a játékból
+725	A folyamatban lévő játék leáll. A már megszerzett statisztikák megmaradnak.
+726	Játék folytatása
+727	Nullázás
+728	Ezen a telefonon minden {0} statisztika törlődik.
+729	A LE VAGON bulijáték. Az alkoholos változat csak nagykorúaknak szól.
+730	☁️ Haladás visszaállítva a fiókodból
+731	Kijelentkezel. A haladásod a fiókodban marad: visszakapod, amikor újra bejelentkezel. Ez a telefon új profillal indul.
+732	A jelenlegi profilod, szinted és gyűjteményed ehhez a fiókhoz kapcsolódik.
+733	Visszakapod a fiókod haladását. Ha ez a telefon előrébb tart, az övé marad.
+734	Van BLACKOUT-fiókod? Itt is működik.
+735	Egyelőre a haladásod ehhez a telefonhoz kötődik. Hozz létre fiókot az e-maileddel, hogy bármelyik telefonon megtaláld.
+736	Már van fiókom
+737	Ezzel az e-maillel már van fiók (talán a BLACKOUT-fiókod): válaszd a «Már van fiókom» lehetőséget.
+738	A szerver kéri az e-mail megerősítését: nyisd meg a kapott linket, majd válaszd a «Már van fiókom» lehetőséget.
+739	Bejelentkezve! Üdv újra, {0}: {1}. szint visszaállítva.
+740	Bejelentkezve! A telefon haladása mostantól a fiókodban van.
+742	Egy LE VAGON-szobában
+743	A LE VAGON-ban
+744	LE VAGON-t játszik
+747	🚂 Meghívó a LE VAGON-ba
+748	🚂 Meghívó · {0} szoba
+749	🎲 Meghívó a BLACKOUT-ba · {0} szoba
+751	Holtversenyben a dobogóval
+752	Még {0} {1} kell a dobogóhoz
+753	A pontszámod küldés alatt a szerverre…
+754	büntetőpont nélkül
+755	büntetőpont megivása nélkül
+756	{0} lapos vagon
+757	A vagon mérete
+758	A legtöbb megtett vagon {0}
+759	te jössz
+760	A rangsor hamarosan jön
+761	Még nincs bekapcsolva a szerveren. A vagonjaid már számítanak: megjelennek, amint elindul.
+762	Ellenőrizd az internetkapcsolatot.
+763	Juss át egy {0} lapos vagonon {1}, hogy 1. legyél
+764	{0}!
+765	Kerülj fel a rangsorba
+766	Hozz létre fiókot, hogy a vagonjaid számítsanak.
+767	Létrehozás
+768	A barátaid, az üzeneteid és a rangsor
+769	Barátok hozzáadásához és csevegéshez e-mailes fiók kell. Van BLACKOUT-fiókod? Lépj be vele: megtalálod a barátaidat.
+770	hozzá akar adni
+771	Oszd meg a kódodat, vagy írd be egy barátodét.
+772	🚂 Meghívás
+773	elküldve
+774	kiosztva
+775	A BLACKOUT-ban
+776	Ti ketten
+777	🚂 Meghívó a Vagonba
+778	{0} a(z) {1} szobában
+779	BLACKOUT megnyitása · {0} szoba
+780	🎲 Meghívó a BLACKOUT-ba
+781	{0} egy BLACKOUT-szobában
+782	🚂 Meghívás a szobámba
+783	Adj hozzá a LE VAGON-ban 🚂 A barátkódom: {0} https://lecureurl-max.github.io/blackout/vagon/
+784	Jelentve a LE VAGON-ból
+785	Meghívva ✓
+786	Alkohollal vagy anélkül
+787	Hogy játszunk ma este?
+788	Bármikor megváltoztathatod.
+789	Minden hiba: büntetőpontok. Te döntöd el, mennyi.
+790	Büntetőpontokat számolunk. Az nyer, akinek a legkevesebb pontja van.
+791	{0} · {1}. kör
+792	Nyugis
+793	Kezd forrósodni
+794	Őrülteknek
+795	Add tovább a telefont
+796	Gyerünk
+797	Expressz vagon
+798	A vagonod
+799	Hány lap?
+800	{0} · {1} lap
+801	{0} lap kiosztása
+802	, {0} lap egymáson
+803	{0} lap egymáson
+804	A vagon {0}. lapja{1}
+805	Osztás…
+806	Vagon teljesítve!
+807	Lap
+808	használva
+809	🃏 Joker {0}
+810	Döntetlen: {0}
+811	Pakli: {0} lap
+812	: {0} kiosztásra
+813	Eltalált szín{0}!
+814	Elhibázott szín: +{0}
+815	Eltalált szín
+816	Kinek adsz {0}
+817	Kinek osztasz {0}
+818	egyezik ezzel:
+819	🃏 Jokerem használata · érvényteleníti ezt a hibát
+820	Ezt húztad:
+821	{0} hiba után
+822	Elsőre, hiba nélkül
+823	+{0} XP a profilodhoz
+824	A verseny megtekintése
+825	Következő játékos
+826	Összesen: {0}
+827	Nagyobb vagy kisebb, mint {0}?
+828	Hiba:
+829	Fogadás a színre
+830	Nincs tét
+831	Piros
+832	Fekete
+833	Nagyobb, mint {0}
+834	, mint {0}
+835	Kisebb, mint {0}
+836	{0}. kör vége
+837	{0}. kör · győztes
+838	{0}. kör
+839	Senki sem ivott
+840	{0}. kör · ivott a legtöbbet
+841	{0} hiba
+842	Új játék
+843	Vissza az elejére
+844	Pikk Dáma! Mindenki {0} {1}.
+845	{0} {1} akinek akarsz.
+846	{0} a körülötted lévő {1} játékosnak.
+847	Joker!
+848	Hiba érvénytelenítve: nincs büntetőpont, ezen a lapon maradsz.
+852	Nem sikerült betölteni az online módot
+853	Nincs kapcsolat. Ellenőrizd az internetet.
+854	Nem lehet csatlakozni. Próbáld újra kicsit később.
+855	A verseny már elkezdődött. Várd meg a következőt.
+856	A játék megtelt (8 játékos).
+857	{0} csatlakozott a játékhoz
+858	{0} kilépett a játékból
+859	A kód 4 betűs
+860	Nincs válasz. Ellenőrizd a kódot és az internetet.
+861	Nem lehet csatlakozni
+862	A játék véget ért: a házigazda kilépett
+863	Nincs játék ezzel a kóddal: {0}
+864	Legalább 2 játékos kell
+865	Csatlakozz a versenyemhez a LE VAGON-ban ezzel a kóddal: {0}
+866	Link másolva
+867	Sprint
+868	A barátaid megnyitják a LE VAGON-t, kiválasztják ezt:
+869	és beírják ezt a kódot.
+870	Bent vagy a játékban. A házigazda mindjárt elindítja a versenyt.
+871	Kód megosztása
+872	Várakozás legalább egy másik játékosra…
+873	· a házigazda beállítása
+874	Várakozás a játékosokra
+875	Verseny indítása
+876	Játékosok · {0}/{1}
+877	Verseny{0}
+878	Lapok a vagonban
+879	Az nyer, aki elsőként ér a végére
+880	· minden hiba =
+881	+ vissza az elejére.
+882	amint valaki végez, vége. A többiek {0} 1-et minden maradék lapért.
+883	mindenki a végéig megy, az utolsó {0}.
+884	Mindenki egyszerre
+885	{0} lapos vagon · az nyer, aki elsőként ér a végére
+886	Hiba! +{0}
+887	te
+888	{0}. lap / {1}
+889	Az élő vagonok
+890	Verseny vége
+891	Nyertél!
+892	Verseny vége · győztes
+893	{0} helyen végeztél
+894	Verseny folyamatban
+895	Várakozás
+896	a többiekre
+897	+{0} (maradék lapok)
+898	+{0} pont (utolsó)
+899	Egy húzásra 🍺 (utolsó)
+900	kilépett
+901	{0}/{1} lap
+902	Visszavágó
+903	A házigazda indíthat visszavágót…
+904	Kilépés a versenyből
+905	Sprint · az 1. mindent megállít
+906	Amint valaki befejezi a vagonját
+907	, a verseny mindenkinek véget ér.
+908	A többiek {0}
+909	minden megmaradt lapért.
+910	Pl.: 3 lapod maradt →
+911	+3 {0}
+912	Maraton · mindenki a végéig
+913	Mindenki befejezi a vagonját
+914	, az első után is.
+915	Sorrend készül: 1., 2., 3.…
+916	kap
+917	+{0} pontot
+918	iszik egy
+919	kortyot egy húzásra
+920	Az utolsó {0}.
+921	Az utolsó beérkező:
+922	egy húzásra 🍺
+923	A verseny vége
+924	Itt a kapcsolat blokkolva lehet. Online játékhoz nyissátok meg mind a játékot itt:
+926	Írd be a 4 betűs kódját
+927	Egy barátod létrehozott egy szobát?
+928	Vagy hozd létre a saját szobádat: válassz módot
+929	Mindenki a saját telefonján játszik · szobánként legfeljebb {0} játékos · a beceneved: {1}
+930	Aki elsőként végez, mindent megállít
+931	A verseny mindenkinek véget ér, amint valaki átjut egy vagonon.
+932	A többiek {0} a maradék lapjaikért
+933	1 {0} laponként. Pl.: 3 lapod maradt → +3 {1}.
+934	Mindenki a végéig megy
+935	Az első után is: sorrend készül 1., 2., 3.…
+936	Az utolsó {0}
+937	Az első beérkező nyeri a versenyt.
+938	Egy kód
+939	a barátaid belépnek a szobádba
+940	Mindenki egyszerre
+941	mindenki a saját telefonján
+942	A verseny vége
+943	Hány lap legyen a vagonban?
+944	Ugyanaz a vagon mindenkinek · {0}
+945	Te + a barátaid
+946	2–{0} telefon · {1} néven játszol
+947	Írd be a házigazdától kapott 4 betűs kódot.
+948	Ezzel a becenévvel játszol:
+949	Csatlakozás a játékhoz
+950	🎁 Minden feloldva: {0}. szint!
+951	iszol
+952	iszik
+953	kapsz
+954	egy kortyot egy húzásra
+955	5 pont
+956	itatni a többieket
+957	pontot adni a többieknek
+958	vesztettél
+959	egy húzásra iszik
+960	Sorrend: 2, 3 … 10, J, Q, K, A (az Ász a legnagyobb). Egyező lap:
+961	Sorrend: 2, 3 … 10, J, Q, K, az Ász legalul. Egyező lap:
+962	Az este másik játéka
