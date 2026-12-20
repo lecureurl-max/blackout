@@ -56,21 +56,25 @@
       const c=client();if(!c)throw {code:'not_granted'};
       const peer=(crypto.randomUUID?crypto.randomUUID():Math.random().toString(36).slice(2)+Date.now().toString(36));
       const ch=c.channel('room:'+name,{config:{broadcast:{self:false,ack:false},presence:{key:peer}}});
-      const H={},PH=[];const deliver=m=>(H[m.topic]||[]).slice().forEach(h=>{try{h(m)}catch(e){console.warn(e)}});
+      const H={},PH=[],LH=[];let mine={peer},live=true,subbed=false;const deliver=m=>(H[m.topic]||[]).slice().forEach(h=>{try{h(m)}catch(e){console.warn(e)}});
       const peersOf=list=>(list||[]).map(p=>({peer:p.peer})).filter(p=>p.peer&&p.peer!==peer);
+      /* présence : chaque joueur publie un petit état (utilisé par la Pyramide) ; BLACKOUT ne lit que joined/left */
+      const allPeers=()=>{try{return Object.values(ch.presenceState()).flat().filter(p=>p.peer&&p.peer!==peer).map(p=>({peer:p.peer,presence:p.s}))}catch(e){return[]}};
+      const tell=(joined,left)=>{const ev={peers:allPeers(),joined,left,updated:[]};PH.slice().forEach(h=>{try{h(ev)}catch(e){console.warn(e)}})};
       ch.on('broadcast',{event:'m'},({payload})=>{if(!payload||payload.p===peer)return;deliver({topic:payload.t,data:payload.d,peer:payload.p,isMe:false,sameTab:false})});
-      ch.on('presence',{event:'join'},({newPresences})=>{const j=peersOf(newPresences);if(j.length)PH.forEach(h=>h({peers:[],joined:j,left:[],updated:[]}))});
-      ch.on('presence',{event:'leave'},({leftPresences})=>{const l=peersOf(leftPresences);if(l.length)PH.forEach(h=>h({peers:[],joined:[],left:l,updated:[]}))});
+      ch.on('presence',{event:'join'},({newPresences})=>{const j=peersOf(newPresences);if(j.length)tell(j,[])});
+      ch.on('presence',{event:'leave'},({leftPresences})=>{const l=peersOf(leftPresences);if(l.length)tell([],l)});
+      ch.on('presence',{event:'sync'},()=>tell([],[]));
       await new Promise((res,rej)=>{const t=setTimeout(()=>rej({code:'upstream_error'}),12000);
-        ch.subscribe(async st=>{if(st==='SUBSCRIBED'){clearTimeout(t);try{await ch.track({peer})}catch(e){}res()}else if(st==='CHANNEL_ERROR'||st==='TIMED_OUT'){clearTimeout(t);rej({code:'upstream_error'})}})});
-      let live=true;
+        ch.subscribe(async st=>{if(st==='SUBSCRIBED'){subbed=true;clearTimeout(t);try{await ch.track(mine)}catch(e){}res()}else if(st==='CHANNEL_ERROR'||st==='TIMED_OUT'||st==='CLOSED'){clearTimeout(t);if(!subbed)rej({code:'upstream_error'});else if(live)LH.slice().forEach(f=>{try{f({code:'upstream_error'})}catch(e){}})}})});
       return{name,
         async emit(topic,data){if(!live)return;const d=JSON.parse(JSON.stringify(data));const r=await ch.send({type:'broadcast',event:'m',payload:{t:topic,d,p:peer}});
           setTimeout(()=>deliver({topic,data:d,peer,isMe:true,sameTab:true}),0);if(r&&r!=='ok'&&r!=='timed out')throw {code:'upstream_error'}},
         on(t,h){(H[t]=H[t]||[]).push(h);return()=>{H[t]=(H[t]||[]).filter(x=>x!==h)}},
-        onPeers(h){PH.push(h);return()=>{const i=PH.indexOf(h);if(i>=0)PH.splice(i,1)}},
-        peers(){return Object.values(ch.presenceState()).flat().map(p=>({peer:p.peer})).filter(p=>p.peer!==peer)},
-        connected(){return live},onConnection(h){setTimeout(()=>h(true));return()=>{}},async presence(){},
+        onPeers(h,lost){PH.push(h);if(lost)LH.push(lost);return()=>{const i=PH.indexOf(h);if(i>=0)PH.splice(i,1);const k=LH.indexOf(lost);if(k>=0)LH.splice(k,1)}},
+        peers(){return allPeers()},
+        connected(){return live},onConnection(h){setTimeout(()=>h(true));return()=>{}},
+        async presence(data){mine={peer,s:JSON.parse(JSON.stringify(data))};if(!live)return;const r=await ch.track(mine);if(r&&r!=='ok')throw {code:'upstream_error'}},
         async leave(){live=false;try{await ch.untrack()}catch(e){}try{await c.removeChannel(ch)}catch(e){}}};
     }
   };

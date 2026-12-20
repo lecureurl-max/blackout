@@ -84,6 +84,11 @@ os.makedirs(os.path.join(OUT, 'vendor'), exist_ok=True)
 shutil.copy(os.path.join(ROOT, 'tools', 'vendor', 'supabase.js'), os.path.join(OUT, 'vendor', 'supabase.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'sb-shim.js'), os.path.join(OUT, 'sb-shim.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'privacy.html'), os.path.join(OUT, 'privacy.html'))
+# autres jeux de l'appli : Pyramide et Le Vagon, chacun dans son dossier, + le pont profil/collection
+shutil.copy(os.path.join(ROOT, 'tools', 'games-bridge.js'), os.path.join(OUT, 'games-bridge.js'))
+for g in ('pyramide', 'vagon'):
+    shutil.rmtree(os.path.join(OUT, g), ignore_errors=True)
+    shutil.copytree(os.path.join(ROOT, 'tools', 'games', g), os.path.join(OUT, g))
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 
 # 4. manifeste
@@ -102,8 +107,10 @@ open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, 
 # 5. service worker : tout est mis en cache, la version change à chaque build
 files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
-        ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']]
-ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read()).encode()).hexdigest()[:8]
+        ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']] + \
+        ['games-bridge.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js']
+_games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html'])
+ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read() + _games).encode()).hexdigest()[:8]
 open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */
 const CACHE='blackout-{ver}';
 const FILES={json.dumps(files)};
