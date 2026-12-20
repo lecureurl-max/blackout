@@ -2063,7 +2063,18 @@ function bgScene(id,small){
 let BG_ON='';
 
 function collOwned(){const l=myLevel();return [...BACKS,...FELTS,...BGS,...AVS].filter(x=>l>=x[2]).length}
+/* dans BLACKOUT : les dos, faces, tapis et fonds sont ceux de la collection commune */
+let embLookObs=null;
+function embDecorate(){const L=SHELL.look();
+  document.querySelectorAll('.card.back').forEach(e=>{if(!/\bcb-/.test(e.className))e.classList.add('cb-'+L.back)});
+  document.querySelectorAll('.card:not(.back)').forEach(e=>{if(!/\bcf-/.test(e.className))e.classList.add('cf-'+L.face)});
+  document.querySelectorAll('.table,.wt-felt,.sw-felt,.ch-felt').forEach(e=>{if(!/\btf-/.test(e.className))e.classList.add('tf-'+L.felt)})}
+function embLook(){const L=SHELL.look();document.body.dataset.cb='std';
+  if(L.bg!==BG_ON){const el=document.getElementById('appbg');if(el){BG_ON=L.bg;el.innerHTML=SHELL.bgHTML(L.bg)}}
+  embDecorate();
+  if(!embLookObs){let q=0;embLookObs=new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;embDecorate()})});embLookObs.observe(document.body,{childList:true,subtree:true})}}
 function applyLook(){
+  if(EMBED){const f=curFelt(),b=document.body.style;feltStyle(f).split(';').forEach(kv=>{const i=kv.indexOf(':');b.setProperty(kv.slice(0,i),kv.slice(i+1))});embLook();return}
   const f=curFelt(),g=curBg(),b=document.body.style;
   feltStyle(f).split(';').forEach(kv=>{const i=kv.indexOf(':');b.setProperty(kv.slice(0,i),kv.slice(i+1))});
   if(g[0]!==BG_ON){const el=document.getElementById('appbg');if(el){BG_ON=g[0];el.innerHTML=bgScene(g[0],false)}}

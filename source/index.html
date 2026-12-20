@@ -3661,7 +3661,7 @@ function otherGamesHTML(){
 const GF={frames:{},snap:{},KEYS:['blackout.profile.v1','blackout.wallet.v1','blackout.lang','blackout.univ','blackout.sober','blackout.warn']};
 const GF_SRC={pyr:'pyramide/index.html?embed=1',vag:'vagon/index.html?embed=1'};
 /* onglet de la barre commune -> onglet du jeu (les autres onglets sont ceux de BLACKOUT) */
-const GF_TABS={pyr:{setup:'setup',collection:'collection',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',collection:'collection',social:'social',rules:'rules',profile:'profile'}};
+const GF_TABS={pyr:{setup:'setup',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',social:'social',rules:'rules',profile:'profile'}};
 S.game='bo';
 function gfSnap(){const o={};for(const k of GF.KEYS){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
 function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);const h=d.offsetHeight;d.remove();return h}
@@ -3674,9 +3674,19 @@ function gfShellCSS(){if(GF.css)return GF.css;const re=/^\.(hm-top|hm-right|hm-m
     for(const r of rules){if(r.type!==1||/:has\(/.test(r.selectorText))continue;const parts=r.selectorText.split(',').map(x=>x.trim());if(!parts.every(x=>re.test(x)))continue;
       out+=parts.map(x=>'html.embed '+x).join(',')+'{'+r.style.cssText+'}\n'}}
   return GF.css=out}
+/* les dos (cb-), faces (cf-), tapis (tf-) et fonds (bgx) de BLACKOUT, pour le Vagon : mêmes objets dans les 3 jeux */
+function gfLookCSS(){if(GF.lcss)return GF.lcss;let out='';
+  for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules}catch(e){continue}
+    for(const r of rules){
+      if(r.type===7){out+=r.cssText+'\n';continue}
+      if(r.type!==1||!/\.(cb|cf|tf)-|bgx/.test(r.selectorText))continue;
+      /* les tapis du Vagon sont posés avec !important : ceux de BLACKOUT doivent passer devant */
+      let d=r.style.cssText;if(/\.tf-/.test(r.selectorText))d=d.split(';').map(x=>x.trim()).filter(Boolean).map(x=>/!important$/.test(x)?x:x+' !important').join(';');
+      out+=r.selectorText.split(',').map(x=>'html.embed '+x.trim().replace(/\.dealer-zone\.tf-/g,'.tf-')).join(',')+'{'+d+'}\n'}}
+  return GF.lcss=out}
 function gfPrep(f){/* dans un cadre, les marges de l'encoche valent 0 : on les donne au jeu */
   try{const doc=f.contentDocument;if(!doc||doc.getElementById('gf-inset'))return;const b=gfInsets();const st=doc.createElement('style');st.id='gf-inset';
-    st.textContent=gfShellCSS()+`html.embed body{margin:0}.hm-tabbar{padding-bottom:${gfTabPad()}!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
+    st.textContent=gfShellCSS()+(f===GF.frames.vag?gfLookCSS():'')+`html.embed body{margin:0}.hm-tabbar{padding-bottom:${gfTabPad()}!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
 function gfShow(g,tab){
   let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
   const now=gfSnap(),wasOn=document.body.classList.contains('gf-on');
@@ -3716,6 +3726,9 @@ window.BLKSHELL={
   tabbar:shellTabbar,
   coins:()=>{try{return coinsHTML(loadWallet().coins)}catch(e){return ''}},
   icon:k=>ICON[k]||'',
+  /* objets équipés dans la collection commune, et le fond animé correspondant */
+  look:()=>{try{const w=loadWallet(),e=w.eq||{};return{back:e.back||'classic',face:e.face||'std',felt:e.felt||'casino',bg:e.bg||'base'}}catch(x){return{back:'classic',face:'std',felt:'casino',bg:'base'}}},
+  bgHTML:id=>{try{return bgMarkup(id,false)}catch(e){return ''}},
   go(v){if(/^game:/.test(v)){gogame(v.slice(5));return}
     gfHide();homeAction('tab',v);scrollTo(0,0)}
 };
