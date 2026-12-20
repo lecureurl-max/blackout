@@ -114,6 +114,8 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 .code2-tiles.sm{gap:6px}.code2-tiles.sm span{box-sizing:border-box}
 .py-hands .card{--cw:34px}
 .py-hands .cards{--cw:34px;padding-right:0;min-height:auto;gap:4px}
+.embed .hm-tabbar nav{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.emb-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
 .gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
 .gsw-b img{display:block;width:100%;height:100%}
@@ -124,11 +126,22 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 </head>
 <body>
 <div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
-<div class="app" id="app"><p class="status">Chargement de la Pyramide…</p></div>
+<div class="app" id="app"></div>
 <script src="../vendor/supabase.js"></script>
 <script src="../sb-shim.js"></script>
 <script src="../games-bridge.js"></script>
 <script>
+/* dans l'appli BLACKOUT, ce jeu tourne dans un cadre : la barre du bas et la Boutique sont celles de BLACKOUT */
+const EMBED=(()=>{try{return /[?&]embed=1/.test(location.search)&&window.parent!==window&&!!window.parent.BLKSHELL}catch(e){return false}})();
+const SHELL=EMBED?window.parent.BLKSHELL:null;
+const embSoc=()=>{try{return EMBED&&!!window.parent.BLKSOC}catch(e){return false}};
+if(EMBED){
+  document.documentElement.classList.add('embed');
+  /* liens vers BLACKOUT ou l'autre jeu : on change de jeu dans la coquille, sans recharger la page */
+  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    const m=/^\.\.\/(?:(pyramide|vagon)\/)?index\.html(?:#blackout)?$/.exec(a.getAttribute('href')||'');if(!m)return;
+    e.preventDefault();e.stopPropagation();SHELL.go('game:'+(m[1]==='pyramide'?'pyr':m[1]==='vagon'?'vag':'bo'))},true);
+}
 /* sélecteur de jeu (BLACKOUT, Pyramide, Le Vagon) en haut de l'accueil */
 const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html']];
 function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='pyr'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
@@ -682,6 +695,7 @@ function stepperHTML(action, v, min, max, unit) { return `<div class="stepper"><
 /* ---------- barre d'onglets ---------- */
 const tbBadge = k => { if (k === 'collection') { const n = unseenItems().length; return n ? `<i class="tb-dot">${n > 9 ? '9+' : n}</i>` : ''; } if (k === 'setup') { const n = dailyReady(); return n ? `<i class="tb-dot">${n}</i>` : ''; } return ''; };
 function tabbar(cur) {
+  if (EMBED) return SHELL.tabbar('pyr', cur, k => tbBadge(k));
   const t = [['setup', 'Jouer', ICON.play], ['collection', 'Collection', ICON.stack], ['rank', 'Classement', ICON.cup], ['rules', 'Règles', ICON.doc], ['profile', 'Profil', ICON.user]];
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k, l, ic]) => `<button class="hm-tb${cur === k ? ' on' : ''}" data-action="tab" data-v="${k}" ${cur === k ? 'aria-current="page"' : ''}>${ic}<span>${l}</span>${tbBadge(k)}</button>`).join('')}</nav></div>`;
 }
@@ -1129,7 +1143,7 @@ function renderProfile() {
   const line = (l, v) => `<li><span>${l}</span><b class="num">${v}</b></li>`;
   const tIdx = TITLES.filter(([l]) => L.lvl >= l).length - 1;
   setTimeout(() => { const t = document.querySelector('.pf-titles'), c = t && t.querySelector('.pf-t.cur'); if (c) t.scrollLeft = c.offsetLeft - t.clientWidth / 2 + c.offsetWidth / 2; }, 0);
-  return `<div class="topbar"><span class="t">Profil</span><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div>
+  return `<div class="topbar"><span class="t">Profil</span><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div>${embSoc() ? '<button class="emb-link" data-action="tab" data-v="rank"><span aria-hidden="true">🏆</span><span>Classement</span></button>' : ''}
   <section class="pf-hero">
     <div class="pf-cover">${bannerHTML(banId())}<span class="pf-fade"></span><button class="pf-banbtn" data-action="sheet" data-v="ban">🖼 Bannière</button></div>
     <div class="pf-id">${avatarHTML(92, 'big')}
@@ -1169,7 +1183,7 @@ const NET = { on: false, role: null, code: '', sid: '', cid: '', room: null, hos
 const NK = 'pyramide.net';
 const rid = n => Array.from({ length: n }, () => 'abcdefghijklmnopqrstuvwxyz0123456789'[Math.floor(Math.random() * 36)]).join('');
 const TAB = (() => { try { let t = sessionStorage.getItem('pyramide.tab'); if (!t) { t = rid(10); sessionStorage.setItem('pyramide.tab', t); } return t; } catch (e) { return rid(10); } })();
-const canLink = !!(window.claude && window.claude.use);
+const canLink = !EMBED && !!(window.claude && window.claude.use);
 let ROOM = canLink ? undefined : null, booted = false; // undefined : on ne sait pas encore · null : impossible ici
 const ROOM_P = (async () => { if (!canLink) return null; try { ROOM = await window.claude.use('room') || null; } catch (e) { ROOM = null; } if (booted && S.phase === 'setup') render(); return ROOM; })();
 const linked = () => ROOM !== null && !S.unlinked;
@@ -1568,6 +1582,7 @@ function act(a, v, ds) {
   if (netIntercept(a, v)) return;
   const G = S.G;
   switch (a) {
+    case 'shell': if (SHELL) SHELL.go(v); return;
     case 'tab': S.phase = v; S.sheet = null; S.editName = false; break;
     case 'where': S.where = v === 'online' ? 'online' : 'local'; break;
     case 'sheet': S.sheet = v; S.sheetFresh = true; S.delAsk = false; if (v === 'join') S.join = { code: '', seat: -1 }; if (v === 'daily') dailyInit(); break;
@@ -1664,6 +1679,8 @@ function act(a, v, ds) {
   save(); render();
 }
 
+/* la coquille BLACKOUT change d'onglet (seulement depuis un écran qui a la barre du bas) */
+window.BLKEMBED = { tab(v) { if (!document.querySelector('.hm-tabbar')) return; act('tab', v, {}); scrollTo(0, 0); } };
 $app.addEventListener('click', e => {
   const b = e.target.closest('[data-action]'); if (!b || b.disabled) return;
   SND.ac && SND.pref.sfx && SND.ac();
@@ -1710,7 +1727,8 @@ function start(d) {
 }
 setInterval(() => { const D = S.profile.daily; if (D && D.day !== dayNo()) { dailyInit(); if (S.phase === 'setup') render(); } }, 60000);
 window.claude?.hot?.snapshot?.(() => ({ phase: S.phase, where: S.where, names: S.names, opt: S.opt, G: S.G }));
-window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? null);
+/* dans BLACKOUT (cadre), on démarre tout de suite : le signal de claude.ai ne vient qu'à la page principale */
+(!EMBED && window.claude?.hot?.ready) ? window.claude.hot.ready(start) : start(EMBED ? null : (window.claude?.hot?.data ?? null));
 }
 </script>
 </body>

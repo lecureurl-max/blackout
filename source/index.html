@@ -2092,6 +2092,12 @@ details.list li b{color:var(--gold)}
 .gsw-b img{display:block;width:100%;height:100%}
 .gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
 .gsw-b:active{transform:scale(.92)}
+#gframes{position:fixed;left:0;right:0;bottom:0;top:env(safe-area-inset-top,0px);z-index:40;display:none}
+body.gf-on #gframes{display:block}
+body.gf-on{overflow:hidden}
+#gframes iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:none;background:var(--bg)}
+#gframes iframe.on{display:block}
+button.og-card,button.hub-card{font:inherit;cursor:pointer;width:100%;box-sizing:border-box;text-align:left}
 .og-art img{display:block;width:100%;height:100%;object-fit:cover}
 </style>
 
@@ -3137,7 +3143,7 @@ function render(){
   /* fenêtre du bas déjà ouverte (Paramètres…) : on garde sa position de défilement */
   const oldSh=document.querySelector('.hm-sheet .hm-sheet-body'),shKey=oldSh&&oldSh.closest('.hm-sheet').getAttribute('aria-label'),shTop=oldSh?oldSh.scrollTop:0;
   if(S.phase!=='collection'&&S.newShown&&S.newShown.size)S.newShown.clear();
-  $app.innerHTML=S.phase==='hub'?renderHub():S.phase==='setup'?renderSetup():S.phase==='shop'?renderShop():S.phase==='players'?renderPlayers():S.phase==='lobby'?renderLobby():S.phase==='profile'?renderProfile():S.phase==='social'?renderSocial():S.phase==='ach'?renderAch():S.phase==='rank'?renderRank():S.phase==='collection'?renderCollection():S.phase==='rules'?renderRulesPage():S.phase==='netwait'?renderNetWait():S.phase==='end'?renderEnd():S.phase==='bet'?renderBet():renderTable();
+  $app.innerHTML=S.phase==='gframe'?'':S.phase==='hub'?renderHub():S.phase==='setup'?renderSetup():S.phase==='shop'?renderShop():S.phase==='players'?renderPlayers():S.phase==='lobby'?renderLobby():S.phase==='profile'?renderProfile():S.phase==='social'?renderSocial():S.phase==='ach'?renderAch():S.phase==='rank'?renderRank():S.phase==='collection'?renderCollection():S.phase==='rules'?renderRulesPage():S.phase==='netwait'?renderNetWait():S.phase==='end'?renderEnd():S.phase==='bet'?renderBet():renderTable();
   /* les passages de niveau s'affichent une fois la partie finie (bilan, menu, salon) */
   if(S.levelUp&&['end','setup','lobby','profile'].includes(S.phase))$app.insertAdjacentHTML('beforeend',levelUpHTML());
   if((S.phase==='setup'||S.phase==='hub')&&!S.warnOk)$app.insertAdjacentHTML('beforeend',warnHTML());
@@ -3489,7 +3495,7 @@ function shopAction(a,v){
   else if(a==='buyItem'){const it=ITEMS.find(i=>key(i)===v);if(!it||it.cat==='face'||!dailyOffers().includes(it))return;const pr=RAR[it.rar].price;
     if(S.wallet.coins<pr)S.shopMsg=`Il te manque ${fmt(pr-S.wallet.coins)} jetons pour « ${it.name} ».`;
     else{S.wallet.coins-=pr;S.wallet.owned.push(v);S.wallet.eq[it.cat]=it.id;S.shopMsg='';saveWallet()}}
-  else if(a==='shopBack'){S.phase='setup';S.opening=null;S.shopMsg=''}
+  else if(a==='shopBack'){S.opening=null;S.shopMsg='';if(S.game!=='bo'&&GF_TABS[S.game]){gfShow(S.game,GF_TABS[S.game].setup);return}S.phase='setup'}
   else if(a==='shop'){S.phase='shop';S.shopMsg=''}
   render();
 }
@@ -3641,16 +3647,70 @@ function otherGamesHTML(){
   return `<section class="og" aria-labelledby="og-t">
   <div class="og-head"><span class="og-line"></span><h2 class="og-title" id="og-t">Autres jeux</h2><span class="og-line"></span></div>
   <div class="og-list">
-    <a class="og-card g-pyr" href="${base}pyramide/index.html"${tgt}><span class="og-art"><img src="${base}pyramide/logo.png" alt="" width="66" height="66" loading="lazy"></span>
-      <span class="og-txt"><span class="og-name"><span class="og-n">PYRAMIDE</span><span class="og-new">Nouveau</span></span><span class="og-desc">Mémorise tes cartes, bluffe et distribue les pénalités. Gare au « Menteur ! ».</span><span class="og-meta"><span>2 à 9 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
-    <a class="og-card g-vag" href="${base}vagon/index.html"${tgt}><span class="og-art"><img src="${base}vagon/logo.png" alt="" width="66" height="66" loading="lazy"></span>
-      <span class="og-txt"><span class="og-name"><span class="og-n">LE VAGON</span><span class="og-new">Nouveau</span></span><span class="og-desc">Plus ou moins ? Va au bout de ton wagon sans te tromper.</span><span class="og-meta"><span>2 à 8 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</a>
+    <button class="og-card g-pyr" data-action="gogame" data-v="pyr"><span class="og-art"><img src="${base}pyramide/logo.png" alt="" width="66" height="66" loading="lazy"></span>
+      <span class="og-txt"><span class="og-name"><span class="og-n">PYRAMIDE</span><span class="og-new">Nouveau</span></span><span class="og-desc">Mémorise tes cartes, bluffe et distribue les pénalités. Gare au « Menteur ! ».</span><span class="og-meta"><span>2 à 9 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</button>
+    <button class="og-card g-vag" data-action="gogame" data-v="vag"><span class="og-art"><img src="${base}vagon/logo.png" alt="" width="66" height="66" loading="lazy"></span>
+      <span class="og-txt"><span class="og-name"><span class="og-n">LE VAGON</span><span class="og-new">Nouveau</span></span><span class="og-desc">Plus ou moins ? Va au bout de ton wagon sans te tromper.</span><span class="og-meta"><span>2 à 8 joueurs</span><span>🌐 En ligne aussi</span></span></span>${go}</button>
   </div>
 </section>`;
 }
+/* ---------- une seule appli : BLACKOUT est la coquille ----------
+   La Pyramide et Le Vagon tournent dans des cadres gardés ouverts (on passe de l'un à l'autre sans recharger).
+   La barre du bas est la même partout : Jouer, Collection, Règles et Profil sont ceux du jeu choisi,
+   la Boutique (et le Social pour la Pyramide) sont ceux de BLACKOUT, communs aux 3 jeux. */
+const GF={frames:{},snap:{},KEYS:['blackout.profile.v1','blackout.wallet.v1','blackout.lang','blackout.univ','blackout.sober','blackout.warn']};
+const GF_SRC={pyr:'pyramide/index.html?embed=1',vag:'vagon/index.html?embed=1'};
+/* onglet de la barre commune -> onglet du jeu (les autres onglets sont ceux de BLACKOUT) */
+const GF_TABS={pyr:{setup:'setup',collection:'collection',rank:'rank',rules:'rules',profile:'profile'},vag:{setup:'play',collection:'collection',social:'social',rules:'rules',profile:'profile'}};
+S.game='bo';
+function gfSnap(){const o={};for(const k of GF.KEYS){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
+function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);const h=d.offsetHeight;d.remove();return h}
+function gfPrep(f){/* dans un cadre, les marges de l'encoche valent 0 : on les donne au jeu */
+  try{const doc=f.contentDocument;if(!doc||doc.getElementById('gf-inset'))return;const b=gfInsets();const st=doc.createElement('style');st.id='gf-inset';
+    st.textContent=`.hm-tabbar{padding-bottom:calc(12px + ${b}px)!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
+function gfShow(g,tab){
+  let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
+  const now=gfSnap(),wasOn=document.body.classList.contains('gf-on');
+  if(wasOn&&S.game!==g&&GF.frames[S.game])GF.snap[S.game]=now;
+  let f=GF.frames[g];
+  if(!f){f=document.createElement('iframe');f.title=g==='pyr'?'PYRAMIDE':'LE VAGON';f.setAttribute('allow','clipboard-read; clipboard-write; web-share; fullscreen');
+    f.addEventListener('load',()=>{gfPrep(f);if(f._tab){const t=f._tab;f._tab=null;gfTab(f,t)}});f.src=GF_SRC[g];box.appendChild(f);GF.frames[g]=f}
+  else if(GF.snap[g]&&GF.snap[g]!==now){try{f.contentWindow.location.reload()}catch(e){f.src=GF_SRC[g]}}
+  GF.snap[g]=null;
+  for(const k in GF.frames)GF.frames[k].classList.toggle('on',k===g);
+  S.game=g;S.sheet=null;S.phase='gframe';document.body.classList.add('gf-on');
+  if(tab)gfTab(f,tab);
+  render();
+}
+function gfTab(f,tab){try{const w=f.contentWindow;if(w&&w.BLKEMBED&&f.contentDocument.readyState==='complete'){w.BLKEMBED.tab(tab);return}}catch(e){}f._tab=tab}
+/* on revient sur un écran de BLACKOUT (Boutique, Social…) : le jeu a pu changer le profil ou les pièces */
+function gfHide(){
+  if(!document.body.classList.contains('gf-on'))return;
+  document.body.classList.remove('gf-on');
+  if(GF.frames[S.game])GF.snap[S.game]=gfSnap();
+  try{S.profile=loadProfile();S.wallet=loadWallet();S.names[0]=S.profile.name}catch(e){}
+}
+function gogame(g){
+  if(g==='pyr'||g==='vag'){gfShow(g,GF_TABS[g].setup);return}
+  gfHide();S.game='bo';S.phase='setup';S.sheet=null;render();scrollTo(0,0);
+}
+/* la barre du bas, telle que l'affichent la Pyramide et le Vagon (cur = onglet du jeu, gb = pastilles du jeu) */
+function shellTabbar(g,cur,gb){
+  const M=GF_TABS[g]||{},inv={};for(const k in M)inv[M[k]]=k;
+  const soc=window.BLKSOC||g==='vag';
+  const t=[['setup','Jouer',ICON.play],['shop','Boutique',ICON.bag],['collection','Collection',ICON.stack],soc?['social','Social',ICON.users]:['rank','Classement',ICON.cup],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
+  const on=inv[cur]||(cur==='rank'||cur==='stats'?'profile':'setup');
+  return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>{const gt=M[k],b=gt?(gb?gb(gt):''):tbBadge(k);
+    return `<button class="hm-tb${on===k?' on':''}" data-action="${gt?'tab':'shell'}" data-v="${gt||k}" ${on===k?'aria-current="page"':''}>${ic}<span>${l}</span>${b||''}</button>`}).join('')}</nav></div>`;
+}
+window.BLKSHELL={
+  tabbar:shellTabbar,
+  go(v){if(/^game:/.test(v)){gogame(v.slice(5));return}
+    gfHide();homeAction('tab',v);scrollTo(0,0)}
+};
 /* sélecteur de jeu en haut de l'accueil : les 3 logos, le jeu en cours en surbrillance */
 const GSW=[['bo','BLACKOUT','icons/icon-192.png','index.html'],['pyr','PYRAMIDE','pyramide/logo.png','pyramide/index.html'],['vag','LE VAGON','vagon/logo.png','vagon/index.html']];
-function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='bo'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
+function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='bo'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<button class="gsw-b notr" data-action="gogame" data-v="${k}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></button>`).join('')}</nav>`}
 /* écran de lancement : on choisit entre BLACKOUT, la Pyramide et Le Vagon */
 function renderHub(){
   const base='./',tgt='';
@@ -3661,8 +3721,8 @@ function renderHub(){
   <header class="hub-head"><span class="hub-dots" aria-hidden="true"><i></i><i></i><i></i></span><h1 class="hub-title">Choisis ton jeu</h1></header>
   <div class="hub-list">
     ${card('hc-bo','button','data-action="hubGo"',base+'icons/icon-192.png','BLACKOUT','Le blackjack des soirées entre potes','1 à 6 joueurs')}
-    ${card('hc-pyr','a',`href="${base}pyramide/index.html"`,base+'pyramide/logo.png','PYRAMIDE','La pyramide des soirées entre potes','2 à 9 joueurs')}
-    ${card('hc-vag','a',`href="${base}vagon/index.html"`,base+'vagon/logo.png','LE VAGON','Le plus ou moins des soirées entre potes','2 à 8 joueurs')}
+    ${card('hc-pyr','button','data-action="gogame" data-v="pyr"',base+'pyramide/logo.png','PYRAMIDE','La pyramide des soirées entre potes','2 à 9 joueurs')}
+    ${card('hc-vag','button','data-action="gogame" data-v="vag"',base+'vagon/logo.png','LE VAGON','Le plus ou moins des soirées entre potes','2 à 8 joueurs')}
   </div>
   <p class="hm-legal">Jetons virtuels, aucun argent réel. L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
 </div>`;
@@ -3689,6 +3749,7 @@ function homeAction(a,v){
   else if(a==='soon'){hsay(v);return}
   else if(a==='shopGo'){S.phase='shop';S.shopTab=v;S.shopMsg='';S.sheet=null}
   else if(a==='tab'){S.sheet=null;
+    if(S.game!=='bo'&&GF_TABS[S.game]&&GF_TABS[S.game][v]){gfShow(S.game,GF_TABS[S.game][v]);return}
     if(v==='setup'){S.phase='setup';S.opening=null}
     else if(v==='shop'){S.phase='shop';S.shopMsg=''}
     else if(v==='profile'){S.phase='profile';S.editName=false;accRefresh()}
@@ -5037,7 +5098,8 @@ function handleAction(a,ds){
     case 'delGo':if(S.delBusy||!window.BLKDEL)break;S.delBusy=true;S.delErr='';render();
       window.BLKDEL().then(()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('blackout.')&&k!=='blackout.lang'&&k!=='blackout.warn').forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()})
         .catch(()=>{S.delBusy=false;S.delErr='La suppression n’a pas marché. Vérifie ta connexion et réessaie.';render()});break;
-    case 'hub':S.phase='hub';S.sheet=null;render();scrollTo(0,0);break;
+    case 'gogame':gogame(v);break;
+    case 'hub':gfHide();S.game='bo';S.phase='hub';S.sheet=null;render();scrollTo(0,0);break;
     case 'hubGo':S.phase='setup';render();scrollTo(0,0);break;
     case 'warnOk':if(!S.warnChk)break;S.warnOk=true;try{localStorage.setItem('blackout.warn','1')}catch(e){}render();break;
     case 'univOpen':S.univOpen=true;render();break;
