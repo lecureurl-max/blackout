@@ -1,0 +1,9 @@
+# Site GitHub Pages : on ignore le projet de l'appli iPhone (ses liens ne marchent que sur le Mac)
+exclude:
+  - ios
+  - native
+  - node_modules
+  - www
+  - package.json
+  - package-lock.json
+  - capacitor.config.json
