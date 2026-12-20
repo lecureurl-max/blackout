@@ -1,0 +1,939 @@
+0	Rosso o nero
+1	Rosso o nero?
+2	Più alta o più bassa
+3	Più alta o più bassa della tua 1ª carta?
+4	Dentro o fuori
+5	Tra le tue prime due carte, o fuori?
+6	Il seme
+7	Quale seme?
+8	GRANDE PIRAMIDE
+9	Le regole di base, ma nessuno vede le tue carte.
+10	Le regole di sempre, ognuno con le sue carte sul telefono.
+11	Missioni segrete
+12	Ognuno riceve un obiettivo nascosto da compiere durante la piramide.
+13	Ogni telefono dà una missione nascosta da compiere durante la piramide. Il gioco controlla tutto alla fine.
+14	Il Veggente
+15	Uno di voi conosce 3 carte in anticipo. Smascheratelo!
+16	Un giocatore conosce 3 carte della piramide in anticipo. Il tavolo vota per smascherarlo prima della cima.
+17	Dare i punti
+18	dà i punti a qualcuno
+19	a chi dà i punti?
+20	Far bere
+21	fa bere qualcuno
+22	chi fa bere?
+23	Turista
+24	Portatore di pietre
+25	Scriba
+26	Architetto
+27	Sommo sacerdote
+28	Visir
+29	Faraone
+30	Leggenda della Piramide
+31	Partite finite
+32	Indovino
+33	Risposte giuste nei turni
+34	Zero errori
+35	Partite con 4 su 4
+36	Onesto
+37	Carte dimostrate
+38	Bluffatore
+39	Bluff passati senza essere contestati
+40	Macchina della verità
+41	Bugiardi smascherati
+42	Tutto d’un fiato!
+43	Tutto d’un fiato in cima
+44	Oggetti da collezione
+45	Livello del profilo
+46	Grande piramide
+47	Finire una partita a 6 piani
+48	Re della cima
+49	Far passare un bluff sulla carta in cima
+50	Giocare una partita con 9 giocatori
+51	Colore
+52	Avere 4 carte dello stesso seme
+53	Livello {0} raggiunto
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Finisci una partita
+57	Finisci 2 partite
+58	Indovina 4 risposte
+59	Indovina 8 risposte
+60	Distribuisci 5 castighi
+61	Fai passare un bluff
+62	Smaschera un bugiardo
+63	Dimostra di avere la carta
+64	Fai 4 su 4 nei turni
+65	Oggetto
+66	Oggetto ritirato ✓
+67	Un oggetto da collezione in regalo quando ritiri tutti e 3
+68	un {0}
+69	{0}º
+70	Fai passare 2 bluff
+71	Dichiara di avere la carta senza averla, e nessuno ti contesta.
+72	Fai bere 3 giocatori diversi
+73	Dai punti a 3 giocatori diversi
+74	Verità o bluff, poco importa, purché non ti smascherino.
+75	Smaschera 1 bugiardo
+76	Rispondi «Bugiardo!» a qualcuno che bluffa davvero.
+77	Dimostra 1 carta
+78	Ti dicono «Bugiardo!», e mostri la carta giusta.
+79	Fai bere 3 volte la stessa persona
+80	Dai punti 3 volte alla stessa persona
+81	Scegli il tuo bersaglio, ma resta discreto.
+82	Fai bere su 3 piani diversi
+83	Dai punti su 3 piani diversi
+84	Una volta per piano basta.
+85	Indica qualcuno 3 volte senza essere smascherato
+86	Un solo bluff smascherato e la missione è persa.
+87	Di’ «Bugiardo!» 2 volte
+88	Che tu abbia ragione o no.
+89	Fai bere su 2 carte di fila
+90	Dai punti su 2 carte di fila
+91	Due carte consecutive nella piramide.
+92	Fai bere 4 volte
+93	Dai punti 4 volte
+94	A chi vuoi, sulle carte che vuoi.
+95	Pareggio, hai perso.
+96	Proprio su un limite, hai perso.
+97	La tua partita potrebbe essere ancora aperta
+98	Riprendi
+99	Senza collegamento
+100	Stanza dal vivo
+101	Senza account. La piramide si gioca sul tuo telefono.
+102	Tutto si gioca su ogni telefono, collegati via internet.
+103	Da {0} a {1} giocatori
+104	Fino a {0} giocatori per stanza · il tuo nome: {1}
+105	Partita con codice, senza account · fino a {0} giocatori
+106	Unisciti a una partita
+107	Un amico ha creato una partita?
+108	Inserisci il suo codice
+109	Oppure crea la tua partita: scegli la modalità
+110	5 piani, 15 carte. Indovina le tue carte, memorizzale, poi bluffa.
+111	Più lunga
+112	6 piani, 21 carte. Più carte, più bluff, {0} in cima.
+113	Da 2 a 7 giocatori
+114	Versione analcolica: si gioca a punti.
+115	L’abuso di alcol è dannoso per la salute, bevi con moderazione.
+116	Torna a BLACKOUT e agli altri giochi
+117	La piramide delle serate tra amici
+118	Sei il giocatore 1, con il nome del tuo profilo. Aggiungi fino a {0} amici: l’ordine della lista è l’ordine di gioco intorno al tavolo.
+119	Piramide
+120	5 piani
+121	6 piani
+122	{0} per carta
+123	Sale
+124	Sempre 1
+125	L’Asso
+126	Alto
+127	Basso
+128	Per memorizzare
+129	{0} s
+130	Dal basso verso l’alto: {0} {1}
+131	1 {0} per carta
+132	{0}, poi
+133	in cima.
+134	Stanza dal vivo: tocca
+135	, e appari nella lista dell’host.
+136	Un codice di 4 lettere è una stanza dal vivo, e questo telefono non riesce a collegarsi. Controlla la connessione internet, o chiedi una partita senza collegamento (codice di 6 lettere).
+137	4 lettere per una stanza dal vivo, 6 lettere per una partita senza collegamento.
+138	Questo codice non funziona. Controlla le lettere.
+139	🥤 analcolica
+140	🍺 con alcol
+141	Il tuo numero · guarda la lista sul telefono dell’host
+142	· {0} · {1} giocatori · {2} piani · Asso {3} · {4} s per memorizzare
+143	Si gioca a punti: sbagli +1 punto, indovini e dai 1 punto. Vince chi ha meno punti.
+144	Si gioca con i castighi: sbagli e bevi, indovini e distribuisci.
+145	Cancellare i tuoi progressi?
+146	Il tuo livello, le statistiche, i trofei, la collezione e la classifica di questo telefono verranno cancellati. Non si può annullare.
+147	Cancella tutto
+148	Azzera
+149	Cancella i tuoi progressi su questo telefono.
+150	Avviso sull’alcol
+151	Mostrarlo di nuovo al prossimo avvio.
+152	Rivedi
+153	Deserto
+154	Massimo {0} giocatori con {1} piani: gli ultimi della lista non giocheranno.
+155	{0} piani · {1} carte
+156	Vedi le regole
+157	Questa modalità richiede almeno {0} giocatori. Tocca «Modifica» per aggiungerne.
+158	Crea · {0} giocatori
+159	Codice della partita
+160	Il tuo nome: {0}
+161	Il tuo banner appare in alto nel tuo profilo.
+162	La Piramide è un gioco da festa. La versione con alcol è riservata ai maggiorenni.
+163	Il gioco da festa: si beve e si distribuiscono castighi, tutto d’un fiato in cima. Solo per adulti, con moderazione.
+164	La Piramide a punti, per tutti: vince chi ha meno punti.
+165	La tua collezione è completa
+166	Fermarsi?
+167	Il telefono dell’host non risponde più…
+168	Tu · numero 1
+169	Numero {0}
+170	una missione segreta
+171	se sei il Veggente o no
+172	: dopo la memorizzazione, ogni telefono mostra {0}. Guardatelo ognuno per conto suo.
+173	+1 per piano
+174	Per unirsi
+175	Ognuno apre la Piramide, va su
+176	, tocca
+177	, inserisce il codice e sceglie il suo numero. Ognuno gioca i suoi 4 turni sul proprio telefono, poi la piramide si gioca sul tuo.
+178	Asso {0}
+179	♥ Rosso
+180	cuori o quadri
+181	♠ Nero
+182	picche o fiori
+183	più alta di {0}
+184	più bassa di {0}
+185	tra {0} e {1}
+186	fuori da {0} – {1}
+188	Memorizza le carte
+189	Tocca a {0}
+190	{0} Giusto: distribuisci 1 {1}. Sbagliato: {2} 1 {3}.
+191	Ben visto!
+192	Sbagliato!
+193	Distribuisci 1 {0}.
+194	{0} 1 {1}.
+195	Dai 1 {0} a
+196	A nessuno, si continua
+197	Turno {0}/4
+198	Giocate nell’ordine del tavolo: tutti fanno il turno 1, poi il 2, e così via.
+199	La mia missione segreta
+200	Il mio ruolo segreto
+201	Sono pronto
+202	Disponi la piramide
+203	Memorizzazione
+204	coperte
+205	Memorizzate le vostre
+206	Memorizza le tue
+207	4 carte
+208	Ti resta un segreto da scoprire prima della piramide.
+209	Aspetta che tutti abbiano girato le carte e lascia il telefono al centro del tavolo.
+210	Le hai memorizzate in ordine? Andiamo alla piramide.
+211	In ordine: se ti dicono «Bugiardo!», dovrai mostrare la carta giusta.
+212	Memorizzato
+213	Memorizzato
+214	+15 s
+215	La tua missione segreta
+216	Conta solo la piramide. Riuscita: distribuisci {0} {1}. Fallita: {2} {3} {4}.
+217	Piano {0}
+218	Il tuo ruolo segreto
+219	Sei il Veggente
+220	Queste 3 carte usciranno nella piramide. Indica qualcuno su
+221	almeno {0}
+222	di esse, per davvero o bluffando, senza farti beccare.
+223	Se il tavolo ti smaschera, {0} per te. Altrimenti, scegli chi {1}.
+224	il telefono dell’host
+225	Non sei il Veggente
+226	Qualcuno al tavolo conosce 3 carte della piramide. Quando ne esce una, {0} lo segnala: guarda chi indica in quel momento.
+227	Fai finta di leggere qualche secondo, per non aiutare il tavolo.
+228	il tuo ruolo
+229	il mio ruolo
+230	Segreto
+231	È
+232	memorizzato
+233	Solo
+234	per te
+235	Aspetta che tutti abbiano visto il loro segreto e lascia il telefono al centro del tavolo. Non potrai rivederlo.
+236	Potrai rivederlo sul tuo telefono durante la piramide.
+237	Copri lo schermo agli altri e tocca il pulsante per vedere {0}.
+238	Nascondi
+239	Rivedi {0}
+240	Vedi {0}
+241	La piramide si gioca
+242	sul telefono dell’host
+243	Posa il telefono: la piramide si gira su quello dell’host, al centro del tavolo.
+244	Se ti dicono «Bugiardo!»
+245	Mostra la tua carta sul telefono dell’host
+246	Sul suo telefono, tocca la posizione della tua carta: 1ª, 2ª, 3ª o 4ª. La cima vale {0}.
+247	Risposte giuste
+248	nei turni
+249	Distribuiti
+250	Fine della partita
+252	Piano {0} · {1}
+253	+ {0} sorsi
+254	Punteggio
+255	La piramide è
+256	pronta
+257	Si gira dalla base alla cima, da sinistra a destra. Chi ha lo stesso valore, o bluffa, {0}.
+258	Gira la 1ª carta
+259	Chi è
+260	il Veggente?
+261	Resta solo la cima. Discutete, votate ad alta voce e toccate il giocatore scelto. Pareggio: si rivota.
+262	Veggente smascherato!
+263	Sbagliato, era {0}!
+264	✓ giocata
+265	✕ non giocata
+266	{0} ha giocato {1} delle sue 3 carte senza farsi beccare, e sceglie chi {2} {3}.
+267	Ma {0} ha giocato solo {1} carta{2} su 3, ne servivano {3}: {4} {5} {6}.
+268	Gira la cima
+269	La cima
+270	{0} per finire
+271	Il voto ha già deciso: {0} {1} {2}.
+272	Vedi il riepilogo
+273	Ultima carta · la cima
+274	Carta {0}/{1} · piano {2}
+275	Il Veggente conosceva questa carta. Guardate chi indica…
+276	Chi ce l’ha, o bluffa, {0}. Il seme non conta.
+277	Le missioni
+278	Vota
+279	Carta successiva
+280	Chi dice di avere
+281	{0}VS{1}
+282	, {0} dice di avere {1}.
+283	{0} {1}, o dici che è un bluff?
+284	{0}
+285	Bugiardo!
+286	carta {0}
+287	Nessun bluff!
+288	Bluff smascherato!
+289	, mostra {0}
+290	Quale delle tue carte è? Tocca la sua posizione.
+291	La piramide
+292	Carta {0}/{1}
+293	Missione di {0}
+294	Missione {0}/{1}
+295	Bluff smascherato lungo il percorso
+296	Missione compiuta!
+297	Missione fallita
+298	{0} distribuisce {1} {2}: tocca un giocatore per dargliene 1. Ne restano {3}.
+299	È tutto distribuito.
+300	Ridistribuisci
+301	La missione di {0}
+302	· +{0} XP
+303	Le tue carte
+304	I {0} della piramide si contano sul telefono dell’host{1}.
+305	I {0} dei 4 turni dei tuoi amici si contano sui loro telefoni.
+306	Più punti
+307	{0} distribuito
+308	{0} distribuiti
+309	Tutto d’un fiato in cima
+310	Tutto d’un fiato
+311	Riuscita
+312	Fallita
+313	Niente da fare questa volta.
+314	Ben giocato, è {0} che {1}.
+315	Il Veggente:
+316	Torna alla stanza
+317	L’host può avviare un’altra partita
+318	Esci dalla stanza
+319	Nuova partita online
+320	Piramide di {0} carte, {1} giocatori{2}{3}.{4}
+321	Classifica (meno {0} prima)
+322	I turni
+323	Con {0} medaglie dei trofei
+324	Livelli 10, 20, 30…
+325	Salendo di livello
+326	Ogni livello guadagnato ti regala un oggetto. Anche le 3 sfide del giorno, e i trofei Platino.
+327	Castighi bevuti (tutto d’un fiato in cima = 3), tutte le partite su questo telefono
+328	Castighi distribuiti su questo telefono
+329	Punti ricevuti nella versione analcolica
+330	Finisci una partita per apparire in classifica.
+331	{0} partit{1}{2}
+332	📱 Questo telefono
+333	Le regole del gioco
+334	Ognuno sul suo telefono
+335	I 4 turni
+336	della tua 1ª carta?
+337	: tra le tue prime due carte, o fuori?
+338	: picche, cuori, quadri o fiori?
+339	Giusto: distribuisci 1 {0}. Sbagliato: {1} 1 {2}. Un pareggio, o una carta proprio su un limite, conta come sbagliato.
+340	il suo valore
+341	14 o 1
+342	Asso, a scelta
+343	La memorizzazione
+344	Hai da 20 a 45 secondi per memorizzare le tue 4 carte
+345	in ordine
+346	. Poi vengono girate coperte.
+347	5 piani (15 carte) o 6 piani (21 carte), girati dalla base alla cima. Quando esce una carta, chi ha lo stesso valore, o bluffa, {0}. Il seme non conta.
+348	Piano 1
+349	Piano 2
+350	Piano 3 e oltre
+351	La persona indicata {0} senza discutere.
+352	Nessun bluff
+353	Mostri la carta giusta, nella posizione giusta: è lei che {0}.
+354	Bluff smascherato
+355	Non hai la carta, o sbagli posizione: sei tu che {0}.
+356	Indovinare le tue 4 carte, memorizzarle in ordine, poi {0} quando si gira la piramide, dicendo la verità o bluffando.
+357	La stanza dal vivo
+358	In
+359	, l’host sceglie una modalità: la stanza si apre con un codice di
+360	4 lettere
+361	Gli altri toccano
+362	e inseriscono il codice. Appaiono da soli nella lista.
+363	L’host imposta la partita e la avvia quando ci sono tutti.
+364	Nei turni, tutti scommettono insieme. Si va avanti quando tutti hanno finito.
+365	Nella piramide, l’host gira le carte. Tocca
+366	per indicare qualcuno: risponde dal suo telefono.
+367	Serve una connessione internet. L’host tiene il gioco aperto per tutta la partita.
+368	Per giocare senza account. L’host disattiva
+369	, inserisce i nomi e dà un codice di
+370	6 lettere
+371	. Ognuno gioca i suoi 4 turni sul proprio telefono, poi la piramide si gioca su quello dell’host, al centro del tavolo.
+372	Modalità Missioni segrete
+373	Da 3 giocatori. Dopo la memorizzazione, ogni telefono dà una missione nascosta, per esempio «Fai passare 2 bluff». Si gioca durante la piramide, e il gioco controlla tutto alla fine.
+374	Missione compiuta
+375	Distribuisci {0} {1}
+376	{0} {1} {2}
+377	Modalità Il Veggente
+378	Da 4 giocatori. Un giocatore scelto in segreto vede 3 carte della piramide in anticipo. Quando ne esce una, il gioco lo segnala: il Veggente deve indicare qualcuno su almeno {0} delle 3. Anche gli altri possono indicare per confondere. Prima della cima, il tavolo vota. In una stanza dal vivo, il voto è segreto e un pareggio salva il Veggente.
+379	Veggente smascherato
+380	Il Veggente {0} {1}
+381	Non smascherato
+382	Il Veggente sceglie chi {0} {1}
+383	Meno di {0} carte giocate
+384	Il conteggio, senza collegamento
+385	I {0} dei 4 turni si contano sul telefono di ognuno, quelli della piramide su quello dell’host.
+386	In una stanza dal vivo, i telefoni sono collegati: ognuno scommette, indica, risponde e vota sul proprio schermo.
+387	+{0} XP{1}
+388	+150 XP + oggetto
+389	per il livello {0} · 🎁 un oggetto da collezione
+390	Bluff smascherati
+391	Bugiardi beccati
+392	Punti ricevuti
+393	Sorsi tutto d’un fiato
+394	+{0} XP per turno · +{1} per risposta giusta · +{2} per carta dimostrata · +{3} per bluff passato · +{4} per partita
+395	risposte giuste
+396	bluff passati
+397	Il tuo accesso non permette di unirsi a una stanza qui.
+398	Questo telefono non riesce a collegarsi alla stanza. Controlla la connessione internet e riprova.
+399	Il tuo accesso alla pagina è cambiato.
+401	{0} è entrato nella stanza
+402	{0} {1} {2} senza discutere.
+403	{0} {1} {2}: non era un bluff.
+404	{0} {1} {2}: bluff smascherato.
+405	Nessuna stanza trovata con il codice {0}. Controlla il codice, e che l’host abbia il gioco aperto.
+406	TUTTO D’UN FIATO
+407	{0} ti ha scelto!
+408	{0} ti ha dato {1}
+409	Salute!
+410	{0} e altri {1}
+411	In attesa di {0}
+412	Continua senza aspettare
+413	piena
+414	in corso
+415	Creazione della stanza…
+416	Ci sono già {0} giocatori. Entrerai se si libera un posto.
+417	Entrerai nella stanza appena questa partita sarà finita. Tieni il gioco aperto.
+418	Cerchiamo la stanza {0}. Tieni il gioco aperto.
+419	Ancora un attimo.
+420	Tu ·
+421	{0}liv. {1}
+422	Da {0} giocatori
+423	{0} piani
+424	In attesa · {0}/{1}
+425	Massimo {0} giocatori
+426	Fai la tua
+427	scommessa
+428	Nessuno
+429	L’host è andato avanti senza aspettare.
+430	Hai dato 1 {0} a {1}.
+431	Questa volta non hai dato nulla.
+432	Hai ricevuto 1 {0}.
+433	Il turno successivo inizia quando tutti hanno finito.
+434	Poi ognuno memorizza le sue 4 carte.
+435	registrato
+436	Sei
+437	pronto
+438	La piramide si dispone quando tutti hanno finito. Ripeti le tue 4 carte nella testa.
+439	Si gira dalla base alla cima. Se hai lo stesso valore, o bluffi, indichi qualcuno dal tuo telefono.
+440	{0} gira la 1ª carta
+441	Discutete, poi votate in segreto sul vostro telefono. In caso di pareggio, il Veggente non è smascherato.
+442	Hai votato per {0}.
+443	Conta i voti ora
+444	Voti: {0}
+445	{0} sceglie
+446	Scegli al posto suo
+447	Stiamo per girare la cima
+448	{0} mostra il riepilogo
+449	Dichiari di avere
+450	Per davvero o bluffando. Chi {0} {1}?
+451	ti indica
+452	{0} dice di avere {1}. {2} {3}, o dici che è un bluff?
+453	Indichi
+454	indica {0}
+455	Dichiari di avere {0}.
+456	{0} dice di avere {1}.
+457	{0} Risposta tra un attimo.
+458	{0} risponde
+459	Annulla questo attacco
+460	Mostra
+461	: «Bugiardo!»
+462	Non ti credono. Quale delle tue carte è? Tocca la sua posizione.
+463	{0} deve mostrare {1}.
+464	Si continua tra un attimo
+465	{0} cerca la sua carta
+466	La tua missione
+467	Distribuisci {0} {1}: tocca un giocatore per dargliene 1. Ne restano {2}.
+468	{0} distribuisce {1} {2}.{3}
+469	{0} {1} {2}.
+470	{0} distribuisce
+471	Arriva il seguito
+472	Passa al seguito
+473	{0} equipaggiato
+474	Progressi cancellati
+475	🔥 Giorno {0}: +{1} XP
+476	e {0}
+477	🎯 Sfida riuscita: +{0} XP
+478	🎁 Le 3 sfide: {0} entra nella tua collezione!
+479	🎁 Le 3 sfide riuscite!
+481	Rosa
+482	Ciano
+483	Viola
+484	Verde
+485	Arancione
+488	Arcobaleno
+489	Leggenda
+490	Le regole vere
+491	Ognuno sceglie la lunghezza del suo vagone, da 5 a 10 carte.
+492	Un vagone di 5 carte per tutti. Perfetto per andare a raffica.
+493	ONLINE
+494	Gara
+495	Ognuno sul suo telefono. Vince il primo che finisce il suo vagone.
+496	Tutti fino alla fine
+497	prende {0} punti
+498	Ognuno finisce il suo vagone. Vince il primo, l’ultimo {0}.
+499	Il 1º ferma tutto
+500	Appena qualcuno finisce, è chiusa. Gli altri {0} le loro carte rimanenti.
+501	CARTE BONUS
+502	Il caos
+503	Come il Classico, con carte speciali: la Donna di picche maledetta, il Re di cuori e un jolly.
+504	ROSSO O NERO
+505	Scommessa extra
+506	Come il Classico, ma puoi anche scommettere sul colore della carta pescata.
+507	Da 2 a 8 telefoni
+508	Da {0} a {1} carte
+509	{0} / errore
+510	Senza biglietto
+511	Passeggero
+512	Viaggiatore
+513	Habitué del binario
+514	Controllore
+515	Deviatore
+516	Capostazione
+517	Macchinista
+518	Meccanico
+519	Maestro del vagone
+520	Re della rotaia
+521	Leggenda del Vagone
+522	Tappeto verde
+523	Prugna
+524	Velluto
+525	Oceano
+526	Nero opaco
+527	Brace
+529	Caramello
+531	Cobalto
+533	Casinò
+535	Ciliegia
+537	Ghiaccio
+539	Treno notturno
+540	Tropici
+541	Cuori
+542	Pois
+543	Mezzanotte
+544	Zebra
+545	dorso «{0}»
+546	tappeto «{0}»
+547	sfondo «{0}»
+548	colore avatar «{0}»
+549	titolo «{0}»
+550	Primo viaggio
+551	Attraversare il tuo primo vagone
+552	Attraversare 10 vagoni
+553	Abbonato
+554	Attraversare 50 vagoni
+555	Attraversare un vagone senza sbagliare
+556	Perfezionista
+557	Grande viaggiatore
+558	Attraversare un vagone di 10 carte
+559	Leggenda della rotaia
+560	Un vagone di 10 carte senza errori
+561	Occhio di lince
+562	100 risposte giuste
+563	Giocare 10 turni
+564	Deragliato
+565	Sbagliare 50 volte
+566	Primo in stazione
+567	Vincere una gara online
+568	Maledetto
+569	Pescare la carta maledetta (Donna di picche)
+570	Giocatore di jolly
+571	Usare 10 jolly
+572	Indovinare 20 colori a Rosso o nero
+573	Regalo: {0}
+574	Trofeo sbloccato
+575	{0} · +{1} XP
+576	Sfondo
+577	Avatar
+578	Titolo
+579	Fatto
+580	per il livello {0}{1}
+581	Tentativi falliti
+582	Vagoni senza errori
+583	Vagone più lungo
+584	Colori indovinati
+585	Gare vinte
+586	⚙ Impostazioni
+587	+{0} XP per risposta giusta · +{1} per vagone · +{2} senza errori · +{3} per turno · +{4} per gara vinta · +{5} per trofeo
+588	{0} trofei su {1}
+589	+{0} XP per ogni trofeo sbloccato
+590	risposte giuste
+591	vagoni
+592	In partita, sei sempre il giocatore 1 con questo nome, e sei tu a guadagnare la XP.
+593	Gioca a BLACKOUT, il blackjack delle serate tra amici
+594	Il blackjack tra amici · stesso account, stessi amici
+595	{0} pt{1}
+596	Io
+597	Analcolica: si gioca a punti
+598	Con alcol: si gioca con i castighi
+599	Tappeto «{0}»: si sblocca al livello {1}
+600	Tappeto «{0}» equipaggiato
+601	Sfondo «{0}»: si sblocca al livello {1}
+602	Sfondo «{0}» equipaggiato
+603	Colore «{0}»: si sblocca al livello {1}
+604	Foto rimossa
+605	Dorso «{0}»: si sblocca al livello {1}
+606	Dorso «{0}» equipaggiato
+607	Aggiungi almeno un giocatore
+608	Ritorno all’inizio
+609	Statistiche azzerate
+613	Colore + Re di cuori
+614	Re di cuori
+615	· Colore indovinato!
+616	· Colore indovinato: {0} da distribuire
+617	· Colore sbagliato: +{0}
+618	{0} ha attraversato il vagone!
+619	Pareggio, passa!
+620	Sbagliato. {0} {1} {2}.
+621	Statistiche
+622	{0} carte
+623	Da 5 a 10 carte
+624	Da 1 a {0} giocatori
+626	Avatar
+627	{0} / {1} oggetti · livello {2}
+628	{0}Livello {1}
+629	Un regalo a ogni livello, fino al livello {0}
+630	Nessun giocatore
+631	Aggiungi i giocatori della serata
+632	ha vinto con {0}
+633	ha bevuto di più, {0}
+634	Ultimo turno:
+635	Liv. {0} · {1}
+636	Impostazioni
+637	Il più alto o più basso delle serate tra amici
+638	{0} · su questo telefono
+639	Ancora nessuna partita
+640	Gioca un turno e le tue statistiche appariranno qui.
+641	Punti di castigo
+642	I più prudenti
+643	I più assetati
+644	Ultimi turni
+645	Vagoni attraversati
+646	Errore più grande ({0})
+647	I punti
+648	, l’Asso in fondo
+649	, A (l’Asso è la più alta)
+650	passa
+651	Con moderazione. Bevete acqua tra un vagone e l’altro.
+652	Più alta o più bassa, carta dopo carta.
+653	Attraversa il tuo vagone di carte fino alla fine indovinando. Ogni errore ti riporta all’inizio… e si paga.
+654	Scegli la lunghezza del tuo vagone:
+655	. La prima è scoperta, le altre nascoste.
+656	Dici se la carta che stai per
+657	pescare
+658	sarà
+659	più alta
+660	più bassa
+661	della carta del vagone. Viene messa sopra.
+662	Giusto: passi alla carta successiva del vagone, e viene girata.
+663	Sbagliato: {0} il numero di {1} scelto e ricominci. Le carte pescate restano sul tavolo.
+664	Il tuo turno finisce quando arrivi in fondo. Poi tocca al successivo.
+665	Ogni errore costa
+666	, in tutte le modalità, e si ricomincia. In Rosso o nero, la scommessa sul colore si paga a parte (ora:
+667	Le modalità
+668	: ognuno sceglie la lunghezza del suo vagone.
+669	Espresso
+670	: 5 carte per tutti.
+671	Online · Maratona
+672	: ognuno sul suo telefono, insieme, stesso numero di carte. Tutti vanno fino alla fine: vince il primo, l’ultimo {0}.
+673	Online · Sprint
+674	: uguale, ma appena qualcuno finisce, la gara si ferma. Gli altri {0} 1 per ogni carta che gli restava.
+675	Carte bonus
+676	: come il Classico, con la Donna di picche maledetta, il Re di cuori e un jolly per vagone (dettagli qui sotto).
+677	: come il Classico, e su ogni carta puoi scommettere sul colore della carta pescata (♥♦ rosso, ♠♣ nero). Colore indovinato: {0} {1} a chi vuoi. Colore sbagliato: {2} altrettante (da 1 a 5). La scommessa è libera, puoi giocare senza.
+678	Le carte bonus
+679	Solo in modalità
+680	: se qualcuno pesca la
+681	Donna di picche
+682	, tutti {0} {1}.
+683	: chi lo pesca {0} {1} a chi vuole.
+684	: uno per vagone. Annulla un errore: niente {0}, e resti sulla tua carta invece di ricominciare.
+685	Le carte
+686	Ordine: 2, 3 … 10, J, Q, K{0}. Carta uguale:
+687	. Puoi cambiarlo nelle impostazioni.
+688	La scommessa sul colore (Rosso o nero) vale…
+689	Versione
+690	🍺 Alcol
+691	Telefono
+692	Vibrazione
+693	Sì
+694	No
+695	Per averla come app: nel browser, Condividi poi «Aggiungi alla schermata Home». Poi funziona senza connessione.
+696	Azzera le statistiche {0}
+697	LE VAGON · della stessa famiglia di BLACKOUT
+698	Tutti {0} {1}
+699	{0} {1} a chi vuoi
+700	Uno per vagone: annulla un errore
+701	In più: scommetti sul colore
+702	Prima di ogni carta, se vuoi. Colore indovinato: {0}. Sbagliato: {1}.
+703	Più alta o più bassa?
+704	della carta girata
+705	Sbagliato: {0}
+706	e ritorno all’inizio
+707	Peschi lo stesso valore?
+708	È un errore
+709	{0} e ricominci
+710	Passa
+711	Continui con la carta successiva
+712	L’Asso vale…
+713	La più alta
+714	Sopra il Re
+715	La più bassa
+716	Sotto il 2
+717	La scommessa sul colore vale…
+718	Colore indovinato: {0}
+719	· Sbagliato: {0}
+720	Rimuovi questo giocatore
+721	Nell’ordine in cui giocherete. Sei sempre il giocatore 1.
+722	Sei tu · livello {0}
+723	Sali sul vagone
+724	Esci dalla partita
+725	La partita in corso verrà fermata. Le statistiche già guadagnate restano.
+726	Continua a giocare
+727	Azzeramento
+728	Tutte le statistiche {0} di questo telefono verranno cancellate.
+729	LE VAGON è un gioco da festa. La versione con alcol è riservata ai maggiorenni.
+730	☁️ Progressi recuperati dal tuo account
+731	Stai per uscire. I tuoi progressi restano salvati nel tuo account: li ritroverai quando accederai di nuovo. Questo telefono ripartirà con un profilo nuovo.
+732	Il tuo profilo, il tuo livello e la tua collezione attuali verranno collegati a questo account.
+733	Recuperi i progressi del tuo account. Se questo telefono è più avanti, si tengono i suoi.
+734	Hai un account BLACKOUT? Funziona anche qui.
+735	Per ora i tuoi progressi sono legati a questo telefono. Crea un account con la tua e-mail per ritrovarli su qualsiasi telefono.
+736	Ho già un account
+737	Esiste già un account con questa e-mail (forse il tuo account BLACKOUT): scegli «Ho già un account».
+738	Il server chiede di confermare la tua e-mail: apri il link ricevuto, poi scegli «Ho già un account».
+739	Connesso! Bentornato {0}: livello {1} recuperato.
+740	Connesso! I progressi di questo telefono sono ora nel tuo account.
+742	In una stanza di LE VAGON
+743	Su LE VAGON
+744	Gioca a LE VAGON
+747	🚂 Invito a LE VAGON
+748	🚂 Invito · stanza {0}
+749	🎲 Invito a BLACKOUT · stanza {0}
+751	A pari merito con il podio
+752	Ti mancano {0} {1} per il podio
+753	Il tuo punteggio è in invio al server…
+754	senza prendere un castigo
+755	senza bere un castigo
+756	Vagone di {0} carte
+757	Dimensione del vagone
+758	Più vagoni attraversati {0}
+759	tocca a te
+760	La classifica arriva presto
+761	Non è ancora attivata sul server. I tuoi vagoni vengono già contati: appariranno appena sarà aperta.
+762	Controlla la tua connessione internet.
+763	Attraversa un vagone di {0} carte {1} per arrivare 1º
+764	{0}!
+765	Appari in classifica
+766	Crea il tuo account perché i tuoi vagoni contino.
+767	Crea
+768	I tuoi amici, i tuoi messaggi e la classifica
+769	Per aggiungere amici e chattare, ti serve un account con la tua e-mail. Hai un account BLACKOUT? Accedi con quello: ritroverai i tuoi amici.
+770	vuole aggiungerti
+771	Condividi il tuo codice o inserisci quello di un amico.
+772	🚂 Invita
+773	inviati
+774	distribuiti
+775	Su BLACKOUT
+776	Voi due
+777	🚂 Invito al Vagone
+778	{0} nella stanza {1}
+779	Apri BLACKOUT · stanza {0}
+780	🎲 Invito a BLACKOUT
+781	{0} in una stanza di BLACKOUT
+782	🚂 Invita nella mia stanza
+783	Aggiungimi su LE VAGON 🚂 Il mio codice amico: {0} https://lecureurl-max.github.io/blackout/vagon/
+784	Segnalato da LE VAGON
+785	Invitato ✓
+786	Con o senza alcol
+787	Come giochiamo stasera?
+788	Potrai cambiarlo in qualsiasi momento.
+789	Ogni errore: castighi. Scegli tu quanti.
+790	Si contano punti di castigo. Vince chi ha meno punti.
+791	{0} · turno {1}
+792	Tranquillo
+793	Si scalda
+794	Da pazzi
+795	Passa il telefono
+796	Andiamo
+797	Vagone espresso
+798	Il tuo vagone
+799	Quante carte?
+800	{0} · {1} carte
+801	Distribuisci {0} carte
+802	, {0} carte impilate
+803	{0} carte impilate
+804	Carta {0} del vagone{1}
+805	Distribuzione…
+806	Vagone attraversato!
+807	Carta
+808	usato
+809	🃏 Jolly {0}
+810	Pareggio: {0}
+811	Mazzo: {0} carte
+812	: {0} da distribuire
+813	Colore indovinato{0}!
+814	Colore sbagliato: +{0}
+815	Colore indovinato
+816	A chi dai {0}
+817	A chi distribuisci {0}
+818	uguale al
+819	🃏 Usa il mio jolly · annulla questo errore
+820	Hai pescato il
+821	Dopo {0} error{1}
+822	Al primo colpo, senza errori
+823	+{0} XP per il tuo profilo
+824	Vedi la gara
+825	Giocatore successivo
+826	Totale: {0}
+827	Più alta o più bassa del {0}?
+828	Errore:
+829	Scommetti sul colore
+830	Nessuna scommessa
+831	Rosso
+832	Nero
+833	Più alta del {0}
+834	del {0}
+835	Più bassa del {0}
+836	Turno {0} finito
+837	Turno {0} · vincitore
+838	Turno {0}
+839	Nessuno ha bevuto
+840	Turno {0} · ha bevuto di più
+841	{0} error{1}
+842	Nuova partita
+843	Torna all’inizio
+844	Donna di picche! Tutti {0} {1}.
+845	{0} {1} a chi vuoi.
+846	{0} a {1} intorno a te.
+847	Jolly!
+848	Errore annullato: niente castighi, resti su questa carta.
+852	Impossibile caricare la modalità online
+853	Nessuna connessione. Controlla internet.
+854	Impossibile connettersi. Riprova tra poco.
+855	La gara è già iniziata. Aspetta la prossima.
+856	La partita è piena (8 giocatori).
+857	{0} è entrato nella partita
+858	{0} ha lasciato la partita
+859	Il codice ha 4 lettere
+860	Nessuna risposta. Controlla il codice e la connessione.
+861	Impossibile unirsi
+862	Partita finita: l’host se n’è andato
+863	Nessuna partita con il codice {0}
+864	Servono almeno 2 giocatori
+865	Unisciti alla mia gara su LE VAGON con il codice {0}
+866	Link copiato
+867	Sprint
+868	I tuoi amici aprono LE VAGON, scelgono
+869	e inseriscono questo codice.
+870	Sei nella partita. L’host sta per avviare la gara.
+871	Condividi il codice
+872	In attesa di almeno un altro giocatore…
+873	· impostato dall’host
+874	In attesa dei giocatori
+875	Avvia la gara
+876	Giocatori · {0}/{1}
+877	Gara{0}
+878	Carte nel vagone
+879	Vince il primo che arriva in fondo
+880	· ogni errore =
+881	+ ritorno all’inizio.
+882	appena qualcuno finisce, è chiusa. Gli altri {0} 1 per carta rimanente.
+883	tutti vanno fino alla fine, l’ultimo {0}.
+884	Tutti insieme
+885	Vagone di {0} carte · vince il primo che arriva in fondo
+886	Sbagliato! +{0}
+887	tu
+888	carta {0} di {1}
+889	I vagoni dal vivo
+890	Gara finita
+891	Hai vinto!
+892	Gara finita · vincitore
+893	Hai finito {0}
+894	Gara in corso
+895	In attesa
+896	degli altri
+897	+{0} (carte rimanenti)
+898	+{0} punti (ultimo)
+899	Tutto d’un fiato 🍺 (ultimo)
+900	è uscito
+901	{0}/{1} carte
+902	Rivincita
+903	L’host può lanciare una rivincita…
+904	Esci dalla gara
+905	Sprint · il 1º ferma tutto
+906	Appena qualcuno finisce il suo vagone
+907	, la gara si ferma per tutti.
+908	Gli altri {0}
+909	che gli restava.
+910	Es.: ti restavano 3 carte →
+911	+3 {0}
+912	Maratona · tutti fino alla fine
+913	Tutti finiscono il loro vagone
+914	, anche dopo il primo.
+915	Si fa una classifica: 1º, 2º, 3º…
+916	prende
+917	+{0} punti
+918	beve un
+919	sorso tutto d’un fiato
+920	L’ultimo {0}.
+921	L’ultimo arrivato:
+922	tutto d’un fiato 🍺
+923	Fine della gara
+924	Qui la connessione potrebbe essere bloccata. Per giocare online, aprite tutti il gioco su
+926	Inserisci il suo codice di 4 lettere
+927	Un amico ha creato una stanza?
+928	Oppure crea la tua stanza: scegli la modalità
+929	Ognuno gioca sul suo telefono · fino a {0} giocatori per stanza · il tuo nome: {1}
+930	Il 1º che finisce ferma tutto
+931	La gara si ferma per tutti appena un vagone è attraversato.
+932	Gli altri {0} le loro carte rimanenti
+933	1 {0} per carta. Es.: ti restavano 3 carte → +3 {1}.
+934	Tutti vanno fino alla fine
+935	Anche dopo il primo: si fa una classifica 1º, 2º, 3º…
+936	L’ultimo {0}
+937	Vince la gara il primo che arriva.
+938	Un codice
+939	i tuoi amici entrano nella tua stanza
+940	Tutti insieme
+941	ognuno sul suo telefono
+942	La fine della gara
+943	Quante carte nel vagone?
+944	Lo stesso vagone per tutti · {0}
+945	Tu + i tuoi amici
+946	Da 2 a {0} telefoni · giochi come {1}
+947	Inserisci il codice di 4 lettere che ti ha dato l’host.
+948	Giocherai con il nome
+949	Unisciti alla partita
+950	🎁 Tutto sbloccato: livello {0}!
+951	bevi
+952	beve
+953	prendi
+954	un sorso tutto d’un fiato
+955	5 punti
+956	far bere gli altri
+957	dare punti agli altri
+958	hai perso
+959	beve tutto d’un fiato
+960	Ordine: 2, 3 … 10, J, Q, K, A (l’Asso è la più alta). Carta uguale:
+961	Ordine: 2, 3 … 10, J, Q, K, l’Asso in fondo. Carta uguale:
+962	L’altro gioco della serata
