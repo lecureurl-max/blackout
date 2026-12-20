@@ -1,0 +1,939 @@
+0	Červená, alebo čierna
+1	Červená, alebo čierna?
+2	Vyššia, alebo nižšia
+3	Vyššia, alebo nižšia ako tvoja 1. karta?
+4	Vnútri, alebo vonku
+5	Medzi tvojimi prvými dvoma kartami, alebo mimo?
+6	Farba
+7	Aká farba?
+8	VEĽKÁ PYRAMÍDA
+9	Základné pravidlá, ale nikto nevidí tvoje karty.
+10	Bežné pravidlá, každý má karty vo svojom telefóne.
+11	Tajné misie
+12	Každý dostane skrytý cieľ, ktorý má splniť počas pyramídy.
+13	Každý telefón dá skrytú misiu na pyramídu. Hra všetko skontroluje na konci.
+14	Veštec
+15	Jeden z vás pozná vopred 3 karty. Odhaľte ho!
+16	Jeden hráč pozná vopred 3 karty pyramídy. Stôl hlasuje, aby ho odhalil pred vrcholom.
+17	Dávať body
+18	dáva niekomu body
+19	komu dáva body?
+20	Nechať piť
+21	nechá niekoho piť
+22	koho nechá piť?
+23	Turista
+24	Nosič kameňov
+25	Pisár
+26	Architekt
+27	Veľkňaz
+28	Vezír
+29	Faraón
+30	Legenda Pyramídy
+31	Dohrané hry
+32	Jasnovidec
+33	Správne odpovede v kolách
+34	Bez chyby
+35	Hry so 4 zo 4
+36	Poctivec
+37	Dokázané karty
+38	Blafér
+39	Blafy, ktoré nikto nespochybnil
+40	Detektor lži
+41	Odhalení klamári
+42	Na ex!
+43	Na ex na vrchole
+44	Zberateľské predmety
+45	Úroveň profilu
+46	Veľká pyramída
+47	Dohrať hru so 6 poschodiami
+48	Kráľ vrcholu
+49	Prejsť s blafom na karte vrcholu
+50	Zahrať hru s 9 hráčmi
+51	Farba
+52	Mať 4 karty rovnakej farby
+53	Dosiahnutá úroveň {0}
+54	{0} · +{1} XP{2}
+55	{0} · +150 XP{1}
+56	Dohraj hru
+57	Dohraj 2 hry
+58	Odpovedz správne 4×
+59	Odpovedz správne 8×
+60	Rozdaj 5 mínusov
+61	Prejdi s blafom
+62	Odhaľ klamára
+63	Dokáž, že máš kartu
+64	Daj 4 zo 4 v kolách
+65	Predmet
+66	Predmet vyzdvihnutý ✓
+67	Zberateľský predmet ako darček, keď vyzdvihneš všetky 3
+68	{0}
+69	{0}.
+70	Prejdi s 2 blafmi
+71	Tvrď, že máš kartu, hoci ju nemáš, a nech ti to nikto nevyvráti.
+72	Nechaj piť 3 rôznych hráčov
+73	Daj body 3 rôznym hráčom
+74	Pravda alebo blaf, je to jedno, hlavne nech ťa neodhalia.
+75	Odhaľ 1 klamára
+76	Odpovedz «Klameš!» niekomu, kto naozaj blafuje.
+77	Dokáž 1 kartu
+78	Niekto ti povie «Klameš!», a ty ukážeš správnu kartu.
+79	Nechaj toho istého človeka piť 3×
+80	Daj tomu istému človeku body 3×
+81	Vyber si cieľ, ale buď nenápadný.
+82	Nechaj piť na 3 rôznych poschodiach
+83	Daj body na 3 rôznych poschodiach
+84	Raz za poschodie stačí.
+85	Ukáž na niekoho 3× a nenechaj sa odhaliť
+86	Jediný odhalený blaf a misia je stratená.
+87	Povedz «Klameš!» 2×
+88	Či máš pravdu, alebo nie.
+89	Nechaj piť na 2 kartách po sebe
+90	Daj body na 2 kartách po sebe
+91	Dve po sebe idúce karty v pyramíde.
+92	Nechaj piť 4×
+93	Daj body 4×
+94	Komu chceš, na kartách, aké chceš.
+95	Remíza, prehrávaš.
+96	Presne na hranici, prehrávaš.
+97	Tvoja hra môže byť stále otvorená
+98	Pokračovať
+99	Bez pripojenia
+100	Živá miestnosť
+101	Bez účtu. Pyramída sa hrá na tvojom telefóne.
+103	Od {0} do {1} hráčov
+104	Až {0} hráčov v miestnosti · tvoja prezývka: {1}
+105	Hra s kódom, bez účtu · až {0} hráčov
+106	Pripojiť sa k hre
+107	Kamarát založil hru?
+108	Zadaj jeho kód
+109	Alebo založ vlastnú hru: vyber režim
+110	5 poschodí, 15 kariet. Uhádni karty, zapamätaj si ich, potom blafuj.
+111	Dlhšia
+112	6 poschodí, 21 kariet. Viac kariet, viac blafov, {0} na vrchole.
+113	Od 2 do 7 hráčov
+114	Nealkoholická verzia: hrá sa o body.
+115	Nadmerné pitie alkoholu škodí zdraviu, pi s mierou.
+116	Späť do BLACKOUT a k ďalším hrám
+117	Pyramída na večery s priateľmi
+118	Si hráč 1, s prezývkou z profilu. Pridaj až {0} kamarátov: poradie v zozname je poradie hry okolo stola.
+119	Pyramída
+120	5 poschodí
+121	6 poschodí
+122	{0} za kartu
+123	Stúpa
+124	Vždy 1
+125	Eso
+126	Vysoko
+127	Nízko
+128	Na zapamätanie
+129	{0} s
+130	Zdola nahor: {0} {1}
+131	1 {0} za kartu
+132	{0}, potom
+133	na vrchole.
+134	Živá miestnosť: ťukni na
+135	, a objavíš sa v zozname hostiteľa.
+137	4 písmená pre živú miestnosť, 6 písmen pre hru bez pripojenia.
+138	Tento kód nefunguje. Skontroluj písmená.
+139	🥤 bez alkoholu
+140	🍺 s alkoholom
+141	Tvoje číslo · pozri zoznam na telefóne hostiteľa
+142	· {0} · {1} hráčov · {2} poschodí · Eso {3} · {4} s na zapamätanie
+143	Hrá sa o body: chyba je +1 bod, trafíš a dáš 1 bod. Vyhráva ten, kto má najmenej bodov.
+144	Hrá sa o mínusy: chyba a piješ, trafíš a rozdávaš.
+145	Vymazať tvoj postup?
+146	Tvoja úroveň, štatistiky, úspechy, zbierka a rebríček na tomto telefóne budú vymazané. Nedá sa to vrátiť.
+147	Vymazať všetko
+148	Obnoviť
+149	Vymaže tvoj postup na tomto telefóne.
+150	Upozornenie na alkohol
+151	Zobraziť znova pri ďalšom spustení.
+152	Zobraziť znova
+153	Púšť
+154	Maximálne {0} hráčov pri {1} poschodiach: poslední zo zoznamu nebudú hrať.
+155	{0} poschodí · {1} kariet
+156	Zobraziť pravidlá
+157	Tento režim potrebuje aspoň {0} hráčov. Ťukni na «Upraviť» a pridaj ich.
+158	Založiť · {0} hráčov
+159	Kód hry
+160	Tvoja prezývka: {0}
+161	Tvoj banner je hore v profile.
+162	Pyramída je párty hra. Verzia s alkoholom je len pre dospelých.
+163	Párty hra: pije sa a rozdávajú sa mínusy, na ex na vrchole. Len pre dospelých, s mierou.
+164	Pyramída o body, pre všetkých: vyhráva ten, kto má najmenej bodov.
+165	Tvoja zbierka je kompletná
+166	Skončiť?
+167	Telefón hostiteľa už neodpovedá…
+168	Ty · číslo 1
+169	Číslo {0}
+170	tajnú misiu
+171	či si Veštec, alebo nie
+172	: po zapamätaní každý telefón ukáže {0}. Každý sa pozerá sám.
+173	+1 za poschodie
+174	Ako sa pripojiť
+175	Každý otvorí Pyramídu, ide do
+176	, ťukne na
+177	, zadá kód a vyberie si číslo. Každý hrá svoje 4 kolá na svojom telefóne, potom sa pyramída hrá na tvojom.
+178	Eso {0}
+179	♥ Červená
+180	srdcia alebo káry
+181	♠ Čierna
+182	piky alebo kríže
+183	vyššia ako {0}
+184	nižšia ako {0}
+185	medzi {0} a {1}
+186	mimo {0} – {1}
+188	Zapamätaj si karty
+189	Na rade: {0}
+190	{0} Správne: rozdávaš 1 {1}. Zle: {2} 1 {3}.
+191	Dobre!
+192	Vedľa!
+193	Rozdávaš 1 {0}.
+194	{0} 1 {1}.
+195	Daj 1 {0} hráčovi
+196	Nikomu, hráme ďalej
+197	Kolo {0}/4
+198	Hrajte v poradí pri stole: všetci hrajú kolo 1, potom 2 a tak ďalej.
+199	Moja tajná misia
+200	Moja tajná rola
+201	Som pripravený
+202	Postaviť pyramídu
+203	Zapamätanie
+204	lícom nadol
+205	Zapamätajte si svoje
+206	Zapamätaj si svoje
+207	4 karty
+208	Ešte ti zostáva odhaliť tajomstvo pred pyramídou.
+209	Počkaj, kým všetci otočia karty, a polož telefón doprostred stola.
+210	Máš ich zapamätané po poradí? Ideme na pyramídu.
+211	Po poradí: keď ti niekto povie «Klameš!», musíš ukázať správnu kartu.
+212	Zapamätané
+213	Zapamätané
+214	+15 s
+215	Tvoja tajná misia
+216	Počíta sa len pyramída. Splnená: rozdávaš {0} {1}. Nesplnená: {2} {3} {4}.
+217	Poschodie {0}
+218	Tvoja tajná rola
+219	Si Veštec
+220	Tieto 3 karty padnú v pyramíde. Ukáž na niekoho aspoň pri
+221	{0}
+222	z nich, naozaj alebo blafom, a nenechaj sa chytiť.
+223	Ak ťa stôl odhalí, {0} pre teba. Inak vyberáš, kto {1}.
+224	telefón hostiteľa
+225	Nie si Veštec
+226	Niekto pri stole pozná 3 karty pyramídy. Keď jedna padne, {0} to oznámi: sleduj, kto práve na niekoho ukazuje.
+227	Pár sekúnd predstieraj, že čítaš, aby si stolu nepomohol.
+228	tvoju rolu
+229	moju rolu
+230	Tajné
+231	Je to
+232	zapamätané
+233	Len
+234	pre teba
+235	Počkaj, kým všetci uvidia svoje tajomstvo, a polož telefón doprostred stola. Znova ho už neuvidíš.
+236	Počas pyramídy si ho môžeš znova zobraziť na telefóne.
+237	Zakry obrazovku pred ostatnými a ťukni na tlačidlo, aby si videl {0}.
+238	Skryť
+239	Znova zobraziť {0}
+240	Zobraziť {0}
+241	Pyramída sa hrá
+242	na telefóne hostiteľa
+243	Polož telefón: pyramída sa otáča na telefóne hostiteľa, uprostred stola.
+244	Keď ti niekto povie «Klameš!»
+245	Ukáž svoju kartu na telefóne hostiteľa
+246	Na jeho telefóne ťukni na pozíciu svojej karty: 1., 2., 3. alebo 4. Vrchol má hodnotu {0}.
+247	Trafené
+248	v kolách
+249	Rozdané
+250	Koniec hry
+252	Poschodie {0} · {1}
+253	+ {0} dúškov
+254	Skóre
+255	Pyramída je
+256	postavená
+257	Otáča sa od základne k vrcholu, zľava doprava. Kto má rovnakú hodnotu, alebo blafuje, {0}.
+258	Otočiť 1. kartu
+259	Kto je
+260	Veštec?
+261	Zostáva už len vrchol. Diskutujte, hlasujte nahlas a ťuknite na vybraného hráča. Remíza: hlasuje sa znova.
+262	Veštec odhalený!
+263	Vedľa, bol to {0}!
+264	✓ zahraná
+265	✕ nezahraná
+266	{0} zahral {1} zo svojich 3 kariet a nenechal sa chytiť, a vyberá, kto {2} {3}.
+267	Ale {0} zahral len {1} {1|one:kartu|few:karty|other:kariet} z 3, bolo treba {3}: {4} {5} {6}.
+268	Otočiť vrchol
+269	Vrchol
+270	{0} na záver
+271	Hlasovanie už rozhodlo: {0} {1} {2}.
+272	Zobraziť zhrnutie
+273	Posledná karta · vrchol
+274	Karta {0}/{1} · poschodie {2}
+275	Veštec túto kartu poznal. Sledujte, kto ukazuje…
+276	Kto ju má, alebo blafuje, {0}. Farba sa neráta.
+277	Misie
+278	Hlasovať
+279	Ďalšia karta
+280	Kto tvrdí, že má
+281	{0}VS{1}
+282	, {0} tvrdí, že má {1}.
+283	{0} {1}, alebo hovoríš, že je to blaf?
+284	{0}
+285	Klameš!
+286	karta {0}
+287	Žiadny blaf!
+288	Blaf odhalený!
+289	, ukáž {0}
+290	Ktorá z tvojich kariet to je? Ťukni na jej pozíciu.
+291	Pyramída
+292	Karta {0}/{1}
+293	Misia: {0}
+294	Misia {0}/{1}
+295	Blaf odhalený cestou
+296	Misia splnená!
+297	Misia nesplnená
+298	{0} rozdáva {1} {2}: ťukni na hráča a daj mu 1. Zostáva {3}.
+299	Všetko je rozdané.
+300	Rozdať znova
+301	Misia: {0}
+302	· +{0} XP
+303	Tvoje karty
+304	{0} z pyramídy sa rátajú na telefóne hostiteľa{1}.
+305	{0} zo 4 kôl tvojich kamarátov sa rátajú na ich telefónoch.
+306	Najviac bodov
+307	{0} rozdaný
+308	{0} rozdané
+309	Na ex na vrchole
+310	Na ex
+311	Splnená
+312	Nesplnená
+313	Tentoraz to nevyšlo.
+314	Dobrá hra, {0} {1}.
+315	Veštec:
+316	Späť do miestnosti
+317	Hostiteľ môže začať ďalšiu hru
+318	Opustiť miestnosť
+319	Nová online hra
+320	Pyramída z {0} kariet, {1} hráčov{2}{3}.{4}
+321	Rebríček (najmenej {0} prví)
+322	Kolá
+323	S {0} medailami za úspechy
+324	Úrovne 10, 20, 30…
+325	Postupom na vyššiu úroveň
+326	Každá získaná úroveň ti dá predmet. Rovnako 3 denné výzvy a Platinové úspechy.
+327	Vypité mínusy (na ex na vrchole = 3), všetky hry na tomto telefóne
+328	Rozdané mínusy na tomto telefóne
+329	Získané body v nealkoholickej verzii
+330	Dohraj hru, aby si sa objavil v rebríčku.
+331	{0} {0|one:hra|few:hry|other:hier}{2}
+332	📱 Tento telefón
+333	Pravidlá hry
+334	Každý na svojom telefóne
+335	4 kolá
+336	ako tvoja 1. karta?
+337	: medzi tvojimi prvými dvoma kartami, alebo mimo?
+338	: piky, srdcia, káry, alebo kríže?
+339	Správne: rozdávaš 1 {0}. Zle: {1} 1 {2}. Remíza, alebo karta presne na hranici, sa ráta ako chyba.
+340	jeho hodnotu
+341	14 alebo 1
+342	Eso, podľa výberu
+343	Zapamätanie
+344	Máš 20 až 45 sekúnd na zapamätanie svojich 4 kariet
+345	po poradí
+346	. Potom sa otočia lícom nadol.
+347	5 poschodí (15 kariet) alebo 6 poschodí (21 kariet), otáčaných od základne k vrcholu. Keď padne karta, kto má rovnakú hodnotu, alebo blafuje, {0}. Farba sa neráta.
+348	Poschodie 1
+349	Poschodie 2
+350	Poschodie 3 a vyššie
+351	Označený {0} bez diskusie.
+352	Žiadny blaf
+353	Ukážeš správnu kartu na správnej pozícii: ten druhý {0}.
+354	Blaf odhalený
+355	Nemáš kartu, alebo sa pomýliš v pozícii: ty {0}.
+356	Uhádnuť svoje 4 karty, zapamätať si ich po poradí a potom {0}, keď sa otáča pyramída, či už hovoríš pravdu, alebo blafuješ.
+357	Živá miestnosť
+358	V
+359	hostiteľ vyberie režim: miestnosť sa otvorí s kódom zo
+360	4 písmen
+361	Ostatní ťuknú na
+362	a zadajú kód. Objavia sa v zozname sami.
+363	Hostiteľ nastaví hru a spustí ju, keď sú všetci.
+364	V kolách všetci stávkujú naraz. Pokračuje sa, keď všetci dohrajú.
+365	V pyramíde otáča karty hostiteľ. Ťukni na
+366	a ukáž na niekoho: odpovedá zo svojho telefónu.
+368	Na hru bez účtu. Hostiteľ vypne
+369	, zadá mená a dá kód zo
+370	6 písmen
+371	. Každý hrá svoje 4 kolá na svojom telefóne, potom sa pyramída hrá na telefóne hostiteľa, uprostred stola.
+372	Režim Tajné misie
+373	Od 3 hráčov. Po zapamätaní dá každý telefón skrytú misiu, napríklad «Prejdi s 2 blafmi». Plní sa počas pyramídy a hra všetko skontroluje na konci.
+374	Misia splnená
+375	Rozdávaš {0} {1}
+376	{0} {1} {2}
+377	Režim Veštec
+378	Od 4 hráčov. Tajne vybraný hráč vidí vopred 3 karty pyramídy. Keď jedna padne, hra to oznámi: Veštec musí ukázať na niekoho aspoň pri {0} z 3. Ostatní môžu ukazovať tiež, aby zmiatli. Pred vrcholom stôl hlasuje. V živej miestnosti je hlasovanie tajné a remíza Veštca zachráni.
+379	Veštec odhalený
+380	Veštec {0} {1}
+381	Neodhalený
+382	Veštec vyberá, kto {0} {1}
+383	Menej ako {0} zahrané karty
+384	Počítanie, bez pripojenia
+385	{0} zo 4 kôl sa rátajú na telefóne každého, tie z pyramídy na telefóne hostiteľa.
+386	V živej miestnosti sú telefóny prepojené: každý stávkuje, ukazuje, odpovedá a hlasuje na svojej obrazovke.
+387	+{0} XP{1}
+388	+150 XP + predmet
+389	na úroveň {0} · 🎁 zberateľský predmet
+390	Odhalené blafy
+391	Chytení klamári
+392	Získané body
+393	Dúšky na ex
+394	+{0} XP za kolo · +{1} za trafenie · +{2} za dokázanú kartu · +{3} za úspešný blaf · +{4} za hru
+395	trafené
+396	úspešné blafy
+397	Tvoj prístup tu nedovoľuje pripojiť sa k miestnosti.
+398	Tento telefón sa nemôže pripojiť k miestnosti. Skontroluj internet a skús to znova.
+399	Tvoj prístup k stránke sa zmenil.
+401	{0} vstúpil do miestnosti
+402	{0} {1} {2} bez diskusie.
+403	{0} {1} {2}: nebol to blaf.
+404	{0} {1} {2}: blaf odhalený.
+406	NA EX
+407	{0} si vybral teba!
+408	{0} ti dal {1}
+409	Na zdravie!
+410	{0} a ďalší {1}
+411	Čaká sa na: {0}
+412	Pokračovať bez čakania
+413	plná
+414	prebieha
+415	Vytvára sa miestnosť…
+416	Už je tu {0} hráčov. Dostaneš sa dnu, keď sa uvoľní miesto.
+418	Ešte chvíľku.
+419	Ty ·
+420	{0}úr. {1}
+421	Od {0} hráčov
+422	{0} poschodí
+423	Čaká sa · {0}/{1}
+424	Maximálne {0} hráčov
+425	Stav
+426	si
+427	Nikto
+428	Hostiteľ pokračoval bez čakania.
+429	Dal si 1 {0} hráčovi {1}.
+430	Tentoraz si nič nedal.
+431	Dostal si 1 {0}.
+432	Ďalšie kolo začne, keď všetci dohrajú.
+433	Potom si každý zapamätá svoje 4 karty.
+434	zaznamenané
+435	Si
+436	pripravený
+437	Pyramída sa postaví, keď všetci skončia. Opakuj si v hlave svoje 4 karty.
+438	Otáča sa od základne k vrcholu. Ak máš rovnakú hodnotu, alebo blafuješ, ukážeš na niekoho zo svojho telefónu.
+439	{0} otáča 1. kartu
+440	Diskutujte, potom tajne hlasujte na svojom telefóne. Pri remíze Veštec odhalený nie je.
+441	Hlasoval si za: {0}.
+442	Spočítať hlasy teraz
+443	Hlasy: {0}
+444	{0} vyberá
+445	Vybrať zaňho
+446	Otáčame vrchol
+447	{0} ukazuje zhrnutie
+448	Tvrdíš, že máš
+449	Naozaj, alebo blafom. Kto {0} {1}?
+450	ukazuje na teba
+451	{0} tvrdí, že má {1}. {2} {3}, alebo hovoríš, že je to blaf?
+452	Ukazuješ na
+453	ukazuje na: {0}
+454	Tvrdíš, že máš {0}.
+455	{0} tvrdí, že má {1}.
+456	{0} Odpoveď o chvíľu.
+457	{0} odpovedá
+458	Zrušiť tento útok
+459	Ukáž
+460	: «Klameš!»
+461	Neveria ti. Ktorá z tvojich kariet to je? Ťukni na jej pozíciu.
+462	{0} musí ukázať {1}.
+463	O chvíľu pokračujeme
+464	{0} hľadá svoju kartu
+465	Tvoja misia
+466	Rozdávaš {0} {1}: ťukni na hráča a daj mu 1. Zostáva {2}.
+467	{0} rozdáva {1} {2}.{3}
+468	{0} {1} {2}.
+469	{0} rozdáva
+470	Hneď to pokračuje
+471	Pokračovať ďalej
+472	{0} nasadený
+473	Postup vymazaný
+474	🔥 Deň {0}: +{1} XP
+475	a {0}
+476	🎯 Výzva splnená: +{0} XP
+477	🎁 3 výzvy: {0} je v tvojej zbierke!
+478	🎁 Všetky 3 výzvy splnené!
+480	Ružová
+481	Azúrová
+482	Fialová
+483	Zelená
+484	Oranžová
+487	Dúha
+488	Legenda
+489	Skutočné pravidlá
+490	Každý si zvolí dĺžku svojho vagóna, od 5 do 10 kariet.
+491	Vagón z 5 kariet pre všetkých. Ideálny na rýchle série.
+492	ONLINE
+493	Preteky
+494	Každý na svojom telefóne. Vyhráva prvý, kto dokončí svoj vagón.
+495	Všetci až do konca
+496	dostáva {0} bodov
+497	Každý dokončí svoj vagón. Vyhráva prvý, posledný {0}.
+498	1. zastaví všetko
+499	Hneď ako niekto skončí, je koniec. Ostatní {0} za zvyšné karty.
+500	BONUSOVÉ KARTY
+501	Chaos
+502	Ako Klasika, so špeciálnymi kartami: prekliatou pikovou Dámou, srdcovým Kráľom a žolíkom.
+503	ČERVENÁ, ALEBO ČIERNA
+504	Stávka navyše
+505	Ako Klasika, ale môžeš stávkovať aj na farbu ťahanej karty.
+506	Od 2 do 8 telefónov
+507	Od {0} do {1} kariet
+508	{0} / chyba
+509	Čierny pasažier
+510	Cestujúci
+511	Pútnik
+512	Štamgast nástupišťa
+513	Sprievodca
+514	Výhybkár
+515	Prednosta stanice
+516	Rušňovodič
+517	Mechanik
+518	Majster vagóna
+519	Kráľ koľají
+520	Legenda Vagóna
+521	Zelené súkno
+522	Slivka
+523	Zamat
+524	Oceán
+525	Matná čierna
+526	Žeravé uhlíky
+528	Karamel
+530	Kobalt
+532	Kasíno
+534	Čerešňa
+536	Ľad
+538	Nočný vlak
+539	Trópy
+540	Srdcia
+541	Bodky
+542	Polnoc
+543	Zebra
+544	rub «{0}»
+545	súkno «{0}»
+546	pozadie «{0}»
+547	farba avatara «{0}»
+548	titul «{0}»
+549	Prvá cesta
+550	Prejsť svoj prvý vagón
+551	Prejsť 10 vagónov
+552	Predplatiteľ
+553	Prejsť 50 vagónov
+554	Prejsť vagón bez chyby
+555	Perfekcionista
+556	Veľký cestovateľ
+557	Prejsť vagón z 10 kariet
+558	Legenda koľají
+559	Vagón z 10 kariet bez chyby
+560	Orlí zrak
+561	100 trafených odpovedí
+562	Odohrať 10 kôl
+563	Vykoľajený
+564	Pomýliť sa 50×
+565	Prvý v stanici
+566	Vyhrať online preteky
+567	Prekliaty
+568	Ťahať prekliatu kartu (pikovú Dámu)
+569	Žolíkový hráč
+570	Použiť 10 žolíkov
+571	Trafiť 20 farieb v Červená, alebo čierna
+572	Darček: {0}
+573	Úspech odomknutý
+574	{0} · +{1} XP
+575	Pozadie
+576	Avatar
+577	Titul
+578	Hotovo
+579	na úroveň {0}{1}
+580	Neúspešné pokusy
+581	Vagóny bez chyby
+582	Najdlhší vagón
+583	Trafené farby
+584	Vyhrané preteky
+585	⚙ Nastavenia
+586	+{0} XP za trafenie · +{1} za vagón · +{2} bez chyby · +{3} za kolo · +{4} za vyhrané preteky · +{5} za úspech
+587	{0} z {1} úspechov
+588	+{0} XP za každý odomknutý úspech
+589	trafené
+590	vagóny
+591	V hre si vždy hráč 1 s touto prezývkou a XP získavaš ty.
+592	Hraj BLACKOUT, blackjack na večery s priateľmi
+593	Blackjack s priateľmi · rovnaký účet, rovnakí kamaráti
+594	{0} b{1}
+595	Ja
+596	Bez alkoholu: hrá sa o body
+597	S alkoholom: hrá sa o mínusy
+598	Súkno «{0}»: odomkne sa na úrovni {1}
+599	Súkno «{0}» nasadené
+600	Pozadie «{0}»: odomkne sa na úrovni {1}
+601	Pozadie «{0}» nasadené
+602	Farba «{0}»: odomkne sa na úrovni {1}
+603	Fotka odstránená
+604	Rub «{0}»: odomkne sa na úrovni {1}
+605	Rub «{0}» nasadený
+606	Pridaj aspoň jedného hráča
+607	Späť na začiatok
+608	Štatistiky vynulované
+612	Farba + srdcový Kráľ
+613	Srdcový Kráľ
+614	· Farba trafená!
+615	· Farba trafená: {0} na rozdanie
+616	· Farba netrafená: +{0}
+617	{0} prešiel vagón!
+618	Remíza, prechádza!
+619	Zle. {0} {1} {2}.
+620	Štatistiky
+621	{0} kariet
+622	Od 5 do 10 kariet
+623	Od 1 do {0} hráčov
+625	Avatary
+626	{0} / {1} predmetov · úroveň {2}
+627	{0}Úroveň {1}
+628	Darček na každej úrovni, až po úroveň {0}
+629	Žiadny hráč
+630	Pridaj hráčov dnešného večera
+631	vyhral s {0}
+632	vypil najviac, {0}
+633	Posledné kolo:
+634	Úr. {0} · {1}
+635	Nastavenia
+636	Vyššia, alebo nižšia na večery s priateľmi
+637	{0} · na tomto telefóne
+638	Zatiaľ žiadna hra
+639	Zahraj si kolo a tvoje štatistiky sa objavia tu.
+640	Trestné body
+641	Najopatrnejší
+642	Najsmädnejší
+643	Posledné kolá
+644	Prejdené vagóny
+645	Najväčší kiks ({0})
+646	Body
+647	, Eso úplne dole
+648	, A (Eso je najvyššie)
+649	prechádza
+650	S mierou. Medzi vagónmi pite vodu.
+651	Vyššia, alebo nižšia, karta po karte.
+652	Prejdi svoj vagón kariet až do konca a hádaj správne. Každá chyba ťa vráti na začiatok… a platí sa.
+653	Zvolíš dĺžku svojho vagóna:
+654	. Prvá je lícom nahor, ostatné skryté.
+655	Povieš, či karta, ktorú
+656	si ťaháš
+657	bude
+658	vyššia
+659	nižšia
+660	ako karta vagóna. Položí sa navrch.
+661	Správne: postupuješ na ďalšiu kartu vagóna a tá sa otočí.
+662	Zle: {0} zvolený počet {1} a začínaš znova. Ťahané karty zostávajú ležať.
+663	Tvoj ťah končí, keď prídeš na koniec. Potom je na rade ďalší.
+664	Každá chyba stojí
+665	vo všetkých režimoch, a začína sa znova. V Červená, alebo čierna sa stávka na farbu platí zvlášť (teraz:
+666	Režimy
+667	: každý si zvolí dĺžku svojho vagóna.
+668	Expres
+669	: 5 kariet pre všetkých.
+670	Online · Maratón
+671	: každý na svojom telefóne, súčasne, rovnaký počet kariet. Všetci idú až do konca: vyhráva prvý, posledný {0}.
+672	Online · Šprint
+673	: rovnaké, ale hneď ako niekto skončí, preteky sa zastavia. Ostatní {0} 1 za každú kartu, ktorá im zostala.
+674	Bonusové karty
+675	: ako Klasika, s prekliatou pikovou Dámou, srdcovým Kráľom a jedným žolíkom na vagón (podrobnosti nižšie).
+676	: ako Klasika, a pri každej karte môžeš stávkovať na farbu ťahanej karty (♥♦ červená, ♠♣ čierna). Farba trafená: {0} {1} komu chceš. Farba netrafená: {2} rovnako (od 1 do 5). Stávka je dobrovoľná, môžeš hrať aj bez nej.
+677	Bonusové karty
+678	Len v režime
+679	: keď niekto ťahá
+680	pikovú Dámu
+681	, všetci {0} {1}.
+682	: kto ho ťahá, {0} {1} komu chce.
+683	: jeden na vagón. Zruší chybu: žiadne {0} a zostávaš na svojej karte, namiesto aby si začínal znova.
+684	Karty
+685	Poradie: 2, 3 … 10, J, Q, K{0}. Rovnaká karta:
+686	. Môžeš to zmeniť v nastaveniach.
+687	Stávka na farbu (Červená, alebo čierna) má hodnotu…
+688	Verzia
+689	🍺 Alkohol
+690	Telefón
+691	Vibrácie
+692	Áno
+693	Nie
+694	Ako aplikácia: v prehliadači Zdieľať a potom «Pridať na plochu». Potom funguje bez pripojenia.
+695	Vynulovať štatistiky {0}
+696	LE VAGON · z rovnakej rodiny ako BLACKOUT
+697	Všetci {0} {1}
+698	{0} {1} komu chceš
+699	Jeden na vagón: zruší chybu
+700	Navyše: stav na farbu
+701	Pred každou kartou, ak chceš. Farba trafená: {0}. Netrafená: {1}.
+702	Vyššia, alebo nižšia?
+703	ako otočená karta
+704	Zle: {0}
+705	a späť na začiatok
+706	Ťaháš rovnakú hodnotu?
+707	Je to chyba
+708	{0} a začínaš znova
+709	Prechádza
+710	Pokračuješ ďalšou kartou
+711	Eso má hodnotu…
+712	Najvyššia
+713	Nad Kráľom
+714	Najnižšia
+715	Pod dvojkou
+716	Stávka na farbu má hodnotu…
+717	Farba trafená: {0}
+718	· Netrafená: {0}
+719	Odobrať tohto hráča
+720	V poradí, v akom budete hrať. Ty si vždy hráč 1.
+721	To si ty · úroveň {0}
+722	Nastúpiť do vagóna
+723	Opustiť hru
+724	Prebiehajúca hra sa zastaví. Získané štatistiky zostanú.
+725	Hrať ďalej
+726	Vynulovanie
+727	Všetky štatistiky {0} na tomto telefóne budú vymazané.
+728	LE VAGON je párty hra. Verzia s alkoholom je len pre dospelých.
+729	☁️ Postup obnovený z tvojho účtu
+730	Odhlasuješ sa. Tvoj postup zostáva uložený v účte: získaš ho späť po prihlásení. Tento telefón začne s novým profilom.
+731	Tvoj aktuálny profil, úroveň a zbierka budú prepojené s týmto účtom.
+732	Obnovíš postup zo svojho účtu. Ak je tento telefón ďalej, zostane jeho.
+733	Máš účet BLACKOUT? Funguje aj tu.
+734	Zatiaľ je tvoj postup viazaný na tento telefón. Vytvor si účet s e-mailom, aby si ho našiel na každom telefóne.
+735	Už mám účet
+736	Účet s týmto e-mailom už existuje (možno tvoj účet BLACKOUT): zvoľ «Už mám účet».
+737	Server žiada potvrdenie e-mailu: otvor prijatý odkaz, potom zvoľ «Už mám účet».
+738	Prihlásené! Vitaj späť, {0}: úroveň {1} obnovená.
+739	Prihlásené! Postup z tohto telefónu je teraz v tvojom účte.
+741	V miestnosti LE VAGON
+742	V LE VAGON
+743	Hrá LE VAGON
+746	🚂 Pozvánka do LE VAGON
+747	🚂 Pozvánka · miestnosť {0}
+748	🎲 Pozvánka do BLACKOUT · miestnosť {0}
+750	Na rovnako s pódiom
+751	Na pódium ti chýba {0} {1}
+752	Tvoje skóre sa odosiela na server…
+753	bez jediného mínusu
+754	bez vypitého mínusu
+755	Vagón z {0} kariet
+756	Veľkosť vagóna
+757	Najviac prejdených vagónov {0}
+758	si na rade
+759	Rebríček čoskoro
+760	Na serveri ešte nie je zapnutý. Tvoje vagóny sa už rátajú: objavia sa, hneď ako sa otvorí.
+761	Skontroluj pripojenie k internetu.
+762	Prejdi vagón z {0} kariet {1}, aby si bol 1.
+763	{0}!
+764	Objav sa v rebríčku
+765	Vytvor si účet, nech sa tvoje vagóny rátajú.
+766	Vytvoriť
+767	Tvoji kamaráti, správy a rebríček
+768	Na pridávanie kamarátov a chat potrebuješ účet s e-mailom. Máš účet BLACKOUT? Prihlás sa ním: nájdeš svojich kamarátov.
+769	ťa chce pridať
+770	Zdieľaj svoj kód alebo zadaj kód kamaráta.
+771	🚂 Pozvať
+772	odoslané
+773	rozdané
+774	V BLACKOUT
+775	Vy dvaja
+776	🚂 Pozvánka do Vagóna
+777	{0} v miestnosti {1}
+778	Otvoriť BLACKOUT · miestnosť {0}
+779	🎲 Pozvánka do BLACKOUT
+780	{0} v miestnosti BLACKOUT
+781	🚂 Pozvať do mojej miestnosti
+782	Pridaj si ma v LE VAGON 🚂 Môj kód kamaráta: {0} https://lecureurl-max.github.io/blackout/vagon/
+783	Nahlásené z LE VAGON
+784	Pozvané ✓
+785	S alkoholom, alebo bez
+786	Ako dnes hráme?
+787	Môžeš to kedykoľvek zmeniť.
+788	Každá chyba: mínusy. Koľko, určuješ ty.
+789	Rátajú sa trestné body. Vyhráva ten, kto má najmenej bodov.
+790	{0} · kolo {1}
+791	V pohode
+792	Pritvrdzuje sa
+793	Pre šialencov
+794	Podaj telefón
+795	Ideme
+796	Expresný vagón
+797	Tvoj vagón
+798	Koľko kariet?
+799	{0} · {1} kariet
+800	Rozdať {0} kariet
+801	, {0} kariet na kôpke
+802	{0} kariet na kôpke
+803	Karta {0} vagóna{1}
+804	Rozdáva sa…
+805	Vagón prejdený!
+806	Karta
+807	použitý
+808	🃏 Žolík {0}
+809	Remíza: {0}
+810	Balíček: {0} kariet
+811	: {0} na rozdanie
+812	Farba trafená{0}!
+813	Farba netrafená: +{0}
+814	Farba trafená
+815	Komu dávaš {0}
+816	Komu rozdávaš {0}
+817	rovnaká ako
+818	🃏 Použiť žolíka · zruší túto chybu
+819	Ťahal si
+820	Po {0} {0|one:chybe|other:chybách}
+821	Na prvý raz, bez chyby
+822	+{0} XP do profilu
+823	Zobraziť preteky
+824	Ďalší hráč
+825	Spolu: {0}
+826	Vyššia, alebo nižšia ako {0}?
+827	Chyba:
+828	Stav na farbu
+829	Bez stávky
+830	Červená
+831	Čierna
+832	Vyššia ako {0}
+833	ako {0}
+834	Nižšia ako {0}
+835	Kolo {0} skončilo
+836	Kolo {0} · víťaz
+837	Kolo {0}
+838	Nikto nepil
+839	Kolo {0} · vypil najviac
+840	{0} {0|one:chyba|few:chyby|other:chýb}
+841	Nová hra
+842	Späť na začiatok
+843	Piková Dáma! Všetci {0} {1}.
+844	{0} {1} komu chceš.
+845	{0} pre {1} okolo teba.
+846	Žolík!
+847	Chyba zrušená: žiadne mínusy, zostávaš na tejto karte.
+851	Online režim sa nepodarilo načítať
+852	Bez pripojenia. Skontroluj internet.
+853	Nedá sa pripojiť. Skús to o chvíľu.
+854	Preteky už začali. Počkaj na ďalšie.
+855	Hra je plná (8 hráčov).
+856	{0} sa pripojil k hre
+857	{0} opustil hru
+858	Kód má 4 písmená
+859	Žiadna odpoveď. Skontroluj kód a internet.
+860	Nedá sa pripojiť
+861	Hra skončila: hostiteľ odišiel
+862	Žiadna hra s kódom {0}
+863	Treba aspoň 2 hráčov
+864	Pripoj sa k mojim pretekom v LE VAGON s kódom {0}
+865	Odkaz skopírovaný
+866	Šprint
+867	Tvoji kamaráti otvoria LE VAGON, zvolia
+868	a zadajú tento kód.
+869	Si v hre. Hostiteľ čoskoro spustí preteky.
+870	Zdieľať kód
+871	Čaká sa aspoň na jedného ďalšieho hráča…
+872	· nastavené hostiteľom
+873	Čaká sa na hráčov
+874	Spustiť preteky
+875	Hráči · {0}/{1}
+876	Preteky{0}
+877	Karty vo vagóne
+878	Vyhráva prvý v cieli
+879	· každá chyba =
+880	+ späť na začiatok.
+881	hneď ako niekto skončí, je koniec. Ostatní {0} 1 za každú zvyšnú kartu.
+882	všetci idú do konca, posledný {0}.
+883	Všetci naraz
+884	Vagón z {0} kariet · vyhráva prvý v cieli
+885	Zle! +{0}
+886	ty
+887	karta {0} z {1}
+888	Živé vagóny
+889	Preteky skončili
+890	Vyhral si!
+891	Preteky skončili · víťaz
+892	Skončil si {0}
+893	Preteky prebiehajú
+894	Čaká sa na
+895	ostatných
+896	+{0} (zvyšné karty)
+897	+{0} bodov (posledný)
+898	Na ex 🍺 (posledný)
+899	odišiel
+900	{0}/{1} kariet
+901	Odveta
+902	Hostiteľ môže spustiť odvetu…
+903	Opustiť preteky
+904	Šprint · 1. zastaví všetko
+905	Hneď ako niekto dokončí svoj vagón
+906	, preteky končia pre všetkých.
+907	Ostatní {0}
+908	ktorá im zostala.
+909	Napr.: zostali ti 3 karty →
+910	+3 {0}
+911	Maratón · všetci do konca
+912	Všetci dokončia svoj vagón
+913	, aj po prvom.
+914	Urobí sa poradie: 1., 2., 3.…
+915	dostáva
+916	+{0} bodov
+917	pije
+918	dúšok na ex
+919	Posledný {0}.
+920	Posledný v cieli:
+921	na ex 🍺
+922	Koniec pretekov
+923	Tu môže byť pripojenie blokované. Na online hru otvorte všetci hru na
+925	Zadaj jeho kód zo 4 písmen
+926	Kamarát založil miestnosť?
+927	Alebo založ vlastnú miestnosť: vyber režim
+928	Každý hrá na svojom telefóne · až {0} hráčov v miestnosti · tvoja prezývka: {1}
+929	1., kto skončí, zastaví všetko
+930	Preteky končia pre všetkých, hneď ako niekto prejde vagón.
+931	Ostatní {0} za zvyšné karty
+932	1 {0} za kartu. Napr.: zostali ti 3 karty → +3 {1}.
+933	Všetci idú do konca
+934	Aj po prvom: urobí sa poradie 1., 2., 3.…
+935	Posledný {0}
+936	Preteky vyhráva prvý v cieli.
+937	Jeden kód
+938	kamaráti sa pripoja do tvojej miestnosti
+939	Všetci naraz
+940	každý na svojom telefóne
+941	Koniec pretekov
+942	Koľko kariet vo vagóne?
+943	Rovnaký vagón pre všetkých · {0}
+944	Ty + kamaráti
+945	Od 2 do {0} telefónov · hráš ako {1}
+946	Zadaj kód zo 4 písmen, ktorý ti dal hostiteľ.
+947	Budeš hrať s prezývkou
+948	Pripojiť sa k hre
+949	🎁 Všetko odomknuté: úroveň {0}!
+Tout se joue sur chaque téléphone, reliés par internet.	Všetko sa hrá na každom telefóne, prepojených cez internet.
+Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).	Kód zo 4 písmen je živá miestnosť a tento telefón sa k nej nemôže pripojiť. Skontroluj internet, alebo požiadaj o hru bez pripojenia (kód zo 6 písmen).
+Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.	Treba internet. Hostiteľ nechá hru otvorenú počas celej hry.
+Aucun salon trouvé avec le code {0}. Vérifie le code, et que l’hôte a bien le jeu ouvert.	Žiadna miestnosť s kódom {0}. Skontroluj kód a či má hostiteľ hru otvorenú.
+Tu entreras dans le salon dès que cette partie sera finie. Garde le jeu ouvert.	Do miestnosti vstúpiš, hneď ako táto hra skončí. Nechaj hru otvorenú.
+On cherche le salon {0}. Garde le jeu ouvert.	Hľadáme miestnosť {0}. Nechaj hru otvorenú.
+bois	piješ
+boit	pije
+prends	dostávaš
+un cul sec	dúšok na ex
+5 points	5 bodov
+faire boire les autres	nechať piť ostatných
+donner des points aux autres	dávať body ostatným
+perdu	prehrávaš
+boit un cul-sec	pije na ex
+L’autre jeu de la soirée	Druhá hra večera
+Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Poradie: 2, 3 … 10, J, Q, K, A (Eso je najvyššie). Rovnaká karta:
+Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Poradie: 2, 3 … 10, J, Q, K, Eso úplne dole. Rovnaká karta:
