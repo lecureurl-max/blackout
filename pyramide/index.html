@@ -117,7 +117,7 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 .embed .hm-tabbar nav{grid-template-columns:repeat(6,minmax(0,1fr))!important}
 .emb-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
-.gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
+.gsw-b{display:block;flex:none;box-sizing:border-box;padding:0;border:0;background:none;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
 .gsw-b img{display:block;width:100%;height:100%}
 .gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
 .gsw-b:active{transform:scale(.92)}
@@ -706,7 +706,7 @@ function renderSetup() {
   const names = cleanNames(), n = names.length;
   const avs = names.slice(0, 3).map((nm, i) => i === 0 && photoOK() ? `<span class="hm-av" style="${photoStyle()}"></span>` : `<span class="hm-av" style="background:${AV_COLS[(i === 0 ? S.profile.color : i) % 6]}">${esc(nm[0].toUpperCase())}</span>`).join('') + (n > 3 ? `<span class="hm-av more">+${n - 3}</span>` : '');
   return `<div class="hm-top">${gswHTML()}
-    <div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${myLevel()}">${avatarHTML(42)}</button><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div></div>
+    <div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${myLevel()}">${avatarHTML(42)}</button>${EMBED ? SHELL.coins() : ''}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div></div>
   <header class="hm-logo">${LOGO}<p>La pyramide des soirées entre potes</p></header>
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where === 'local' ? 'on' : ''}" data-action="where" data-v="local" aria-pressed="${S.where === 'local'}">Sur ce téléphone</button><button class="${S.where === 'online' ? 'on' : ''}" data-action="where" data-v="online" aria-pressed="${S.where === 'online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'} · changer</button>

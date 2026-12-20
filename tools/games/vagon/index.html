@@ -1497,7 +1497,7 @@ button.end-c.on:disabled{opacity:1}
 @media (prefers-reduced-motion:reduce){.xg::after{animation:none}}
 .emb-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
-.gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
+.gsw-b{display:block;flex:none;box-sizing:border-box;padding:0;border:0;background:none;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
 .gsw-b img{display:block;width:100%;height:100%}
 .gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
 .gsw-b:active{transform:scale(.92)}
@@ -2117,7 +2117,7 @@ function homeHTML(){
   const mode=modeCard;
   const L=levelOf(S.profile.xp);
   return `<div class="home">
-  <div class="hm-top">${gswHTML()}<div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span></button><button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${ICON.gear}</button></div></div>
+  <div class="hm-top">${gswHTML()}<div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}${EMBED?'':`<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span>`}</button>${EMBED?SHELL.coins():''}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${EMBED?SHELL.icon('gear'):ICON.gear}</button></div></div>
   <header class="hero">${LOGO}<p>Le plus ou moins des soirées entre potes</p></header>
   <div class="seg hm-where" role="group" aria-label="Où jouer"><button class="${S.where!=='online'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where!=='online'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober()?'🥤 Sans alcool':'🍺 Avec alcool'} · changer</button>

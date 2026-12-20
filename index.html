@@ -2101,8 +2101,8 @@ details.list li b{color:var(--gold)}
 .hub-go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1)}
 .hm-hub{display:inline-flex;align-items:center;gap:4px;height:42px;padding:0 14px 0 10px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font-weight:800;font-size:14px}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
-.gsw-b{display:block;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
-.gsw-b img{display:block;width:100%;height:100%}
+.gsw-b{display:block;flex:none;box-sizing:border-box;padding:0;border:0;background:none;cursor:pointer;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
+.gsw-b img{display:block;width:100%;height:100%;object-fit:cover}
 .gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
 .gsw-b:active{transform:scale(.92)}
 #gframes{position:fixed;left:0;right:0;bottom:0;top:env(safe-area-inset-top,0px);z-index:40;display:none}
@@ -3684,9 +3684,18 @@ const GF_TABS={pyr:{setup:'setup',collection:'collection',rank:'rank',rules:'rul
 S.game='bo';
 function gfSnap(){const o={};for(const k of GF.KEYS){try{o[k]=localStorage.getItem(k)}catch(e){}}return JSON.stringify(o)}
 function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);const h=d.offsetHeight;d.remove();return h}
+/* marge du bas de la barre de BLACKOUT, encoche comprise */
+function gfTabPad(){const d=document.createElement('div');d.className='hm-tabbar';d.style.visibility='hidden';document.body.appendChild(d);const v=getComputedStyle(d).paddingBottom;d.remove();return v}
+/* les styles de BLACKOUT pour la barre du haut (sélecteur, avatar, pièces, réglages), la barre du bas et la mise en page :
+   copiés dans le jeu, pour que tout soit raccord au pixel près */
+function gfShellCSS(){if(GF.css)return GF.css;const re=/^\.(hm-top|hm-right|hm-me|hm-ibtn|coins|gsw|gsw-b|hm-tabbar|hm-tb|tb-dot|hm-spacer|app)(?![\w-])/;let out='';
+  for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules}catch(e){continue}
+    for(const r of rules){if(r.type!==1||/:has\(/.test(r.selectorText))continue;const parts=r.selectorText.split(',').map(x=>x.trim());if(!parts.every(x=>re.test(x)))continue;
+      out+=parts.map(x=>'html.embed '+x).join(',')+'{'+r.style.cssText+'}\n'}}
+  return GF.css=out}
 function gfPrep(f){/* dans un cadre, les marges de l'encoche valent 0 : on les donne au jeu */
   try{const doc=f.contentDocument;if(!doc||doc.getElementById('gf-inset'))return;const b=gfInsets();const st=doc.createElement('style');st.id='gf-inset';
-    st.textContent=`.hm-tabbar{padding-bottom:calc(12px + ${b}px)!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
+    st.textContent=gfShellCSS()+`html.embed body{margin:0}.hm-tabbar{padding-bottom:${gfTabPad()}!important}.dock{padding-bottom:calc(6px + ${b}px)!important}.hm-toast{bottom:calc(96px + ${b}px)!important}.univ{padding-bottom:calc(20px + ${b}px)!important}`;doc.head.appendChild(st)}catch(e){}}
 function gfShow(g,tab){
   let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
   const now=gfSnap(),wasOn=document.body.classList.contains('gf-on');
@@ -3724,6 +3733,8 @@ function shellTabbar(g,cur,gb){
 }
 window.BLKSHELL={
   tabbar:shellTabbar,
+  coins:()=>{try{return coinsHTML(loadWallet().coins)}catch(e){return ''}},
+  icon:k=>ICON[k]||'',
   go(v){if(/^game:/.test(v)){gogame(v.slice(5));return}
     gfHide();homeAction('tab',v);scrollTo(0,0)}
 };
