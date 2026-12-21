@@ -243,7 +243,7 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 <section id="catSel" class="scr"><div class="wrap">
   <button class="backb" data-go="home">← Retour</button>
   <h2>Choisis les catégories</h2>
-  <p class="muted" style="margin:6px 0 14px">Une manche par catégorie. Dans chaque manche, toutes les équipes jouent la même catégorie, chacune à son tour.</p>
+  <p class="muted" style="margin:6px 0 14px">À chaque nouvelle équipe, la catégorie change : elle est tirée au hasard parmi celles que tu choisis.</p>
   <div class="cats" id="selCats"></div>
   <p class="muted" id="selInfo" style="margin:14px 0 0;font-weight:700"></p>
   <button class="big cta wide" id="selNext">Suivant : les équipes</button>
@@ -275,7 +275,7 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
   </ol>
   <div class="lbl">Les points</div>
   <div class="ptable"><div class="tile"><b>3</b><span>moins de 4 s</span></div><div class="tile"><b>2</b><span>de 4 à 7 s</span></div><div class="tile"><b>1</b><span>plus de 7 s</span></div></div>
-  <p class="muted" style="margin:14px 0 0">Au début, on choisit les catégories : une manche par catégorie. Dans chaque manche, toutes les équipes jouent la même catégorie, chacune à son tour : un joueur porte le téléphone, ses coéquipiers font deviner. L'équipe qui a le plus de points à la fin gagne.</p>
+  <p class="muted" style="margin:14px 0 0">Au début, on choisit les catégories. Les équipes jouent chacune à leur tour : un joueur porte le téléphone, ses coéquipiers font deviner. À chaque nouvelle équipe, la catégorie change, tirée au hasard parmi celles choisies, et les mots arrivent dans le désordre. L'équipe qui a le plus de points à la fin gagne.</p>
   <button class="big cta wide" data-go="home">J'ai compris</button>
 </div></section>
 
@@ -454,7 +454,9 @@ function applySkin(id){skin=id;store.set('skin',id);document.documentElement.dat
 function drawThemes(){$('ths').innerHTML=THEMES.map(t=>`<button class="th" data-skin="${t.id}" aria-pressed="${t.id===skin}">${t.id===skin?'<span class="ck">Choisi</span>':''}<span class="tn">${t.n}</span><span class="tb">Jouer</span><span class="sw" aria-hidden="true">${t.teams.slice(0,4).map(x=>`<i style="background:${x}"></i>`).join('')}</span></button>`).join('')}
 $('ths').onclick=e=>{const b=e.target.closest('[data-skin]');if(b)applySkin(b.dataset.skin)};
 let game=null,cat=null,state='home',deck=[],res=[],cur='',endAt=0,wordAt=0,tick=null,busy=false,samples=[],sensor=false,lastBeep=-1,wake=null,ac=null;
-const used={};
+const used={};   /* mots déjà sortis, par catégorie : gardés d'une partie à l'autre pour ne pas revoir les mêmes */
+{const u=store.get('used',{});if(u&&typeof u==='object')for(const k in u)if(Array.isArray(u[k]))used[k]=new Set(u[k])}
+const saveUsed=()=>store.set('used',Object.fromEntries(Object.entries(used).map(([k,v])=>[k,[...v]])));
 const pts=sec=>sec<4?3:sec<7?2:1;
 const plur=n=>n+(n>1?' points':' point');
 const total=r=>r.reduce((s,x)=>s+x.p,0);
@@ -476,9 +478,9 @@ function drawTeams(){
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;if(!['rules','settings','catList','themes','mtest'].includes(b.dataset.go))game=null;show(b.dataset.go)});
 function drawSel(){
-  $('selCats').innerHTML=CATS.map(c=>{const k=sel.indexOf(c.id);return `<button class="cat" data-c="${c.id}" aria-pressed="${k>=0}" style="${cst(c)}"><b>${c.n}</b><small>${c.w.split('|').length} mots</small>${k>=0?`<span class="num">${k+1}</span>`:''}</button>`}).join('');
+  $('selCats').innerHTML=CATS.map(c=>{const k=sel.indexOf(c.id);return `<button class="cat" data-c="${c.id}" aria-pressed="${k>=0}" style="${cst(c)}"><b>${c.n}</b><small>${c.w.split('|').length} mots</small>${k>=0?'<span class="num" aria-hidden="true">✓</span>':''}</button>`}).join('');
   const m=sel.length;
-  $('selInfo').textContent=m?`${m} catégorie${m>1?'s':''} choisie${m>1?'s':''} = ${m} manche${m>1?'s':''}. Les numéros donnent l'ordre.`:'Touche une ou plusieurs catégories.';
+  $('selInfo').textContent=!m?'Touche une ou plusieurs catégories.':m<2?'1 catégorie choisie : toutes les équipes joueront celle-là. Prends-en au moins 2 pour qu\'elle change à chaque équipe.':`${m} catégories choisies : à chaque nouvelle équipe, la catégorie change, tirée au hasard.`;
   $('selNext').disabled=!m;$('selNext').style.opacity=m?1:.4;
 }
 $('selCats').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const id=b.dataset.c,k=sel.indexOf(id);k>=0?sel.splice(k,1):sel.push(id);store.set('sel',sel);drawSel()};
@@ -495,9 +497,32 @@ $('teams').onclick=e=>{
 };
 
 /* partie en équipes */
-$('startGame').onclick=()=>{if(!sel.length)return show('catSel');game={teams:teams.map(t=>({n:tName(t),c:t.c,s:0})),cats:sel.slice(),turn:0,last:-1};pickScreen()};
+$('startGame').onclick=()=>{if(!sel.length)return show('catSel');game={teams:teams.map(t=>({n:tName(t),c:t.c,s:0})),cats:sel.slice(),turn:0,last:-1};game.plan=makePlan(game.teams.length,game.cats.length);pickScreen()};
 const curTeam=()=>game.teams[game.turn%game.teams.length];
-const curCat=()=>CATS.find(c=>c.id===game.cats[Math.floor(game.turn/game.teams.length)]);
+/* ordre des catégories, tour par tour : tirées au hasard, jamais la même que l'équipe d'avant,
+   et chaque équipe joue chaque catégorie choisie une fois quand c'est possible
+   (avec 2 catégories et un nombre pair d'équipes, ça ne l'est pas : on garde juste le changement) */
+function makePlan(n,m){
+  const T=n*m;
+  if(m<2)return Array(T).fill(0);
+  const played=Array.from({length:n},()=>new Set()),plan=[];let steps=0;
+  const go=t=>{
+    if(t===T)return true;
+    if(++steps>40000)return false;
+    const tm=t%n,prev=t?plan[t-1]:-1;
+    for(const c of shuffle([...Array(m).keys()])){
+      if(c===prev||played[tm].has(c))continue;
+      played[tm].add(c);plan.push(c);
+      if(go(t+1))return true;
+      played[tm].delete(c);plan.pop();
+    }
+    return false;
+  };
+  if(go(0))return plan;
+  const p=[];for(let t=0;t<T;t++){const o=[...Array(m).keys()].filter(c=>c!==p[t-1]);p.push(o[Math.floor(Math.random()*o.length)])}
+  return p;
+}
+const curCat=()=>CATS.find(c=>c.id===game.cats[game.plan[game.turn]]);
 function board(el){
   const sorted=game.teams.map((t,i)=>({...t,i})).sort((a,b)=>b.s-a.s),max=Math.max(1,...sorted.map(t=>t.s));
   let rk=0,prev=null;
@@ -519,7 +544,7 @@ function finalScreen(){
   else{$('fWin').textContent=top[0].n+' gagne !';$('fWin').style.setProperty('--t',tc(top[0].c));$('fTxt').textContent='Avec '+plur(top[0].s)+'.'+(s[1]?' '+plur(top[0].s-s[1].s)+' d\'avance sur '+s[1].n+'.':'')}
   show('final');beep(523,.15);setTimeout(()=>beep(659,.15),150);setTimeout(()=>beep(784,.3),300);
 }
-$('rematch').onclick=()=>{game.teams.forEach(t=>t.s=0);game.turn=0;game.last=-1;pickScreen()};
+$('rematch').onclick=()=>{game.teams.forEach(t=>t.s=0);game.turn=0;game.last=-1;game.plan=makePlan(game.teams.length,game.cats.length);pickScreen()};
 $('fHome').onclick=()=>{game=null;show('home')};
 
 function show(id){
@@ -638,7 +663,7 @@ function upd(){
   if(left<=5&&left>0&&left!==lastBeep){lastBeep=left;beep(660,.08,'square',.15)}
   if(left===0)finish();
 }
-function next(){if(!deck.length)buildDeck();cur=deck.pop();used[cat.id].add(cur);$('word').textContent=cur;fit();wordAt=performance.now()}
+function next(){if(!deck.length)buildDeck();cur=deck.pop();used[cat.id].add(cur);saveUsed();$('word').textContent=cur;fit();wordAt=performance.now()}
 function fit(){
   const w=$('word'),st=w.parentNode,W=st.clientWidth*.94,H=st.clientHeight*.8;
   let s=Math.min(innerWidth*.16,innerHeight*.34,180);w.style.fontSize=s+'px';
