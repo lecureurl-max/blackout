@@ -327,6 +327,10 @@ add(f"""{S}{{padding-left:max(env(safe-area-inset-left),14px);padding-right:max(
 .res .n i{{background:var(--pass);color:var(--fink)}}
 .time.low{{background:#fff;border-radius:999px;padding:.12em .5em;color:#d3122f}}
 .th .ck{{top:auto;bottom:10px}}
+@media(max-width:385px){{{H('neon')} .cat b{{font-size:calc(15.5px*var(--fz,1))}}}}
+.steps li:not(.g):not(.o)::before{{background:var(--ink);color:var(--bg)}}
+.ptable div{{padding:12px 4px}}.ptable span{{white-space:nowrap;font-size:13px}}
+{H('papier')} .tile,{H('papier')} .team{{background:#efe4c9}}
 {H('plateau')} {S},{H('craie')} {S}{{padding-left:22px;padding-right:22px}}
 {H('noel')} {S}{{padding-top:max(env(safe-area-inset-top),66px)}}""")
 for k,(bg,sh) in SHEET.items():add(f"[data-skin={k}]{{--sheet:{bg};--sheetsh:{sh}}}")
