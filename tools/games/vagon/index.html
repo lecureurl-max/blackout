@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <script src="../games-i18n.js"></script>
+<script src="../tapis-fx.js"></script>
+<script src="../sons-cartes.js"></script>
 <title>LE VAGON</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f0a1d">
@@ -1855,11 +1857,15 @@ document.addEventListener('keydown',e=>{
 });
 function readNames(){if(!document.querySelector('.hm-sheet .players'))return;const ins=document.querySelectorAll('.hm-sheet .prow input');S.names=[meName(),...[...ins].map(i=>i.value.slice(0,20))];save()}
 function buzz(ms){if(S.vibe)try{navigator.vibrate?.(ms)}catch(e){}}
+/* bruits de cartes (../sons-cartes.js) : dans BLACKOUT, avec le réglage « Bruitages » commun */
+let AC=null;
+function son(nom,delai=0,vol=.5){if(!EMBED||!SHELL.sfx()||!window.CARTES)return;
+  try{AC??=new (window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume().catch(()=>{});CARTES.jouer(AC,nom,delai,vol)}catch(e){}}
 
 /* --- partie --- */
 function deal(){
   S.piles=draw(S.len).map(c=>[c]);S.seen=S.piles.map((_,i)=>i===0);S.pos=0;S.result=null;S.bet=null;S.give=null;S.screen='play';P().tf=0;P().joker=bonusOn();S.txp=0;
-  busy=true;dealing=true;justDealt=true;render();justDealt=false;
+  busy=true;dealing=true;justDealt=true;render();justDealt=false;son('eventail',0,.5);son('retourne',(380+S.len*70)/1000);
   setTimeout(()=>{const f=document.querySelector('.slot[data-i="0"] .flip');f&&f.classList.add('up');
     setTimeout(()=>{dealing=false;busy=false;render()},420)},380+S.len*70);
 }
@@ -1873,7 +1879,7 @@ function fly(c,i,cb){
   d.innerHTML=`<div class="flip">${cardFace(c,'front')}<div class="card back"></div></div>`;
   d.style.transform=`translate(${a.left}px,${a.top}px) scale(${a.width/b.width})`;
   document.body.appendChild(d);d.getBoundingClientRect();
-  d.style.transform=`translate(${b.left}px,${b.top}px) scale(1)`;d.firstChild.classList.add('up');
+  d.style.transform=`translate(${b.left}px,${b.top}px) scale(1)`;d.firstChild.classList.add('up');son('glisse',0,.55);son('retourne',.22,.45);son('pose',.52,.28);
   setTimeout(()=>{cb();d.remove()},600);
 }
 
@@ -1912,7 +1918,7 @@ function guess(dir){
         busy=false;render();confetti();buzz([40,60,40]);say(`${p.name} a traversé le wagon !`);return}
       S.pos=i+1;toast(d===0?'Égalité, ça passe !':'Bien vu !');if(colTxt&&!S.give)hsay(colTxt.slice(3));
       if(!S.seen[S.pos]){
-        S.seen[S.pos]=true;flipAt=S.pos;render();
+        S.seen[S.pos]=true;flipAt=S.pos;render();son('retourne',.25);
         setTimeout(()=>{const f=document.querySelector(`.slot[data-i="${S.pos}"] .flip`);f&&f.classList.add('up');
           setTimeout(()=>{flipAt=-1;busy=false;render()},450)},250);
         return;

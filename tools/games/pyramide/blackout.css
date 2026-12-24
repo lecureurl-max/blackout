@@ -233,12 +233,6 @@ details.list li b{color:var(--gold)}
 @media (prefers-reduced-motion:reduce){.card.back.cb-or::before,.card.back.cb-obsidb::before,.card.back.cb-diamb::before,.card.back.cb-neonb::after,.card.back.cb-holob,.card.back.cb-laveb,.card.back.cb-laveb::before,.card.back.cb-aurob{animation:none}}
 @keyframes shimmer{to{background-position:-250% 0}}
 /* ---------- Cosmétiques : tapis ---------- */
-.dealer-zone.tf-nuit{background:radial-gradient(120% 140% at 50% 0%,rgba(24,48,104,.92),rgba(10,20,52,.88));border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan)}
-.dealer-zone.tf-bordeaux{background:radial-gradient(120% 140% at 50% 0%,rgba(120,22,44,.92),rgba(52,8,20,.88));border-bottom-color:var(--gold);box-shadow:0 6px 24px -8px var(--gold)}
-.dealer-zone.tf-neon{background:radial-gradient(120% 140% at 50% 0%,rgba(84,36,160,.92),rgba(30,10,60,.9));border-bottom-color:var(--pink);box-shadow:0 8px 34px -6px var(--pink)}
-.dealer-zone.tf-leopard{background:radial-gradient(circle at 30% 30%,#3a2410 5px,transparent 6px) 0 0/38px 38px,radial-gradient(circle at 75% 70%,#3a2410 4px,transparent 5px) 0 0/30px 30px,linear-gradient(#c8913f,#7d5020);border-bottom-color:var(--gold);box-shadow:0 6px 24px -8px var(--gold)}
-.dealer-zone.tf-galaxie{background:radial-gradient(#fff 1px,transparent 1.6px) 0 0/24px 24px,linear-gradient(120deg,#1b0f45,#4a1d7a,#0f3a6e,#1b0f45);background-size:24px 24px,300% 300%;border-bottom-color:var(--cyan);box-shadow:0 8px 34px -6px var(--purple);animation:galaxy 14s ease-in-out infinite alternate}
-@keyframes galaxy{to{background-position:0 0,100% 100%}}
 /* ---------- Cosmétiques : jeux de 52 cartes ---------- */
 .card.cf-ivoire{background:#f1e6cc;color:#2a2118}.card.cf-ivoire.red{color:#a3241f}
 .card.cf-sombre{--rbg:#121836;background:radial-gradient(rgba(255,255,255,.4) .7px,transparent 1.1px) 0 0/8px 8px,linear-gradient(160deg,#1e2858,#0e1330);color:#eef0f6}.card.cf-sombre.red{color:#ff7a7a}
@@ -309,7 +303,7 @@ details.list li b{color:var(--gold)}
 .card.cf-diamant::before{content:"✦";position:absolute;right:12%;bottom:7%;font-size:calc(var(--cw)*.2);line-height:1;color:#fff;text-shadow:0 0 6px #fff,0 0 12px #9be7ff;animation:twinkle 1.8s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
 @media (prefers-reduced-motion:reduce){.card.cf-lave,.card.cf-lave::before,.card.cf-lave::after,.card.cf-gold::after,.card.cf-aurore,.card.cf-diamant::after,.card.cf-diamant::before{animation:none}}
-@media (prefers-reduced-motion:reduce){.card.back.cb-or,.dealer-zone.tf-galaxie{animation:none}}
+@media (prefers-reduced-motion:reduce){.card.back.cb-or{animation:none}}
 /* ---------- Boutique ---------- */
 .home-bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .shop-top{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--pink);background:linear-gradient(120deg,rgba(255,79,154,.22),rgba(143,107,255,.22));font-weight:800;font-size:14px;box-shadow:0 0 18px -6px var(--pink)}
@@ -869,25 +863,6 @@ details.list li b{color:var(--gold)}
 .fz-ph{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
 .fz-o .val{flex:none}
 /* ---------- Nouveaux tapis ---------- */
-.dealer-zone.tf-royal{background:radial-gradient(120% 140% at 50% 0%,#2f4fb8,#142a6e 70%);border-bottom-color:#9fb8ff}
-.dealer-zone.tf-sable{background:repeating-linear-gradient(120deg,rgba(120,90,40,.08) 0 2px,transparent 2px 7px),radial-gradient(120% 140% at 50% 0%,#d9c08a,#9c7d45 75%);border-bottom-color:#5a3f12}
-.dealer-zone.tf-rubis{background:radial-gradient(120% 140% at 50% 0%,#b3123a,#5a0a20 75%);border-bottom-color:#ff8aa6;box-shadow:0 6px 24px -8px #ff3b6b}
-.dealer-zone.tf-ardoise{background:radial-gradient(120% 140% at 50% 0%,#4a5566,#252b35 75%);border-bottom-color:#9aa7ba}
-.dealer-zone.tf-carbone{background:repeating-linear-gradient(45deg,#1a1a1d 0 4px,#26262b 4px 8px),#1a1a1d;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan)}
-.dealer-zone.tf-marbre{background:linear-gradient(115deg,transparent 40%,rgba(120,110,130,.35) 41%,transparent 43%),linear-gradient(35deg,transparent 60%,rgba(120,110,130,.3) 61%,transparent 62.5%),radial-gradient(120% 140% at 50% 0%,#f4f1f6,#cfc8d6 80%);border-bottom-color:var(--gold)}
-.dealer-zone.tf-marbre .label{color:#3a3346}
-.dealer-zone.tf-jungle{background:radial-gradient(ellipse 30px 12px at 20% 30%,rgba(20,90,40,.8),transparent),radial-gradient(ellipse 26px 10px at 75% 60%,rgba(20,90,40,.8),transparent),radial-gradient(ellipse 22px 9px at 45% 85%,rgba(30,110,50,.7),transparent),radial-gradient(120% 140% at 50% 0%,#2e7a3c,#0f3d1d 75%);border-bottom-color:#9be37a}
-.dealer-zone.tf-vagues{background:repeating-radial-gradient(circle at 50% 160%,rgba(255,255,255,.08) 0 6px,transparent 6px 18px),linear-gradient(160deg,#0a6e8f,#073a63 70%);background-size:100% 100%,100% 100%;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan);animation:tfwave 6s ease-in-out infinite alternate}
-@keyframes tfwave{to{background-position:0 18px,0 0}}
-.dealer-zone.tf-circuit{background:linear-gradient(90deg,transparent 48%,rgba(79,216,255,.25) 49%,transparent 51%) 0 0/34px 34px,linear-gradient(0deg,transparent 48%,rgba(255,79,154,.22) 49%,transparent 51%) 0 0/34px 34px,#0b0d1c;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan);animation:tfcircuit 3s linear infinite}
-@keyframes tfcircuit{to{background-position:34px 0,0 34px,0 0}}
-.dealer-zone.tf-cosmos{background:radial-gradient(#fff 1px,transparent 1.5px) 0 0/30px 30px,radial-gradient(rgba(255,255,255,.6) .8px,transparent 1.2px) 15px 15px/30px 30px,radial-gradient(120% 140% at 30% 0%,#3a1f7a,#0b0a24 70%);border-bottom-color:var(--purple);box-shadow:0 8px 30px -6px var(--purple);animation:tfcosmos 18s linear infinite}
-@keyframes tfcosmos{to{background-position:30px 60px,45px 75px,0 0}}
-.dealer-zone.tf-discotf{background:radial-gradient(circle at 20% 30%,rgba(255,79,154,.55),transparent 22%),radial-gradient(circle at 75% 40%,rgba(79,216,255,.5),transparent 22%),radial-gradient(circle at 50% 80%,rgba(242,184,75,.5),transparent 22%),radial-gradient(120% 140% at 50% 0%,#2a1450,#0d0620 75%);background-size:200% 200%;border-bottom-color:#fff;box-shadow:0 8px 34px -4px var(--pink);animation:tfdisco 5s ease-in-out infinite alternate}
-@keyframes tfdisco{0%{background-position:0 0,100% 0,50% 100%,0 0}50%{background-position:100% 50%,0 100%,0 0,0 0}100%{background-position:50% 100%,50% 0,100% 50%,0 0}}
-.dealer-zone.tf-fusion{background:repeating-linear-gradient(62deg,transparent 0 16px,rgba(255,110,20,.7) 16px 18px,transparent 18px 38px),repeating-linear-gradient(-38deg,transparent 0 22px,rgba(255,170,40,.55) 22px 24px,transparent 24px 50px),radial-gradient(ellipse at 50% 120%,rgba(255,110,20,.85),transparent 60%),linear-gradient(160deg,#2b0e06,#120604);border-bottom-color:#ff7a1a;box-shadow:0 8px 34px -4px #ff6a10;animation:tffusion 2.8s ease-in-out infinite alternate}
-@keyframes tffusion{from{filter:brightness(.85)}to{filter:brightness(1.18)}}
-@media (prefers-reduced-motion:reduce){.dealer-zone.tf-vagues,.dealer-zone.tf-circuit,.dealer-zone.tf-cosmos,.dealer-zone.tf-discotf,.dealer-zone.tf-fusion{animation:none}}
 /* ---------- Menu : animations des modes ---------- */
 /* Classique : les cartes se rassemblent, deviennent un jeton, puis redeviennent des cartes (pause avant de recommencer) */
 .hm-mode.classic .hm-c:nth-of-type(1){animation:clA 6s infinite}

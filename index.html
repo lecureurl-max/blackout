@@ -254,12 +254,6 @@ details.list li b{color:var(--gold)}
 @media (prefers-reduced-motion:reduce){.card.back.cb-or::before,.card.back.cb-obsidb::before,.card.back.cb-diamb::before,.card.back.cb-neonb::after,.card.back.cb-holob,.card.back.cb-laveb,.card.back.cb-laveb::before,.card.back.cb-aurob{animation:none}}
 @keyframes shimmer{to{background-position:-250% 0}}
 /* ---------- Cosmétiques : tapis ---------- */
-.dealer-zone.tf-nuit{background:radial-gradient(120% 140% at 50% 0%,rgba(24,48,104,.92),rgba(10,20,52,.88));border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan)}
-.dealer-zone.tf-bordeaux{background:radial-gradient(120% 140% at 50% 0%,rgba(120,22,44,.92),rgba(52,8,20,.88));border-bottom-color:var(--gold);box-shadow:0 6px 24px -8px var(--gold)}
-.dealer-zone.tf-neon{background:radial-gradient(120% 140% at 50% 0%,rgba(84,36,160,.92),rgba(30,10,60,.9));border-bottom-color:var(--pink);box-shadow:0 8px 34px -6px var(--pink)}
-.dealer-zone.tf-leopard{background:radial-gradient(circle at 30% 30%,#3a2410 5px,transparent 6px) 0 0/38px 38px,radial-gradient(circle at 75% 70%,#3a2410 4px,transparent 5px) 0 0/30px 30px,linear-gradient(#c8913f,#7d5020);border-bottom-color:var(--gold);box-shadow:0 6px 24px -8px var(--gold)}
-.dealer-zone.tf-galaxie{background:radial-gradient(#fff 1px,transparent 1.6px) 0 0/24px 24px,linear-gradient(120deg,#1b0f45,#4a1d7a,#0f3a6e,#1b0f45);background-size:24px 24px,300% 300%;border-bottom-color:var(--cyan);box-shadow:0 8px 34px -6px var(--purple);animation:galaxy 14s ease-in-out infinite alternate}
-@keyframes galaxy{to{background-position:0 0,100% 100%}}
 /* ---------- Cosmétiques : jeux de 52 cartes ---------- */
 .card.cf-ivoire{background:#f1e6cc;color:#2a2118}.card.cf-ivoire.red{color:#a3241f}
 .card.cf-sombre{--rbg:#121836;background:radial-gradient(rgba(255,255,255,.4) .7px,transparent 1.1px) 0 0/8px 8px,linear-gradient(160deg,#1e2858,#0e1330);color:#eef0f6}.card.cf-sombre.red{color:#ff7a7a}
@@ -330,7 +324,7 @@ details.list li b{color:var(--gold)}
 .card.cf-diamant::before{content:"✦";position:absolute;right:12%;bottom:7%;font-size:calc(var(--cw)*.2);line-height:1;color:#fff;text-shadow:0 0 6px #fff,0 0 12px #9be7ff;animation:twinkle 1.8s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
 @media (prefers-reduced-motion:reduce){.card.cf-lave,.card.cf-lave::before,.card.cf-lave::after,.card.cf-gold::after,.card.cf-aurore,.card.cf-diamant::after,.card.cf-diamant::before{animation:none}}
-@media (prefers-reduced-motion:reduce){.card.back.cb-or,.dealer-zone.tf-galaxie{animation:none}}
+@media (prefers-reduced-motion:reduce){.card.back.cb-or{animation:none}}
 /* ---------- Boutique ---------- */
 .home-bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .shop-top{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--pink);background:linear-gradient(120deg,rgba(255,79,154,.22),rgba(143,107,255,.22));font-weight:800;font-size:14px;box-shadow:0 0 18px -6px var(--pink)}
@@ -890,25 +884,6 @@ details.list li b{color:var(--gold)}
 .fz-ph{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
 .fz-o .val{flex:none}
 /* ---------- Nouveaux tapis ---------- */
-.dealer-zone.tf-royal{background:radial-gradient(120% 140% at 50% 0%,#2f4fb8,#142a6e 70%);border-bottom-color:#9fb8ff}
-.dealer-zone.tf-sable{background:repeating-linear-gradient(120deg,rgba(120,90,40,.08) 0 2px,transparent 2px 7px),radial-gradient(120% 140% at 50% 0%,#d9c08a,#9c7d45 75%);border-bottom-color:#5a3f12}
-.dealer-zone.tf-rubis{background:radial-gradient(120% 140% at 50% 0%,#b3123a,#5a0a20 75%);border-bottom-color:#ff8aa6;box-shadow:0 6px 24px -8px #ff3b6b}
-.dealer-zone.tf-ardoise{background:radial-gradient(120% 140% at 50% 0%,#4a5566,#252b35 75%);border-bottom-color:#9aa7ba}
-.dealer-zone.tf-carbone{background:repeating-linear-gradient(45deg,#1a1a1d 0 4px,#26262b 4px 8px),#1a1a1d;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan)}
-.dealer-zone.tf-marbre{background:linear-gradient(115deg,transparent 40%,rgba(120,110,130,.35) 41%,transparent 43%),linear-gradient(35deg,transparent 60%,rgba(120,110,130,.3) 61%,transparent 62.5%),radial-gradient(120% 140% at 50% 0%,#f4f1f6,#cfc8d6 80%);border-bottom-color:var(--gold)}
-.dealer-zone.tf-marbre .label{color:#3a3346}
-.dealer-zone.tf-jungle{background:radial-gradient(ellipse 30px 12px at 20% 30%,rgba(20,90,40,.8),transparent),radial-gradient(ellipse 26px 10px at 75% 60%,rgba(20,90,40,.8),transparent),radial-gradient(ellipse 22px 9px at 45% 85%,rgba(30,110,50,.7),transparent),radial-gradient(120% 140% at 50% 0%,#2e7a3c,#0f3d1d 75%);border-bottom-color:#9be37a}
-.dealer-zone.tf-vagues{background:repeating-radial-gradient(circle at 50% 160%,rgba(255,255,255,.08) 0 6px,transparent 6px 18px),linear-gradient(160deg,#0a6e8f,#073a63 70%);background-size:100% 100%,100% 100%;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan);animation:tfwave 6s ease-in-out infinite alternate}
-@keyframes tfwave{to{background-position:0 18px,0 0}}
-.dealer-zone.tf-circuit{background:linear-gradient(90deg,transparent 48%,rgba(79,216,255,.25) 49%,transparent 51%) 0 0/34px 34px,linear-gradient(0deg,transparent 48%,rgba(255,79,154,.22) 49%,transparent 51%) 0 0/34px 34px,#0b0d1c;border-bottom-color:var(--cyan);box-shadow:0 6px 24px -8px var(--cyan);animation:tfcircuit 3s linear infinite}
-@keyframes tfcircuit{to{background-position:34px 0,0 34px,0 0}}
-.dealer-zone.tf-cosmos{background:radial-gradient(#fff 1px,transparent 1.5px) 0 0/30px 30px,radial-gradient(rgba(255,255,255,.6) .8px,transparent 1.2px) 15px 15px/30px 30px,radial-gradient(120% 140% at 30% 0%,#3a1f7a,#0b0a24 70%);border-bottom-color:var(--purple);box-shadow:0 8px 30px -6px var(--purple);animation:tfcosmos 18s linear infinite}
-@keyframes tfcosmos{to{background-position:30px 60px,45px 75px,0 0}}
-.dealer-zone.tf-discotf{background:radial-gradient(circle at 20% 30%,rgba(255,79,154,.55),transparent 22%),radial-gradient(circle at 75% 40%,rgba(79,216,255,.5),transparent 22%),radial-gradient(circle at 50% 80%,rgba(242,184,75,.5),transparent 22%),radial-gradient(120% 140% at 50% 0%,#2a1450,#0d0620 75%);background-size:200% 200%;border-bottom-color:#fff;box-shadow:0 8px 34px -4px var(--pink);animation:tfdisco 5s ease-in-out infinite alternate}
-@keyframes tfdisco{0%{background-position:0 0,100% 0,50% 100%,0 0}50%{background-position:100% 50%,0 100%,0 0,0 0}100%{background-position:50% 100%,50% 0,100% 50%,0 0}}
-.dealer-zone.tf-fusion{background:repeating-linear-gradient(62deg,transparent 0 16px,rgba(255,110,20,.7) 16px 18px,transparent 18px 38px),repeating-linear-gradient(-38deg,transparent 0 22px,rgba(255,170,40,.55) 22px 24px,transparent 24px 50px),radial-gradient(ellipse at 50% 120%,rgba(255,110,20,.85),transparent 60%),linear-gradient(160deg,#2b0e06,#120604);border-bottom-color:#ff7a1a;box-shadow:0 8px 34px -4px #ff6a10;animation:tffusion 2.8s ease-in-out infinite alternate}
-@keyframes tffusion{from{filter:brightness(.85)}to{filter:brightness(1.18)}}
-@media (prefers-reduced-motion:reduce){.dealer-zone.tf-vagues,.dealer-zone.tf-circuit,.dealer-zone.tf-cosmos,.dealer-zone.tf-discotf,.dealer-zone.tf-fusion{animation:none}}
 /* ---------- Menu : animations des modes ---------- */
 /* Classique : les cartes se rassemblent, deviennent un jeton, puis redeviennent des cartes (pause avant de recommencer) */
 .hm-mode.classic .hm-c:nth-of-type(1){animation:clA 6s infinite}
@@ -2199,6 +2174,8 @@ button.og-card,button.hub-card{font:inherit;cursor:pointer;width:100%;box-sizing
 <style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>
 </head>
 <body>
+<script src="tapis-fx.js"></script>
+<script src="sons-cartes.js"></script>
 <script src="vendor/supabase.js"></script>
 <script src="sb-shim.js"></script>
 
@@ -3142,6 +3119,8 @@ function showNextGift(){
 function syncLoops(){try{for(const a of document.getAnimations()){if(typeof CSSAnimation!=='undefined'&&a instanceof CSSAnimation&&a.effect&&a.effect.getTiming().iterations===Infinity&&a.startTime!==0)a.startTime=0}}catch(e){}}
 /* ---------- Fonds d'appli ---------- */
 function bgMarkup0(id,small){
+  /* fonds assortis aux tapis : dessin et animations dans tapis-fx.js */
+  if(id.startsWith('tp'))return `<div class="bgx bgx-tf fd-${id.slice(2)}${small?' sm':''}"></div>`;
   if(id==='neon')return `<div class="bgx bgx-neon"><div class="haze"></div><i class="beam p" style="--a:-38deg;--b:22deg;--d:5.5s"></i><i class="beam c" style="--a:30deg;--b:-26deg;--d:6.8s"></i><i class="beam v" style="--a:-12deg;--b:40deg;--d:8s"></i><i class="beam p" style="--a:44deg;--b:-8deg;--d:7.2s"></i><i class="ball"></i></div>`;
   if(id==='casino')return `<div class="bgx bgx-casino"><div class="deco"></div><div class="deco d2"></div><div class="vig"></div><div class="shine"></div><div class="frame"></div></div>`;
   if(id==='synth')return `<div class="bgx bgx-synth"><div class="stars"></div><div class="sunglow"></div><div class="sun"></div><div class="floor"></div><div class="fade"></div></div>`;
@@ -3342,6 +3321,23 @@ const ITEMS=[
  {cat:'bg',id:'ffly',name:'Lucioles',rar:'r'},
  {cat:'bg',id:'sakura',name:'Cerisiers',rar:'e'},
  {cat:'bg',id:'hearts',name:'Cœurs néon',rar:'r'},
+ {cat:'bg',id:'tpcasino',name:'Vert casino',rar:'c'},
+ {cat:'bg',id:'tpnuit',name:'Bleu nuit',rar:'c'},
+ {cat:'bg',id:'tpbordeaux',name:'Bordeaux',rar:'c'},
+ {cat:'bg',id:'tpneon',name:'Violet néon',rar:'r'},
+ {cat:'bg',id:'tpleopard',name:'Léopard',rar:'e'},
+ {cat:'bg',id:'tproyal',name:'Bleu royal',rar:'c'},
+ {cat:'bg',id:'tpsable',name:'Sable',rar:'c'},
+ {cat:'bg',id:'tprubis',name:'Rubis',rar:'c'},
+ {cat:'bg',id:'tpardoise',name:'Ardoise',rar:'c'},
+ {cat:'bg',id:'tpcarbone',name:'Carbone',rar:'r'},
+ {cat:'bg',id:'tpmarbre',name:'Marbre',rar:'r'},
+ {cat:'bg',id:'tpjungle',name:'Jungle',rar:'r'},
+ {cat:'bg',id:'tpvagues',name:'Vagues',rar:'e'},
+ {cat:'bg',id:'tpcircuit',name:'Circuit néon',rar:'e'},
+ {cat:'bg',id:'tpcosmos',name:'Cosmos',rar:'e'},
+ {cat:'bg',id:'tpdiscotf',name:'Disco',rar:'l'},
+ {cat:'bg',id:'tpfusion',name:'Fusion',rar:'l'},
  {cat:'bg',id:'trophy',name:'Trophée',rar:'l',excl:true},
 ];
 const PACKS=[
@@ -3778,7 +3774,7 @@ function gfLookCSS(){if(GF.lcss)return GF.lcss;let out='';
   for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules}catch(e){continue}
     for(const r of rules){
       if(r.type===7){out+=r.cssText+'\n';continue}
-      if(r.type!==1||!/\.(cb|cf|tf)-|bgx/.test(r.selectorText))continue;
+      if(r.type!==1||!/\.(cb|cf|tf)-|bgx/.test(r.selectorText)||(sh.ownerNode&&sh.ownerNode.id==='tapis-css'))continue;
       /* les tapis du Vagon sont posés avec !important : ceux de BLACKOUT doivent passer devant */
       let d=r.style.cssText;if(/\.tf-/.test(r.selectorText))d=d.split(';').map(x=>x.trim()).filter(Boolean).map(x=>/!important$/.test(x)?x:x+' !important').join(';');
       out+=r.selectorText.split(',').map(x=>'html.embed '+x.trim().replace(/\.dealer-zone\.tf-/g,'.tf-')).join(',')+'{'+d+'}\n'}}
@@ -5076,6 +5072,7 @@ const SND=(()=>{
     master=ctx.createGain();master.gain.value=.9;master.connect(comp);
     musicBus=ctx.createGain();musicBus.gain.value=pref.music?pref.mv*.32:0;musicBus.connect(master);
     sfxBus=ctx.createGain();sfxBus.gain.value=pref.sfx?pref.sv*.7:0;sfxBus.connect(master);
+    if(window.CARTES)CARTES.precharger(ctx);
     noiseBuf=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
     document.addEventListener('visibilitychange',()=>{if(!ctx)return;document.hidden?ctx.suspend():muted()||ctx.resume()});
     return true;
@@ -5116,13 +5113,15 @@ const SND=(()=>{
   }
   const now=()=>ctx.currentTime;
   const ok=()=>ctx&&ctx.state==='running'&&pref.sfx;
+  /* vrais enregistrements de cartes et de jetons (sons-cartes.js) */
+  const carte=(nom,delai,vol)=>{if(window.CARTES)CARTES.jouer(ctx,nom,delai,vol,sfxBus)};
   /* ---- bruitages ---- */
   const fx={
     click(){if(!ok())return;const t=now();tone(1800,t,.03,{type:'triangle',vol:.08})},
-    deal(delay=0){if(!ok())return;const t=now()+delay;noise(t,.12,{vol:.22,f:3200,q:.8,sweep:.4});tone(240,t+.1,.05,{type:'triangle',vol:.09})},
-    flip(delay=0){if(!ok())return;const t=now()+delay;noise(t,.05,{vol:.16,f:5000,q:2});tone(900,t+.02,.04,{type:'square',vol:.04,filt:2500})},
-    chip(){if(!ok())return;const t=now();tone(2400,t,.06,{type:'triangle',vol:.12});tone(3100,t+.04,.05,{type:'triangle',vol:.08})},
-    win(){if(!ok())return;const t=now();[523,659,784,1047].forEach((f,i)=>tone(f,t+i*.09,.28,{type:'triangle',vol:.16}))},
+    deal(delay=0){if(!ok())return;carte('glisse',delay,1);carte('pose',delay+.4,.45)},   /* la carte glisse puis se pose */
+    flip(delay=0){if(!ok())return;carte('retourne',delay,.85)},
+    chip(){if(!ok())return;carte('jeton',0,.9)},
+    win(){if(!ok())return;carte('jetons',.3,.7);const t=now();[523,659,784,1047].forEach((f,i)=>tone(f,t+i*.09,.28,{type:'triangle',vol:.16}))},
     bj(){if(!ok())return;const t=now();[784,988,1175,1568,1976].forEach((f,i)=>tone(f,t+i*.07,.4,{type:'sine',vol:.15}));noise(t+.3,.6,{vol:.08,f:8000,type:'highpass'})},
     lose(){if(!ok())return;const t=now();[392,330,262].forEach((f,i)=>tone(f,t+i*.14,.3,{type:'triangle',vol:.14}))},
     bust(){if(!ok())return;const t=now();tone(220,t,.5,{type:'sawtooth',vol:.12,slide:.45,filt:900});noise(t,.35,{vol:.15,f:400,type:'lowpass'})},
@@ -5131,7 +5130,8 @@ const SND=(()=>{
     land(){if(!ok())return;const t=now();tone(130,t,.25,{type:'sine',vol:.3,slide:.5});noise(t,.2,{vol:.12,f:1200});[659,880,1319].forEach((f,i)=>tone(f,t+.05+i*.06,.35,{type:'triangle',vol:.1}))},
     /* ouverture d'un pack : froissement pendant que le paquet tremble, longue déchirure, souffle lumineux */
     tear(delay=0){if(!ok())return;const t0=now();
-      for(let i=0;i<14;i++)noise(t0+.35+i*.045+Math.random()*.02,.035,{vol:.16+Math.random()*.12,f:4500+Math.random()*3500,q:3});      /* froissement d'alu */
+      for(let i=0;i<14;i++)noise(t0+.35+i*.045+Math.random()*.02,.035,{vol:.07+Math.random()*.05,f:4500+Math.random()*3500,q:3});      /* froissement d'alu */
+      carte('paquet',delay,1);carte('eventail',delay+.6,.8);
       const t=t0+delay;
       for(let i=0;i<16;i++){const k=i/15;noise(t+k*.42+Math.random()*.012,.03+Math.random()*.03,{vol:.5*(1-k*.3),f:1400+k*2600+Math.random()*600,q:4})}  /* déchirure qui avance */
       noise(t,.45,{vol:.35,f:900,q:.6,sweep:4});                                                                                  /* frottement du papier */
@@ -5139,7 +5139,7 @@ const SND=(()=>{
       [1568,2093,2637].forEach((f,i)=>tone(f,t+.48+i*.05,.6,{type:'sine',vol:.1}));},
     /* chaque objet révélé : glissement de carte puis carillon selon la rareté */
     reveal(r,delay=0){if(!ok())return;const t=now()+delay;
-      noise(t-.12,.1,{vol:.1,f:2600,q:.8,sweep:.5});
+      carte('glisse',Math.max(0,delay-.12),.7);
       const bell=(f,tt,dur,v)=>{tone(f,tt,dur,{type:'sine',vol:v});tone(f*2.01,tt,dur*.6,{type:'sine',vol:v*.35});tone(f*3.02,tt,dur*.35,{type:'sine',vol:v*.15})};
       if(r==='l'){tone(65,t,1.1,{type:'sine',vol:.35,a:.01});[523,659,784,1047].forEach(f=>bell(f,t,1.6,.07));
         [1319,1568,2093,2637,3136].forEach((f,i)=>bell(f,t+.18+i*.08,.9,.05));noise(t,1.4,{vol:.07,f:9000,type:'highpass',a:.05})}

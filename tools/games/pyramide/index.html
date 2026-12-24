@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <script src="../games-i18n.js"></script>
+<script src="../tapis-fx.js"></script>
+<script src="../sons-cartes.js"></script>
 <title>Pyramide</title>
 <meta name="claude:search" content="La Pyramide est un jeu de soirée avec des cartes, dans le style de BLACKOUT : accueil avec cartes de modes, onglets Jouer, Collection, Classement, Règles et Profil. On joue sur un seul téléphone ou en ligne, dans un salon en direct ou avec un code de partie (modes Classique, Missions secrètes et Le Voyant), avec ou sans alcool : quatre paris sur ses cartes, mémorisation, puis une pyramide de 15 ou 21 cartes où l'on bluffe, avec un cul sec au sommet. Niveaux, succès et objets à collectionner.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -258,6 +260,23 @@ const ITEMS=[
  {cat:'bg',id:'ffly',name:'Lucioles',rar:'r'},
  {cat:'bg',id:'sakura',name:'Cerisiers',rar:'e'},
  {cat:'bg',id:'hearts',name:'Cœurs néon',rar:'r'},
+ {cat:'bg',id:'tpcasino',name:'Vert casino',rar:'c'},
+ {cat:'bg',id:'tpnuit',name:'Bleu nuit',rar:'c'},
+ {cat:'bg',id:'tpbordeaux',name:'Bordeaux',rar:'c'},
+ {cat:'bg',id:'tpneon',name:'Violet néon',rar:'r'},
+ {cat:'bg',id:'tpleopard',name:'Léopard',rar:'e'},
+ {cat:'bg',id:'tproyal',name:'Bleu royal',rar:'c'},
+ {cat:'bg',id:'tpsable',name:'Sable',rar:'c'},
+ {cat:'bg',id:'tprubis',name:'Rubis',rar:'c'},
+ {cat:'bg',id:'tpardoise',name:'Ardoise',rar:'c'},
+ {cat:'bg',id:'tpcarbone',name:'Carbone',rar:'r'},
+ {cat:'bg',id:'tpmarbre',name:'Marbre',rar:'r'},
+ {cat:'bg',id:'tpjungle',name:'Jungle',rar:'r'},
+ {cat:'bg',id:'tpvagues',name:'Vagues',rar:'e'},
+ {cat:'bg',id:'tpcircuit',name:'Circuit néon',rar:'e'},
+ {cat:'bg',id:'tpcosmos',name:'Cosmos',rar:'e'},
+ {cat:'bg',id:'tpdiscotf',name:'Disco',rar:'l'},
+ {cat:'bg',id:'tpfusion',name:'Fusion',rar:'l'},
  {cat:'bg',id:'trophy',name:'Trophée',rar:'l',excl:true},
 ];
 
@@ -333,6 +352,8 @@ function grantItem(rar) {
 function syncLoops(){try{for(const a of document.getAnimations()){if(typeof CSSAnimation!=='undefined'&&a instanceof CSSAnimation&&a.effect&&a.effect.getTiming().iterations===Infinity&&a.startTime!==0)a.startTime=0}}catch(e){}}
 /* ---------- Fonds d'appli ---------- */
 function bgMarkup0(id,small){
+  /* fonds assortis aux tapis : dessin et animations dans tapis-fx.js */
+  if(id.startsWith('tp'))return `<div class="bgx bgx-tf fd-${id.slice(2)}${small?' sm':''}"></div>`;
   if(id==='neon')return `<div class="bgx bgx-neon"><div class="haze"></div><i class="beam p" style="--a:-38deg;--b:22deg;--d:5.5s"></i><i class="beam c" style="--a:30deg;--b:-26deg;--d:6.8s"></i><i class="beam v" style="--a:-12deg;--b:40deg;--d:8s"></i><i class="beam p" style="--a:44deg;--b:-8deg;--d:7.2s"></i><i class="ball"></i></div>`;
   if(id==='casino')return `<div class="bgx bgx-casino"><div class="deco"></div><div class="deco d2"></div><div class="vig"></div><div class="shine"></div><div class="frame"></div></div>`;
   if(id==='synth')return `<div class="bgx bgx-synth"><div class="stars"></div><div class="sunglow"></div><div class="sun"></div><div class="floor"></div><div class="fade"></div></div>`;
@@ -441,7 +462,9 @@ const SND = {
   set(k, v) { this.pref[k] = v; ls('pyramide.snd', this.pref); },
   fx: {}
 };
-SND.fx = { flip: () => SND.tone(520, .08, 'triangle', .05), win: () => { SND.tone(523, .12, 'triangle'); SND.tone(659, .12, 'triangle', .07, .1); SND.tone(784, .2, 'triangle', .07, .2); }, lose: () => { SND.tone(220, .25, 'sawtooth', .04); SND.tone(165, .3, 'sawtooth', .04, .15); }, pop: () => SND.tone(880, .07, 'square', .03), levelup: () => { [523, 659, 784, 1046].forEach((f, i) => SND.tone(f, .16, 'triangle', .06, i * .09)); } };
+/* vrais enregistrements de cartes (../sons-cartes.js) */
+SND.carte = (nom, at = 0, v = .48) => { if (!SND.pref.sfx || !window.CARTES) return; const c = SND.ac(); if (c) CARTES.jouer(c, nom, at, v); };
+SND.fx = { flip: () => SND.carte('retourne', 0, .48), win: () => { SND.tone(523, .12, 'triangle'); SND.tone(659, .12, 'triangle', .07, .1); SND.tone(784, .2, 'triangle', .07, .2); }, lose: () => { SND.tone(220, .25, 'sawtooth', .04); SND.tone(165, .3, 'sawtooth', .04, .15); }, pop: () => SND.tone(880, .07, 'square', .03), levelup: () => { [523, 659, 784, 1046].forEach((f, i) => SND.tone(f, .16, 'triangle', .06, i * .09)); } };
 /* dans BLACKOUT, le réglage « Bruitages » est le même partout */
 if (EMBED) Object.defineProperty(SND.pref, 'sfx', { enumerable: true, configurable: true, get: () => SHELL.sfx(), set: v => SHELL.setSfx(v) });
 
@@ -615,7 +638,7 @@ function choose(v) {
   h.push(c);
   if (G.turn === G.me) { const st = stOf(); st.tot++; st.rounds++; let gain = XP_ROUND; if (ok) { st.good++; G.good++; gain += XP_GOOD; } addXP(gain); }
   if (!ok) p.drank++;
-  G.res = { ok, why }; S.anim = 'deal'; ok ? SND.fx.win() : SND.fx.lose();
+  G.res = { ok, why }; S.anim = 'deal'; SND.carte('glisse'); SND.carte('retourne', .3); ok ? SND.fx.win() : SND.fx.lose();
 }
 function nextTurn() {
   const G = S.G; G.res = null;
@@ -1333,7 +1356,7 @@ function liveSeen() {
     if (fresh) { stOf().online++; saveProfile(); if (G.n >= 9) achSpecial('neuf'); if (G.hands[me].every(c => c.s === G.hands[me][0].s)) achSpecial('couleur'); }
   }
   const L = S.L, st = stOf(), a = G.ans[me];
-  if (G.ph === 'deal' && a && L.rd < G.round) { L.rd = G.round; if (!a.z) { st.tot++; st.rounds++; if (a.ok) { st.good++; G.good++; } addXP(XP_ROUND + (a.ok ? XP_GOOD : 0)); S.anim = 'deal'; a.ok ? SND.fx.win() : SND.fx.lose(); } }
+  if (G.ph === 'deal' && a && L.rd < G.round) { L.rd = G.round; if (!a.z) { st.tot++; st.rounds++; if (a.ok) { st.good++; G.good++; } addXP(XP_ROUND + (a.ok ? XP_GOOD : 0)); S.anim = 'deal'; SND.carte('glisse'); SND.carte('retourne', .3); a.ok ? SND.fx.win() : SND.fx.lose(); } }
   for (const e of G.ev) if (e.id > L.ev) { L.ev = e.id; if (e.to === me) { S.gifts = (S.gifts || []).concat([{ from: e.from | 0, n: e.n | 0, cs: !!e.cs }]); showGift(); } }
   if (G.claims.length > L.cl) {
     for (const c of G.claims.slice(L.cl)) {

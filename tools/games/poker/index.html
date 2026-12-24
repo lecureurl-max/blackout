@@ -5,6 +5,8 @@
 <script>/* ouvert tout seul, le poker renvoie dans l'appli BLACKOUT, directement sur le poker */
 if(!/[?&]embed=1/.test(location.search)||window.parent===window)location.replace('../index.html#poker')</script>
 <script src="../games-i18n.js"></script>
+<script src="../tapis-fx.js"></script>
+<script src="../sons-cartes.js"></script>
 <title>Poker</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f0a1d">
@@ -94,7 +96,6 @@ box-shadow:inset 0 2px 2px rgba(255,255,255,.28),inset 0 -4px 8px rgba(0,0,0,.75
 .tour .rail{--neon:var(--gold)!important}
 .rail::before{content:"";position:absolute;inset:6px;border-radius:inherit;border:1.5px dashed rgba(255,255,255,.15)}
 .drap.dealer-zone{position:relative;display:block;padding:0;height:100%;border-radius:inherit;border:2px solid #d9a441;background-color:#0c2724;overflow:hidden;box-shadow:inset 0 7px 18px rgba(0,0,0,.65),inset 0 0 50px rgba(0,0,0,.5)}
-.drap.tf-casino{background:radial-gradient(85% 62% at 50% 40%,#1d7f68,#14564c 46%,#0c2f2b)}
 .lustre{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E"),radial-gradient(75% 55% at 50% 38%,rgba(255,255,255,.1),transparent)}
 .cercle{position:absolute;inset:clamp(30px,13cqmin,62px);border-radius:inherit;border:1.5px solid rgba(242,184,75,.4)}
 .marque{position:absolute;left:0;right:0;top:77%;text-align:center;font:400 min(5cqw,26px)/1 var(--display);letter-spacing:.06em;color:rgba(0,0,0,.36);text-shadow:0 1px 0 rgba(255,255,255,.16)}
@@ -465,9 +466,9 @@ let ac;
 // le réglage « Bruitages » est le même dans toute l'appli
 const muet=()=>!SHELL.sfx();
 const son=(f,d=.09,t=0)=>{if(!muet())try{ac??=new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+t;o.frequency.value=f;g.gain.setValueAtTime(.16,a);g.gain.exponentialRampToValueAtTime(.001,a+d);o.connect(g).connect(ac.destination);o.start(a);o.stop(a+d)}catch{}};
-// bruit sec et court : un jeton qui claque, une carte qui glisse
-const bruit=(f,d,v,t=0)=>{if(!muet())try{ac??=new AudioContext();const n=ac.sampleRate*d|0,b=ac.createBuffer(1,n,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<n;i++)x[i]=(Math.random()*2-1)*(1-i/n)**3;const s=ac.createBufferSource(),q=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;q.type='bandpass';q.frequency.value=f;q.Q.value=1.4;g.gain.value=v;s.connect(q).connect(g).connect(ac.destination);s.start(ac.currentTime+t)}catch{}};
-const sonJetons=n=>{for(let k=0;k<Math.min(n,4);k++)bruit(4300+k*350,.05,.5,k*.07)},sonCarte=t=>bruit(1700,.13,.4,t);
+// vrais enregistrements de cartes et de jetons (../sons-cartes.js)
+const vrai=(nom,t=0,v=.5)=>{if(!muet()&&window.CARTES)try{ac??=new AudioContext();if(ac.state==='suspended')ac.resume().catch(()=>{});CARTES.jouer(ac,nom,t,v)}catch{}};
+const sonJetons=n=>{for(let k=0;k<Math.min(n,4);k++)vrai('jeton',k*.08,.5)},sonCarte=(t,nom='glisse')=>vrai(nom,t,.5);
 const eveil=()=>{try{navigator.wakeLock?.request('screen').catch(()=>{})}catch{}};
 
 /* ---- hôte : c'est son téléphone qui distribue et qui vérifie chaque coup ---- */
@@ -613,7 +614,7 @@ const recevoir=d=>{
   if(P.h&&P.v!=='fin'){
     const meme=avant&&avant.h&&avant.j.main===P.j.main,a=meme?avant.h:null,som=l=>l.reduce((x,y)=>x+y,0);
     if(!meme)for(let k=0;k<4;k++)sonCarte(k*.09);
-    else{const c=P.h.table.length-a.table.length,m=som(P.h.mise)-som(a.mise);for(let k=0;k<c;k++)sonCarte(k*.14);if(m>0)sonJetons(m)}
+    else{const c=P.h.table.length-a.table.length,m=som(P.h.mise)-som(a.mise);for(let k=0;k<c;k++)sonCarte(k*.14,'retourne');if(m>0)sonJetons(m)}
   }else if(avant&&P.v==='fin'&&avant.v!=='fin'&&P.h.res.g.includes(moi)){[523,659,784].forEach((f,k)=>son(f,.22,.4+k*.12))}
   if(avant&&avant.v==='fin'&&P.v==='fin'&&avant.h.res&&moi>=0){const a=avant.h.res,b=P.h.res,x=b.prend[moi]-(a.prend[moi]|0);if(x>0)sonJetons(x);if(b.ok&&!a.ok&&b.prend[moi])try{navigator.vibrate?.(90)}catch{}}
   compter();render();
