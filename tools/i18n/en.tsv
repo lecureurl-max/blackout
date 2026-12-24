@@ -4,7 +4,7 @@
 4	Player 2
 5	Player 3
 6	{0} point{1}
-7	{0} penalty{1}
+7	{0} {0|one:penalty|other:penalties}
 8	{0}{1} point{2}
 9	We play for points: win +your bet, Blackjack +double, lose −your bet. Best score wins the game.
 10	We play for penalties: lose and you drink your bet, win and you hand it out.
@@ -342,7 +342,7 @@
 342	Players at the table
 343	Your turn to steal.
 344	Someone
-345	{0} gave you {1} penalty{2}
+345	{0} gave you {1} {1|one:penalty|other:penalties}
 346	Secret hand-out
 347	Penalties handed out
 348	Common
@@ -1169,3 +1169,5 @@
 1192	The pyramid party game for friends
 1194	The higher-or-lower party game for friends
 1196	Friends and messages work in the BLACKOUT app, not on claude.ai.
+1197	Bluff, raise, and hand out penalties to anyone you like.
+1198	🌐 Online or against bots

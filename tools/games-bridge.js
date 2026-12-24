@@ -1,5 +1,5 @@
-/* Pont entre BLACKOUT et ses autres jeux (Pyramide, Le Vagon), qui tournent à la même adresse :
-   même pseudo, même couleur, même photo, et pour la Pyramide la même collection (dos, tapis, jeux de cartes, fonds).
+/* Pont entre BLACKOUT et ses autres jeux (Pyramide, Le Vagon, Poker), qui tournent à la même adresse :
+   même pseudo, même couleur, même photo, et pour la Pyramide et le Poker la même collection (dos, tapis, jeux de cartes, fonds).
    Les données restent celles de BLACKOUT (blackout.profile.v1, blackout.wallet.v1) : BLACKOUT les sauvegarde en ligne. */
 (()=>{
   const PK='blackout.profile.v1',WK='blackout.wallet.v1',SK='blackout.savedAt',DECK=54;
