@@ -111,7 +111,8 @@ open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, 
 files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
         ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']] + \
-        ['games-bridge.js', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js', 'pyramide/logo.png', 'vagon/logo.png']
+        ['games-bridge.js', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js', 'pyramide/logo.png', 'vagon/logo.png'] + \
+        [g + '/i18n/' + f for g in ('pyramide', 'vagon') for f in sorted(os.listdir(os.path.join(OUT, g, 'i18n')))]  # traductions des jeux, pour jouer sans connexion
 _games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html'])
 _games += ''.join(hashlib.md5(open(os.path.join(OUT, f), 'rb').read()).hexdigest() for f in ['pyramide/logo.png', 'vagon/logo.png'])
 ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read() + _games).encode()).hexdigest()[:8]
@@ -123,7 +124,9 @@ self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.
 /* réseau d'abord (pour recevoir les mises à jour), cache si pas de connexion */
 self.addEventListener('fetch',e=>{{
   if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
-  e.respondWith(fetch(e.request,{{cache:'no-cache'}}).then(r=>{{const cp=r.clone();caches.open(CACHE).then(c=>c.put(e.request,cp));return r}}).catch(()=>caches.match(e.request,{{ignoreSearch:true}}).then(r=>r||caches.match('index.html'))));
+  e.respondWith(fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok){{const cp=r.clone();caches.open(CACHE).then(c=>c.put(e.request,cp))}}return r}})
+    /* la page d'accueil ne remplace que les pages : jamais un script ou une image manquante */
+    .catch(()=>caches.match(e.request,{{ignoreSearch:true}}).then(r=>r||(e.request.mode==='navigate'?caches.match('index.html'):Response.error()))));
 }});
 ''')
 print('appli construite dans', OUT, '· version', ver)

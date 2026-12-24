@@ -442,6 +442,8 @@ const SND = {
   fx: {}
 };
 SND.fx = { flip: () => SND.tone(520, .08, 'triangle', .05), win: () => { SND.tone(523, .12, 'triangle'); SND.tone(659, .12, 'triangle', .07, .1); SND.tone(784, .2, 'triangle', .07, .2); }, lose: () => { SND.tone(220, .25, 'sawtooth', .04); SND.tone(165, .3, 'sawtooth', .04, .15); }, pop: () => SND.tone(880, .07, 'square', .03), levelup: () => { [523, 659, 784, 1046].forEach((f, i) => SND.tone(f, .16, 'triangle', .06, i * .09)); } };
+/* dans BLACKOUT, le réglage « Bruitages » est le même partout */
+if (EMBED) Object.defineProperty(SND.pref, 'sfx', { enumerable: true, configurable: true, get: () => SHELL.sfx(), set: v => SHELL.setSfx(v) });
 
 /* ---------- succès (comme BLACKOUT : 4 paliers par succès + succès spéciaux) ---------- */
 const ACH = [
@@ -715,21 +717,15 @@ function renderSetup() {
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where === 'local' ? 'on' : ''}" data-action="where" data-v="local" aria-pressed="${S.where === 'local'}">Sur ce téléphone</button><button class="${S.where === 'online' ? 'on' : ''}" data-action="where" data-v="online" aria-pressed="${S.where === 'online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'} · changer</button>
   ${EMBED ? '' : dailyCardHTML()}
-  ${S.where === 'online' ? `<section class="hm-players" aria-label="Rejoindre une partie"><span class="on-ic py-jic" aria-hidden="true">#</span>
-    <div class="hm-ptxt"><b>Un pote a créé une partie ?</b><small>Entre son code</small></div>
-    <button class="hm-edit" data-action="sheet" data-v="join">Rejoindre</button></section>
-  ${S.resume ? `<section class="hm-players"><span class="on-ic py-jic" aria-hidden="true">↻</span><div class="hm-ptxt"><b>Salon ${esc(S.resume.code)}</b><small>Ta partie est peut-être encore ouverte</small></div><button class="hm-edit" data-action="resumeNet">Reprendre</button></section>` : ''}
-  ${NET.err ? `<p class="shop-msg">${esc(NET.err)}</p>` : ''}
-  ${ROOM !== null ? `<button class="pub-sw py-link${S.unlinked ? '' : ' on'}" data-action="linkSet" aria-pressed="${!S.unlinked}"><span><b>${S.unlinked ? 'Sans liaison' : 'Salon en direct'}</b><small>${S.unlinked ? 'Sans compte. La pyramide se joue sur ton téléphone.' : 'Tout se joue sur chaque téléphone, reliés par internet.'}</small></span><i class="sw"><i></i></i></button>` : ''}
-  <p class="label">Ou crée ta partie : choisis ton mode</p>
-  <section class="hm-modes${EMBED ? ' hm-compact' : ''}">${GMK.map(k => { const m = GM[k]; return `
-    <button class="hm-mode ${m.card}" data-action="hostMode" data-v="${k}"><span class="hm-blob" style="${m.blob}"></span>
-      <span class="hm-txt"><span class="hm-tag${k === 'pyr' ? ' hot' : ''}">${m.lab}</span><h2>${m.n === 'Classique' ? 'PYRAMIDE' : m.n.toUpperCase()}</h2><p>${m.home}</p><span class="hm-meta"><span>${m.min} à ${MAX_P} joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
-      ${fanHTML(m.fan)}</button>`; }).join('')}
+  ${S.where === 'online' ? `${NET.err ? `<p class="shop-msg">${esc(NET.err)}</p>` : ROOM === null ? `<p class="shop-msg">${NET_ERR.not_granted}</p>` : ''}
+  <section class="on-acts">
+    <button class="on-act host" data-action="netCreate" ${NET.busy || ROOM === null ? 'disabled' : ''}><span class="on-ic">＋</span><b>Créer un salon</b><small>Tu reçois un code à partager</small></button>
+    <button class="on-act join" data-action="sheet" data-v="join" ${NET.busy || ROOM === null ? 'disabled' : ''}><span class="on-ic">#</span><b>Rejoindre</b><small>Avec le code de l’hôte</small></button>
   </section>
-  <p class="on-note">${linked() ? `Jusqu’à ${MAX_P} joueurs par salon · ton pseudo : ${esc(meName())}` : `Partie avec un code, sans compte · jusqu’à ${MAX_P} joueurs`}</p>`
+  ${S.resume ? `<section class="hm-players"><span class="on-ic py-jic" aria-hidden="true">↻</span><div class="hm-ptxt"><b>Salon ${esc(S.resume.code)}</b><small>Ta partie est peut-être encore ouverte</small></div><button class="hm-edit" data-action="resumeNet">Reprendre</button></section>` : ''}
+  <p class="on-note">Chacun joue sur son téléphone · jusqu’à ${MAX_P} joueurs par salon · ton pseudo : ${esc(meName())}</p>`
   : `<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
-    <div class="hm-ptxt"><b>${n} joueur${n > 1 ? 's' : ''}</b><small>${names.map(esc).join(', ')}</small></div>
+    <div class="hm-ptxt"><b>${n} joueur${n > 1 ? 's' : ''}</b><small>${names.map(x => `<span>${esc(x)}</span>`).join(', ')}</small></div>
     <button class="hm-edit" data-action="players">Modifier</button></section>
   ${EMBED ? `<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="modeRules">Règles</button></div>` : '<p class="label">Choisis ton mode</p>'}
   <section class="hm-modes${EMBED ? ' hm-compact' : ''}">
@@ -765,15 +761,7 @@ function gameOpts(size, withSize) {
     ${row('Pour mémoriser', 'memo', MEMOS.map(m => [m, m + ' s']))}
   </div><p class="py-sum">${S.opt.grow ? `De bas en haut : ${steps} ${U().many}` : `1 ${U().one} par carte`}, puis <b>${U().cs}</b> au sommet.</p></section>`;
 }
-const seatOK = () => { if (S.join.code.length === 4) return ROOM !== null; const d = dec(S.join.code); return !!d && S.join.seat >= 1 && S.join.seat < d.n; };
-function seatsHTML() {
-  const c = cleanCode(S.join.code);
-  if (c.length === 4) return ROOM !== null ? `<p class="note">Salon en direct : touche <b>Rejoindre</b>, et tu apparais dans la liste de l’hôte.</p>` : `<p class="shop-msg">Un code de 4 lettres est un salon en direct, et ce téléphone ne peut pas s’y relier. Vérifie ta connexion internet, ou demande une partie sans liaison (code de 6 lettres).</p>`;
-  if (c.length < 6) return `<p class="note">4 lettres pour un salon en direct, 6 lettres pour une partie sans liaison.</p>`;
-  const d = dec(c); if (!d) return `<p class="shop-msg">Ce code ne marche pas. Vérifie les lettres.</p>`;
-  return `<p class="label">Ton numéro · regarde la liste chez l’hôte</p><div class="py-seatpick">${Array.from({ length: d.n - 1 }, (_, k) => k + 1).map(i => `<button class="opt${S.join.seat === i ? ' on' : ''}" data-action="seat" data-v="${i}">${i + 1}</button>`).join('')}</div>
-    <p class="note"><b>${GM[d.gm].n}</b> · ${d.sb ? '🥤 sans alcool' : '🍺 avec alcool'} · ${d.n} joueurs · ${d.size === 21 ? '6' : '5'} étages · l’As ${d.ace === 'high' ? 'est le plus fort' : 'vaut 1'} · ${d.memo} s pour mémoriser</p>`;
-}
+const seatOK = () => S.join.code.length === 4 && ROOM !== null;
 function settingsHTML() {
   const sw = (on, act, v) => `<button class="st-sw${on ? ' on' : ''}" data-action="${act}" data-v="${v}" role="switch" aria-checked="${on}"><i></i></button>`;
   const ic = (e, c) => `<span class="st-ic" style="--c:${c}">${e}</span>`;
@@ -816,18 +804,9 @@ function sheetHTML() {
     title = MODE_NAME[S.sheet];
     body = `<p class="py-lead">${LAY[size].length} étages · ${size} cartes</p>${tooMany(n, size)}${gameOpts(size, false)}<button class="ghost" data-action="${EMBED ? 'modeRules' : 'tab'}" data-v="rules">Voir les règles</button>`;
     cta = `<button class="primary" data-action="start" data-v="${size}">Lancer · ${Math.min(n, m)} joueur${n > 1 ? 's' : ''}</button>`;
-  } else if (S.sheet === 'host') {
-    const gk = GM[S.opt.gm] ? S.opt.gm : 'pyr', np = Math.min(n, maxP(S.opt.size)), few = np < GM[gk].min;
-    title = gk === 'pyr' ? 'PYRAMIDE' : GM[gk].n;
-    body = `<p class="py-lead">${GM[gk].long}</p>
-      <section class="hm-players"><div class="hm-ptxt"><b>${n} joueur${n > 1 ? 's' : ''}</b><small>${cleanNames().map(esc).join(', ')}</small></div><button class="hm-edit" data-action="players">Modifier</button></section>
-      ${few ? `<p class="shop-msg">Il faut au moins ${GM[gk].min} joueurs pour ce mode. Touche « Modifier » pour en ajouter.</p>` : tooMany(n, S.opt.size)}
-      ${gameOpts(S.opt.size, true)}`;
-    cta = `<button class="primary" data-action="netCreate" ${few ? 'disabled' : ''}>Créer · ${np} joueurs</button>`;
   } else if (S.sheet === 'join') {
-    title = 'Rejoindre une partie';
-    body = `<section><p class="label">Code de la partie</p><input class="txt code-in" id="net-code" maxlength="7" placeholder="ABCD" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(S.join.code.length > 4 ? fmtCode(S.join.code) : S.join.code)}"></section>
-      <section id="seats">${seatsHTML()}</section><p class="note">Ton pseudo : ${esc(meName())}</p>`;
+    title = 'Rejoindre un salon';
+    body = `<section><p class="label">Code du salon</p><input class="txt code-in" id="net-code" maxlength="4" placeholder="ABCD" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(S.join.code)}"></section><p class="note">Ton pseudo : ${esc(meName())}</p>`;
     cta = `<button class="primary" id="join-go" data-action="netJoin" ${seatOK() ? '' : 'disabled'}>Rejoindre</button>`;
   } else if (S.sheet === 'daily') { title = 'Défis du jour'; body = dailyBodyHTML(); }
   else if (S.sheet === 'settings') { title = 'Paramètres'; body = settingsHTML(); }
@@ -1113,11 +1092,9 @@ function renderRulesPage() {
       <div class="rl-pay"><div class="p-win"><span>Étage 1</span><b>1 ${u.one}</b></div><div class="p-push"><span>Étage 2</span><b>2 ${u.many}</b></div><div class="p-bj"><span>Étage 3 et plus</span><b>+1 par étage</b></div><div class="p-lose"><span>Le sommet</span><b>${u.cs}</b></div></div>`)}
     ${rlSec('Tu mens !', `<div class="rl-res"><div class="rl-r r-push"><span class="rl-tag">Je ${u.v2}</span><p>La personne visée ${u.v3} sans contester.</p></div><div class="rl-r r-win"><span class="rl-tag">Pas de bluff</span><p>Tu montres la bonne carte, à la bonne position : c’est elle qui ${u.v3}.</p></div><div class="rl-r r-lose"><span class="rl-tag">Bluff démasqué</span><p>Tu n’as pas la carte, ou tu te trompes de position : c’est toi qui ${u.v2}.</p></div></div>`)}`
     : `<div class="rl-hero"><div class="rl-21" aria-hidden="true">#</div><div><h3>Chacun son téléphone</h3><p>Dans un salon en direct, les téléphones sont reliés : chacun parie, désigne, répond et vote sur son écran.</p></div></div>
-    ${rlSec('Le salon en direct', `<ol class="rl-steps">${['Dans <b>En ligne</b>, l’hôte choisit un mode : le salon s’ouvre avec un code de <b>4 lettres</b>.', 'Les autres touchent <b>Rejoindre</b> et entrent le code. Ils apparaissent tout seuls dans la liste.', 'L’hôte règle la partie, puis la lance quand tout le monde est là.', 'Aux manches, tout le monde parie en même temps. On passe à la suite quand chacun a fini.', 'Sur la pyramide, l’hôte retourne les cartes. Touche <b>' + u.btn + '</b> pour viser quelqu’un : la réponse se fait sur son téléphone.'].map((t, i) => `<li><span class="rl-n">${i + 1}</span><p>${t}</p></li>`).join('')}</ol><p class="rl-tip">Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.</p>`)}
-    ${rlSec('Sans liaison', `<p class="rl-tip">Pour jouer sans compte. L’hôte coupe <b>Salon en direct</b>, entre les prénoms, et donne un code de <b>6 lettres</b>. Chacun fait ses 4 manches sur son téléphone, puis la pyramide se joue sur celui de l’hôte, au milieu de la table.</p>`)}
+    ${rlSec('Le salon en direct', `<ol class="rl-steps">${['Dans <b>En ligne</b>, l’hôte crée un salon. Il s’ouvre avec un code de <b>4 lettres</b>.', 'Les autres touchent <b>Rejoindre</b> et entrent le code. Ils apparaissent tout seuls dans la liste.', 'L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.', 'Aux manches, tout le monde parie en même temps. On passe à la suite quand chacun a fini.', 'Sur la pyramide, l’hôte retourne les cartes. Touche <b>' + u.btn + '</b> pour viser quelqu’un : la réponse se fait sur son téléphone.'].map((t, i) => `<li><span class="rl-n">${i + 1}</span><p>${t}</p></li>`).join('')}</ol><p class="rl-tip">Il faut une connexion internet. L’hôte garde le jeu ouvert pendant toute la partie.</p>`)}
     ${rlSec('Mode Missions secrètes', `<p class="rl-tip">Dès 3 joueurs. Après la mémorisation, chaque téléphone donne une mission cachée, par exemple « Fais passer 2 bluffs ». Elle se joue pendant la pyramide, et le jeu vérifie tout à la fin.</p><div class="rl-pay"><div class="p-win"><span>Mission réussie</span><b>Tu distribues ${MIS_WIN} ${u.many}</b></div><div class="p-lose"><span>Mission ratée</span><b>Tu ${u.v2} ${MIS_LOSE} ${u.many}</b></div></div>`)}
-    ${rlSec('Mode Le Voyant', `<p class="rl-tip">Dès 4 joueurs. Un joueur tiré au sort en secret voit 3 cartes de la pyramide à l’avance. Quand l’une d’elles sort, le jeu le signale : le Voyant doit désigner quelqu’un sur au moins ${VOY_GOAL} des 3. Les autres peuvent désigner aussi pour brouiller les pistes. Avant le sommet, la table vote. Dans un salon en direct, le vote est secret, et une égalité sauve le Voyant.</p><div class="rl-pay"><div class="p-win"><span>Voyant démasqué</span><b>Le Voyant ${u.v3} ${u.cs}</b></div><div class="p-bj"><span>Pas démasqué</span><b>Le Voyant choisit qui ${u.v3} ${u.cs}</b></div><div class="p-lose"><span>Moins de ${VOY_GOAL} cartes jouées</span><b>Le Voyant ${u.v3} ${u.cs}</b></div></div>`)}
-    ${rlSec('Le compte, sans liaison', `<p class="rl-tip">Les ${u.many} des 4 manches se comptent sur le téléphone de chacun, celles de la pyramide sur celui de l’hôte.</p>`)}`;
+    ${rlSec('Mode Le Voyant', `<p class="rl-tip">Dès 4 joueurs. Un joueur tiré au sort en secret voit 3 cartes de la pyramide à l’avance. Quand l’une d’elles sort, le jeu le signale : le Voyant doit désigner quelqu’un sur au moins ${VOY_GOAL} des 3. Les autres peuvent désigner aussi pour brouiller les pistes. Avant le sommet, la table vote. Dans un salon en direct, le vote est secret, et une égalité sauve le Voyant.</p><div class="rl-pay"><div class="p-win"><span>Voyant démasqué</span><b>Le Voyant ${u.v3} ${u.cs}</b></div><div class="p-bj"><span>Pas démasqué</span><b>Le Voyant choisit qui ${u.v3} ${u.cs}</b></div><div class="p-lose"><span>Moins de ${VOY_GOAL} cartes jouées</span><b>Le Voyant ${u.v3} ${u.cs}</b></div></div>`)}`;
   const fm = EMBED && S.rulesFromModes;
   return `<div class="topbar">${EMBED ? (fm ? backModesHTML() : backHubHTML()) : ''}<span class="t">Règles</span>${EMBED ? '' : '<span></span>'}</div>${pick}<section class="rules-page rl rl-${rt === 'jeu' ? 'party' : 'classic'}">${body}</section>${fm ? menuBarHTML() : tabbar('rules')}`;
 }
@@ -1189,10 +1166,12 @@ const NET = { on: false, role: null, code: '', sid: '', cid: '', room: null, hos
 const NK = 'pyramide.net';
 const rid = n => Array.from({ length: n }, () => 'abcdefghijklmnopqrstuvwxyz0123456789'[Math.floor(Math.random() * 36)]).join('');
 const TAB = (() => { try { let t = sessionStorage.getItem('pyramide.tab'); if (!t) { t = rid(10); sessionStorage.setItem('pyramide.tab', t); } return t; } catch (e) { return rid(10); } })();
-const canLink = !EMBED && !!(window.claude && window.claude.use);
+/* dans BLACKOUT (cadre), le salon passe par la page principale, qui a l'accès au mode en ligne */
+const ROOM_API = (() => { try { return EMBED && window.parent.claude && window.parent.claude.use ? window.parent.claude : window.claude; } catch (e) { return window.claude; } })();
+const canLink = !!(ROOM_API && ROOM_API.use);
 let ROOM = canLink ? undefined : null, booted = false; // undefined : on ne sait pas encore · null : impossible ici
-const ROOM_P = (async () => { if (!canLink) return null; try { ROOM = await window.claude.use('room') || null; } catch (e) { ROOM = null; } if (booted && S.phase === 'setup') render(); return ROOM; })();
-const linked = () => ROOM !== null && !S.unlinked;
+const ROOM_P = (async () => { if (!canLink) return null; try { ROOM = await ROOM_API.use('room') || null; } catch (e) { ROOM = null; } if (booted && S.phase === 'setup') render(); return ROOM; })();
+const linked = () => ROOM !== null;
 const live = () => !!(S.G && S.G.mode === 'live');
 const cleanName = s => String(s || '').replace(/[\u0000-\u001f]/g, '').trim().slice(0, 14);
 const NET_ERR = { not_permitted: 'Ton accès ne permet pas de rejoindre un salon ici.', not_granted: 'Ce téléphone ne peut pas se relier au salon. Vérifie ta connexion internet et réessaie.', limit_reached: 'Trop de salons ouverts sur cette page. Réessaie dans un instant.', revoked: 'Ton accès à la page a changé.' };
@@ -1207,7 +1186,7 @@ function netReset() {
 }
 function netFail(msg) { netReset(); NET.err = msg; S.G = null; S.phase = 'setup'; S.where = 'online'; S.sheet = null; save(); render(); }
 function netLeave() {
-  if (NET.role === 'host' && NET.room) { const r = NET.room; NET.room = null; r.presence({ st: { ph: 'closed' } }).catch(() => {}); setTimeout(() => { try { r.leave(); } catch (e) {} }, 600); }
+  if (NET.role === 'host' && NET.room) { const r = NET.room; NET.room = null; r.presence({ k: 'h', sid: NET.sid, st: { ph: 'closed' } }).catch(() => {}); setTimeout(() => { try { r.leave(); } catch (e) {} }, 600); }
   netReset(); NET.err = ''; S.G = null; S.phase = 'setup'; S.where = 'online'; S.confirmQuit = false;
 }
 async function netRoom(code) {
@@ -1244,7 +1223,6 @@ async function netCreate(old) {
     save(); push(); render();
   } catch (e) {
     netReset(); NET.err = netMsg(e); S.phase = 'setup'; S.where = 'online'; if (old) S.resume = old;
-    if (!old && (!e || !e.code || e.code === 'not_granted' || e.code === 'not_permitted')) { S.unlinked = true; S.sheet = 'host'; S.sheetFresh = true; }
     render();
   }
 }
@@ -1601,9 +1579,8 @@ function act(a, v, ds) {
     case 'rm': if (S.names.length > 2) S.names.splice(+ds.idx, 1); break;
     case 'stOpt': { const [k, x] = v.split(':'); S.opt[k] = k === 'ace' ? x : +x; break; }
     case 'start': S.opt.size = +v; newGame('solo'); break;
-    case 'netCreate': newGame('host'); break;
-    case 'seat': S.join.seat = +v; break;
-    case 'netJoin': { if (S.join.code.length === 4) { netJoin(S.join.code); return; } const d = dec(S.join.code); if (d && seatOK()) newGame('guest', { ...d, seat: S.join.seat }); break; }
+    case 'netCreate': netCreate(); return;
+    case 'netJoin': if (seatOK()) netJoin(S.join.code); return;
     case 'copyCode': { const cd = NET.on ? NET.code : G.code; try { navigator.clipboard.writeText(cd).then(() => hsay('Code copié'), () => hsay('Code : ' + cd)); } catch (e) { hsay('Code : ' + cd); } return; }
     case 'go': S.phase = 'deal'; break;
     case 'quit': if (S.confirmQuit) { S.confirmQuit = false; S.G = null; S.phase = 'setup'; } else { S.confirmQuit = true; setTimeout(() => { if (S.confirmQuit) { S.confirmQuit = false; render(); } }, 3000); } break;
@@ -1616,10 +1593,8 @@ function act(a, v, ds) {
     case 'more': G.memoLeft += 15; G.memoTotal = Math.max(G.memoTotal, G.memoLeft); break;
     case 'hide': G.memoDone = true; S.anim = 'memo'; SND.fx.flip(); break;
     case 'build': G.pi = -1; G.acc = null; G.flash = ''; S.phase = 'pyr'; S.anim = 'build'; break;
-    case 'linkSet': S.unlinked = !S.unlinked; NET.err = ''; break;
     case 'resumeNet': { const r = S.resume; S.resume = null; if (r) { r.role === 'host' ? netCreate(r) : netJoin(r.code, r); return; } break; }
     case 'resumeNo': S.resume = null; ls(NK, null); break;
-    case 'hostMode': if (GM[v] && linked()) { S.opt.gm = v; save(); netCreate(); return; } if (GM[v]) { S.opt.gm = v; S.sheet = 'host'; S.sheetFresh = true; } break;
     case 'toSecret': G.sec = 'new'; S.phase = 'secret'; break;
     case 'secShow': G.sec = 'shown'; SND.fx.flip(); break;
     case 'secHide': G.sec = 'seen'; break;
@@ -1703,9 +1678,7 @@ $app.addEventListener('input', e => {
   const t = e.target;
   if (t.dataset.idx != null && t.tagName === 'INPUT') { S.names[+t.dataset.idx] = t.value; const av = t.previousElementSibling; if (av && av.classList.contains('hm-av')) av.textContent = (t.value.trim()[0] || '?').toUpperCase(); save(); }
   else if (t.id === 'net-code') {
-    const c = cleanCode(t.value); if (c !== S.join.code) { S.join.code = c; S.join.seat = -1; }
-    const shown = c.length > 4 ? fmtCode(c) : c; if (t.value !== shown) t.value = shown;
-    const box = document.getElementById('seats'); if (box) box.innerHTML = seatsHTML();
+    const c = cleanCode(t.value).slice(0, 4); S.join.code = c; if (t.value !== c) t.value = c;
     const go = document.getElementById('join-go'); if (go) go.disabled = !seatOK();
   }
 });
@@ -1729,7 +1702,6 @@ function start(d) {
   if (!GM[S.opt.gm]) S.opt.gm = 'pyr';
   if (S.names.length < 2) S.names = [meName(), ''];
   S.names[0] = meName();
-  if (g0 && g0.unlinked) S.unlinked = true;
   dailyInit();
   booted = true;
   const ns = canLink ? ls(NK) : null, fresh = ns && ns.code && ns.role && Date.now() - ns.t < 3 * 36e5;

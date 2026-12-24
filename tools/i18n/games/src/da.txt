@@ -937,3 +937,5 @@ boit un cul-sec	drikker i bund
 L’autre jeu de la soirée	Aftenens andet spil
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Rækkefølge: 2, 3 … 10, J, Q, K, A (Esset er højest). Ens kort:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Rækkefølge: 2, 3 … 10, J, Q, K, Esset nederst. Ens kort:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 opretter værten et rum. Det åbner med en kode på
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Værten vælger tilstand, indstiller spillet og starter det, når alle er med.

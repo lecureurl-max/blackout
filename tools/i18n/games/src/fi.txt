@@ -937,3 +937,5 @@ boit un cul-sec	juo pohjanmaan kautta
 L’autre jeu de la soirée	Illan toinen peli
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Järjestys: 2, 3 … 10, J, Q, K, A (ässä on suurin). Sama kortti:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Järjestys: 2, 3 … 10, J, Q, K, ässä pohjalla. Sama kortti:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 isäntä luo huoneen. Se avautuu koodilla, jossa on
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Isäntä valitsee pelitilan, säätää pelin ja aloittaa, kun kaikki ovat mukana.

@@ -937,3 +937,5 @@
 960	Ordine: 2, 3 … 10, J, Q, K, A (Asul e cea mai mare). Carte egală:
 961	Ordine: 2, 3 … 10, J, Q, K, Asul tocmai jos. Carte egală:
 962	Celălalt joc al serii
+963	, gazda creează o cameră. Se deschide cu un cod de
+964	Gazda alege modul, setează partida și o pornește când sunt toți.

@@ -937,3 +937,5 @@ boit un cul-sec	egy húzásra iszik
 L’autre jeu de la soirée	Az este másik játéka
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Sorrend: 2, 3 … 10, J, Q, K, A (az Ász a legnagyobb). Egyező lap:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Sorrend: 2, 3 … 10, J, Q, K, az Ász legalul. Egyező lap:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 a házigazda létrehoz egy szobát. Egy kóddal nyílik meg, ami
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	A házigazda módot választ, beállítja a játékot, majd elindítja, ha mindenki bent van.

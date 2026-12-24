@@ -937,3 +937,5 @@ boit un cul-sec	pije do dna
 L’autre jeu de la soirée	Druga gra wieczoru
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Kolejność: 2, 3 … 10, J, Q, K, A (As jest najwyższy). Równa karta:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Kolejność: 2, 3 … 10, J, Q, K, As na samym dole. Równa karta:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 gospodarz tworzy pokój. Otwiera się z kodem z
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Gospodarz wybiera tryb, ustawia grę i uruchamia ją, gdy wszyscy są.

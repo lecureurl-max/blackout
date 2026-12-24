@@ -2144,7 +2144,7 @@ function homeHTML(){
   <div class="seg hm-where" role="group" aria-label="Où jouer"><button class="${S.where!=='online'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where!=='online'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober()?'🥤 Sans alcool':'🍺 Avec alcool'} · changer</button>
   ${S.where==='online'?onlinePanel():`<section class="hm-players" aria-label="Joueurs">${n?`<div class="hm-avatars">${avs}</div>`:''}
-    <div class="hm-ptxt"><b>${n?plural(n,'joueur'):'Aucun joueur'}</b><small>${n?names.map(esc).join(', '):'Ajoute les joueurs de la soirée'}</small></div>
+    <div class="hm-ptxt"><b>${n?plural(n,'joueur'):'Aucun joueur'}</b><small>${n?names.map(x=>`<span>${esc(x)}</span>`).join(', '):'Ajoute les joueurs de la soirée'}</small></div>
     <button class="hm-edit" data-action="sheet" data-v="players">${n?'Modifier':'Ajouter'}</button></section>
   ${EMBED?`<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="modeRules">Règles</button></div>`:'<p class="label" style="margin:4px 0 -4px">Choisis ton mode</p>'}
   <section class="hm-modes${EMBED?' hm-compact':''}">
@@ -2227,7 +2227,7 @@ function rulesStepsHTML(m){
 }
 function whoPlaysHTML(names){
   const av=names.slice(0,5).map((n,i)=>i===0?`<span class="hm-av" style="${myAvStyle()}">${photo?'':initial(n)}</span>`:`<span class="hm-av" style="background:${avColor(i)}">${initial(n)}</span>`).join('')+(names.length>5?`<span class="hm-av more">+${names.length-5}</span>`:'');
-  return `<section class="wp"><p class="rq-title" style="margin:0">Qui joue ?</p><div class="hm-players wp-row"><span class="wp-avs">${av}</span><div class="hm-ptxt"><b>${plural(names.length,'joueur')}</b><small>${names.map(esc).join(', ')}</small></div><button class="hm-edit" data-action="sheet" data-v="players">Modifier</button></div></section>`;
+  return `<section class="wp"><p class="rq-title" style="margin:0">Qui joue ?</p><div class="hm-players wp-row"><span class="wp-avs">${av}</span><div class="hm-ptxt"><b>${plural(names.length,'joueur')}</b><small>${names.map(x=>`<span>${esc(x)}</span>`).join(', ')}</small></div><button class="hm-edit" data-action="sheet" data-v="players">Modifier</button></div></section>`;
 }
 function choiceQ(q,k,opts,help){
   return `<section class="rq"><p class="rq-q">${q}</p><div class="rq-opts">${opts.map(([v,ic,t,sm])=>{const on=String(S[k])===String(v);
@@ -2749,7 +2749,7 @@ function netLeave(){if(NET){const n=NET;NET=null;try{n.peer.destroy()}catch(e){}
 function meInfo(){return {name:meName().slice(0,14),col:S.profile.color|0}}
 
 async function netHost(end){
-  if(netBusy)return;netBusy=true;render();
+  if(netBusy)return;netBusy=true;joinCode='';render();
   try{await loadPeer()}catch(e){return netFail('Impossible de charger le mode en ligne')}
   let tries=0;
   const go=()=>{
@@ -2910,13 +2910,13 @@ Object.assign(A,{
   netHost(e){netHost(e&&e.dataset?e.dataset.v:'all')},
   netJoin(){const i=$('#join-code');netJoin(i?i.value:joinCode)},
   netSet(e){if(!NET||!NET.host||NET.room.phase!=='lobby')return;const r=NET.room,k=e.dataset.k,v=e.dataset.v;
-    if(k==='len')r.len=clampN(v,MIN_LEN,MAX_LEN);else if(k==='end')r.end=v==='first'?'first':'all';hostSet(r)},
+    if(k==='len'){r.len=clampN(v,MIN_LEN,MAX_LEN);S.olen=String(r.len)}else if(k==='end'){r.end=v==='first'?'first':'all';S.oend=r.end}save();hostSet(r)},
   netStart(){if(!NET||!NET.host)return;const r=NET.room;if(r.players.filter(p=>!p.left).length<2){hsay('Il faut au moins 2 joueurs');return}
     r.players=r.players.filter(p=>!p.left);r.players.forEach(p=>Object.assign(p,{pos:0,sips:0,fails:0,done:false,rank:0,pen:0,cs:false,w:[],dp:[],m:-1}));
     r.round++;r.done=0;r.phase='race';hostSet(r)},
   netAgain(){if(!NET||!NET.host)return;const r=NET.room;r.players=r.players.filter(p=>!p.left);
     r.players.forEach(p=>Object.assign(p,{pos:0,sips:0,fails:0,done:false,rank:0,pen:0,cs:false,w:[],dp:[],m:-1}));r.phase='lobby';r.done=0;hostSet(r)},
-  netShare(){if(!NET)return;const url=location.origin+location.pathname+'?join='+NET.code;
+  netShare(){if(!NET)return;const url=(location.protocol==='capacitor:'||location.hostname==='localhost'?'https://lecureurl-max.github.io/blackout/vagon/':location.origin+location.pathname)+'?join='+NET.code;
     const txt=`Rejoins ma course sur LE VAGON avec le code ${NET.code}`;
     if(navigator.share)navigator.share({title:'LE VAGON',text:txt,url}).catch(()=>{});
     else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>hsay('Lien copié'),()=>hsay(`Code : ${NET.code}`));
@@ -2955,7 +2955,7 @@ function lobbyHTML(){
     ${lobbyInviteHTML()}
     <section class="panel"><p class="label">Course${host?'':' · réglée par l’hôte'}</p>
       <div class="row stack"><span>Cartes dans le wagon</span>${segN('len',lens,r.len).replace('class="seg"','class="seg six"')}</div>
-      <div class="row stack"><span>Mode</span><div class="lob-mode">${endCard(r.end)}</div>
+      <div class="row stack"><span>Mode</span>${host?segN('end',[['all','🏁 Marathon'],['first','⚡ Sprint']],r.end).replace('class="seg"','class="seg two"'):''}<div class="lob-mode">${endCard(r.end)}</div>
         <p class="ends-common"><b>Le premier au bout gagne</b> · chaque raté = <b>${unit(r.stake)}</b> + retour au début.</p></div>
     </section>
   </div>
@@ -3012,15 +3012,10 @@ function endCards(sel,host,act='netSet',key='end'){
       :`<button class="end-c ${k}${sel===k?' on':''}" data-action="${act}" data-k="${key}" data-v="${k}"${host?'':' disabled'} aria-pressed="${sel===k}">${inner}</button>`}).join('')}</div>`;
 }
 function onlinePanel(){
-  const mode=modeCard;
   return `${onGh()?'':'<p class="on-warn">Ici, la connexion peut être bloquée. Pour jouer en ligne, ouvrez tous le jeu sur <b>lecureurl-max.github.io/blackout/vagon</b>.</p>'}
-  <section class="hm-players on-join" aria-label="Rejoindre un salon"><span class="on-jic" aria-hidden="true">#</span>
-    <div class="hm-ptxt"><b>Un pote a créé un salon ?</b><small>${netBusy&&joinCode?'Connexion…':'Entre son code à 4 lettres'}</small></div>
-    <button class="hm-edit on-jbtn" data-action="sheet" data-v="join"${netBusy?' disabled':''}>Rejoindre</button></section>
-  <p class="label" style="margin:4px 0 -4px">Ou crée ton salon : choisis le mode</p>
-  <section class="hm-modes">
-    ${mode('marathon',fanHTML([['A','♣'],['7','♦'],['back']]),'width:160px;height:160px;right:-50px;top:-60px')}
-    ${mode('sprint',fanHTML([['10','♠'],['3','♥'],['back']]),'width:150px;height:150px;right:-40px;bottom:-60px')}
+  <section class="on-acts">
+    <button class="on-act host" data-action="netHost" data-v="${S.oend==='first'?'first':'all'}"${netBusy?' disabled':''}><span class="on-ic">＋</span><b>Créer un salon</b><small>${netBusy&&!joinCode?'Connexion…':'Tu reçois un code à partager'}</small></button>
+    <button class="on-act join" data-action="sheet" data-v="join"${netBusy?' disabled':''}><span class="on-ic">#</span><b>Rejoindre</b><small>${netBusy&&joinCode?'Connexion…':'Avec le code de l’hôte'}</small></button>
   </section>
   <p class="on-note">Chacun joue sur son téléphone · jusqu’à ${NET_MAX} joueurs par salon · ton pseudo : ${esc(meName())}</p>`;
 }

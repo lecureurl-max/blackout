@@ -49,24 +49,31 @@
         if(s.on)s.cb({docs:(data||[]).map(r=>({id:r.uid,data:()=>r})),metadata:{fromCache:false}})}catch(e){if(s.on&&s.err)s.err(e)}},
     refresh(){for(const s of this.subs)if(s.on)this.load(s)}};
 
-  /* salons : canal temps réel Supabase, messages « broadcast » + présence pour savoir qui est là */
+  /* salons : canal temps réel Supabase. Tout passe par des messages « broadcast » ; la « présence » sert seulement à
+     savoir qui est là, car Supabase coupe le canal au-delà de quelques mises à jour de présence par 30 secondes */
   const room={
     async join(name){
       try{await auth()}catch(e){}
       const c=client();if(!c)throw {code:'not_granted'};
       const peer=(crypto.randomUUID?crypto.randomUUID():Math.random().toString(36).slice(2)+Date.now().toString(36));
       const ch=c.channel('room:'+name,{config:{broadcast:{self:false,ack:false},presence:{key:peer}}});
-      const H={},PH=[],LH=[];let mine={peer},live=true,subbed=false;const deliver=m=>(H[m.topic]||[]).slice().forEach(h=>{try{h(m)}catch(e){console.warn(e)}});
+      const H={},PH=[],LH=[],ST=new Map();let mine,live=true,subbed=false;const deliver=m=>(H[m.topic]||[]).slice().forEach(h=>{try{h(m)}catch(e){console.warn(e)}});
       const peersOf=list=>(list||[]).map(p=>({peer:p.peer})).filter(p=>p.peer&&p.peer!==peer);
-      /* présence : chaque joueur publie un petit état (utilisé par la Pyramide) ; BLACKOUT ne lit que joined/left */
-      const allPeers=()=>{try{return Object.values(ch.presenceState()).flat().filter(p=>p.peer&&p.peer!==peer).map(p=>({peer:p.peer,presence:p.s}))}catch(e){return[]}};
+      const here=()=>{try{return [...new Set(peersOf(Object.values(ch.presenceState()).flat()).map(p=>p.peer))]}catch(e){return[]}};
+      /* chaque joueur publie un petit état (utilisé par la Pyramide) ; BLACKOUT ne lit que joined/left */
+      const allPeers=()=>here().map(p=>({peer:p,presence:ST.get(p)}));
       const tell=(joined,left)=>{const ev={peers:allPeers(),joined,left,updated:[]};PH.slice().forEach(h=>{try{h(ev)}catch(e){console.warn(e)}})};
+      const say=async()=>live&&mine!==undefined?ch.send({type:'broadcast',event:'s',payload:{p:peer,s:mine}}):'ok';
       ch.on('broadcast',{event:'m'},({payload})=>{if(!payload||payload.p===peer)return;deliver({topic:payload.t,data:payload.d,peer:payload.p,isMe:false,sameTab:false})});
-      ch.on('presence',{event:'join'},({newPresences})=>{const j=peersOf(newPresences);if(j.length)tell(j,[])});
-      ch.on('presence',{event:'leave'},({leftPresences})=>{const l=peersOf(leftPresences);if(l.length)tell([],l)});
+      ch.on('broadcast',{event:'s'},({payload})=>{if(!payload||payload.p===peer)return;ST.set(payload.p,payload.s);tell([],[])});
+      /* un nouveau venu : chacun lui renvoie son état */
+      ch.on('presence',{event:'join'},({newPresences})=>{const j=peersOf(newPresences);if(j.length){say().catch(()=>{});tell(j,[])}});
+      ch.on('presence',{event:'leave'},({leftPresences})=>{const still=here(),l=peersOf(leftPresences).filter(p=>!still.includes(p.peer));l.forEach(p=>ST.delete(p.peer));if(l.length)tell([],l)});
       ch.on('presence',{event:'sync'},()=>tell([],[]));
       await new Promise((res,rej)=>{const t=setTimeout(()=>rej({code:'upstream_error'}),12000);
-        ch.subscribe(async st=>{if(st==='SUBSCRIBED'){subbed=true;clearTimeout(t);try{await ch.track(mine)}catch(e){}res()}else if(st==='CHANNEL_ERROR'||st==='TIMED_OUT'||st==='CLOSED'){clearTimeout(t);if(!subbed)rej({code:'upstream_error'});else if(live)LH.slice().forEach(f=>{try{f({code:'upstream_error'})}catch(e){}})}})});
+        ch.subscribe(async st=>{if(st==='SUBSCRIBED'){subbed=true;clearTimeout(t);try{await ch.track({peer});await say()}catch(e){}res()}else if(st==='CHANNEL_ERROR'||st==='TIMED_OUT'||st==='CLOSED'){clearTimeout(t);if(!subbed)rej({code:'upstream_error'});else if(live)LH.slice().forEach(f=>{try{f({code:'upstream_error'})}catch(e){}})}})});
+      /* rappel régulier de son état, au cas où un message se serait perdu */
+      const beat=setInterval(()=>{say().catch(()=>{})},8000);
       return{name,
         async emit(topic,data){if(!live)return;const d=JSON.parse(JSON.stringify(data));const r=await ch.send({type:'broadcast',event:'m',payload:{t:topic,d,p:peer}});
           setTimeout(()=>deliver({topic,data:d,peer,isMe:true,sameTab:true}),0);if(r&&r!=='ok'&&r!=='timed out')throw {code:'upstream_error'}},
@@ -74,8 +81,9 @@
         onPeers(h,lost){PH.push(h);if(lost)LH.push(lost);return()=>{const i=PH.indexOf(h);if(i>=0)PH.splice(i,1);const k=LH.indexOf(lost);if(k>=0)LH.splice(k,1)}},
         peers(){return allPeers()},
         connected(){return live},onConnection(h){setTimeout(()=>h(true));return()=>{}},
-        async presence(data){mine={peer,s:JSON.parse(JSON.stringify(data))};if(!live)return;const r=await ch.track(mine);if(r&&r!=='ok')throw {code:'upstream_error'}},
-        async leave(){live=false;try{await ch.untrack()}catch(e){}try{await c.removeChannel(ch)}catch(e){}}};
+        async presence(data){mine=JSON.parse(JSON.stringify(data));const r=await say();if(r&&r!=='ok')throw {code:'upstream_error'}},
+        /* quitter le canal retire aussi la présence */
+        async leave(){live=false;clearInterval(beat);try{await c.removeChannel(ch)}catch(e){}}};
     }
   };
   /* compte e-mail + mot de passe : le compte invité devient un vrai compte (même identifiant), ou on se connecte à un compte existant */
@@ -146,16 +154,18 @@
   };
   window.BLKSOC=SOC;
   /* parties publiques : un canal de présence où les hôtes annoncent leur salon */
-  const PUB={ch:null,ready:null,cbs:[],mine:null,
+  const PUB={ch:null,ready:null,cbs:[],mine:null,at:0,timer:0,
+    /* au plus une annonce toutes les 8 s (limite de Supabase sur la présence) : on envoie la dernière en date */
+    push(){if(this.timer||!this.ch)return;this.timer=setTimeout(()=>{this.timer=0;this.at=Date.now();this.ch.track(this.mine||{w:1}).catch(()=>{})},Math.max(0,this.at+8000-Date.now()))},
     join(){if(this.ready)return this.ready;const c=client();const key=Math.random().toString(36).slice(2);
       this.ch=c.channel('public-lobbies',{config:{presence:{key}}});
       const emit=()=>{const st=this.ch.presenceState(),L=[];for(const k in st)for(const p of st[k])if(p&&/^[A-Z0-9]{4}$/.test(p.code||''))L.push({code:p.code,mode:p.mode,n:Math.max(1,Math.min(6,p.n|0)),sb:p.sb?1:0,name:String(p.name||'Joueur').slice(0,14),c:p.c|0});
         const seen=new Set(),U=L.filter(r=>!seen.has(r.code)&&seen.add(r.code));this.cbs.forEach(f=>{try{f(U)}catch(e){}})};
       this.ch.on('presence',{event:'sync'},emit);
-      this.ready=new Promise(res=>{this.ch.subscribe(st=>{if(st==='SUBSCRIBED'){res();/* il faut être présent soi-même pour recevoir la liste */this.ch.track(this.mine||{w:1}).catch(()=>{})}})});return this.ready},
+      this.ready=new Promise(res=>{this.ch.subscribe(st=>{if(st==='SUBSCRIBED'){res();/* il faut être présent soi-même pour recevoir la liste */this.push()}})});return this.ready},
     async watch(cb){this.cbs.push(cb);await this.join()},
-    async announce(info){this.mine=info;await this.join();try{await this.ch.track(info)}catch(e){}},
-    async stop(){this.mine=null;if(!this.ch)return;try{await this.ch.track({w:1})}catch(e){}}
+    async announce(info){this.mine=info;await this.join();this.push()},
+    async stop(){this.mine=null;this.push()}
   };
   window.BLKPUB=PUB;
   /* suppression du compte (obligatoire sur l'App Store) : efface le compte et ses données sur le serveur */

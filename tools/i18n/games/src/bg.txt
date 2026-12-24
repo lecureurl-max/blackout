@@ -937,3 +937,5 @@ boit un cul-sec	пие на екс
 L’autre jeu de la soirée	Другата игра на вечерта
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ред: 2, 3 … 10, J, Q, K, A (Асото е най-високо). Еднаква карта:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ред: 2, 3 … 10, J, Q, K, Асото най-долу. Еднаква карта:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, домакинът създава стая. Тя се отваря с код от
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Домакинът избира режима, настройва играта и я пуска, когато всички са тук.

@@ -937,3 +937,5 @@ boit un cul-sec	pije na ex
 L’autre jeu de la soirée	Druhá hra večera
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Poradie: 2, 3 … 10, J, Q, K, A (Eso je najvyššie). Rovnaká karta:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Poradie: 2, 3 … 10, J, Q, K, Eso úplne dole. Rovnaká karta:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 hostiteľ vytvorí miestnosť. Otvorí sa s kódom s dĺžkou
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Hostiteľ vyberie režim, nastaví hru a spustí ju, keď sú všetci.

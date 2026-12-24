@@ -937,3 +937,5 @@ boit un cul-sec	sveper
 L’autre jeu de la soirée	Kvällens andra spel
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ordning: 2, 3 … 10, J, Q, K, A (Esset är högst). Lika kort:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ordning: 2, 3 … 10, J, Q, K, Esset längst ner. Lika kort:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 skapar värden ett rum. Det öppnas med en kod på
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Värden väljer läge, ställer in spelet och startar när alla är med.

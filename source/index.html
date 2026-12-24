@@ -3802,6 +3802,7 @@ function shellTabbar(g,cur,gb){
 }
 window.BLKSHELL={
   tabbar:shellTabbar,
+  sfx:()=>SND.pref.sfx,setSfx:v=>SND.set('sfx',!!v),
   coins:()=>{try{return coinsHTML(loadWallet().coins)}catch(e){return ''}},
   icon:k=>ICON[k]||'',
   /* objets équipés dans la collection commune, et le fond animé correspondant */
@@ -4719,7 +4720,8 @@ async function socAction(a,ds){
   if(a==='socJoin'){if(NET.on){T.msg='Tu es déjà dans un salon.';render();return}S.where='online';netJoin(v,S.profile.name);return}
 }
 function socScroll(){setTimeout(()=>{const el=document.getElementById('soc-msgs');if(el)el.scrollTop=el.scrollHeight;const c=document.querySelector('.soc-chat');if(c)scrollTo(0,document.body.scrollHeight)},30)}
-async function shareRoom(){const url=location.origin+location.pathname+'?salon='+NET.code,txt=`Rejoins ma partie BLACKOUT 🃏 (salon ${NET.code}) : ${url}`;
+async function shareRoom(){/* dans l'appli (capacitor://localhost), le lien doit mener à la version web */
+  const url=(location.protocol==='capacitor:'||location.hostname==='localhost'?'https://lecureurl-max.github.io/blackout/':location.origin+location.pathname)+'?salon='+NET.code,txt=`Rejoins ma partie BLACKOUT 🃏 (salon ${NET.code}) : ${url}`;
   try{if(navigator.share){await navigator.share({text:LX(txt)});return}}catch(e){return}
   try{await navigator.clipboard.writeText(LX(txt));hsay('Lien copié : colle-le dans un message')}catch(e){hsay('Code du salon : '+NET.code)}}
 /* ouverture par un lien d'invitation : on propose de rejoindre le salon */
@@ -5054,7 +5056,7 @@ const SND=(()=>{
     musicBus=ctx.createGain();musicBus.gain.value=pref.music?pref.mv*.32:0;musicBus.connect(master);
     sfxBus=ctx.createGain();sfxBus.gain.value=pref.sfx?pref.sv*.7:0;sfxBus.connect(master);
     noiseBuf=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
-    document.addEventListener('visibilitychange',()=>{if(!ctx)return;document.hidden?ctx.suspend():ctx.resume()});
+    document.addEventListener('visibilitychange',()=>{if(!ctx)return;document.hidden?ctx.suspend():muted()||ctx.resume()});
     return true;
   }
   /* premier toucher : le navigateur autorise le son */
@@ -5064,10 +5066,16 @@ const SND=(()=>{
   function silentWav(){const sr=8000,n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b);const w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i))};
     w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
     return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+  /* la musique du téléphone (Spotify, enceinte…) : quand la musique du jeu est coupée, on la laisse jouer (« ambient » :
+     les bruitages se mélangent avec elle) ; quand tout est coupé, on ne touche plus du tout au son du téléphone */
+  const muted=()=>!pref.music&&!pref.sfx;
+  function session(){try{const a=navigator.audioSession,t=pref.music?'playback':'ambient';if(a&&a.type!==t)a.type=t}catch(e){}}
+  function release(){stopMusic();if(silentEl)silentEl.pause();if(ctx&&ctx.state==='running')ctx.suspend().catch(()=>{})}
   function unlock(){
-    try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}
-    if(!init())return;
-    try{if(!silentEl){silentEl=new Audio(silentWav());silentEl.loop=true;silentEl.setAttribute('playsinline','');silentEl.volume=.01}if(silentEl.paused)silentEl.play().catch(()=>{})}catch(e){}
+    session();
+    if(muted()||!init())return;
+    if(!pref.music){if(silentEl)silentEl.pause()}
+    else try{if(!silentEl){silentEl=new Audio(silentWav());silentEl.loop=true;silentEl.setAttribute('playsinline','');silentEl.volume=.01}if(silentEl.paused)silentEl.play().catch(()=>{})}catch(e){}
     if(ctx.state!=='running'){ctx.resume().catch(()=>{});try{const b=ctx.createBuffer(1,1,22050),src=ctx.createBufferSource();src.buffer=b;src.connect(ctx.destination);src.start(0)}catch(e){}}
     if(pref.music&&!started&&ctx.state==='running')startMusic();
   }
@@ -5143,10 +5151,13 @@ const SND=(()=>{
   }
   function startMusic(){if(!ctx||started)return;started=true;nextT=ctx.currentTime+.1;step=0;timer=setInterval(schedule,40)}
   function stopMusic(){started=false;clearInterval(timer)}
-  function set(k,v){pref[k]=v;save();if(!init())return;
+  function set(k,v){pref[k]=v;save();
+    if(muted()){session();release();return}
+    unlock();if(!ctx)return;
     musicBus.gain.setTargetAtTime(pref.music?pref.mv*.32:0,ctx.currentTime,.2);sfxBus.gain.setTargetAtTime(pref.sfx?pref.sv*.7:0,ctx.currentTime,.05);
-    if(pref.music&&!started&&ctx.state==='running')startMusic();if(!pref.music&&started)setTimeout(()=>{if(!pref.music)stopMusic()},600)}
-  function test(){unlock();setTimeout(()=>{fx.win();if(ctx)ctx.resume()},60)}
+    if(!pref.music&&started)setTimeout(()=>{if(!pref.music)stopMusic()},600)}
+  function test(){unlock();setTimeout(()=>{fx.win();if(ctx&&!muted())ctx.resume()},60)}
+  session();
   const state=()=>ctx?ctx.state:'none';
   return {fx,pref,set,test,state};
 })();

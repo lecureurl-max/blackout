@@ -937,3 +937,5 @@ boit un cul-sec	beve tutto d’un fiato
 L’autre jeu de la soirée	L’altro gioco della serata
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ordine: 2, 3 … 10, J, Q, K, A (l’Asso è la più alta). Carta uguale:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ordine: 2, 3 … 10, J, Q, K, l’Asso in fondo. Carta uguale:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, l’host crea una stanza. Si apre con un codice di
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	L’host sceglie la modalità, imposta la partita e la avvia quando ci sono tutti.

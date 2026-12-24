@@ -937,3 +937,5 @@ boit un cul-sec	πίνει μονορούφι
 L’autre jeu de la soirée	Το άλλο παιχνίδι της βραδιάς
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Σειρά: 2, 3 … 10, J, Q, K, A (ο Άσος είναι η μεγαλύτερη). Ίδια κάρτα:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Σειρά: 2, 3 … 10, J, Q, K, ο Άσος τελευταίος. Ίδια κάρτα:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, ο οικοδεσπότης δημιουργεί ένα δωμάτιο. Ανοίγει με κωδικό από
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Ο οικοδεσπότης διαλέγει τη λειτουργία, ρυθμίζει το παιχνίδι και το ξεκινά όταν είναι όλοι μέσα.

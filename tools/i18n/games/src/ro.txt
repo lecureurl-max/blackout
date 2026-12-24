@@ -937,3 +937,5 @@ boit un cul-sec	bea dintr-o suflare
 L’autre jeu de la soirée	Celălalt joc al serii
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ordine: 2, 3 … 10, J, Q, K, A (Asul e cea mai mare). Carte egală:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ordine: 2, 3 … 10, J, Q, K, Asul tocmai jos. Carte egală:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, gazda creează o cameră. Se deschide cu un cod de
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Gazda alege modul, setează partida și o pornește când sunt toți.

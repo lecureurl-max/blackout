@@ -937,3 +937,5 @@ boit un cul-sec	trinkt ein Ex
 L’autre jeu de la soirée	Das andere Partyspiel
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Reihenfolge: 2, 3 … 10, J, Q, K, A (das Ass ist am höchsten). Gleiche Karte:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Reihenfolge: 2, 3 … 10, J, Q, K, das Ass ganz unten. Gleiche Karte:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, erstellt der Gastgeber einen Raum. Er öffnet sich mit einem Code aus
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	Der Gastgeber wählt den Modus, stellt die Partie ein und startet sie, wenn alle da sind.

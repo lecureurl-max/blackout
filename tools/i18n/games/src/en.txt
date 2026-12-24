@@ -937,3 +937,5 @@ boit un cul-sec	drinks a bottoms up
 L’autre jeu de la soirée	The other party game
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Order: 2, 3 … 10, J, Q, K, A (Ace is the highest). Equal card:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Order: 2, 3 … 10, J, Q, K, Ace at the very bottom. Equal card:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, the host creates a room. It opens with a code of
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	The host picks the mode, sets up the game, then starts it when everyone is in.

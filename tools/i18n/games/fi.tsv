@@ -937,3 +937,5 @@
 960	Järjestys: 2, 3 … 10, J, Q, K, A (ässä on suurin). Sama kortti:
 961	Järjestys: 2, 3 … 10, J, Q, K, ässä pohjalla. Sama kortti:
 962	Illan toinen peli
+963	 isäntä luo huoneen. Se avautuu koodilla, jossa on
+964	Isäntä valitsee pelitilan, säätää pelin ja aloittaa, kun kaikki ovat mukana.

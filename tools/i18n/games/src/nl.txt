@@ -937,3 +937,5 @@ boit un cul-sec	drinkt in één keer
 L’autre jeu de la soirée	Het andere spel van de avond
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Volgorde: 2, 3 … 10, J, Q, K, A (de Aas is het hoogst). Gelijke kaart:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Volgorde: 2, 3 … 10, J, Q, K, de Aas helemaal onderaan. Gelijke kaart:
+, l’hôte crée un salon. Il s’ouvre avec un code de	 maakt de host een kamer aan. Die opent met een code van
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	De host kiest de modus, stelt het spel in en start het als iedereen er is.

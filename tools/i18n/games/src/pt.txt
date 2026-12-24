@@ -937,3 +937,5 @@ boit un cul-sec	bebe de uma vez
 L’autre jeu de la soirée	O outro jogo da noite
 Ordre : 2, 3 … 10, J, Q, K, A (l’As est la plus forte). Carte égale :	Ordem: 2, 3 … 10, J, Q, K, A (o Ás é a mais alta). Carta igual:
 Ordre : 2, 3 … 10, J, Q, K, l’As tout en bas. Carte égale :	Ordem: 2, 3 … 10, J, Q, K, o Ás lá em baixo. Carta igual:
+, l’hôte crée un salon. Il s’ouvre avec un code de	, o anfitrião cria uma sala. Ela abre com um código de
+L’hôte choisit le mode, règle la partie, puis la lance quand tout le monde est là.	O anfitrião escolhe o modo, ajusta a partida e começa quando todos estiverem lá.
