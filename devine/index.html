@@ -139,6 +139,17 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .cat .num{position:absolute;bottom:10px;right:10px;width:32px;height:32px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:700 15px/1 var(--body)}
 .cat[aria-pressed=false]{opacity:.5}
 .cat[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px;opacity:1;transform:rotate(var(--tilt))}
+.rnd{padding:14px;margin-bottom:16px;display:flex;flex-direction:column;gap:4px}
+.rnd>b{font-size:17px;line-height:1.2}.rnd>.muted{font-size:14px}
+.rndr{display:flex;gap:10px;align-items:center;margin-top:8px}
+.stp{display:flex;align-items:center;flex:none;border:2px solid var(--line);border-radius:999px}
+.stp button{width:44px;height:48px;font-weight:800;font-size:24px;line-height:1;touch-action:manipulation}
+.stp button:disabled{opacity:.3}
+.stp output{width:34px;text-align:center;font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
+.rndr .big{flex:1;padding:12px 10px;white-space:nowrap}
+#rndOut{margin:12px 0 0;font-weight:700;font-size:15px;line-height:1.4}
+.rndx{align-self:flex-start;min-height:44px;padding:0;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+#selNext:not(:disabled){position:sticky;bottom:max(env(safe-area-inset-bottom),12px);z-index:3}
 .teams{display:grid;gap:8px}
 .team{display:flex;align-items:center;gap:10px;background:var(--panel);border:var(--pbd);border-radius:var(--rs);padding:6px 6px 6px 12px}
 .dot{width:18px;height:18px;border-radius:50%;background:var(--t);flex:none;box-shadow:0 0 0 2px var(--line)}
@@ -481,6 +492,15 @@ body:has(#play.on) .deco{display:none}
   <button class="backb" data-go="home">← Retour</button>
   <h2>Choisis les catégories</h2>
   <p class="muted" style="margin:6px 0 14px">À chaque nouvelle équipe, la catégorie change : elle est tirée au hasard parmi celles que tu choisis.</p>
+  <div class="tile rnd">
+    <b id="rndL">La flemme de choisir ?</b><span class="muted">Dis combien tu en veux, le jeu les prend au hasard.</span>
+    <div class="rndr">
+      <div class="stp" role="group" aria-label="Nombre de catégories à tirer"><button id="rndM" aria-label="Une de moins">−</button><output id="rndN" aria-live="polite">3</output><button id="rndP" aria-label="Une de plus">+</button></div>
+      <button class="big" id="rndGo">Au hasard</button>
+    </div>
+    <p id="rndOut" aria-live="polite" hidden></p>
+    <button class="rndx" id="rndX" hidden>Tout enlever</button>
+  </div>
   <div class="cats" id="selCats"></div>
   <p class="muted" id="selInfo" style="margin:14px 0 0;font-weight:700"></p>
   <button class="big cta wide" id="selNext">Suivant : les équipes</button>
@@ -658,6 +678,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{const v=localStorage.getItem('tla.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('tla.'+k,JSON.stringify(v))}catch(e){}}};
 let dur=store.get('dur',60),sel=store.get('sel',[]);if(!Array.isArray(sel))sel=[];sel=sel.filter(id=>CATS.some(c=>c.id===id));
+let rnd=Math.round(+store.get('rnd',3))||3;rnd=Math.max(1,Math.min(CATS.length,rnd));   /* nombre de catégories à tirer au hasard */
 let teams=store.get('teams',null);if(!Array.isArray(teams)||teams.length<2)teams=[{n:TDEF[0],c:0},{n:TDEF[1],c:1}];
 let skin=store.get('skin','neon');if(!THEMES.some(t=>t.id===skin))skin='neon';
 const TH=()=>THEMES.find(t=>t.id===skin);
@@ -729,7 +750,22 @@ function drawSel(){
   const m=sel.length;
   $('selInfo').textContent=!m?'Touche une ou plusieurs catégories.':m<2?'1 catégorie choisie : toutes les équipes joueront celle-là. Prends-en au moins 2 pour qu\'elle change à chaque équipe.':`${m} catégories choisies : à chaque nouvelle équipe, la catégorie change, tirée au hasard.`;
   $('selNext').disabled=!m;$('selNext').style.opacity=m?1:.4;
+  $('rndN').textContent=rnd;$('rndM').disabled=rnd<=1;$('rndP').disabled=rnd>=CATS.length;
+  $('rndOut').hidden=$('rndX').hidden=!m;
+  $('rndOut').textContent=m?(m>1?m+' choisies : ':'Choisie : ')+sel.map(id=>CATS.find(c=>c.id===id).n).join(', '):'';
 }
+/* catégories au hasard : on choisit combien, le jeu tire (le tirage remplace le choix en cours) */
+function rndStep(d){rnd=Math.max(1,Math.min(CATS.length,rnd+d));store.set('rnd',rnd);$('rndN').textContent=rnd;$('rndM').disabled=rnd<=1;$('rndP').disabled=rnd>=CATS.length}
+for(const [id,d] of [['rndM',-1],['rndP',1]]){
+  let t=0;const b=$(id),stop=()=>{clearTimeout(t);t=0};
+  b.onclick=e=>{if(b.dataset.held){delete b.dataset.held;return}rndStep(d)};
+  /* rester appuyé fait défiler les nombres */
+  b.onpointerdown=()=>{delete b.dataset.held;stop();const go=()=>{b.dataset.held=1;rndStep(d);t=b.disabled?0:setTimeout(go,90)};t=setTimeout(go,420)};
+  b.onpointerup=b.onpointerleave=b.onpointercancel=stop;
+  b.oncontextmenu=e=>e.preventDefault();
+}
+$('rndGo').onclick=()=>{sel=shuffle(CATS.map(c=>c.id)).slice(0,rnd);store.set('sel',sel);drawSel();beep(660,.08);setTimeout(()=>beep(880,.12),80);buzz(40)};
+$('rndX').onclick=()=>{sel=[];store.set('sel',sel);drawSel()};
 $('selCats').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const id=b.dataset.c,k=sel.indexOf(id);k>=0?sel.splice(k,1):sel.push(id);store.set('sel',sel);drawSel()};
 $('selNext').onclick=()=>{if(sel.length)show('teamsScr')};
 function drawList(){$('clist').innerHTML=CATS.map(c=>{const w=c.w.split('|');return `<div style="${cst(c)}"><b>${c.n}</b><small>${w.length} mots</small><p>${esc(w.slice(0,8).join(' · '))}…</p></div>`}).join('')}
