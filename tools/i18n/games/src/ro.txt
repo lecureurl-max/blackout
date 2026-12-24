@@ -320,7 +320,7 @@
 323	Cu {0} medalii din realizări
 324	Nivelurile 10, 20, 30…
 325	Urcând în nivel
-326	Fiecare nivel câștigat îți dă un obiect. La fel cele 3 provocări ale zilei, și realizările Platină.
+326	Fiecare nivel câștigat îți dă un obiect, la fel și realizările Platină.
 327	Pedepse băute (dintr-o suflare în vârf = 3), toate partidele de pe acest telefon
 328	Pedepse împărțite pe acest telefon
 329	Puncte primite în versiunea fără alcool

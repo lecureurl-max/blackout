@@ -320,7 +320,7 @@
 323	Met {0} prestatiemedailles
 324	Niveaus 10, 20, 30…
 325	Door niveaus te stijgen
-326	Elk behaald niveau geeft je een object. De 3 dagelijkse uitdagingen ook, en de Platina-prestaties.
+326	Elk behaald niveau geeft je een object, en de Platina-prestaties ook.
 327	Gedronken strafpunten (in één keer op de top = 3), alle potjes op deze telefoon
 328	Uitgedeelde strafpunten op deze telefoon
 329	Ontvangen punten in de alcoholvrije versie

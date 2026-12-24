@@ -320,7 +320,7 @@
 323	Z {0} medalami osiągnięć
 324	Poziomy 10, 20, 30…
 325	Awansując
-326	Każdy zdobyty poziom daje ci przedmiot. 3 wyzwania dnia też, i osiągnięcia Platynowe.
+326	Każdy zdobyty poziom daje ci przedmiot, osiągnięcia Platynowe też.
 327	Wypite minusy (do dna na szczycie = 3), wszystkie gry na tym telefonie
 328	Rozdane minusy na tym telefonie
 329	Otrzymane punkty w wersji bezalkoholowej

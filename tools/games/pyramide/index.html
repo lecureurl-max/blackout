@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script src="../games-i18n.js"></script>
 <title>Pyramide</title>
-<meta name="claude:search" content="La Pyramide est un jeu de soirée avec des cartes, dans le style de BLACKOUT : accueil avec cartes de modes, onglets Jouer, Collection, Classement, Règles et Profil. On joue sur un seul téléphone ou en ligne, dans un salon en direct ou avec un code de partie (modes Classique, Missions secrètes et Le Voyant), avec ou sans alcool : quatre paris sur ses cartes, mémorisation, puis une pyramide de 15 ou 21 cartes où l'on bluffe, avec un cul sec au sommet. Niveaux, succès, défis du jour et objets à collectionner.">
+<meta name="claude:search" content="La Pyramide est un jeu de soirée avec des cartes, dans le style de BLACKOUT : accueil avec cartes de modes, onglets Jouer, Collection, Classement, Règles et Profil. On joue sur un seul téléphone ou en ligne, dans un salon en direct ou avec un code de partie (modes Classique, Missions secrètes et Le Voyant), avec ou sans alcool : quatre paris sur ses cartes, mémorisation, puis une pyramide de 15 ou 21 cartes où l'on bluffe, avec un cul sec au sommet. Niveaux, succès et objets à collectionner.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#0f0a1d">
@@ -501,54 +501,6 @@ function showAch() {
   el.addEventListener('click', done); setTimeout(done, 3600);
 }
 
-/* ---------- défis du jour (comme BLACKOUT) ---------- */
-const QUESTS = [
-  { id: 'game1', ic: '🎲', t: 'Termine une partie', k: 'games', n: 1, x: 40 },
-  { id: 'game2', ic: '🎲', t: 'Termine 2 parties', k: 'games', n: 2, x: 80 },
-  { id: 'good4', ic: '🎯', t: 'Trouve 4 bonnes réponses', k: 'good', n: 4, x: 50 },
-  { id: 'good8', ic: '🎯', t: 'Trouve 8 bonnes réponses', k: 'good', n: 8, x: 90 },
-  { id: 'given5', ic: '🎁', t: 'Distribue 5 pénalités', k: 'given', n: 5, x: 60, a: 1 },
-  { id: 'bluff1', ic: '😏', t: 'Fais passer un bluff', k: 'bluffOk', n: 1, x: 70 },
-  { id: 'catch1', ic: '🕵️', t: 'Démasque un menteur', k: 'caught', n: 1, x: 70 },
-  { id: 'vrai1', ic: '✅', t: 'Prouve que tu as la carte', k: 'vrai', n: 1, x: 60 },
-  { id: 'online1', ic: '🌐', t: 'Joue une partie en ligne', k: 'online', n: 1, x: 80 },
-  { id: 'perf1', ic: '🔮', t: 'Fais 4 sur 4 aux manches', k: 'perfect', n: 1, x: 120 }
-];
-const STREAK = [{ x: 20 }, { x: 30 }, { x: 40 }, { x: 60 }, { x: 80 }, { x: 100 }, { x: 60, item: true }];
-const questOf = id => QUESTS.find(q => q.id === id);
-const qVal = (P, q, u) => ((u === 's' ? P.statsS : P.stats)[q.k] | 0);
-function dailyInit() {
-  const P = S.profile, d = dayNo(), u = sober() ? 's' : 'a'; P.daily = P.daily || {}; const D = P.daily;
-  if (D.day === d && D.univ === u) return;
-  if (D.day !== d) { D.streak = D.day === d - 1 ? (D.streak | 0) + 1 : 1; D.day = d; D.gift = false; D.claimed = []; D.bonus = false; }
-  D.univ = u; D.claimed = [];
-  let x = (d * 2654435761 ^ (P.name || '').length * 97) >>> 0; const rnd = () => { x = (x * 1664525 + 1013904223) >>> 0; return x / 4294967296; };
-  const pool = QUESTS.filter(q => !(u === 's' && q.a)), pick = [], twin = { game1: 'game2', game2: 'game1', good4: 'good8', good8: 'good4' };
-  while (pick.length < 3 && pool.length) { const q = pool.splice(Math.floor(rnd() * pool.length), 1)[0]; if (twin[q.id] && pick.includes(twin[q.id])) continue; pick.push(q.id); }
-  D.quests = pick; D.base = {}; for (const id of pick) D.base[id] = qVal(P, questOf(id), u);
-  saveProfile();
-}
-const questProg = (P, id) => { const q = questOf(id); return Math.min(q.n, Math.max(0, qVal(P, q, P.daily.univ) - (P.daily.base[id] | 0))); };
-const dailyReady = () => { const P = S.profile, D = P.daily; if (!D || D.day !== dayNo()) return 0; return (D.quests || []).filter(id => !D.claimed.includes(id) && questProg(P, id) >= questOf(id).n).length + (!D.gift ? 1 : 0); };
-function dailyCardHTML() {
-  const P = S.profile, D = P.daily; if (!D || D.day !== dayNo()) return '';
-  const done = D.quests.filter(id => questProg(P, id) >= questOf(id).n).length, rd = dailyReady();
-  return `<button class="dq-card" data-action="sheet" data-v="daily"><span class="dq-ic">🎯</span><span class="dq-txt"><b>Défis du jour · ${done}/3</b><small>${D.quests.map(id => `<i class="${questProg(P, id) >= questOf(id).n ? 'ok' : ''}"></i>`).join('')} 🔥 Série de ${D.streak} jour${D.streak > 1 ? 's' : ''}</small></span>${rd ? `<span class="dq-claim">${rd} à récupérer</span>` : '<span class="ach-go">›</span>'}</button>`;
-}
-function dailyBodyHTML() {
-  const P = S.profile, D = P.daily, day = (D.streak - 1) % 7;
-  const track = STREAK.map((r, i) => `<div class="dq-day${i < day ? ' past' : i === day ? ' now' : ''}"><small>J${i + 1}</small><b>${r.item ? '🎁' : '⭐'}</b><span>${r.item ? 'Objet' : r.x + ' XP'}</span></div>`).join('');
-  const rows = D.quests.map(id => { const q = questOf(id), pr = questProg(P, id), ok = pr >= q.n, got = D.claimed.includes(id), t = sober() ? q.t.replace('pénalités', 'points') : q.t;
-    return `<div class="dq-row${got ? ' got' : ok ? ' ok' : ''}"><span class="dq-qi">${q.ic}</span><div><b>${t}</b><div class="ach-bar"><i style="width:${Math.round(pr / q.n * 100)}%;--m:${ok ? '#5fd39a' : '#f2b84b'}"></i></div><small>${pr} / ${q.n}</small></div>
-      ${got ? '<span class="dq-done">✓ Récupéré</span>' : ok ? `<button class="primary dq-btn" data-action="questClaim" data-v="${id}">+${q.x} XP</button>` : `<span class="dq-rw">+${q.x} XP</span>`}</div>`; }).join('');
-  const allDone = D.quests.every(id => D.claimed.includes(id));
-  return `<section><p class="label">Cadeau de connexion · 🔥 ${D.streak} jour${D.streak > 1 ? 's' : ''} d’affilée</p><div class="dq-track">${track}</div>
-    ${D.gift ? '<p class="note">Cadeau du jour récupéré. Reviens demain pour continuer ta série !</p>' : `<button class="primary" data-action="dailyGift">Récupérer le cadeau du jour</button>`}</section>
-    <section><p class="label">Défis du jour</p><div class="dq-list">${rows}</div>
-    <div class="dq-bonus${D.bonus ? ' got' : allDone ? ' ok' : ''}"><span>🎁</span><div><b>Bonus : les 3 défis</b><small>${D.bonus ? 'Objet récupéré ✓' : 'Un objet de collection offert quand les 3 sont récupérés'}</small></div>${allDone && !D.bonus ? '<button class="primary dq-btn" data-action="questBonus">Récupérer</button>' : ''}</div>
-    <p class="note">Les défis changent chaque jour à minuit. Si tu rates un jour, ta série repart à 1.</p></section>`;
-}
-
 /* ---------- classement des joueurs de ce téléphone ---------- */
 S.board = ls(BK) || {};
 const saveBoard = () => ls(BK, S.board);
@@ -699,7 +651,7 @@ function faceCard(r, s, f) { const red = s === '♥' || s === '♦'; return `<di
 function stepperHTML(action, v, min, max, unit) { return `<div class="stepper"><button data-action="${action}" data-v="-1" aria-label="Moins" ${v <= min ? 'disabled' : ''}>−</button><span class="bet-amt num">${v}</span><span>${unit}</span><button data-action="${action}" data-v="1" aria-label="Plus" ${v >= max ? 'disabled' : ''}>+</button></div>`; }
 
 /* ---------- barre d'onglets ---------- */
-const tbBadge = k => { if (k === 'collection') { const n = unseenItems().length; return n ? `<i class="tb-dot">${n > 9 ? '9+' : n}</i>` : ''; } if (k === 'setup') { const n = dailyReady(); return n ? `<i class="tb-dot">${n}</i>` : ''; } return ''; };
+const tbBadge = k => { if (k === 'collection') { const n = unseenItems().length; return n ? `<i class="tb-dot">${n > 9 ? '9+' : n}</i>` : ''; } return ''; };
 function tabbar(cur) {
   if (EMBED) return SHELL.tabbar('pyr', cur, k => tbBadge(k));
   const t = [['setup', 'Jouer', ICON.play], ['collection', 'Collection', ICON.stack], ['rank', 'Classement', ICON.cup], ['rules', 'Règles', ICON.doc], ['profile', 'Profil', ICON.user]];
@@ -716,7 +668,6 @@ function renderSetup() {
   ${EMBED ? '<header class="hm-gtitle"><img src="logo.png" alt="" width="46" height="46"><h1 class="notr">PYRAMIDE</h1></header>' : `<header class="hm-logo">${LOGO}<p>La pyramide des soirées entre potes</p></header>`}
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where === 'local' ? 'on' : ''}" data-action="where" data-v="local" aria-pressed="${S.where === 'local'}">Sur ce téléphone</button><button class="${S.where === 'online' ? 'on' : ''}" data-action="where" data-v="online" aria-pressed="${S.where === 'online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'} · changer</button>
-  ${EMBED ? '' : dailyCardHTML()}
   ${S.where === 'online' ? `${NET.err ? `<p class="shop-msg">${esc(NET.err)}</p>` : ROOM === null ? `<p class="shop-msg">${NET_ERR.not_granted}</p>` : ''}
   <section class="on-acts">
     <button class="on-act host" data-action="netCreate" ${NET.busy || ROOM === null ? 'disabled' : ''}><span class="on-ic">＋</span><b>Créer un salon</b><small>Tu reçois un code à partager</small></button>
@@ -736,7 +687,6 @@ function renderSetup() {
       <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Plus long</span><h2>GRANDE PYRAMIDE</h2><p>6 étages, 21 cartes. Plus de cartes, plus de bluffs, ${sober() ? '5 points' : 'un cul sec'} au sommet.</p><span class="hm-meta"><span>2 à 7 joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML([['R', '♣'], ['V', '♥'], ['back']])}</button>
   </section>`}
-  ${EMBED ? dailyCardHTML() : ''}
   <p class="hm-legal">${sober() ? 'Version sans alcool : on joue aux points.' : 'L’abus d’alcool est dangereux pour la santé, à consommer avec modération.'}</p>
   ${EMBED ? menuBarHTML() : tabbar('setup')}${sheetHTML()}`;
 }
@@ -808,7 +758,7 @@ function sheetHTML() {
     title = 'Rejoindre un salon';
     body = `<section><p class="label">Code du salon</p><input class="txt code-in" id="net-code" maxlength="4" placeholder="ABCD" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(S.join.code)}"></section><p class="note">Ton pseudo : ${esc(meName())}</p>`;
     cta = `<button class="primary" id="join-go" data-action="netJoin" ${seatOK() ? '' : 'disabled'}>Rejoindre</button>`;
-  } else if (S.sheet === 'daily') { title = 'Défis du jour'; body = dailyBodyHTML(); }
+  } 
   else if (S.sheet === 'settings') { title = 'Paramètres'; body = settingsHTML(); }
   else if (S.sheet === 'ban') {
     const cur = banId();
@@ -1052,7 +1002,7 @@ function renderCollection() {
       <div class="it-foot"><span class="name">${it.name}</span><span class="it-rar">${RAR[it.rar].name}</span>
       ${e ? '<button class="buy on" disabled>Équipé</button>' : o ? `<button class="buy ghost-b" data-action="equip" data-v="${key(it)}">Équiper</button>` : `<span class="lock-t">${it.excl ? `Avec ${MEDALS_TROPHY} médailles de succès` : it.rar === 'l' ? 'Niveaux 10, 20, 30…' : 'En montant de niveau'}</span>`}</div></div>`; }).join('')}</div>`).join('');
   return `<div class="topbar"><span class="t">Collection</span><span class="badge">${tot[0]}/${tot[1]}</span></div>${head}${body}
-  <p class="note col-tip">Chaque niveau gagné t’offre un objet. Les 3 défis du jour aussi, et les succès Platine.</p>${tabbar('collection')}`;
+  <p class="note col-tip">Chaque niveau gagné t’offre un objet, et les succès Platine aussi.</p>${tabbar('collection')}`;
 }
 
 /* ---------- classement (joueurs de ce téléphone) ---------- */
@@ -1571,7 +1521,7 @@ function act(a, v, ds) {
     case 'modeRules': S.phase = 'rules'; S.sheet = null; S.rulesFromModes = true; break;
     case 'rulesBack': S.phase = 'setup'; S.rulesFromModes = false; break;
     case 'where': S.where = v === 'online' ? 'online' : 'local'; break;
-    case 'sheet': S.sheet = v; S.sheetFresh = true; S.delAsk = false; if (v === 'join') S.join = { code: '', seat: -1 }; if (v === 'daily') dailyInit(); break;
+    case 'sheet': S.sheet = v; S.sheetFresh = true; S.delAsk = false; if (v === 'join') S.join = { code: '', seat: -1 }; break;
     case 'closeSheet': S.sheet = null; break;
     case 'players': S.sheet = null; S.backFrom = S.phase === 'setup' && S.where === 'online' ? 'host' : null; S.phase = 'players'; break;
     case 'playersDone': S.phase = 'setup'; if (S.backFrom) { S.sheet = S.backFrom; S.backFrom = null; } break;
@@ -1645,19 +1595,13 @@ function act(a, v, ds) {
     case 'warnOk': if (S.warnChk) { S.warnOk = true; ls('pyramide.warn', 1); } break;
     case 'warnAgain': ls('pyramide.warn', 0); S.warnOk = false; S.warnChk = false; S.sheet = null; S.phase = 'setup'; break;
     case 'univOpen': S.univOpen = true; break;
-    case 'univSet': S.sober = v === 's'; S.univ = v; S.univOpen = false; ls('pyramide.univ', v); dailyInit(); S.sheet = null; break;
-    case 'soberSet': S.sober = v === '1'; S.univ = S.sober ? 's' : 'a'; ls('pyramide.univ', S.univ); dailyInit(); break;
+    case 'univSet': S.sober = v === 's'; S.univ = v; S.univOpen = false; ls('pyramide.univ', v); S.sheet = null; break;
+    case 'soberSet': S.sober = v === '1'; S.univ = S.sober ? 's' : 'a'; ls('pyramide.univ', S.univ); break;
     case 'snd': SND.set(v, !SND.pref[v]); break;
     case 'sndTest': SND.fx.win(); return;
     case 'delAsk': S.delAsk = true; break;
     case 'delNo': S.delAsk = false; break;
-    case 'delGo': { const keep = { name: S.profile.name, color: S.profile.color, photo: S.profile.photo }; ['pyramide.profile', 'pyramide.wallet', 'pyramide.board', 'pyramide.v2'].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); S.profile = loadProfile(); Object.assign(S.profile, keep); saveProfile(); S.wallet = loadWallet(); S.board = {}; S.delAsk = false; S.sheet = null; dailyInit(); hsay('Progression effacée'); break; }
-    case 'dailyGift': case 'questClaim': case 'questBonus': {
-      const P = S.profile, D = P.daily; if (!D || D.day !== dayNo()) { dailyInit(); break; }
-      if (a === 'dailyGift' && !D.gift) { const r = STREAK[(D.streak - 1) % 7]; D.gift = true; addXP(r.x); let t = `🔥 Jour ${D.streak} : +${r.x} XP`; if (r.item) { const it = grantItem(); if (it) t += ` et ${it.name}`; } hsay(t); SND.fx.win(); }
-      else if (a === 'questClaim' && D.quests.includes(v) && !D.claimed.includes(v) && questProg(P, v) >= questOf(v).n) { D.claimed.push(v); addXP(questOf(v).x); hsay(`🎯 Défi réussi : +${questOf(v).x} XP`); SND.fx.pop(); }
-      else if (a === 'questBonus' && !D.bonus && D.quests.every(id => D.claimed.includes(id))) { D.bonus = true; const it = grantItem(); hsay(it ? `🎁 Les 3 défis : ${it.name} rejoint ta collection !` : '🎁 Les 3 défis réussis !'); SND.fx.win(); }
-      saveProfile(); break; }
+    case 'delGo': { const keep = { name: S.profile.name, color: S.profile.color, photo: S.profile.photo }; ['pyramide.profile', 'pyramide.wallet', 'pyramide.board', 'pyramide.v2'].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} }); S.profile = loadProfile(); Object.assign(S.profile, keep); saveProfile(); S.wallet = loadWallet(); S.board = {}; S.delAsk = false; S.sheet = null; hsay('Progression effacée'); break; }
   }
   save(); render();
 }
@@ -1702,14 +1646,12 @@ function start(d) {
   if (!GM[S.opt.gm]) S.opt.gm = 'pyr';
   if (S.names.length < 2) S.names = [meName(), ''];
   S.names[0] = meName();
-  dailyInit();
   booted = true;
   const ns = canLink ? ls(NK) : null, fresh = ns && ns.code && ns.role && Date.now() - ns.t < 3 * 36e5;
   if (fresh && ns.tab === TAB) { S.G = null; S.where = 'online'; ns.role === 'host' ? netCreate(ns) : netJoin(ns.code, ns); }
   else { if (fresh) S.resume = ns; render(); }
   setTimeout(() => { try { achCheck(); } catch (e) {} }, 1200);
 }
-setInterval(() => { const D = S.profile.daily; if (D && D.day !== dayNo()) { dailyInit(); if (S.phase === 'setup') render(); } }, 60000);
 window.claude?.hot?.snapshot?.(() => ({ phase: S.phase, where: S.where, names: S.names, opt: S.opt, G: S.G }));
 /* dans BLACKOUT (cadre), on démarre tout de suite : le signal de claude.ai ne vient qu'à la page principale */
 (!EMBED && window.claude?.hot?.ready) ? window.claude.hot.ready(start) : start(EMBED ? null : (window.claude?.hot?.data ?? null));

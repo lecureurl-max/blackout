@@ -320,7 +320,7 @@
 323	With {0} achievement medals
 324	Levels 10, 20, 30…
 325	By levelling up
-326	Each level you gain gives you an item. So do the 3 daily challenges, and Platinum achievements.
+326	Each level you gain gives you an item, and so do Platinum achievements.
 327	Penalties drunk (bottoms up at the top = 3), all games on this phone
 328	Penalties handed out on this phone
 329	Points taken in the alcohol-free version

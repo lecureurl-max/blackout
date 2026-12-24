@@ -320,7 +320,7 @@
 323	Med {0} prestationsmedaljer
 324	Nivå 10, 20, 30…
 325	Genom att gå upp i nivå
-326	Varje ny nivå ger dig ett föremål. Dagens 3 utmaningar också, och Platina-prestationerna.
+326	Varje ny nivå ger dig ett föremål, och Platina-prestationerna också.
 327	Druckna straffpoäng (svep på toppen = 3), alla spel på den här mobilen
 328	Utdelade straffpoäng på den här mobilen
 329	Fått poäng i den alkoholfria versionen

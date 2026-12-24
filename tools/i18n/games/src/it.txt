@@ -320,7 +320,7 @@
 323	Con {0} medaglie dei trofei
 324	Livelli 10, 20, 30…
 325	Salendo di livello
-326	Ogni livello guadagnato ti regala un oggetto. Anche le 3 sfide del giorno, e i trofei Platino.
+326	Ogni livello guadagnato ti regala un oggetto, e anche i trofei Platino.
 327	Castighi bevuti (tutto d’un fiato in cima = 3), tutte le partite su questo telefono
 328	Castighi distribuiti su questo telefono
 329	Punti ricevuti nella versione analcolica

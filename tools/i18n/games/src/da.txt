@@ -320,7 +320,7 @@
 323	Med {0} præstationsmedaljer
 324	Niveau 10, 20, 30…
 325	Ved at stige i niveau
-326	Hvert nyt niveau giver dig et objekt. Dagens 3 udfordringer også, og Platin-præstationerne.
+326	Hvert nyt niveau giver dig et objekt, og Platin-præstationerne også.
 327	Drukne bøder (bundet på toppen = 3), alle spil på denne mobil
 328	Uddelte bøder på denne mobil
 329	Modtagne point i den alkoholfri version

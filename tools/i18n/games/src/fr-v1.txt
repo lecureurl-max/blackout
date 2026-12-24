@@ -324,7 +324,7 @@
 323	Avec {0} médailles de succès
 324	Niveaux 10, 20, 30…
 325	En montant de niveau
-326	Chaque niveau gagné t’offre un objet. Les 3 défis du jour aussi, et les succès Platine.
+326	Chaque niveau gagné t’offre un objet, et les succès Platine aussi.
 327	Pénalités bues (cul sec du sommet = 3), toutes parties sur ce téléphone
 328	Pénalités distribuées sur ce téléphone
 329	Points pris en version sans alcool

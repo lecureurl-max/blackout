@@ -320,7 +320,7 @@
 323	Con {0} medallas de logros
 324	Niveles 10, 20, 30…
 325	Subiendo de nivel
-326	Cada nivel que ganas te regala un objeto. Los 3 retos del día también, y los logros Platino.
+326	Cada nivel que ganas te regala un objeto, y los logros Platino también.
 327	Castigos bebidos (de un trago en la cima = 3), todas las partidas en este móvil
 328	Castigos repartidos en este móvil
 329	Puntos recibidos en la versión sin alcohol
