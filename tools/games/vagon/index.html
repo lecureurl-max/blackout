@@ -1961,7 +1961,7 @@ function fanHTML(cards){return `<span class="hm-fan" aria-hidden="true">${cards.
 
 function tabbar(){
   if(EMBED&&(S.tab==='play'||(S.tab==='rules'&&S.rulesFromModes)||!['stats','collection','social','rules','profile'].includes(S.tab)))return menuBarHTML();
-  if(EMBED)return SHELL.tabbar('vag',S.tab==='social'&&SOC.tab==='rank'&&!embSoc()?'rank':S.tab,k=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''});
+  if(EMBED)return SHELL.tabbar('vag',S.tab,k=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''});
   const t=[['play','Jouer',ICON.play],['stats','Stats',ICON.chart],['collection','Collection',ICON.stack],['social','Social',ICON.users],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return `<button class="hm-tb${S.tab===k?' on':''}" data-action="tab" data-v="${k}"${S.tab===k?' aria-current="page"':''}>${ic}<span>${l}</span>${n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''}</button>`}).join('')}</nav></div>`;
 }
@@ -2366,7 +2366,7 @@ async function accPushNow(c){if(!ACC.email)return;clearTimeout(accTimer);const p
 setTimeout(accBoot,600);
 
 /* ---------- Social (comme BLACKOUT) : code ami, amis, messages. Le même réseau que BLACKOUT : mêmes amis, mêmes conversations ---------- */
-const SOC={tab:'friends',model:null,state:'idle',chat:null,profile:null,menu:false,msg:'',ok:false,code:'',busy:false,confirm:null,me:null,uid:null,sub:null};
+const SOC={tab:EMBED&&!embSoc()?'rank':'friends',model:null,state:'idle',chat:null,profile:null,menu:false,msg:'',ok:false,code:'',busy:false,confirm:null,me:null,uid:null,sub:null};
 const SOC_PH=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;
 const socPair=(x,y)=>x<y?[x,y]:[y,x];
 const socGen=()=>{const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let c='';for(let i=0;i<8;i++){c+=A[Math.floor(Math.random()*A.length)];if(i===3)c+='-'}return c};
@@ -2521,6 +2521,7 @@ function socialHTML(){
   const head=`${EMBED?`<div class="emb-back">${backHubHTML()}</div>`:''}<header class="page-h"><h1>Social</h1><p>Tes amis, tes messages et le classement</p></header>`;
   const seg=`<div class="soc-seg s3" role="tablist">${[['friends','Amis',M?M.incoming.length:0],['msgs','Messages',M?M.unreadTotal:0],['rank','Classement',0]].map(([k,l,n])=>`<button class="${T.tab===k?'on':''}" data-action="socTab" data-v="${k}" role="tab" aria-selected="${T.tab===k}">${l}${n?`<i class="tb-dot seg-dot">${n}</i>`:''}</button>`).join('')}</div>`;
   if(T.tab==='rank')return `${head}${seg}<section class="soc vr">${lbHTML()}</section>`;
+  if(EMBED&&!embSoc())return `${head}${seg}<section class="pf-card soc-empty"><h2>Social indisponible</h2><p>Les amis et les messages marchent dans l’appli BLACKOUT, pas sur claude.ai.</p></section>`;
   let body='';
   if(T.state==='anon'||!ACC.email)return `${head}${seg}<section class="pf-card soc-empty"><span class="soc-big" aria-hidden="true">👥</span><h2>Crée ton compte</h2><p>Pour ajouter des amis et discuter, il faut un compte avec ton e-mail. Tu as un compte BLACKOUT ? Connecte-toi avec : tu retrouves tes amis.</p><button class="primary" data-action="socAcc">Créer mon compte</button></section>`;
   if(!M)body=T.state==='err'?`<section class="pf-card soc-empty"><h2>Social indisponible</h2><p>${esc(T.msg)}</p><button class="secondary" data-action="socRetry">Réessayer</button></section>`:`<p class="soc-load">Chargement…</p>`;
