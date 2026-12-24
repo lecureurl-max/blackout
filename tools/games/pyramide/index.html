@@ -114,7 +114,7 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 .code2-tiles.sm{gap:6px}.code2-tiles.sm span{box-sizing:border-box}
 .py-hands .card{--cw:34px}
 .py-hands .cards{--cw:34px;padding-right:0;min-height:auto;gap:4px}
-.embed .hm-tabbar nav{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.embed .hm-tabbar nav{grid-template-columns:repeat(5,minmax(0,1fr))!important}
 .emb-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
 .gsw-b{display:block;flex:none;box-sizing:border-box;padding:0;border:0;background:none;width:34px;height:34px;border-radius:11px;overflow:hidden;opacity:.6;transition:opacity .15s ease,transform .15s ease}
@@ -144,6 +144,8 @@ if(EMBED){
 }
 /* sélecteur de jeu (BLACKOUT, Pyramide, Le Vagon) en haut de l'accueil */
 const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html']];
+/* bouton « ‹ Jeux » : retour au carrousel des jeux */
+function backHubHTML(){return `<button class="hm-back" data-action="shell" data-v="hub"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Jeux</span></button>`}
 function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='pyr'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
 
 {
@@ -705,12 +707,12 @@ const LOGO = `<h1 class="logo lg-card" aria-label="PYRAMIDE"><b class="lw">PYRA<
 function renderSetup() {
   const names = cleanNames(), n = names.length;
   const avs = names.slice(0, 3).map((nm, i) => i === 0 && photoOK() ? `<span class="hm-av" style="${photoStyle()}"></span>` : `<span class="hm-av" style="background:${AV_COLS[(i === 0 ? S.profile.color : i) % 6]}">${esc(nm[0].toUpperCase())}</span>`).join('') + (n > 3 ? `<span class="hm-av more">+${n - 3}</span>` : '');
-  return `<div class="hm-top">${gswHTML()}
+  return `<div class="hm-top">${EMBED ? backHubHTML() : gswHTML()}
     <div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${myLevel()}">${avatarHTML(42)}</button>${EMBED ? SHELL.coins() : ''}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Paramètres">${ICON.gear}</button></div></div>
-  <header class="hm-logo">${LOGO}<p>La pyramide des soirées entre potes</p></header>
+  ${EMBED ? '<header class="hm-gtitle"><img src="logo.png" alt="" width="46" height="46"><h1 class="notr">PYRAMIDE</h1></header>' : `<header class="hm-logo">${LOGO}<p>La pyramide des soirées entre potes</p></header>`}
   <div class="seg" role="group" aria-label="Où jouer"><button class="${S.where === 'local' ? 'on' : ''}" data-action="where" data-v="local" aria-pressed="${S.where === 'local'}">Sur ce téléphone</button><button class="${S.where === 'online' ? 'on' : ''}" data-action="where" data-v="online" aria-pressed="${S.where === 'online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'} · changer</button>
-  ${dailyCardHTML()}
+  ${EMBED ? '' : dailyCardHTML()}
   ${S.where === 'online' ? `<section class="hm-players" aria-label="Rejoindre une partie"><span class="on-ic py-jic" aria-hidden="true">#</span>
     <div class="hm-ptxt"><b>Un pote a créé une partie ?</b><small>Entre son code</small></div>
     <button class="hm-edit" data-action="sheet" data-v="join">Rejoindre</button></section>
@@ -718,7 +720,7 @@ function renderSetup() {
   ${NET.err ? `<p class="shop-msg">${esc(NET.err)}</p>` : ''}
   ${ROOM !== null ? `<button class="pub-sw py-link${S.unlinked ? '' : ' on'}" data-action="linkSet" aria-pressed="${!S.unlinked}"><span><b>${S.unlinked ? 'Sans liaison' : 'Salon en direct'}</b><small>${S.unlinked ? 'Sans compte. La pyramide se joue sur ton téléphone.' : 'Tout se joue sur chaque téléphone, reliés par internet.'}</small></span><i class="sw"><i></i></i></button>` : ''}
   <p class="label">Ou crée ta partie : choisis ton mode</p>
-  <section class="hm-modes">${GMK.map(k => { const m = GM[k]; return `
+  <section class="hm-modes${EMBED ? ' hm-compact' : ''}">${GMK.map(k => { const m = GM[k]; return `
     <button class="hm-mode ${m.card}" data-action="hostMode" data-v="${k}"><span class="hm-blob" style="${m.blob}"></span>
       <span class="hm-txt"><span class="hm-tag${k === 'pyr' ? ' hot' : ''}">${m.lab}</span><h2>${m.n === 'Classique' ? 'PYRAMIDE' : m.n.toUpperCase()}</h2><p>${m.home}</p><span class="hm-meta"><span>${m.min} à ${MAX_P} joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML(m.fan)}</button>`; }).join('')}
@@ -727,8 +729,8 @@ function renderSetup() {
   : `<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
     <div class="hm-ptxt"><b>${n} joueur${n > 1 ? 's' : ''}</b><small>${names.map(esc).join(', ')}</small></div>
     <button class="hm-edit" data-action="players">Modifier</button></section>
-  <p class="label">Choisis ton mode</p>
-  <section class="hm-modes">
+  ${EMBED ? `<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="tab" data-v="rules">Règles</button></div>` : '<p class="label">Choisis ton mode</p>'}
+  <section class="hm-modes${EMBED ? ' hm-compact' : ''}">
     <button class="hm-mode party" data-action="sheet" data-v="m15"><span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
       <span class="hm-txt"><span class="hm-tag hot">Le plus joué</span><h2>PYRAMIDE</h2><p>5 étages, 15 cartes. Devine tes cartes, retiens-les, puis bluffe.</p><span class="hm-meta"><span>2 à 9 joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML([['A', '♥'], ['7', '♠'], ['D', '♦']])}</button>
@@ -736,6 +738,7 @@ function renderSetup() {
       <span class="hm-txt"><span class="hm-tag" style="background:#e2504a;color:#fff">Plus long</span><h2>GRANDE PYRAMIDE</h2><p>6 étages, 21 cartes. Plus de cartes, plus de bluffs, ${sober() ? '5 points' : 'un cul sec'} au sommet.</p><span class="hm-meta"><span>2 à 7 joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>
       ${fanHTML([['R', '♣'], ['V', '♥'], ['back']])}</button>
   </section>`}
+  ${EMBED ? dailyCardHTML() : ''}
   <p class="hm-legal">${sober() ? 'Version sans alcool : on joue aux points.' : 'L’abus d’alcool est dangereux pour la santé, à consommer avec modération.'}</p>
   ${tabbar('setup')}${sheetHTML()}`;
 }
@@ -1088,7 +1091,7 @@ function renderRank() {
     const meBar = mi >= 3 ? `<div class="rk2-me"><span class="rk2-pos num">#${mi + 1}</span>${rkAv(E[mi])}<span class="rk2-who"><b>Ta position</b><small>${fmt(E[2].v - E[mi].v)} ${unit(E[2].v - E[mi].v)} du podium</small></span><span class="rk2-v num">${fmt(E[mi].v)}</span></div>` : '';
     body = `<section class="podium">${pod}</section>${meBar}${rest.length ? `<ol class="rk2-list" start="4">${rest.map((r, k) => `<li class="${r.me ? 'me' : ''}"><span class="rk2-n num">${k + 4}</span>${rkAv(r)}<span class="rk2-who"><b>${esc(r.name)}</b><small>${r.games} partie${r.games > 1 ? 's' : ''}${r.me ? ' · toi' : ''}</small></span><span class="rk2-v num">${fmt(r.v)}</span></li>`).join('')}</ol>` : ''}`;
   }
-  return `<div class="topbar"><span class="t">Classement</span><span class="rk2-badge">📱 Ce téléphone</span></div>${tabs}<div class="rk2-bar"><span class="rk2-cap">${cap2}</span></div>${body}${tabbar('rank')}`;
+  return `<div class="topbar">${EMBED ? backHubHTML() : ''}<span class="t">Classement</span><span class="rk2-badge">📱 Ce téléphone</span></div>${tabs}<div class="rk2-bar"><span class="rk2-cap">${cap2}</span></div>${body}${tabbar('rank')}`;
 }
 
 /* ---------- règles ---------- */
@@ -1113,7 +1116,7 @@ function renderRulesPage() {
     ${rlSec('Mode Missions secrètes', `<p class="rl-tip">Dès 3 joueurs. Après la mémorisation, chaque téléphone donne une mission cachée, par exemple « Fais passer 2 bluffs ». Elle se joue pendant la pyramide, et le jeu vérifie tout à la fin.</p><div class="rl-pay"><div class="p-win"><span>Mission réussie</span><b>Tu distribues ${MIS_WIN} ${u.many}</b></div><div class="p-lose"><span>Mission ratée</span><b>Tu ${u.v2} ${MIS_LOSE} ${u.many}</b></div></div>`)}
     ${rlSec('Mode Le Voyant', `<p class="rl-tip">Dès 4 joueurs. Un joueur tiré au sort en secret voit 3 cartes de la pyramide à l’avance. Quand l’une d’elles sort, le jeu le signale : le Voyant doit désigner quelqu’un sur au moins ${VOY_GOAL} des 3. Les autres peuvent désigner aussi pour brouiller les pistes. Avant le sommet, la table vote. Dans un salon en direct, le vote est secret, et une égalité sauve le Voyant.</p><div class="rl-pay"><div class="p-win"><span>Voyant démasqué</span><b>Le Voyant ${u.v3} ${u.cs}</b></div><div class="p-bj"><span>Pas démasqué</span><b>Le Voyant choisit qui ${u.v3} ${u.cs}</b></div><div class="p-lose"><span>Moins de ${VOY_GOAL} cartes jouées</span><b>Le Voyant ${u.v3} ${u.cs}</b></div></div>`)}
     ${rlSec('Le compte, sans liaison', `<p class="rl-tip">Les ${u.many} des 4 manches se comptent sur le téléphone de chacun, celles de la pyramide sur celui de l’hôte.</p>`)}`;
-  return `<div class="topbar"><span class="t">Règles</span><span></span></div>${pick}<section class="rules-page rl rl-${rt === 'jeu' ? 'party' : 'classic'}">${body}</section>${tabbar('rules')}`;
+  return `<div class="topbar">${EMBED ? backHubHTML() : ''}<span class="t">Règles</span>${EMBED ? '' : '<span></span>'}</div>${pick}<section class="rules-page rl rl-${rt === 'jeu' ? 'party' : 'classic'}">${body}</section>${tabbar('rules')}`;
 }
 
 /* ---------- profil (comme BLACKOUT) ---------- */
