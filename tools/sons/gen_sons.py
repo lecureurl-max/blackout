@@ -13,9 +13,12 @@ if(window.CARTES)return;
 var DATA=__DATA__;
 var prets={},buf={},dernier={};
 function octets(s){var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a.buffer}
+/* les bruits de distribution partent à l'attaque : on saute le silence du début de l'enregistrement */
+function attaque(b){var d=b.getChannelData(0),m=0,i;for(i=0;i<d.length;i++)if(Math.abs(d[i])>m)m=Math.abs(d[i]);
+  for(i=0;i<d.length;i++)if(Math.abs(d[i])>m*.15)break;return Math.max(0,i/b.sampleRate-.008)}
 function charger(ctx,nom){
   if(!prets[nom]){buf[nom]=[];prets[nom]=Promise.all(DATA[nom].map(function(s,i){
-    return new Promise(function(ok){ctx.decodeAudioData(octets(s),function(b){buf[nom][i]=b;ok()},function(){ok()})})}))}
+    return new Promise(function(ok){ctx.decodeAudioData(octets(s),function(b){if(/^(glisse|pose|retourne|jeton)$/.test(nom))b.attaque=attaque(b);buf[nom][i]=b;ok()},function(){ok()})})}))}
   return prets[nom]}
 /* joue un bruit dans le contexte audio du jeu ; delai en secondes, vol de 0 à 1, sortie facultative */
 function jouer(ctx,nom,delai,vol,sortie){
@@ -27,7 +30,7 @@ function jouer(ctx,nom,delai,vol,sortie){
     var s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=l[i];
     s.playbackRate.value=.95+Math.random()*.1; /* jamais deux fois exactement le même bruit */
     g.gain.value=vol==null?.7:vol;s.connect(g);g.connect(sortie||ctx.destination);
-    s.start(Math.max(quand,ctx.currentTime))}
+    s.start(Math.max(quand,ctx.currentTime),l[i].attaque||0)}
   if(buf[nom]&&buf[nom].filter(Boolean).length===DATA[nom].length)lancer();
   else charger(ctx,nom).then(function(){if(ctx.currentTime-quand<.25)lancer()})}
 window.CARTES={jouer:jouer,precharger:function(ctx){for(var n in DATA)charger(ctx,n)},noms:Object.keys(DATA)};

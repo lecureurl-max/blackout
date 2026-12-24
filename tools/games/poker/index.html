@@ -468,6 +468,8 @@ const muet=()=>!SHELL.sfx();
 const son=(f,d=.09,t=0)=>{if(!muet())try{ac??=new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+t;o.frequency.value=f;g.gain.setValueAtTime(.16,a);g.gain.exponentialRampToValueAtTime(.001,a+d);o.connect(g).connect(ac.destination);o.start(a);o.stop(a+d)}catch{}};
 // vrais enregistrements de cartes et de jetons (../sons-cartes.js)
 const vrai=(nom,t=0,v=.5)=>{if(!muet()&&window.CARTES)try{ac??=new AudioContext();if(ac.state==='suspended')ac.resume().catch(()=>{});CARTES.jouer(ac,nom,t,v)}catch{}};
+/* lance les bruits quand la dernière carte visée commence vraiment à bouger */
+const quandCaBouge=(sel,fn)=>requestAnimationFrame(()=>{const e=[...document.querySelectorAll(sel)].pop(),a=e&&e.getAnimations?e.getAnimations()[0]:null;a?a.ready.then(fn,()=>{}):fn()});
 const sonJetons=n=>{for(let k=0;k<Math.min(n,4);k++)vrai('jeton',k*.08,.5)},sonCarte=(t,nom='glisse')=>vrai(nom,t,.5);
 const eveil=()=>{try{navigator.wakeLock?.request('screen').catch(()=>{})}catch{}};
 
@@ -613,8 +615,8 @@ const recevoir=d=>{
   if(P.v==='table'&&P.h.tour===moi&&(!avant||!avant.j||avant.j.seq!==P.j.seq||avant.v!=='table')){son(660);son(880,.14,.1);try{navigator.vibrate?.(90)}catch{}}
   if(P.h&&P.v!=='fin'){
     const meme=avant&&avant.h&&avant.j.main===P.j.main,a=meme?avant.h:null,som=l=>l.reduce((x,y)=>x+y,0);
-    if(!meme)for(let k=0;k<4;k++)sonCarte(k*.09);
-    else{const c=P.h.table.length-a.table.length,m=som(P.h.mise)-som(a.mise);for(let k=0;k<c;k++)sonCarte(k*.14,'retourne');if(m>0)sonJetons(m)}
+    if(!meme){const nb=P.s.length;quandCaBouge('.main>span',()=>{for(let k=0;k<=nb;k++)sonCarte(k*.23)})}
+    else{const c=P.h.table.length-a.table.length,m=som(P.h.mise)-som(a.mise);if(c>0)quandCaBouge('.volte',()=>{for(let k=0;k<c;k++)sonCarte(k*.25,'retourne')});if(m>0)sonJetons(m)}
   }else if(avant&&P.v==='fin'&&avant.v!=='fin'&&P.h.res.g.includes(moi)){[523,659,784].forEach((f,k)=>son(f,.22,.4+k*.12))}
   if(avant&&avant.v==='fin'&&P.v==='fin'&&avant.h.res&&moi>=0){const a=avant.h.res,b=P.h.res,x=b.prend[moi]-(a.prend[moi]|0);if(x>0)sonJetons(x);if(b.ok&&!a.ok&&b.prend[moi])try{navigator.vibrate?.(90)}catch{}}
   compter();render();
@@ -756,17 +758,17 @@ const table1=()=>{
     const[px,py]=lieu(i),actif=joue&&i===h.tour,gagne=r&&r.g.includes(i),vues=h.cartes[i].length,act=r?gagne?'Gagne !':r.prend[i]?AL()?`${r.ok?'Boit':'Reçoit'} ${r.prend[i]}`:`+${r.prend[i]}`:r.ok?'Rien':'Attend':x.o?'Parti':h.act[i]||(actif?'Réfléchit…':'Attend');
     const ton=r?gagne?'a-gagne':'a-boit':{Relance:'a-relance',Tapis:'a-relance',Suit:'a-suit'}[h.act[i]]||'';
     const mains=h.couche[i]&&!vues?'':`<span class="mains ${vues?'vues':''}">${[0,1].map(k=>vues?carte(h.cartes[i][k],'pti '+cls(h.cartes[i][k])):dos()).join('')}</span>`;
-    return `<div class="place ${actif?'la':''} ${h.couche[i]&&!gagne?'out':''} ${gagne?'gagne':''}" style="left:${px}%;top:${py}%"><span class="pion ${vues?'montre':''}">${mains&&`<span style="position:absolute;inset:0;--fx:${50-px}cqw;--fy:${50-py}cqh;${vues?'z-index:3;'+an('v'+i,'paraitre',380,120):an('d'+i,'donne',460,((i-moi+n)%n)*85)}">${mains}</span>`}${av(i)}${actif?anneau:''}</span><span class="plaque"><b class="notr">${esc(x.n)}</b><small class="${ton}">${act||'&nbsp;'}</small></span></div>`;
+    return `<div class="place ${actif?'la':''} ${h.couche[i]&&!gagne?'out':''} ${gagne?'gagne':''}" style="left:${px}%;top:${py}%"><span class="pion ${vues?'montre':''}">${mains&&`<span style="position:absolute;inset:0;--fx:${50-px}cqw;--fy:${50-py}cqh;${vues?'z-index:3;'+an('v'+i,'paraitre',380,120):an('d'+i,'donne',460,(((i-moi+n)%n)-1)*230)}">${mains}</span>`}${av(i)}${actif?anneau:''}</span><span class="plaque"><b class="notr">${esc(x.n)}</b><small class="${ton}">${act||'&nbsp;'}</small></span></div>`;
   };
   return `<section class="salle" aria-label="La table"><div class="rail" style="--neon:${neon()}"><div class="drap dealer-zone tf-${LOOK.felt}"><i class="lustre"></i><i class="cercle"></i><b class="marque notr" aria-hidden="true">BLACKOUT</b></div></div>
 ${r&&!pt?'':`<div class="centre pot">${pile(Math.min(3,pt),'#f2b84b')}<span>${r?'Reste':'Pot'}</span> <b style="${an('pot'+pt,'gonfle',420)}">${pt}</b></div>`}
-<div class="centre board">${[0,1,2,3,4].map(i=>i<t.length?`<span class="volte" style="${an('b'+i,'retourne',640,i<3?i*140:P.ra&&i===4?260:0)}"><span style="display:block;${cls(t[i])==='allume'?an('w'+i,'leve',520,i*60)+'translate:0 -4px;':''}">${carte(t[i],cls(t[i]))}</span>${ANIM.get('b'+i)+640>performance.now()?dos():''}</span>`:'<span class="trou"></span>').join('')}</div>
+<div class="centre board">${[0,1,2,3,4].map(i=>i<t.length?`<span class="volte" style="${an('b'+i,'retourne',640,i<3?i*250:P.ra&&i===4?260:0)}"><span style="display:block;${cls(t[i])==='allume'?an('w'+i,'leve',520,i*60)+'translate:0 -4px;':''}">${carte(t[i],cls(t[i]))}</span>${ANIM.get('b'+i)+640>performance.now()?dos():''}</span>`:'<span class="trou"></span>').join('')}</div>
 <p class="centre annonce" aria-live="polite">${r?'':info()}</p>
 ${P.s.map((_,i)=>{const[,,x,y]=lieu(i),m=devant[i];return m?`<span class="mz" style="left:${x}%;top:${y}%">${pile(m,col(r?r.g[0]:i),(r?'r':'j')+i)}<b>${m}</b></span>`:''}).join('')}
 ${P.s.map(place).join('')}</section>`;
 };
 const mesCartes=hors=>{
-  const f=k=>`<span style="${an('moi'+k,'donne',520,k*140)}--fx:0px;--fy:-38vh">${mes&&!cache?carte(mes.c[k]):dos()}</span>`;
+  const f=k=>`<span style="${an('moi'+k,'donne',520,(P.s.length-1+k)*230)}--fx:0px;--fy:-38vh">${mes&&!cache?carte(mes.c[k]):dos()}</span>`;
   return mes?`<button class="main ${hors?'hors':''}" data-a="cacher" aria-label="${cache?'Montrer mes cartes':'Cacher mes cartes'}">${f(0)}${f(1)}</button>`:`<span class="main ${hors?'hors':''}">${f(0)}${f(1)}</span>`;
 };
 const bas=()=>{

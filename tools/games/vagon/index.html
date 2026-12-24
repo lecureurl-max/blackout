@@ -207,7 +207,7 @@ details.rules b{color:var(--gold)}
 .slot.miss{animation:shake .45s}
 .slot.win .front{box-shadow:0 0 0 2px var(--win),0 0 18px -4px var(--win)}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-.deal .slot{animation:dealIn .45s cubic-bezier(.2,1.2,.4,1) backwards;animation-delay:calc(var(--i) * 70ms)}
+.deal .slot{animation:dealIn .45s cubic-bezier(.2,1.2,.4,1) backwards;animation-delay:calc(var(--i) * 200ms)}
 @keyframes dealIn{from{opacity:0;transform:translate(30px,-50px) rotate(14deg)}}
 .prog{display:flex;justify-content:center;gap:5px}
 .prog i{width:6px;height:6px;border-radius:3px;background:rgba(236,228,255,.2);transition:width .3s}
@@ -1865,9 +1865,11 @@ function son(nom,delai=0,vol=.5){if(!EMBED||!SHELL.sfx()||!window.CARTES)return;
 /* --- partie --- */
 function deal(){
   S.piles=draw(S.len).map(c=>[c]);S.seen=S.piles.map((_,i)=>i===0);S.pos=0;S.result=null;S.bet=null;S.give=null;S.screen='play';P().tf=0;P().joker=bonusOn();S.txp=0;
-  busy=true;dealing=true;justDealt=true;render();justDealt=false;son('eventail',0,.5);son('retourne',(380+S.len*70)/1000);
-  setTimeout(()=>{const f=document.querySelector('.slot[data-i="0"] .flip');f&&f.classList.add('up');
-    setTimeout(()=>{dealing=false;busy=false;render()},420)},380+S.len*70);
+  busy=true;dealing=true;justDealt=true;render();justDealt=false;
+  /* un bruit par carte, au moment où elle arrive */
+  document.querySelectorAll('.deal .slot').forEach(el=>requestAnimationFrame(()=>{const go=()=>setTimeout(()=>{if(el.isConnected)son('glisse',0,.5)},(+el.style.getPropertyValue('--i')||0)*200),an=el.getAnimations?el.getAnimations()[0]:null;an?an.ready.then(go,()=>{}):go()}));
+  setTimeout(()=>{const f=document.querySelector('.slot[data-i="0"] .flip');f&&(f.classList.add('up'),son('retourne',0,.5));
+    setTimeout(()=>{dealing=false;busy=false;render()},420)},350+S.len*200);
 }
 
 /* la carte piochée vole de la pioche jusqu'à la carte du wagon, en se retournant */

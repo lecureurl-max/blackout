@@ -32,7 +32,7 @@
 .py-slot.bad .front{box-shadow:0 0 0 3px var(--red),0 0 26px -2px var(--red)}
 .py-slot.bad{animation:pyShake .45s .5s}
 @keyframes pyShake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-.py-deal .py-slot{animation:pyDeal .45s cubic-bezier(.2,1.2,.4,1) backwards;animation-delay:calc(var(--i) * 45ms)}
+.py-deal .py-slot{animation:pyDeal .45s cubic-bezier(.2,1.2,.4,1) backwards;animation-delay:calc(var(--i) * 140ms)}
 @keyframes pyDeal{from{opacity:0;transform:translate(30px,-50px) rotate(14deg)}}
 .py-felt{border-radius:22px;box-sizing:border-box;min-width:0}
 .py-hand{display:flex;justify-content:center;align-items:flex-end;gap:8px;--cw:58px;min-height:calc(clamp(92px,27vw,118px)*1.4)}
@@ -1529,6 +1529,8 @@ function render() {
   if (oldSh && shTop) { const n = document.querySelector('.hm-sheet .hm-sheet-body'); if (n) n.scrollTop = shTop; }
   S.anim = null;
   if (S.phase !== lastPhase) { if (lastPhase) scrollTo(0, 0); lastPhase = S.phase; }
+  /* la pyramide se pose carte par carte, avec un bruit pour chacune */
+  if (a === 'build') document.querySelectorAll('.py-deal .py-slot').forEach(el => requestAnimationFrame(() => { const go = () => setTimeout(() => { if (el.isConnected) SND.carte('glisse', 0, .4); }, (+el.style.getPropertyValue('--i') || 0) * 140), an = el.getAnimations ? el.getAnimations()[0] : null; an ? an.ready.then(go, () => {}) : go(); }));
   if (a) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('[data-to]').forEach(e => e.classList.toggle('up', e.dataset.to === 'up'))));
   if (S.editName) { const inp = document.getElementById('prof-name'); if (inp && document.activeElement !== inp) { inp.focus(); inp.select(); } }
   applyBg(); syncLoops(); timer();
