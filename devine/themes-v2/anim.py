@@ -64,6 +64,27 @@ sp('espace',4,92,56,"top:78%;left:0;z-index:2;",ufo,"akL 15s linear -4s infinite
 sp('espace',5,46,77,"bottom:0;left:0;z-index:2;",rocket,"akRk 17s ease-in -6s infinite","",OFF)
 add(f"{H('espace')} .deco .s5::after{{content:\"\";background-image:{flame};transform-origin:50% 68%;animation:akWing .14s linear infinite alternate}}{H('espace')} .deco .d4{{display:none}}")
 head('espace',92)
+add(':where(.th){--dcase:none;--dls:0;--dsz:1;--dw:400;--tstroke:0 transparent;--tsh:none;--pbd:0 solid transparent;--bgimg:none}')   # vignettes : ne pas hériter du thème en cours
+# ciel : étoiles au hasard (pas de grille), plus serrées le long d'une bande façon voie lactée
+def sky(seed,n,W=760,Ht=1080,big=0,k=1):
+    r=random.Random(seed);G={};pts=[]
+    while len(pts)<n:
+        x,y=r.uniform(0,W),r.uniform(0,Ht);d=abs((y-Ht*.16)-(x*.95))/230   # distance à la bande
+        if r.random()>.34+.66*math.exp(-d*d):continue
+        if any((x-a)**2+(y-b)**2<49 for a,b in pts[-60:]):continue
+        pts.append((x,y));w=r.choices([.9,1.3,1.8,2.6,3.6],[44,30,16,8,2])[0]
+        c=r.choices(['#fff','#cfd9ff','#ffe9c4','#ffd0dc'],[56,24,14,6])[0];o=round(min(1,r.uniform(.3,1)*k),1)
+        G.setdefault((w,c,o),[]).append(f'M{x:.0f} {y:.0f}h0')
+    b="<g fill='none' stroke-linecap='round'>"+''.join(f"<path d='{''.join(v)}' stroke='{c}' stroke-width='{w}' stroke-opacity='{o}'/>" for (w,c,o),v in G.items())+"</g>"
+    for _ in range(big):
+        x,y,q=r.uniform(20,W-20),r.uniform(20,Ht-20),r.uniform(6,12);c=r.choice(['#fff','#cfe0ff','#ffe9c4'])
+        b+=f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{q*.75:.1f}' fill='{c}' fill-opacity='.14'/><path d='M{x:.1f} {y-q:.1f}Q{x:.1f} {y:.1f} {x+q:.1f} {y:.1f}Q{x:.1f} {y:.1f} {x:.1f} {y+q:.1f}Q{x:.1f} {y:.1f} {x-q:.1f} {y:.1f}Q{x:.1f} {y:.1f} {x:.1f} {y-q:.1f}Z' fill='{c}'/>"
+    return svg(W,Ht,b)
+add(f"""[data-skin=espace]{{--bgimg:{sky(11,520,k=.95)};--play:{sky(5,150,1100,560,5)} 50% 50%/1100px 560px,radial-gradient(ellipse at 50% 50%,transparent 50%,rgba(7,11,36,.38))}}
+[data-skin=espace] body,[data-skin=espace].th,[data-skin=espace] .g-theme{{background-size:760px 1080px;background-position:0 0}}
+[data-skin=espace].th,[data-skin=espace] .g-theme{{background-position:-150px -210px}}
+{H('espace')} .deco .d2{{background:{sky(23,130,big=8,k=1.3)} 0 0/760px 1080px;animation-duration:4.6s}}
+{H('espace')} .deco .d3{{background:{sky(42,130,big=7,k=1.3)} 0 0/760px 1080px;animation-duration:6.8s}}""")
 # ---------- NOËL
 deer=lambda x:f"<g transform='translate({x} 0)'><path d='M20 62c0-14 34-14 44-4l10-16 12 2 2 10-10 4-6 18c-6 8-40 10-52-14z' fill='#8a5a34'/><path d='M28 74l-6 24M40 78l2 22M60 76l10 20M68 72l14 16' stroke='#6d4526' stroke-width='5' stroke-linecap='round'/><path d='M80 42c-4-12-14-12-16-22M82 42c2-12 10-12 12-22M72 28l-10-2M88 28l10-4' stroke='#5a3a1e' stroke-width='3.4' stroke-linecap='round' fill='none'/><circle cx='88' cy='50' r='4.4' fill='#ff3b3b'/><circle cx='80' cy='46' r='1.8' fill='#1a1010'/></g>"
 sleigh=svg(420,140,"<path d='M150 70H330' stroke='#f2c14e' stroke-width='3'/>"+deer(176)+deer(276)+"<path d='M20 60c0 30 10 44 40 44h70c18 0 26-16 24-40h-30l-8 16H62c-10 0-14-20-14-30z' fill='#d7263d' stroke='#f2c14e' stroke-width='4'/><path d='M24 118h120c14 0 20-8 20-16M50 104v14M118 104v14' stroke='#f2c14e' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M40 60c-8-34 26-44 36-18l4 22z' fill='#8a5a34'/><circle cx='100' cy='34' r='15' fill='#ffd9b8'/><path d='M84 36c0 26 34 26 34 0-6 6-28 6-34 0z' fill='#fff'/><path d='M84 28c4-24 30-24 34-4l12 8-8 2c-10-8-26-10-38-6z' fill='#d7263d'/><circle cx='130' cy='33' r='5' fill='#fff'/><path d='M80 78c0-28 42-28 42 0z' fill='#d7263d'/>")
@@ -228,4 +249,22 @@ sp('neon',2,84,84,"bottom:20px;left:14px;",nst,"akNeo 8s linear -3s infinite","a
 sp('neon',3,72,90,"bottom:110px;right:18px;",nbo,"akNeo 5s linear -1s infinite","akBob 2.4s ease-in-out infinite alternate")
 sp('neon',4,84,84,"bottom:14px;right:34%;",nci,"akNeo 9s linear -5s infinite","akBob 3.4s ease-in-out infinite alternate")
 sp('neon',5,72,72,"bottom:150px;left:24%;",nhe,"akNeo 7s linear -2s infinite","akPulse 1.1s ease-in-out infinite")
+# neige et étincelles au hasard, comme le ciel (le motif se raccorde en haut et en bas : la neige tombe sans saut)
+def snow(seed,n,W,Ht,sizes,o):
+    r=random.Random(seed);G={}
+    for i in range(n):
+        x=r.uniform(4,W-4);y=(i+r.random())*Ht/n;w=r.choice(sizes);op=round(r.uniform(.55,1)*o,1);y=min(max(y,w/2),Ht-w/2)
+        G.setdefault((w,op),[]).append(f'M{x:.0f} {y:.0f}h0')
+    return svg(W,Ht,"<g stroke='#fff' stroke-linecap='round'>"+''.join(f"<path d='{''.join(v)}' stroke-width='{w}' stroke-opacity='{q}'/>" for (w,q),v in G.items())+"</g>")
+near=snow(3,62,470,640,[4,5,6,7.5],.95);far=snow(8,90,410,640,[2,2.6,3.4],.65)
+add(f"""@keyframes akSn{{to{{transform:translateY(640px)}}}}
+{H('noel')} .deco .d3{{inset:-640px 0 0;background:{near} 0 0/470px 640px;animation:akSn 30s linear infinite}}
+{H('noel')} .deco .d4{{inset:-640px 0 0;background:{far} 0 0/410px 640px;animation:akSn 58s linear infinite}}
+[data-skin=noel]{{--bgimg:{far};--play:{near} 0 0/470px 640px}}
+[data-skin=noel] body,[data-skin=noel].th,[data-skin=noel] .g-theme{{background-size:410px 640px;background-position:0 0}}
+{H('noel')} #play::before{{inset:-640px 0 0;animation:akSn 26s linear infinite}}""")
+r=random.Random(17);sk=''
+for _ in range(46):
+    x,y,q=r.uniform(12,748),r.uniform(12,1068),r.choice([4,5,6,8,11,14]);sk+=f"<path d='M{x:.0f} {y-q:.0f}Q{x:.0f} {y:.0f} {x+q:.0f} {y:.0f}Q{x:.0f} {y:.0f} {x:.0f} {y+q:.0f}Q{x:.0f} {y:.0f} {x-q:.0f} {y:.0f}Q{x:.0f} {y:.0f} {x:.0f} {y-q:.0f}Z' fill-opacity='{r.uniform(.5,1):.1f}'/>"
+add(f"{H('disco')} .deco .d3{{background:{svg(760,1080,'<g fill=\'#fff\'>'+sk+'</g>')} 0 0/760px 1080px}}")
 css='\n'.join(R)
