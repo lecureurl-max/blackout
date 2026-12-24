@@ -282,7 +282,7 @@ add(f"""[data-skin=craie]{{--thumb:{doodle} calc(100% + 78px) 30px/170px no-repe
 # DISCO
 add(f"""[data-skin=disco]{{--thumb:{ball} calc(100% + 14px) -8px/92px no-repeat,{rays('rgba(255,182,39,.28)',9,'82% 40%')};
 --play:{rays('rgba(255,255,255,.15)',8,'50% 50%')}}}
-{P('disco','.d1')}{{inset:auto;left:50%;top:42%;width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax;background:{rays('rgba(255,182,39,.17)',8,'50% 50%')},{rays('rgba(232,93,117,.12)',12,'50% 50%')};animation:dkSpin 60s linear infinite}}
+{P('disco','.d1')}{{inset:auto;left:50%;top:42%;width:126vmax;height:126vmax;margin:-63vmax 0 0 -63vmax;background:{rays('rgba(255,182,39,.17)',8,'50% 50%')},{rays('rgba(232,93,117,.12)',12,'50% 50%')};animation:dkSpin 60s linear infinite}}
 {P('disco','.d2')}{{background:{ball} calc(100% - 6px) -14px/150px no-repeat}}
 {P('disco','.d3')}{{background:{spark} 0 0/200px 200px;animation:dkTw 2.4s ease-in-out infinite}}
 {P('disco','.d4')}{{top:auto;height:44%;bottom:-8%;left:-40%;right:-40%;background:{floor} 50% 0/120px 120px;transform:perspective(320px) rotateX(58deg);transform-origin:50% 100%;opacity:.42}}
@@ -335,4 +335,5 @@ add(f"""{S}{{padding-left:max(env(safe-area-inset-left),14px);padding-right:max(
 {H('noel')} {S}{{padding-top:max(env(safe-area-inset-top),66px)}}""")
 for k,(bg,sh) in SHEET.items():add(f"[data-skin={k}]{{--sheet:{bg};--sheetsh:{sh}}}")
 css='\n'.join(R)
+import anim;css+='\n'+anim.css
 open('deco.css','w').write(css);print(len(css)//1024,'Ko')
