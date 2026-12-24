@@ -139,11 +139,11 @@ if(EMBED){
   document.documentElement.classList.add('embed');
   /* liens vers BLACKOUT ou l'autre jeu : on change de jeu dans la coquille, sans recharger la page */
   document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
-    const m=/^\.\.\/(?:(pyramide|vagon)\/)?index\.html(?:#blackout)?$/.exec(a.getAttribute('href')||'');if(!m)return;
-    e.preventDefault();e.stopPropagation();SHELL.go('game:'+(m[1]==='pyramide'?'pyr':m[1]==='vagon'?'vag':'bo'))},true);
+    const m=/^\.\.\/(?:(pyramide|vagon|poker)\/)?index\.html(?:#blackout)?$/.exec(a.getAttribute('href')||'');if(!m)return;
+    e.preventDefault();e.stopPropagation();SHELL.go('game:'+({pyramide:'pyr',vagon:'vag',poker:'pok'}[m[1]]||'bo'))},true);
 }
-/* sélecteur de jeu (BLACKOUT, Pyramide, Le Vagon) en haut de l'accueil */
-const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html']];
+/* sélecteur de jeu (BLACKOUT, Pyramide, Le Vagon, Poker) en haut de l'accueil */
+const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html'],['pok','POKER','../poker/logo.png','../poker/index.html']];
 /* bouton « ‹ Jeux » : retour au carrousel des jeux */
 function backHubHTML(){return `<button class="hm-back" data-action="shell" data-v="hub"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Jeux</span></button>`}
 function menuBarHTML(){return `<div class="hm-spacer"></div><div class="hm-tabbar hm-menubar"><button class="hm-menu" data-action="shell" data-v="hub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Menu</span></button></div>`}

@@ -1,4 +1,4 @@
-"""Dictionnaires des autres jeux (Pyramide, Le Vagon) : tools/games/<jeu>/i18n/<langue>.js
+"""Dictionnaires des autres jeux (Pyramide, Le Vagon, Poker) : tools/games/<jeu>/i18n/<langue>.js
 
 Pour chaque texte français du jeu (tools/i18n/games/keys-<jeu>.json), la traduction vient :
   1. de BLACKOUT si le même texte y existe (tools/i18n/keys.json + <langue>.tsv),
@@ -42,7 +42,7 @@ def look(l, k):
     return None
 
 
-for game in ('pyramide', 'vagon'):
+for game in ('pyramide', 'vagon', 'poker'):
     keys = json.load(open(os.path.join(D, 'games', f'keys-{game}.json'), encoding='utf-8'))
     keys += [k for k in json.load(open(os.path.join(D, 'games', 'extra.json'), encoding='utf-8')) if k not in keys]  # mots glissés dans des phrases
     out_dir = os.path.join(ROOT, 'tools', 'games', game, 'i18n')

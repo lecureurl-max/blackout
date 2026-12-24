@@ -939,3 +939,253 @@
 962	The other party game
 963	, the host creates a room. It opens with a code of
 964	The host picks the mode, sets up the game, then starts it when everyone is in.
+965	and
+966	{0} of spades
+967	{0} of hearts
+968	{0} of diamonds
+969	{0} of clubs
+970	{0} high
+971	Pair of {0}s
+972	Pair of {0}s
+973	Pair of Aces
+974	Two pair, Aces and {0}s
+975	Two pair, Aces and {0}s
+976	Two pair, {0} and {1}s
+977	Two pair, {0}s and {1}s
+978	Two pair, {0}s and {1}s
+979	Kings
+980	Queens
+981	Jacks
+982	Three {0}s
+983	Three {0}s
+984	Three Aces
+985	{0}-high straight
+986	Queen-high straight
+987	Ace-high straight
+988	{0}-high flush
+989	Queen-high flush
+990	Ace-high flush
+991	Full house, Aces over {0}s
+992	Full house, Aces over {0}s
+993	Full house, {0}s over Aces
+994	Full house, {0}s over Aces
+995	Full house, {0}s over {1}s
+996	Full house, {0}s over {1}s
+997	Full house, {0}s over {1}s
+998	Full house, {0}s over {1}s
+999	Four {0}s
+1000	Four {0}s
+1001	Four Aces
+1002	Royal flush
+1003	{0}-high straight flush
+1004	Queen-high straight flush
+1005	Straight flush
+1006	Four of a kind
+1007	Full house
+1008	Flush
+1009	Straight
+1010	Three of a kind
+1011	Two pair
+1012	Pair
+1013	High card
+1014	Turn the table back upright
+1015	Turn the table
+1016	Turn the table, it gets bigger
+1017	The host’s phone isn’t responding…
+1018	Sure?
+1019	Help
+1020	has the same hand, but a lower card ({0} for
+1021	The table
+1022	Pot
+1023	Left
+1024	Wins!
+1025	Drinks {0}
+1026	Gets {0}
+1027	Takes {0}
+1028	Waiting
+1029	Gone
+1030	Away
+1031	Joining
+1032	Thinking…
+1033	Folds
+1034	Calls
+1035	Check
+1036	Raises
+1037	The dealer deals.
+1038	starts.
+1039	folds.
+1040	calls at {0}.
+1041	checks.
+1042	raises to {0}!
+1043	goes all-in: {0}!
+1044	Cards on the table!
+1045	The dealer lays the flop.
+1046	The dealer lays the turn.
+1047	The dealer lays the turn and the river.
+1048	The dealer lays the river.
+1049	Show my cards
+1050	Hide my cards
+1051	You’re in from the next hand
+1052	Tap your cards
+1053	your turn!
+1054	Showdown!
+1055	Waiting for
+1056	You need {0} to stay in
+1057	Raise, or check
+1058	The dealer finishes the board
+1059	The bet is at {0}
+1060	You’ve matched the bet
+1061	Your bet
+1062	You folded
+1063	You leave {0} in the pot. The winner gives them to anyone they like.
+1064	Raise by {0}
+1065	All-in: call or fold
+1066	Fold
+1067	Leaves {0}
+1068	Call +{0}
+1069	Menu
+1070	Shorter
+1071	4 betting rounds. Raise, bluff, and keep your cool.
+1072	2 betting rounds: the cards come fast, and so do the bets.
+1073	FAST
+1074	Your profile
+1075	Against bots
+1076	🥤 Alcohol-free · change
+1077	🍺 With alcohol · change
+1078	Game against bots
+1079	It’s waiting where you left it
+1080	1 player + bots
+1081	For practice: nothing counts towards the leaderboard.
+1082	The game
+1083	Bet and bluff
+1084	Poker hands
+1085	What beats what
+1086	Have the best hand at the end, or make everyone fold by bluffing. The winner hands out the penalties to anyone they like.
+1087	Have the best hand at the end, or make everyone fold by bluffing. The winner hands out the points to anyone they like.
+1088	One hand
+1089	The dealer gives everyone 2 cards. Only you can see yours, on your phone.
+1090	Everyone puts 1 penalty in the pot. A random player speaks first.
+1091	Everyone puts 1 point in the pot. A random player speaks first.
+1092	You bet, then the dealer turns over 3 cards in the middle, then 1, then 1 more. You bet again each time.
+1093	At the end, everyone shows their cards: the best 5-card hand wins.
+1094	on your turn
+1095	You stay in without adding anything, if nobody has raised.
+1096	Call
+1097	You put in as much as the others to stay in.
+1098	Raise
+1099	You raise the bet by 1, 2 or 3. The others must call or fold.
+1100	You bet the maximum for the hand in one go.
+1101	You’re out of this hand, but your bet stays in the pot.
+1102	Who drinks?
+1103	Who takes the points?
+1104	The winner hands out the losers’ bets to anyone they like, even to those who folded. If they win with a great hand, they give out more.
+1105	Straight, flush or full house
+1106	Four of a kind or straight flush
+1107	+2 to give
+1108	+3 to give
+1109	It’s shared
+1110	Too slow (60 seconds)
+1111	Everyone gets their bet
+1112	The all-in caps the hand: nobody gets more than this maximum, plus any bonus. The host sets it in the room.
+1113	The 2 modes
+1114	Poker
+1115	Fast poker
+1116	4 betting rounds
+1117	2 betting rounds
+1118	, the host creates a room. It opens with a 4-character code.
+1119	and enter the code.
+1120	You need an internet connection. The host keeps the game open throughout. With more than 5 players, turn the table with the golden button: it gets bigger.
+1121	5 cards out of 7
+1122	Your 2 cards and the 5 on the table: the game keeps your best 5 for you. Same hand? The highest card wins.
+1123	From strongest to weakest
+1124	From strongest to weakest.
+1125	Play an online game to appear here. Games against bots don’t count.
+1126	hand won
+1127	hands played
+1128	hand played
+1129	Penalties drunk, online games on this phone
+1130	We play for points: at the end, whoever has the most does a forfeit.
+1131	We play with penalties: the winner picks who drinks.
+1132	See it again now.
+1133	Clear the leaderboard?
+1134	The poker leaderboard on this phone will be cleared. This can’t be undone.
+1135	Clears the poker leaderboard on this phone.
+1136	Leaderboard cleared
+1137	BLACKOUT poker is a party game, with no money involved. The version with alcohol is for adults only.
+1138	The party game: the winner hands out penalties to anyone they like. Adults only, please drink responsibly.
+1139	Poker for points, for everyone: whoever has the most at the end does a forfeit.
+1140	Remove this bot
+1141	Ready
+1142	Careful
+1143	Balanced
+1144	Reckless
+1145	🤖 Against bots
+1146	Join my BLACKOUT poker 🃏 (room {0}): {1}
+1147	You need at least 2 connected players.
+1148	a bot
+1149	With more than 5, a golden button turns the table: it fills the whole screen.
+1150	Full
+1151	Fast
+1152	The winner picks who drinks. 18 and over.
+1153	We play for points. Whoever has the most at the end does a forfeit.
+1154	Maximum penalties per hand
+1155	Maximum points per hand
+1156	The winner hands out the others’ bets
+1157	to anyone they like
+1158	All-in at {0}
+1159	The winner hands out the others’ bets to anyone they like.
+1160	Practice game: you can play without drinking.
+1161	Nobody has to drink. Drinking too much is bad for your health, please drink responsibly.
+1162	Add a bot
+1163	Waiting · 1/2
+1164	All handed out!
+1165	Give {0} to anyone you like
+1166	{0} more to give
+1167	{0} maximum per player
+1168	, including {0} bonus
+1169	are handing out {0}…
+1170	is handing out {0}…
+1171	You’re done.
+1172	For you: {0} so far
+1173	Nothing for you so far
+1174	Well done, you don’t drink!
+1175	Well done, 0 points for you!
+1176	You drink {0}!
+1177	You take {0}!
+1178	Phew, nothing to drink!
+1179	Phew, 0 points for you!
+1180	Folded, bet {0}
+1181	Bet {0}
+1182	Take back 1
+1183	Give 1
+1184	Last one in
+1185	Doesn’t drink
+1186	0 points
+1187	Nothing so far
+1188	Gives {0}
+1189	tie!
+1190	wins:
+1191	wins, everyone folded
+1192	Water break for
+1193	From 30 penalties, it’s time to switch to alcohol-free.
+1194	A glass of water before you go on.
+1195	Show my cards to everyone
+1196	End the game
+1197	Start without waiting
+1198	Everyone gets their bet, no waiting
+1199	Share out the rest
+1200	Start over
+1201	{0} to go
+1202	Sending…
+1203	Handing out…
+1204	Waiting for a player…
+1205	Done drinking, next hand
+1206	Next hand
+1207	Summary of the
+1208	game
+1209	Penalties drunk by each player. A big glass of water for everyone, and nobody drives home.
+1210	A forfeit chosen by the others for
+1211	This phone can’t hide the cards online. Update it, or play against bots.
+1212	No room found with code {0}. Check it with the host.
+1213	This room is full: 8 players maximum.
+1214	They hand out the losers’ bets to anyone they like, even to those who folded.
