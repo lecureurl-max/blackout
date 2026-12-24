@@ -1791,7 +1791,7 @@ const A={
   shell(e){if(SHELL)SHELL.go(e.dataset.v)},
   modeRules(){readNames();S.tab='rules';S.rulesFromModes=true;S.sheet=null;S.screen='home';render();window.scrollTo({top:0})},
   rulesBack(){S.tab='play';S.rulesFromModes=false;render();window.scrollTo({top:0})},
-  tab(e){readNames();S.rulesFromModes=false;S.tab=e.dataset.v;if(S.tab==='rank'){S.tab='social';SOC.tab='rank'}S.sheet=null;S.ret=null;editName=false;S.screen='home';if(S.tab==='social'){SOC.chat=null;SOC.profile=null;SOC.msg='';socLoad()}render();window.scrollTo({top:0})},
+  tab(e){readNames();S.rulesFromModes=false;S.tab=e.dataset.v;S.sheet=null;S.ret=null;editName=false;S.screen='home';if(S.tab==='social'){SOC.chat=null;SOC.profile=null;SOC.msg='';socLoad()}if(S.tab==='rank'){socLoad();lbPush()}render();window.scrollTo({top:0})},
   sheet(e){readNames();const v=e.dataset.v;S.ret=(v==='players'&&S.sheet&&S.sheet.startsWith('mode-'))||(v==='wipe'&&S.sheet==='settings')?S.sheet:null;S.sheet=v;sheetAnim=!S.ret;render();if(v==='join')setTimeout(()=>$('#join-code')?.focus(),250)},
   closeSheet(){readNames();S.sheet=S.ret||null;S.ret=null;render()},
   univOpen(){univOpen=true;render()},
@@ -1944,7 +1944,7 @@ function render(){
   if(!(S.screen==='home'&&S.tab==='collection'))newShown.clear();
   save();
   let h;
-  if(S.screen==='home')h=({play:homeHTML,stats:statsHTML,collection:collectionHTML,social:socialHTML,rules:rulesHTML,profile:profileHTML}[S.tab]||homeHTML)()+tabbar();
+  if(S.screen==='home')h=({play:homeHTML,stats:statsHTML,collection:collectionHTML,social:socialHTML,rank:rankPageHTML,rules:rulesHTML,profile:profileHTML}[S.tab]||homeHTML)()+tabbar();
   else{if(['lobby','count','race'].includes(S.screen)&&!NET)S.screen='home';
     h=S.screen==='home'?homeHTML()+tabbar():({pick:pickHTML,play:playHTML,end:endHTML,lobby:lobbyHTML,count:countHTML,race:raceHTML}[S.screen]||homeHTML)()}
   $('#app').innerHTML=h;
@@ -1960,7 +1960,7 @@ const LOGO=`<h1 class="logo lg-card" aria-label="LE VAGON"><b class="lw"><small>
 function fanHTML(cards){return `<span class="hm-fan" aria-hidden="true">${cards.map(([r,s])=>r==='back'?'<span class="hm-c back"></span>':`<span class="hm-c${s==='♥'||s==='♦'?' red':''}"><b>${r}</b><i>${s}</i></span>`).join('')}</span>`}
 
 function tabbar(){
-  if(EMBED&&(S.tab==='play'||(S.tab==='rules'&&S.rulesFromModes)||!['stats','collection','social','rules','profile'].includes(S.tab)))return menuBarHTML();
+  if(EMBED&&(S.tab==='play'||(S.tab==='rules'&&S.rulesFromModes)||!['stats','collection','social','rank','rules','profile'].includes(S.tab)))return menuBarHTML();
   if(EMBED)return SHELL.tabbar('vag',S.tab,k=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''});
   const t=[['play','Jouer',ICON.play],['stats','Stats',ICON.chart],['collection','Collection',ICON.stack],['social','Social',ICON.users],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return `<button class="hm-tb${S.tab===k?' on':''}" data-action="tab" data-v="${k}"${S.tab===k?' aria-current="page"':''}>${ic}<span>${l}</span>${n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''}</button>`}).join('')}</nav></div>`;
@@ -2431,6 +2431,8 @@ function socModel(d){
 }
 const socBadge=()=>{const M=SOC.model;return M?M.unreadTotal+M.incoming.length:0};
 const onSoc=()=>S.screen==='home'&&S.tab==='social';
+const onRankPage=()=>S.screen==='home'&&S.tab==='rank';
+const onRank=()=>onRankPage()||(onSoc()&&SOC.tab==='rank');
 let SOC_T=0,SOC_HB=0,SOC_BUSY=false;
 setTimeout(()=>{lbPush()},8000);
 async function socLoad(){
@@ -2449,6 +2451,7 @@ async function socLoad(){
     render();for(const k in keep){const el=document.getElementById(k);if(el)el.value=keep[k]}
     if(id){const el=document.getElementById(id);if(el){el.focus();try{el.setSelectionRange(pos,pos)}catch(e){}}}
     if(atEnd)socScroll()}
+  else if(onRankPage())render();/* pour afficher « Entre amis » dès que la liste est chargée */
   else socDot();
 }
 function socDot(){const b=document.querySelector('.hm-tb[data-v=social]');if(!b)return;b.querySelector('.tb-dot')?.remove();const n=socBadge();if(n)b.insertAdjacentHTML('beforeend',`<i class="tb-dot">${n>9?'9+':n}</i>`)}
@@ -2479,8 +2482,8 @@ async function lbPush(){
     const body={uid:u.id,...m,name:(meName()||'Joueur').slice(0,20),color:Math.abs(S.profile.color|0)%12,lvl:Math.max(1,Math.min(200,myLevel())),photo:await socThumb()};
     const key=JSON.stringify(body);if(key===LB.last)return;
     const r=await c.from('vagon_scores').upsert({...body,updated_at:new Date().toISOString()},{onConflict:'uid'});if(r.error)throw r.error;
-    LB.last=key;LB.at={};if(onSoc()&&SOC.tab==='rank')lbLoad()}
-  catch(e){LB.err=lbOff(e)?'off':'net';if(onSoc()&&SOC.tab==='rank')render()}}
+    LB.last=key;LB.at={};if(onRank())lbLoad()}
+  catch(e){LB.err=lbOff(e)?'off':'net';if(onRank())render()}}
 async function lbLoad(){
   if(LB.busy)return;const f=LB.f,fr=LB.scope==='friends'&&!!SOC.model,key=(fr?'f':'w')+f;LB.busy=true;
   try{const c=await sb();try{const {data}=await c.auth.getSession();LB.uid=data&&data.session&&data.session.user&&data.session.user.id||null}catch(e){}
@@ -2488,7 +2491,7 @@ async function lbLoad(){
     if(fr)q=q.in('uid',[SOC.model.me,...SOC.model.friends.map(x=>x.uid)]);
     const {data,error}=await q;if(error)throw error;LB.rows[key]=(data||[]).map(r=>({...r,v:Math.max(0,r['w'+f]|0)}));LB.err=''}
   catch(e){LB.err=lbOff(e)?'off':'net'}
-  LB.at[key]=Date.now();LB.busy=false;if(onSoc()&&SOC.tab==='rank')render()}
+  LB.at[key]=Date.now();LB.busy=false;if(onRank())render()}
 const lbUnit=v=>v>1?'wagons':'wagon';
 const lbAv=(r,cls)=>`<span class="hm-av ${cls||''}" style="background:${AV_COLS[Math.abs(r.color|0)%6]};${socPh(r.photo)}">${esc(((r.name||'?').trim()[0]||'?').toUpperCase())}</span>`;
 function lbBoard(E,myV){
@@ -2514,6 +2517,7 @@ function lbHTML(){
   const join=ACC.email?'':`<div class="vr-join"><span aria-hidden="true">🏆</span><div><b>Apparais dans le classement</b><small>Crée ton compte pour que tes wagons comptent.</small></div><button class="c2b pk" data-action="socAcc">Créer</button></div>`;
   return `${scope}${tabs}${hero}${join}${body}`;
 }
+function rankPageHTML(){return `<div class="topbar">${EMBED?backHubHTML():''}<span class="pg-t">Classement</span><span class="badge">LE VAGON</span></div><section class="soc vr">${lbHTML()}</section>`}
 function socialHTML(){
   const T=SOC,M=T.model,msg=T.msg?`<p class="xf-msg${T.ok?' ok':''}" role="status">${esc(T.msg)}</p>`:'';
   if(T.profile&&M)return socProfileHTML();

@@ -14,6 +14,10 @@
   color-scheme:dark;
 }
 html,body{height:100%;overflow-x:hidden}
+/* iPhone, appli ajoutée à l'écran d'accueil : la page peut être plus courte que l'écran (bande vide en bas) */
+html.ios-home,html.ios-home body{height:100vh}
+html.ios-home .bg{bottom:auto;height:100vh}
+html.ios-home #gframes{bottom:auto;height:calc(100vh - env(safe-area-inset-top,0px))}
 @supports (overflow:clip){html,body{overflow-x:clip}}
 html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px}
@@ -2291,6 +2295,7 @@ const DECKS=6, START_CHIPS=1000, MIN_BET=10, MAX_SIPS=5;
 const S={phase:'setup',mode:'party',names:['Joueur 1','Joueur 2','Joueur 3'],defBet:1,maxRounds:10,players:[],shoe:[],dealer:{cards:[],hidden:true,extra:null},
   round:0,order:[],turn:{p:-1,h:0},handoff:false,confirmQuit:false,r:null,lastRule:0,king:-1,custom:[],duel:-1,mirror:null,toast:'',timer:null,timerKey:'',busy:false};
 const $app=document.getElementById('app');
+if(navigator.standalone===true)document.documentElement.classList.add('ios-home');
 const fmt=n=>n.toLocaleString(LOC());
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -3621,7 +3626,7 @@ function hsay(m){let t=document.getElementById('hm-toast');if(!t){t=document.cre
   t.textContent=m;t.hidden=false;clearTimeout(hsay.tt);hsay.tt=setTimeout(()=>t.hidden=true,1800)}
 function tabbar(cur){
   const t=[['setup','Jouer',ICON.play],['shop','Boutique',ICON.bag],['collection','Collection',ICON.stack],['social','Social',ICON.users],['profile','Profil',ICON.user]];
-  if(cur==='rank')cur='social';
+  if(cur==='rank')cur='setup';
   if(cur==='rules')cur='setup';
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>`<button class="hm-tb${cur===k?' on':''}" data-action="tab" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic}<span>${l}</span>${tbBadge(k)}</button>`).join('')}</nav></div>`;
 }
