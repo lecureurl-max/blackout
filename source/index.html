@@ -4384,13 +4384,6 @@ function banSheetHTML(){const cur=banId();
       ${BANNERS.map(([id,lbl])=>tile(id,lbl,bannerHTML(id,'',S.wallet.eq.bg))).join('')}
     </div></div></div>`}
 function xpBar(){const L=levelOf(S.profile.xp);return L.lvl>=MAX_LVL?`<div class="xpbar"><i style="width:100%"></i></div>`:`<div class="xpbar"><i style="width:${L.into/L.need*100}%"></i></div>`}
-/* lien vers LE VAGON, l'autre jeu (en français, ou en anglais pour les autres langues : LE VAGON est en français) */
-function vagonLinkHTML(){const fr=I18N.lang==='fr',T=fr?['L’autre jeu de la soirée','Plus ou moins : traverse le wagon sans boire · même compte, mêmes amis','Jouer','Jouer à LE VAGON, le plus ou moins des soirées']:['The other party game','Higher or lower: cross the wagon without drinking · same account, same friends · in French','Play','Play LE VAGON, the higher-or-lower party game'];
-  const inApp=!!window.BLKPUB;
-  return `<a class="xg xg-vg notr" href="${inApp?'./vagon/':'https://lecureurl-max.github.io/blackout/vagon/'}"${inApp?'':' target="_blank" rel="noopener"'} aria-label="${T[3]}">
-    <div class="xg-art" aria-hidden="true"><span class="xg-c c1">4<i>♣</i></span><span class="xg-c c2 red">9<i>♥</i></span><span class="xg-c c3 bk"></span><span class="xg-chip">▲▼</span></div>
-    <div class="xg-tx"><span class="xg-k">${T[0]}</span><b class="xg-logo">LE VA<span>GON</span></b><small>${T[1]}</small></div>
-    <span class="xg-go">${T[2]}<i aria-hidden="true">${window.BLKPUB?'›':'↗︎'}</i></span></a>`}
 function renderProfile(){
   const P=S.profile,L=levelOf(P.xp),st=P.stats,max=L.lvl>=MAX_LVL;
   const road=[];for(let l=L.lvl+1;l<=Math.min(MAX_LVL,L.lvl+6);l++)road.push(l);
@@ -4431,7 +4424,6 @@ function renderProfile(){
     <div class="pf-titles">${TITLES.map(([l,t],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${t}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
   ${accountHTML()}
   <section class="pf-card pf-lang">${langHTML()}</section>
-  ${vagonLinkHTML()}
   ${S.banSheet?banSheetHTML():''}${tabbar('profile')}`;
 }
 /* ---------- Compte e-mail (appli) : retrouver sa progression sur n'importe quel téléphone ---------- */

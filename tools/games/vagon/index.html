@@ -1711,11 +1711,7 @@ function profileHTML(){
   <section class="pf-card"><p class="label">Titres</p>
     <div class="pf-titles">${TITLES.map(([l,tt],i)=>`<div class="pf-t${L.lvl>=l?' on':''}${i===tIdx?' cur':''}"><i></i><b>${tt}</b><small>Niv. ${l}</small></div>`).join('')}</div></section>
   ${accountHTML()}
-  <p class="note">En partie, tu es toujours le joueur 1 avec ce pseudo, et c’est toi qui gagnes l’XP.</p>
-  <a class="xg xg-bo" href="../index.html#blackout" aria-label="Jouer à BLACKOUT, le blackjack des soirées entre potes">
-    <div class="xg-art" aria-hidden="true"><span class="xg-c c1">A<i>♠</i></span><span class="xg-c c2 red">K<i>♥</i></span><span class="xg-chip">21</span></div>
-    <div class="xg-tx"><span class="xg-k">L’autre jeu de la soirée</span><b class="xg-logo">BLACK<span>OUT</span></b><small>Le blackjack entre potes · même compte, mêmes amis</small></div>
-    <span class="xg-go">Jouer<i aria-hidden="true">›</i></span></a>`;
+  <p class="note">En partie, tu es toujours le joueur 1 avec ce pseudo, et c’est toi qui gagnes l’XP.</p>`;
 }
 
 
