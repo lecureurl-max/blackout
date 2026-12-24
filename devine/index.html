@@ -134,7 +134,7 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .cat{position:relative;min-height:104px;border-radius:var(--r);padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh);transition:transform .12s,opacity .12s}
 .cat:active{transform:scale(.97)}
-.cat b,.clist b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(18px*var(--dsz)*var(--fz,1));line-height:1.15}
+.cat b,.clist .ci b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(18px*var(--dsz)*var(--fz,1));line-height:1.15}
 .cat small{font-weight:700;opacity:.8;font-size:13px}
 .cat .num{position:absolute;bottom:10px;right:10px;width:32px;height:32px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:700 15px/1 var(--body)}
 .cat[aria-pressed=false]{opacity:.5}
@@ -147,6 +147,20 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .stp button:disabled{opacity:.3}
 .stp output{width:34px;text-align:center;font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
 .rndr .big{flex:1;padding:12px 10px;white-space:nowrap}
+/* familles de catégories */
+.fams{display:grid;gap:10px}
+.fam{overflow:hidden}
+.famb{display:flex;align-items:center;gap:10px;width:100%;min-height:62px;padding:10px 12px 10px 14px;text-align:left}
+.famt{flex:1;display:flex;flex-direction:column;gap:2px}
+.famt b{font-size:17px;line-height:1.2}.famt small{font-size:13px;line-height:1.3;color:var(--muted);font-weight:600}
+.famk{flex:none;padding:3px 10px;border-radius:999px;background:var(--ok);color:var(--fink);font-weight:800;font-size:14px}
+.famb svg{flex:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.fam.o .famb svg{transform:rotate(180deg)}
+.fam .cats{padding:4px 12px 6px}.fam .rndx{margin:0 14px 6px;text-align:left}
+:root[data-skin=neon] .fam .cat b{font-size:calc(14.5px*var(--fz,1))}
+.clist summary{list-style:none;cursor:pointer}.clist summary::-webkit-details-marker{display:none}.clist .fam[open] .famb svg{transform:rotate(180deg)}
+.cil{display:grid;gap:10px;padding:4px 12px 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #rndOut{margin:12px 0 0;font-weight:700;font-size:15px;line-height:1.4}
 .rndx{align-self:flex-start;min-height:44px;padding:0;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
 #selNext:not(:disabled){position:sticky;bottom:max(env(safe-area-inset-bottom),12px);z-index:3}
@@ -181,9 +195,9 @@ h2{font-size:calc(clamp(24px,6vw,34px)*var(--dsz))}
 .ptable b{display:block;font-family:var(--display);font-weight:var(--dw);font-size:calc(34px*var(--dsz));line-height:1.1;color:var(--ink)}
 .ptable span{font-weight:700;font-size:14px;color:var(--muted)}
 .clist{display:grid;gap:10px;margin-top:16px}
-.clist div{border-radius:var(--r);padding:14px 16px;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh)}
-.clist small{font-weight:800;opacity:.75;margin-left:8px}
-.clist p{margin:6px 0 0;font-weight:600;font-size:14px;opacity:.85}
+.clist .ci{border-radius:var(--r);padding:14px 16px;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh)}
+.clist .ci small{font-weight:800;opacity:.75;margin-left:8px}
+.clist .ci p{margin:6px 0 0;font-weight:600;font-size:14px;opacity:.85}
 .pcat{border-radius:var(--r);padding:18px;background:var(--c);color:var(--ci);border:var(--pbd);box-shadow:var(--sh);transform:rotate(var(--tilt))}
 .pcat small{display:block;font-weight:800;opacity:.75}.pcat b{font-family:var(--display);font-weight:var(--dw);text-transform:var(--dcase);letter-spacing:var(--dls);font-size:calc(clamp(26px,7vw,40px)*var(--dsz));line-height:1.15}
 .turn{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:var(--t);color:var(--dark);font-weight:800;border:var(--pbd)}
@@ -750,7 +764,7 @@ body:has(#play.on) .deco{display:none}
     <p id="rndOut" aria-live="polite" hidden></p>
     <button class="rndx" id="rndX" hidden>Tout enlever</button>
   </div>
-  <div class="cats" id="selCats"></div>
+  <div class="fams" id="selCats"></div>
   <p class="muted" id="selInfo" style="margin:14px 0 0;font-weight:700"></p>
   <button class="big cta wide" id="selNext">Suivant : les équipes</button>
 </div></section>
@@ -961,6 +975,22 @@ const CATS=[
  {id:'nostalgie',n:'Années 80 à 2000',w:"Walkman|Cassette audio|Cassette vidéo|Minitel|Magnétoscope|Disquette|Game Boy|Pogs|Cabine téléphonique|Téléphone à cadran|Nokia 3310|MSN Messenger|Skyblog|Modem 56k|CD gravé|iPod|Polaroid|Appareil photo jetable|Pellicule|Vidéoclub|Télé cathodique|Club Dorothée|Les Minikeums|Furby|Polly Pocket|Scoubidou|Action Man|Les Tortues Ninja|Power Rangers|Les Bisounours|Mon Petit Poney|Album Panini|Chaussures Buffalo|Pattes d'éléphant|Jogging fluo|Sac banane|Coupe mulet|Permanente|Bracelet brésilien|Carambar|Malabar|Mister Freeze|Têtes brûlées|Franc|Bug de l'an 2000|Annuaire|Mobylette|Juke-box|Flipper|Boule à facettes"},
  {id:'gene',n:'Situations gênantes',w:"Oublier le prénom de quelqu'un|Envoyer un message à la mauvaise personne|Tomber dans l'escalier|Avoir du persil entre les dents|Avoir la braguette ouverte|Faire tomber son plateau à la cantine|Arriver déguisé à une soirée normale|Se faire recaler en boîte|Appeler sa prof maman|Rire à un enterrement|Se tromper de toilettes|Rester coincé dans un ascenseur|Péter en silence|Oublier son portefeuille au restaurant|Porter la même tenue que quelqu'un|Se prendre une porte vitrée|Liker une vieille photo|Avoir son micro ouvert en visio|Tomber sur son ex|Rater un bisou sur la joue|Tendre la main dans le vide|Répondre à quelqu'un qui téléphone|Marcher avec du papier toilette au pied|Avoir le ventre qui gargouille|S'endormir en réunion|Avoir la goutte au nez|Rater la marche|Parler dans le dos de quelqu'un qui est là|Demander à une femme si elle est enceinte|Recevoir un cadeau affreux|Oublier un anniversaire|Se faire surprendre en train de chanter|Avoir des auréoles sous les bras|Renverser son verre sur quelqu'un|Croiser son patron en vacances|Pousser une porte où c'est écrit tirer|Avoir un trou de mémoire sur scène|Perdre son maillot de bain|Faire un discours sans être prêt|Avoir la voix qui déraille|Se couper les cheveux soi-même|Dire au revoir et partir du même côté|Faire semblant de comprendre|Applaudir au mauvais moment|Rentrer dans la mauvaise voiture|Oublier d'éteindre son téléphone au cinéma|Avoir une étiquette qui dépasse|Se faire griller en train de mentir|Vomir dans le car|Raconter une blague qui ne fait rire personne"}
 ];
+/* familles : l'ordre d'affichage des catégories ; une catégorie oubliée irait dans « Autres » */
+const FAMS=[
+ ['Pour rigoler','mime mimes2 imit bruits danses actions gene emotions caractere'],
+ ['Mots et expressions','expressions expr2 proverbes argot franglais'],
+ ['Musique','chansons tubesfr tubesmonde chanteurs musique instruments'],
+ ['Films, séries et livres','films films2 filmsfr disney series tele acteurs animes mangas livres'],
+ ['Héros et légendes','persos heros creatures mytho pirates western horreur'],
+ ['Stars et culture','celebs art histoire sciences inventions espace nostalgie'],
+ ['Sport et jeux','sports sportifs foot stade jeux jouets'],
+ ['Animaux et nature','animaux sauvages oiseaux ocean ferme jardin nature'],
+ ['Voyages','pays pays2 villes capitales monuments france geo lieux vacances voyage hiver foraine'],
+ ['Manger et boire','bouffe plats fruits desserts apero boissons cuisine'],
+ ['Vie de tous les jours','objets maison famille ecole vetements beaute corps docteur fetes courses internet temps matieres'],
+ ['Métiers, marques et transports','metiers metiers2 travail police magie bricolage marques marques2 vehicules voitures route']
+].map(([n,v])=>({n,c:v.split(' ').map(id=>CATS.find(c=>c.id===id)).filter(Boolean)}));
+{const o=CATS.filter(c=>!FAMS.some(f=>f.c.includes(c)));if(o.length)FAMS.push({n:'Autres',c:o})}
 const DURS=[30,60,90];
 const THEMES=[
  {id:'neon',n:'Néon',bg:'#0f0a1d',cats:[['#ff4f9a','#0f0a1d'],['#5fd39a','#0f0a1d'],['#4fd8ff','#0f0a1d'],['#f2b84b','#0f0a1d'],['#ff7a59','#0f0a1d'],['#b9a2ff','#0f0a1d'],['#8f6bff','#f3effa']],teams:['#ff4f9a','#4fd8ff','#f2b84b','#5fd39a','#b9a2ff','#ff7a59']},
@@ -1052,8 +1082,11 @@ function drawTeams(){
   $('teamInfo').textContent=`${m} manche${m>1?'s':''} × ${n} équipes = ${m*n} tours de ${dur} s`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;if(!['rules','settings','catList','themes','mtest'].includes(b.dataset.go))game=null;show(b.dataset.go)});
+const openF=new Set();   /* familles ouvertes */
 function drawSel(){
-  $('selCats').innerHTML=CATS.map(c=>{const k=sel.indexOf(c.id);return `<button class="cat" data-c="${c.id}" aria-pressed="${k>=0}" style="${cst(c)}"><b>${c.n}</b><small>${c.w.split('|').length} mots</small>${k>=0?'<span class="num" aria-hidden="true">✓</span>':''}</button>`}).join('');
+  const tile=c=>{const k=sel.includes(c.id);return `<button class="cat" data-c="${c.id}" aria-pressed="${k}" style="${cst(c)}"><b>${c.n}</b><small>${c.w.split('|').length} mots</small>${k?'<span class="num" aria-hidden="true">✓</span>':''}</button>`};
+  $('selCats').innerHTML=FAMS.map((f,i)=>{const o=openF.has(i),k=f.c.filter(c=>sel.includes(c.id)).length,all=k===f.c.length;
+    return `<div class="tile fam${o?' o':''}"><button class="famb" data-f="${i}" aria-expanded="${o}"><span class="famt"><b>${f.n}</b><small>${o?f.c.length+' catégories':f.c.slice(0,3).map(c=>c.n).join(', ')+'…'}</small></span>${k?`<span class="famk">${k} ✓</span>`:''}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${o?`<div class="cats">${f.c.map(tile).join('')}</div><button class="rndx" data-all="${i}">${all?'Tout enlever':'Tout prendre'}<span class="sr"> dans ${f.n}</span></button>`:''}</div>`}).join('');
   const m=sel.length;
   $('selInfo').textContent=!m?'Touche une ou plusieurs catégories.':m<2?'1 catégorie choisie : toutes les équipes joueront celle-là. Prends-en au moins 2 pour qu\'elle change à chaque équipe.':`${m} catégories choisies : à chaque nouvelle équipe, la catégorie change, tirée au hasard.`;
   $('selNext').disabled=!m;$('selNext').style.opacity=m?1:.4;
@@ -1073,9 +1106,16 @@ for(const [id,d] of [['rndM',-1],['rndP',1]]){
 }
 $('rndGo').onclick=()=>{sel=shuffle(CATS.map(c=>c.id)).slice(0,rnd);store.set('sel',sel);drawSel();beep(660,.08);setTimeout(()=>beep(880,.12),80);buzz(40)};
 $('rndX').onclick=()=>{sel=[];store.set('sel',sel);drawSel()};
-$('selCats').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const id=b.dataset.c,k=sel.indexOf(id);k>=0?sel.splice(k,1):sel.push(id);store.set('sel',sel);drawSel()};
+$('selCats').onclick=e=>{
+  const f=e.target.closest('[data-f]'),all=e.target.closest('[data-all]'),b=e.target.closest('[data-c]');
+  if(f){const i=+f.dataset.f;openF.has(i)?openF.delete(i):openF.add(i);drawSel();$('selCats').querySelector(`[data-f="${i}"]`).focus({preventScroll:true});return}
+  if(all){const ids=FAMS[+all.dataset.all].c.map(c=>c.id),full=ids.every(id=>sel.includes(id));sel=full?sel.filter(id=>!ids.includes(id)):[...sel,...ids.filter(id=>!sel.includes(id))]}
+  else if(b){const id=b.dataset.c,k=sel.indexOf(id);k>=0?sel.splice(k,1):sel.push(id)}
+  else return;
+  store.set('sel',sel);drawSel();
+};
 $('selNext').onclick=()=>{if(sel.length)show('teamsScr')};
-function drawList(){$('clist').innerHTML=CATS.map(c=>{const w=c.w.split('|');return `<div style="${cst(c)}"><b>${c.n}</b><small>${w.length} mots</small><p>${esc(w.slice(0,8).join(' · '))}…</p></div>`}).join('')}
+function drawList(){$('clist').innerHTML=FAMS.map(f=>`<details class="tile fam"><summary class="famb"><span class="famt"><b>${f.n}</b><small>${f.c.slice(0,3).map(c=>c.n).join(', ')}…</small></span><span class="famk">${f.c.length}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="cil">${f.c.map(c=>{const w=c.w.split('|');return `<div class="ci" style="${cst(c)}"><b>${c.n}</b><small>${w.length} mots</small><p>${esc(w.slice(0,8).join(' · '))}…</p></div>`}).join('')}</div></details>`).join('')}
 let si=0;const SIGN=CATS.map(c=>[c,c.w.split('|')]);
 setInterval(()=>{if(state!=='home'||matchMedia('(prefers-reduced-motion:reduce)').matches)return;si++;const [k,w]=SIGN[si%SIGN.length],[c,i]=cc(k),el=$('signW');el.style.background=c;el.style.color=i;el.textContent=w[Math.floor(Math.random()*w.length)].toUpperCase()},2600);
 $('durs').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;dur=+b.dataset.v;store.set('dur',dur);chips('durs',DURS,dur,v=>v+' s')};
