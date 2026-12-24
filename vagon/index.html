@@ -1526,6 +1526,8 @@ if(EMBED){
 const GSW=[['bo','BLACKOUT','../icons/icon-192.png','../index.html#blackout'],['pyr','PYRAMIDE','../pyramide/logo.png','../pyramide/index.html'],['vag','LE VAGON','../vagon/logo.png','../vagon/index.html']];
 /* bouton « ‹ Jeux » : retour au carrousel des jeux */
 function backHubHTML(){return `<button class="hm-back" data-action="shell" data-v="hub"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Jeux</span></button>`}
+function menuBarHTML(){return `<div class="hm-spacer"></div><div class="hm-tabbar hm-menubar"><button class="hm-menu" data-action="shell" data-v="hub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Menu</span></button></div>`}
+function backModesHTML(){return `<button class="hm-back" data-action="rulesBack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Retour</span></button>`}
 function gswHTML(){return `<nav class="gsw" aria-label="Choisis ton jeu">${GSW.map(([k,n,img,href])=>k==='vag'?`<span class="gsw-b on notr" aria-current="page" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></span>`:`<a class="gsw-b notr" href="${href}" aria-label="${n}"><img src="${img}" alt="" width="34" height="34"></a>`).join('')}</nav>`}
 
 /* LE VAGON : une rangée de cartes, la première visible. On pioche, on devine plus ou moins, on avance jusqu'au bout. */
@@ -1787,7 +1789,9 @@ const ICON={
 /* --- actions --- */
 const A={
   shell(e){if(SHELL)SHELL.go(e.dataset.v)},
-  tab(e){readNames();S.tab=e.dataset.v;if(S.tab==='rank'){S.tab='social';SOC.tab='rank'}S.sheet=null;S.ret=null;editName=false;S.screen='home';if(S.tab==='social'){SOC.chat=null;SOC.profile=null;SOC.msg='';socLoad()}render();window.scrollTo({top:0})},
+  modeRules(){readNames();S.tab='rules';S.rulesFromModes=true;S.sheet=null;S.screen='home';render();window.scrollTo({top:0})},
+  rulesBack(){S.tab='play';S.rulesFromModes=false;render();window.scrollTo({top:0})},
+  tab(e){readNames();S.rulesFromModes=false;S.tab=e.dataset.v;if(S.tab==='rank'){S.tab='social';SOC.tab='rank'}S.sheet=null;S.ret=null;editName=false;S.screen='home';if(S.tab==='social'){SOC.chat=null;SOC.profile=null;SOC.msg='';socLoad()}render();window.scrollTo({top:0})},
   sheet(e){readNames();const v=e.dataset.v;S.ret=(v==='players'&&S.sheet&&S.sheet.startsWith('mode-'))||(v==='wipe'&&S.sheet==='settings')?S.sheet:null;S.sheet=v;sheetAnim=!S.ret;render();if(v==='join')setTimeout(()=>$('#join-code')?.focus(),250)},
   closeSheet(){readNames();S.sheet=S.ret||null;S.ret=null;render()},
   univOpen(){univOpen=true;render()},
@@ -1956,6 +1960,7 @@ const LOGO=`<h1 class="logo lg-card" aria-label="LE VAGON"><b class="lw"><small>
 function fanHTML(cards){return `<span class="hm-fan" aria-hidden="true">${cards.map(([r,s])=>r==='back'?'<span class="hm-c back"></span>':`<span class="hm-c${s==='♥'||s==='♦'?' red':''}"><b>${r}</b><i>${s}</i></span>`).join('')}</span>`}
 
 function tabbar(){
+  if(EMBED&&(S.tab==='play'||(S.tab==='rules'&&S.rulesFromModes)||!['stats','collection','social','rules','profile'].includes(S.tab)))return menuBarHTML();
   if(EMBED)return SHELL.tabbar('vag',S.tab==='social'&&SOC.tab==='rank'&&!embSoc()?'rank':S.tab,k=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''});
   const t=[['play','Jouer',ICON.play],['stats','Stats',ICON.chart],['collection','Collection',ICON.stack],['social','Social',ICON.users],['rules','Règles',ICON.doc],['profile','Profil',ICON.user]];
   return `<div class="hm-spacer"></div><div class="hm-tabbar"><nav aria-label="Navigation">${t.map(([k,l,ic])=>{const n=k==='collection'&&S.tab!=='collection'?unseen().length:k==='social'?socBadge():0;return `<button class="hm-tb${S.tab===k?' on':''}" data-action="tab" data-v="${k}"${S.tab===k?' aria-current="page"':''}>${ic}<span>${l}</span>${n?`<i class="tb-dot">${n>9?'9+':n}</i>`:''}</button>`}).join('')}</nav></div>`;
@@ -2134,14 +2139,14 @@ function homeHTML(){
   const mode=modeCard;
   const L=levelOf(S.profile.xp);
   return `<div class="home">
-  <div class="hm-top">${EMBED?backHubHTML():gswHTML()}<div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}${EMBED?'':`<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span>`}</button>${EMBED?SHELL.coins():''}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${EMBED?SHELL.icon('gear'):ICON.gear}</button></div></div>
+  <div class="hm-top">${EMBED?'':gswHTML()}<div class="hm-right"><button class="hm-me" data-action="tab" data-v="profile" aria-label="Ton profil, niveau ${L.lvl}">${avatarHTML(42)}${EMBED?'':`<span class="hm-who"><b>${esc(meName())}</b><small>Niv. ${L.lvl} · ${titleOf(L.lvl)}</small></span>`}</button>${EMBED?SHELL.coins():''}<button class="hm-ibtn" data-action="sheet" data-v="settings" aria-label="Réglages">${EMBED?SHELL.icon('gear'):ICON.gear}</button></div></div>
   ${EMBED?'<header class="hm-gtitle"><img src="logo.png" alt="" width="46" height="46"><h1 class="notr">LE VAGON</h1></header>':`<header class="hero">${LOGO}<p>Le plus ou moins des soirées entre potes</p></header>`}
   <div class="seg hm-where" role="group" aria-label="Où jouer"><button class="${S.where!=='online'?'on':''}" data-action="where" data-v="local" aria-pressed="${S.where!=='online'}">Sur ce téléphone</button><button class="${S.where==='online'?'on':''}" data-action="where" data-v="online" aria-pressed="${S.where==='online'}">En ligne</button></div>
   <button class="univ-chip" data-action="univOpen">${sober()?'🥤 Sans alcool':'🍺 Avec alcool'} · changer</button>
   ${S.where==='online'?onlinePanel():`<section class="hm-players" aria-label="Joueurs">${n?`<div class="hm-avatars">${avs}</div>`:''}
     <div class="hm-ptxt"><b>${n?plural(n,'joueur'):'Aucun joueur'}</b><small>${n?names.map(esc).join(', '):'Ajoute les joueurs de la soirée'}</small></div>
     <button class="hm-edit" data-action="sheet" data-v="players">${n?'Modifier':'Ajouter'}</button></section>
-  ${EMBED?`<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="tab" data-v="rules">Règles</button></div>`:'<p class="label" style="margin:4px 0 -4px">Choisis ton mode</p>'}
+  ${EMBED?`<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="modeRules">Règles</button></div>`:'<p class="label" style="margin:4px 0 -4px">Choisis ton mode</p>'}
   <section class="hm-modes${EMBED?' hm-compact':''}">
     ${mode('classic',fanHTML([['8','♦'],['back'],['back']]),'width:160px;height:160px;right:-50px;top:-60px')}
     ${mode('express',fanHTML([['K','♠'],['Q','♥'],['back']]),'width:140px;height:140px;right:-40px;bottom:-70px')}
@@ -2171,7 +2176,7 @@ function statsHTML(){
 }
 
 function rulesHTML(){
-  return `${EMBED?`<div class="emb-back">${backHubHTML()}</div>`:''}<header class="page-h"><h1>Règles</h1><p>Le plus ou moins, carte après carte.</p></header>
+  return `${EMBED?`<div class="emb-back">${S.rulesFromModes?backModesHTML():backHubHTML()}</div>`:''}<header class="page-h"><h1>Règles</h1><p>Le plus ou moins, carte après carte.</p></header>
   <div class="crules">
     <section class="panel"><h3>Le but</h3><p>Traverser ton wagon de cartes jusqu’au bout en devinant juste. Chaque erreur te renvoie au début… et se paie cash.</p></section>
     <section class="panel"><h3>Comment on joue</h3><ol>
