@@ -410,7 +410,7 @@ const THEMES=[
  {id:'papier',n:'Papier',bg:'#c9a678',cats:[['#e8618c','#fff'],['#3a9d5d','#f7f1e3'],['#2b59c3','#f7f1e3'],['#f2c230','#2a1f14'],['#f08c3a','#2a1f14'],['#8a5cc7','#fff'],['#d94032','#f7f1e3']],teams:['#e8618c','#2b59c3','#f2c230','#3a9d5d','#8a5cc7','#f08c3a']},
  {id:'noel',n:'Noël',bg:'#12402f',cats:[['#e0394f','#fff'],['#4cc38a','#0a2a1f'],['#5aa9e6','#0a2a1f'],['#f2c14e','#0a2a1f'],['#f28c38','#0a2a1f'],['#a77bd9','#fff'],['#fff6e8','#c8102e']],teams:['#ff7aa2','#5aa9e6','#f2c14e','#4cc38a','#a77bd9','#f28c38']},
  {id:'espace',n:'Espace',bg:'#070b24',cats:[['#ff5fa2','#070b24'],['#3ee6b0','#070b24'],['#5ce1ff','#070b24'],['#ffd84d','#070b24'],['#ff8a4c','#070b24'],['#a88bff','#070b24'],['#7a5cff','#fff']],teams:['#ff5fa2','#5ce1ff','#ffd84d','#3ee6b0','#a88bff','#ff8a4c']},
- {id:'bonbons',n:'Bonbons',bg:'#ffe3ef',cats:[['#ff4f9a','#fff'],['#6fe0b8','#5a1840'],['#7fc8ff','#5a1840'],['#ffe066','#5a1840'],['#ffa55c','#5a1840'],['#c39bff','#5a1840'],['#ff6b6b','#fff']],teams:['#ff4f9a','#7fc8ff','#ffe066','#6fe0b8','#c39bff','#ffa55c']},
+ {id:'bonbons',n:'Bonbons',bg:'#ffe3ef',cats:[['#ff4f9a','#fff'],['#6fe0b8','#5a1840'],['#7fc8ff','#5a1840'],['#ffe066','#5a1840'],['#ffa55c','#5a1840'],['#c39bff','#5a1840'],['#ff6b6b','#5a1840']],teams:['#ff4f9a','#7fc8ff','#ffe066','#6fe0b8','#c39bff','#ffa55c']},
  {id:'craie',n:'Tableau noir',bg:'#24372f',cats:[['#f6a5c0','#1a2a23'],['#9be39b','#1a2a23'],['#9fd3ff','#1a2a23'],['#ffe38a','#1a2a23'],['#ffb27a','#1a2a23'],['#c9b2ff','#1a2a23'],['#f1f1e8','#24372f']],teams:['#f6a5c0','#9fd3ff','#ffe38a','#9be39b','#c9b2ff','#ffb27a']},
  {id:'disco',n:'Disco',bg:'#2d1a12',cats:[['#e85d75','#fff'],['#8ac926','#2d1a12'],['#3fa7d6','#2d1a12'],['#ffb627','#2d1a12'],['#e2711d','#fff'],['#9d6bd1','#fff'],['#cc3f0c','#ffe9c7']],teams:['#e85d75','#3fa7d6','#ffb627','#8ac926','#9d6bd1','#e2711d']},
  {id:'jungle',n:'Jungle',bg:'#0f3b25',cats:[['#ff6f91','#0a2818'],['#7ed957','#0a2818'],['#46b5d1','#0a2818'],['#ffd23f','#0a2818'],['#ff9f1c','#0a2818'],['#b084f5','#0a2818'],['#e4572e','#fff']],teams:['#ff6f91','#46b5d1','#ffd23f','#7ed957','#b084f5','#ff9f1c']}
@@ -426,7 +426,7 @@ let skin=store.get('skin','neon');if(!THEMES.some(t=>t.id===skin))skin='neon';
 const TH=()=>THEMES.find(t=>t.id===skin);
 const tc=k=>TH().teams[k];
 /* les thèmes ont 7 couleurs de catégories ; au-delà, on en dérive en décalant la teinte */
-const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);
+const hx=h=>{if(h.length===4)h='#'+[...h.slice(1)].map(c=>c+c).join('');return [1,3,5].map(i=>parseInt(h.substr(i,2),16)/255)};
 const toHex=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(1,v))*255).toString(16).padStart(2,'0')).join('');
 const lumi=h=>{const [r,g,b]=hx(h).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b};
 const contrast=(a,b)=>{const x=lumi(a),y=lumi(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
