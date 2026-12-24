@@ -1838,7 +1838,11 @@ const A={
   wipe(){S.stats[sober()?'s':'a']=newStats();S.sheet=S.ret||null;S.ret=null;render();hsay('Statistiques remises à zéro')},
 };
 /* la coquille BLACKOUT change d'onglet (seulement depuis un écran qui a la barre du bas) */
-window.BLKEMBED={tab(v){if(!document.querySelector('.hm-tabbar'))return;A.tab({dataset:{v}})},
+window.BLKEMBED={tab(v){accSync();if(!document.querySelector('.hm-tabbar'))return;A.tab({dataset:{v}})},
+  /* connexions et déconnexions faites dans BLACKOUT */
+  account:()=>accSync(),
+  async leaving(){await accSync();if(ACC.email)await accPushNow(await sb())},
+  left(){clearTimeout(accTimer);ACC.email=null;accLast='';LB.last='';S.profile=newProfile();S.names[0]='';try{localStorage.removeItem(PHOTO_KEY)}catch(e){}photo=null;save();socReset();if(S.screen==='home')render()},
   /* profil ou collection changés dans BLACKOUT : on les relit sans recharger la page */
   refresh(){try{const id=BLKID.get();if(id){if(id.name){S.profile.name=id.name.slice(0,14);S.profile.named=true}S.profile.color=id.color;if(id.photo)photo=id.photo}
     if(document.querySelector('.hm-tabbar'))render();else embLook()}catch(e){}}};
@@ -2339,6 +2343,8 @@ const ACC_ERR=e=>{const m=String((e&&(e.code||e.message))||'');
   if(/rate|too many/i.test(m))return 'Trop d’essais : réessaie dans quelques minutes.';
   return 'Connexion impossible pour le moment. Vérifie ta connexion internet.'};
 async function accAction(a){
+  /* dans BLACKOUT, le compte se gère à un seul endroit : la page Profil de l’appli */
+  if(EMBED&&(a==='accUp'||a==='accIn'||a==='accOut')){window.parent.BLKSHELL.account(a.slice(3).toLowerCase());return}
   ACC.msg='';ACC.ok=false;
   if(a==='accUp'||a==='accIn')ACC.mode=a==='accUp'?'up':'in';
   else if(a==='accCancel')ACC.mode=null;
@@ -2364,6 +2370,16 @@ async function accAction(a){
 }
 async function accPushNow(c){if(!ACC.email)return;clearTimeout(accTimer);const p=JSON.stringify(S.profile);if(p===accLast)return;try{await c.auth.updateUser({data:{vagon:{v:1,t:Date.now(),p:JSON.parse(p)}}})}catch(e){}}
 setTimeout(accBoot,600);
+/* on peut se connecter ou se déconnecter dans BLACKOUT pendant que ce jeu reste chargé : il suit */
+let accSyncing=null;
+function accSync(){return accSyncing||(accSyncing=(async()=>{if(ACC.busy)return;
+  try{let u=null;if(localStorage.getItem(SB_STORE)){const c=await sb();const {data}=await c.auth.getSession();u=data&&data.session&&data.session.user}
+    if(((u&&u.email)||null)===ACC.email)return;
+    clearTimeout(accTimer);ACC.email=null;ACC.mode=null;ACC.msg='';accLast='';LB.last='';
+    if(u&&u.email){const c=await sb();const r=await c.auth.getUser();u=(r.data&&r.data.user)||u;ACC.email=u.email;
+      if(!accMerge(u.user_metadata&&u.user_metadata.vagon))accPush(true);lbSoon()}
+    socReset();if(ACC.email)socLoad();if(S.screen==='home')render()}catch(e){}})().finally(()=>{accSyncing=null}))}
+addEventListener('storage',e=>{if(EMBED&&e.key===SB_STORE)setTimeout(accSync,200)});
 
 /* ---------- Social (comme BLACKOUT) : code ami, amis, messages. Le même réseau que BLACKOUT : mêmes amis, mêmes conversations ---------- */
 const SOC={tab:EMBED&&!embSoc()?'rank':'friends',model:null,state:'idle',chat:null,profile:null,menu:false,msg:'',ok:false,code:'',busy:false,confirm:null,me:null,uid:null,sub:null};
@@ -2588,7 +2604,7 @@ async function socAction(a,ds){
   if(a==='socBackProfile'){T.profile=null;render();return}
   if(a==='socFromProfileMenu'){T.profile=null;T.chat=v;T.menu=true;render();return}
   if(a==='socRetry'){T.state='idle';T.me=null;render();socLoad();return}
-  if(a==='socAcc'){S.tab='profile';ACC.mode='up';render();setTimeout(()=>{const f=$('.acc');if(f)f.scrollIntoView({block:'center'})},50);return}
+  if(a==='socAcc'){if(EMBED){window.parent.BLKSHELL.account();return}S.tab='profile';ACC.mode='up';render();setTimeout(()=>{const f=$('.acc');if(f)f.scrollIntoView({block:'center'})},50);return}
   if(a==='socCopy'){try{await navigator.clipboard.writeText(T.code);T.msg='Code copié';T.ok=true}catch(e){T.msg='Ton code : '+T.code;T.ok=true}render();return}
   if(a==='socShare'){const txt=`Ajoute-moi sur LE VAGON 🚂 Mon code ami : ${T.code}\nhttps://lecureurl-max.github.io/blackout/vagon/`;
     try{if(navigator.share){await navigator.share({text:txt});return}}catch(e){return}

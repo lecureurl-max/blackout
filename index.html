@@ -3806,6 +3806,8 @@ function gfHide(){
   if(GF.frames[S.game]){GF.snap[S.game]=gfSnap();GF.soft[S.game]=gfSnap(GF.SOFT)}
   try{S.profile=loadProfile();S.wallet=loadWallet();S.names[0]=S.profile.name}catch(e){}
 }
+/* Le Vagon garde sa propre progression sur le même compte : on le prévient des connexions et déconnexions */
+const gfAcc=async k=>{try{await GF.frames.vag.contentWindow.BLKEMBED[k]()}catch(e){}};
 function gogame(g){
   if(g==='pyr'||g==='vag'){gfShow(g,GF_TABS[g].setup);return}
   gfHide();S.game='bo';S.phase='setup';S.sheet=null;render();scrollTo(0,0);
@@ -3822,6 +3824,9 @@ function shellTabbar(g,cur,gb){
 window.BLKSHELL={
   tabbar:shellTabbar,
   sfx:()=>SND.pref.sfx,setSfx:v=>SND.set('sfx',!!v),
+  /* les jeux renvoient ici pour le compte : m = 'up', 'in', 'out' ou rien */
+  account(m){gfHide();S.phase='profile';S.sheet=null;S.editName=false;S.acc.mode=m||null;S.acc.msg='';accRefresh();render();
+    setTimeout(()=>{const f=document.querySelector('.acc');if(f)f.scrollIntoView({block:'center'})},80)},
   coins:()=>{try{return coinsHTML(loadWallet().coins)}catch(e){return ''}},
   icon:k=>ICON[k]||'',
   /* objets équipés dans la collection commune, et le fond animé correspondant */
@@ -4493,10 +4498,10 @@ async function accAction(a){
     if(a==='accGo'){A.email=email;if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){A.msg='Adresse e-mail invalide.';render();return}if(pw.length<6){A.msg='Mot de passe trop court : 6 caractères minimum.';render();return}}
     A.busy=true;render();
     try{
-      if(a==='accOutOk'){await window.BLKACC.signOut();await accountSwitched('out');A.msg='Déconnecté. Ce téléphone repart d’un profil neuf.';A.ok=true}
+      if(a==='accOutOk'){await gfAcc('leaving');await window.BLKACC.signOut();await accountSwitched('out');await gfAcc('left');A.msg='Déconnecté. Ce téléphone repart d’un profil neuf.';A.ok=true}
       else if(A.mode==='up'){await window.BLKACC.signUp(email,pw);await accountSwitched('up');A.msg='Compte créé ! Ta progression est maintenant liée à '+email+'.';A.ok=true}
       else{await window.BLKACC.signIn(email,pw);await accountSwitched('in');A.msg='Connecté ! Bon retour, '+S.profile.name+'.';A.ok=true}
-      A.mode=null;A.info=await window.BLKACC.info();
+      A.mode=null;A.info=await window.BLKACC.info();gfAcc('account');
     }catch(e){A.msg=ACC_ERR(e)}
     A.busy=false;
   }
