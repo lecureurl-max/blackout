@@ -235,29 +235,42 @@ details.list li b{color:var(--gold)}
 .card.back.cb-or{overflow:hidden;border-color:#f7dc8c;background:repeating-radial-gradient(circle at 50% 50%,rgba(120,80,10,.12) 0 1px,transparent 1px 4px),linear-gradient(140deg,#fff0bf 0%,#f2cf74 30%,#d6a94c 55%,#f7dc8c 75%,#b8862b 100%);
   box-shadow:inset 0 0 0 calc(var(--cw)*.05) #7a5515,inset 0 0 0 calc(var(--cw)*.085) rgba(255,240,190,.6),inset 0 0 0 calc(var(--cw)*.095) #8a6420,0 0 14px -4px rgba(242,184,75,.8),0 3px 10px rgba(0,0,0,.35)}
 .card.back.cb-or::after{color:#5a3f0c;text-shadow:0 1px 0 rgba(255,246,210,.9),0 -1px 0 rgba(90,60,10,.4)}
-.card.back.cb-or::before,.card.back.cb-obsidb::before,.card.back.cb-diamb::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 48%,transparent 62%);background-size:260% 100%;animation:sheen 4s ease-in-out infinite;pointer-events:none;z-index:1}
+@keyframes cfx-reflet{from{transform:translateX(-92.3%)}to{transform:translateX(61.5%)}}
+@keyframes cfx-arc{from{transform:translateX(0) skewX(-28deg)}to{transform:translateX(-60%) skewX(-28deg)}}
+@keyframes cfx-aurore{from{transform:translateX(0)}to{transform:translateX(-66.667%)}}
+@keyframes cfx-braise{from{opacity:.18;transform:translateY(5%)}to{opacity:1;transform:translateY(-5%)}}
+@keyframes cfx-neon{0%,18%,21%,23%,60%,62.5%,100%{opacity:1}19%,22%{opacity:.55}61%{opacity:.8}}
+@keyframes cfx-clign{0%,40%,43%,45%,80%,100%{opacity:1}41%,44%{opacity:.2}81%{opacity:.7}}
+@keyframes cfx-vague{from{transform:translateY(0) scaleY(1)}to{transform:translateY(-3%) scaleY(1.06)}}
+@keyframes cfx-etoile{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
+@keyframes cfx-halo{from{opacity:0}to{opacity:1}}
+.card.back.cb-holob::before,.card.cf-holo::before{content:"";position:absolute;top:0;bottom:0;left:-50%;width:500%;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#ffd6f0,#d6eaff,#dcffd6,#fff2c9,#f0d6ff,#ffd6f0) 0 0/60% 100%;animation:cfx-arc 3s linear infinite}
+.card.back.cb-aurob::before,.card.cf-aurore::before{content:"";position:absolute;top:0;bottom:0;left:0;width:300%;z-index:-1;pointer-events:none;background:linear-gradient(rgba(3,14,20,.38),rgba(3,14,20,.58)),linear-gradient(100deg,#04161c 0%,#0b3b3a 20%,#2dd4a0 40%,#7c4dff 60%,#1b9e8a 78%,#04161c 100%);animation:cfx-aurore 9s ease-in-out infinite alternate}
+.card.bo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 2px #ff3b30,0 0 32px 2px #ff3b30;animation:cfx-halo 1.6s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.card.back.cb-holob::before,.card.cf-holo::before,.card.back.cb-aurob::before,.card.cf-aurore::before,.card.bo::before{animation:none}}
+.card.back.cb-or::before,.card.back.cb-obsidb::before,.card.back.cb-diamb::before{content:"";position:absolute;inset:0 auto 0 0;width:260%;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 48%,transparent 62%);background-size:100% 100%;animation:cfx-reflet 4s ease-in-out infinite;pointer-events:none;z-index:1}
 .card.back.cb-neonb{background:radial-gradient(rgba(79,216,255,.18) .8px,transparent 1.2px) 0 0/7px 7px,#07070d;border-color:var(--pink);box-shadow:inset 0 0 0 calc(var(--cw)*.05) #07070d,inset 0 0 0 calc(var(--cw)*.07) var(--cyan),inset 0 0 10px rgba(79,216,255,.4),0 0 12px -2px var(--pink)}
-.card.back.cb-neonb::after{color:#fff;text-shadow:0 0 4px var(--pink),0 0 10px var(--pink),0 0 18px var(--pink);animation:bflick 4.6s linear infinite}
+.card.back.cb-neonb::after{color:#fff;text-shadow:0 0 4px var(--pink),0 0 10px var(--pink),0 0 18px var(--pink);animation:cfx-clign 4.6s linear infinite}
 @keyframes bflick{0%,40%,43%,45%,80%,100%{opacity:1}41%,44%{opacity:.2}81%{opacity:.7}}
-.card.back.cb-holob{border-color:#fff;background:linear-gradient(120deg,#ffd6f0,#d6eaff,#dcffd6,#fff2c9,#f0d6ff,#ffd6f0);background-size:300% 300%;animation:holo 6s linear infinite;box-shadow:0 0 14px -2px rgba(214,234,255,.9)}
+.card.back.cb-holob{border-color:#fff;box-shadow:0 0 14px -2px rgba(214,234,255,.9);background:#f3e6ff;overflow:hidden;isolation:isolate}
 .card.back.cb-holob::after{color:#2b2340;text-shadow:0 0 6px #fff,0 0 2px #fff}
-.card.back.cb-laveb{overflow:hidden;border-color:#ff7a1a;background:repeating-linear-gradient(62deg,transparent 0 7px,rgba(255,110,20,.8) 7px 8.5px,transparent 8.5px 18px),repeating-linear-gradient(-38deg,transparent 0 10px,rgba(255,150,40,.6) 10px 11.5px,transparent 11.5px 23px),radial-gradient(ellipse at 50% 110%,rgba(255,120,20,.8),transparent 65%),linear-gradient(160deg,#2b0e06,#120604);box-shadow:0 0 14px -2px #ff6a10;animation:lava 2.8s ease-in-out infinite alternate}
+.card.back.cb-laveb{overflow:hidden;border-color:#ff7a1a;background:repeating-linear-gradient(62deg,transparent 0 7px,rgba(255,110,20,.8) 7px 8.5px,transparent 8.5px 18px),repeating-linear-gradient(-38deg,transparent 0 10px,rgba(255,150,40,.6) 10px 11.5px,transparent 11.5px 23px),radial-gradient(ellipse at 50% 110%,rgba(255,120,20,.8),transparent 65%),linear-gradient(160deg,#2b0e06,#120604);box-shadow:0 0 14px -2px #ff6a10;isolation:isolate}
 .card.back.cb-laveb::after{background:linear-gradient(180deg,#fff 0%,#ffd060 45%,#ff6a10 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px #1a0703) drop-shadow(0 0 6px rgba(255,140,40,.95))}
-.card.back.cb-laveb::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;background:radial-gradient(circle,#ffd27a 0 1px,transparent 2px) 20% 100%/100% 100% no-repeat,radial-gradient(circle,#ff9a3a 0 1.2px,transparent 2px) 55% 100%/100% 100% no-repeat,radial-gradient(circle,#ffe39a 0 .9px,transparent 1.8px) 80% 100%/100% 100% no-repeat;animation:embers 3.2s linear infinite}
-.card.back.cb-aurob{border-color:#5ef0c4;background:linear-gradient(rgba(3,14,20,.35),rgba(3,14,20,.55)),linear-gradient(115deg,#04161c 0%,#0b3b3a 20%,#2dd4a0 40%,#7c4dff 60%,#1b9e8a 78%,#04161c 100%);background-size:100% 100%,300% 300%;animation:aurora 9s ease-in-out infinite alternate;box-shadow:0 0 16px -3px #5ef0c4}
+.card.back.cb-laveb::before{content:"";position:absolute;inset:0 0 -12% 0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(circle at 20% 73%,#ffd27a 0 1px,transparent 2px),radial-gradient(circle at 55% 59%,#ff9a3a 0 1.2px,transparent 2px),radial-gradient(circle at 80% 68%,#ffe39a 0 .9px,transparent 1.8px),radial-gradient(circle at 38% 80%,#ff7a1a 0 1px,transparent 2px),radial-gradient(ellipse 90% 55% at 50% 97%,rgba(255,170,60,.8),rgba(255,90,20,.32) 55%,transparent 76%);animation:cfx-braise 1.4s ease-in-out infinite alternate}
+.card.back.cb-aurob{border-color:#5ef0c4;box-shadow:0 0 16px -3px #5ef0c4;background:#0b3b3a;overflow:hidden;isolation:isolate}
 .card.back.cb-aurob::after{color:#eafff8;text-shadow:0 0 8px rgba(94,240,196,.9)}
 .card.back.cb-obsidb{overflow:hidden;border-color:var(--gold);background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.08),transparent 45%),linear-gradient(150deg,#1a1a22,#050507 60%,#14141c);box-shadow:inset 0 0 0 calc(var(--cw)*.06) #050507,inset 0 0 0 calc(var(--cw)*.075) rgba(242,184,75,.7),0 0 16px -3px var(--gold)}
 .card.back.cb-obsidb::after{color:var(--gold);text-shadow:0 0 8px rgba(242,184,75,.7)}
 .card.back.cb-diamb{overflow:hidden;border-color:#fff;background:repeating-linear-gradient(60deg,rgba(255,255,255,.6) 0 2px,transparent 2px 12px),repeating-linear-gradient(-60deg,rgba(180,220,255,.4) 0 2px,transparent 2px 12px),conic-gradient(from 30deg at 50% 45%,#ffffff,#dff4ff,#f3e6ff,#ffffff,#e2fff8,#fff6dc,#ffffff);box-shadow:0 0 0 2px var(--gold),0 0 18px -2px rgba(255,255,255,.95)}
 .card.back.cb-diamb::after{color:#0b2a3a;text-shadow:0 0 6px #fff,0 0 12px #9be7ff}
-.card.back.cb-diamb::before{background:linear-gradient(115deg,transparent 30%,rgba(255,120,200,.35) 42%,rgba(120,220,255,.4) 50%,rgba(255,240,140,.35) 58%,transparent 70%);background-size:260% 100%}
+.card.back.cb-diamb::before{background:linear-gradient(115deg,transparent 30%,rgba(255,120,200,.35) 42%,rgba(120,220,255,.4) 50%,rgba(255,240,140,.35) 58%,transparent 70%);background-size:100% 100%}
 @media (prefers-reduced-motion:reduce){.card.back.cb-or::before,.card.back.cb-obsidb::before,.card.back.cb-diamb::before,.card.back.cb-neonb::after,.card.back.cb-holob,.card.back.cb-laveb,.card.back.cb-laveb::before,.card.back.cb-aurob{animation:none}}
 @keyframes shimmer{to{background-position:-250% 0}}
 /* ---------- Cosmétiques : tapis ---------- */
 /* ---------- Cosmétiques : jeux de 52 cartes ---------- */
 .card.cf-ivoire{background:#f1e6cc;color:#2a2118}.card.cf-ivoire.red{color:#a3241f}
 .card.cf-sombre{--rbg:#121836;background:radial-gradient(rgba(255,255,255,.4) .7px,transparent 1.1px) 0 0/8px 8px,linear-gradient(160deg,#1e2858,#0e1330);color:#eef0f6}.card.cf-sombre.red{color:#ff7a7a}
-.card.cf-neonf{--nc:var(--cyan);background:#0b0b14;color:var(--nc);box-shadow:0 0 0 1px var(--nc),0 0 14px -2px var(--nc);text-shadow:0 0 6px var(--nc),0 0 12px var(--nc);animation:neonflick 5.2s linear infinite}
+.card.cf-neonf{--nc:var(--cyan);background:#0b0b14;color:var(--nc);box-shadow:0 0 0 1px var(--nc),0 0 14px -2px var(--nc);text-shadow:0 0 6px var(--nc),0 0 12px var(--nc);animation:cfx-neon 5.2s linear infinite}
 .card.cf-neonf.red{--nc:var(--pink)}
 /* clignotement façon tube néon, décalé d'une carte à l'autre */
 .card.cf-neonf:nth-child(2n){animation-duration:6.7s;animation-delay:-2.1s}
@@ -276,7 +289,7 @@ details.list li b{color:var(--gold)}
 .card.cf-gold.red{color:#8b1a12}
 .card.cf-gold.red .cs{background:linear-gradient(180deg,#c0392b 0%,#5a1008 60%,#8b1a12 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .card.cf-gold::before{content:"❖";position:absolute;right:11%;bottom:6%;font-size:calc(var(--cw)*.18);line-height:1;color:#7a5515;text-shadow:0 1px 0 rgba(255,246,210,.9)}
-.card.cf-gold::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,rgba(255,250,220,.2) 54%,transparent 65%);background-size:260% 100%;animation:sheen 4.5s ease-in-out infinite;pointer-events:none}
+.card.cf-gold::after{content:"";position:absolute;inset:0 auto 0 0;width:260%;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,rgba(255,250,220,.2) 54%,transparent 65%);background-size:100% 100%;animation:cfx-reflet 4.5s ease-in-out infinite;pointer-events:none}
 /* nouvelles collections */
 .card.cf-menthe{background:#dff5ea;color:#173d2c}.card.cf-menthe.red{color:#c8322c}
 .card.cf-peche{background:#ffe1cf;color:#3a2318}.card.cf-peche.red{color:#d03a2a}
@@ -288,10 +301,10 @@ details.list li b{color:var(--gold)}
 /* Rares : fond sombre à motif, cadre argenté intérieur, halo et losange argenté (les Communes restent unies) */
 .card.cf-sombre,.card.cf-ardoise,.card.cf-cru{box-shadow:inset 0 0 0 calc(var(--cw)*.05) var(--rbg),inset 0 0 0 calc(var(--cw)*.075) #cfd8e6,0 0 0 1px #cfd8e6,0 0 12px -2px rgba(207,216,230,.75),0 3px 10px rgba(0,0,0,.35)}
 .card.cf-sombre::before,.card.cf-ardoise::before,.card.cf-cru::before{content:"◆";position:absolute;right:12%;bottom:7%;font-size:calc(var(--cw)*.16);line-height:1;color:#dfe6f0;text-shadow:0 0 4px rgba(223,230,240,.9)}
-.card.cf-holo{background:linear-gradient(120deg,#ffd6f0,#d6eaff,#dcffd6,#fff2c9,#f0d6ff,#ffd6f0);background-size:300% 300%;color:#1b1e20;animation:holo 6s linear infinite;box-shadow:0 0 0 1px rgba(255,255,255,.8),0 0 14px -2px rgba(214,234,255,.9)}.card.cf-holo.red{color:#c8225c}
+.card.cf-holo{color:#1b1e20;box-shadow:0 0 0 1px rgba(255,255,255,.8),0 0 14px -2px rgba(214,234,255,.9);background:#f3e6ff;overflow:hidden;isolation:isolate}.card.cf-holo.red{color:#c8225c}
 @keyframes holo{to{background-position:300% 0}}
 .card.cf-obsid{background:linear-gradient(150deg,#1a1a22,#050507 60%,#14141c);color:var(--gold);box-shadow:0 0 0 1.5px var(--gold),0 0 16px -3px var(--gold);overflow:hidden}.card.cf-obsid.red{color:#ff6b5e}
-.card.cf-obsid::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,230,160,.28) 50%,transparent 65%);background-size:250% 100%;animation:sheen 3.5s ease-in-out infinite;pointer-events:none}
+.card.cf-obsid::after{content:"";position:absolute;inset:0 auto 0 0;width:260%;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,230,160,.28) 50%,transparent 65%);background-size:100% 100%;animation:cfx-reflet 3.5s ease-in-out infinite;pointer-events:none}
 @keyframes sheen{from{background-position:150% 0}to{background-position:-100% 0}}
 @media (prefers-reduced-motion:reduce){.card.cf-holo,.card.cf-obsid::after{animation:none}}
 /* Épique : Lave, fissures orange qui rougeoient */
@@ -300,28 +313,26 @@ details.list li b{color:var(--gold)}
     repeating-linear-gradient(62deg,transparent 0 9px,rgba(255,110,20,.75) 9px 10.5px,rgba(255,220,120,.5) 10.5px 11px,transparent 11px 23px),
     repeating-linear-gradient(-38deg,transparent 0 13px,rgba(255,150,40,.6) 13px 14.5px,transparent 14.5px 29px),
     radial-gradient(ellipse at 50% 110%,rgba(255,120,20,.75),rgba(255,60,10,.25) 40%,transparent 65%),linear-gradient(160deg,#2b0e06,#120604);
-  box-shadow:inset 0 0 0 1px rgba(255,160,60,.5),inset 0 -10px 18px -8px rgba(255,90,20,.8),0 0 0 1px #ff7a1a,0 0 14px -2px #ff6a10;animation:lava 2.8s ease-in-out infinite alternate}
+  box-shadow:inset 0 0 0 1px rgba(255,160,60,.5),inset 0 -10px 18px -8px rgba(255,90,20,.8),0 0 0 1px #ff7a1a,0 0 14px -2px #ff6a10;isolation:isolate}
 .card.cf-lave .cs{background:linear-gradient(180deg,#ffffff 0%,#fff1b0 35%,#ffc030 70%,#ff8a20 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px #1a0703) drop-shadow(0 0 6px rgba(255,150,40,.95))}
 .card.cf-lave .cr{color:#fff1c2;text-shadow:0 0 2px #1a0703,0 0 6px rgba(255,140,40,.9)}
 .card.cf-lave.red .cr{color:#ffb070}
 .card.cf-lave.red .cs{background:linear-gradient(180deg,#ffd6a0 0%,#ff7a2a 45%,#e0201a 100%);-webkit-background-clip:text;background-clip:text}
-.card.cf-lave::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
-  background:radial-gradient(circle,#ffd27a 0 1px,transparent 2px) 20% 100%/100% 100% no-repeat,radial-gradient(circle,#ff9a3a 0 1.2px,transparent 2px) 55% 100%/100% 100% no-repeat,radial-gradient(circle,#ffe39a 0 .9px,transparent 1.8px) 80% 100%/100% 100% no-repeat,radial-gradient(circle,#ff7a1a 0 1px,transparent 2px) 38% 100%/100% 100% no-repeat;
-  animation:embers 3.2s linear infinite}
-.card.cf-lave::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(0deg,rgba(255,120,30,.22),transparent 45%);animation:haze 2.2s ease-in-out infinite alternate}
+.card.cf-lave::before{content:"";position:absolute;inset:0 0 -12% 0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(circle at 20% 73%,#ffd27a 0 1px,transparent 2px),radial-gradient(circle at 55% 59%,#ff9a3a 0 1.2px,transparent 2px),radial-gradient(circle at 80% 68%,#ffe39a 0 .9px,transparent 1.8px),radial-gradient(circle at 38% 80%,#ff7a1a 0 1px,transparent 2px),radial-gradient(ellipse 90% 55% at 50% 97%,rgba(255,170,60,.8),rgba(255,90,20,.32) 55%,transparent 76%);animation:cfx-braise 1.4s ease-in-out infinite alternate}
+.card.cf-lave::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(0deg,rgba(255,120,30,.22),transparent 45%);animation:cfx-vague 2.2s ease-in-out infinite alternate}
 @keyframes embers{0%{background-position:20% 105%,55% 110%,80% 100%,38% 115%;opacity:0}15%{opacity:1}100%{background-position:26% -10%,48% -20%,86% -5%,32% -15%;opacity:0}}
 @keyframes haze{from{transform:translateY(0) scaleY(1)}to{transform:translateY(-3%) scaleY(1.06)}}
 .card.cf-lave.red{color:#ff6a3a}
 @keyframes lava{from{filter:brightness(.85);box-shadow:0 0 0 1px #c2500f,0 0 8px -3px #ff6a10}to{filter:brightness(1.15);box-shadow:0 0 0 1px #ffa040,0 0 20px -1px #ff6a10}}
 /* Épique : Aurore, voile vert et violet qui ondule */
-.card.cf-aurore{background:linear-gradient(rgba(3,14,20,.45),rgba(3,14,20,.6)),linear-gradient(115deg,#04161c 0%,#0b3b3a 20%,#2dd4a0 40%,#7c4dff 60%,#1b9e8a 78%,#04161c 100%);background-size:100% 100%,300% 300%;color:#eafff8;text-shadow:0 0 6px rgba(94,240,196,.7);box-shadow:0 0 0 1px #5ef0c4,0 0 16px -3px #5ef0c4;animation:aurora 9s ease-in-out infinite alternate}
+.card.cf-aurore{color:#eafff8;text-shadow:0 0 6px rgba(94,240,196,.7);box-shadow:0 0 0 1px #5ef0c4,0 0 16px -3px #5ef0c4;background:#0b3b3a;overflow:hidden;isolation:isolate}
 .card.cf-aurore.red{color:#ff9cc4;text-shadow:0 0 6px rgba(255,120,190,.7)}
 @keyframes aurora{from{background-position:0 0,0% 50%}to{background-position:0 0,100% 50%}}
 /* Légendaire : Diamant, facettes, double contour blanc et or, reflet arc-en-ciel et étincelle */
 .card.cf-diamant{background:repeating-linear-gradient(60deg,rgba(255,255,255,.55) 0 2px,transparent 2px 14px),repeating-linear-gradient(-60deg,rgba(180,220,255,.35) 0 2px,transparent 2px 14px),conic-gradient(from 30deg at 35% 30%,#ffffff,#dff4ff,#f3e6ff,#ffffff,#e2fff8,#fff6dc,#ffffff);color:#0b2a3a;box-shadow:0 0 0 1.5px #fff,0 0 0 3px var(--gold),0 0 18px -2px rgba(255,255,255,.95);overflow:hidden}
 .card.cf-diamant.red{color:#d0204a}
-.card.cf-diamant::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 30%,rgba(255,120,200,.3) 42%,rgba(120,220,255,.35) 50%,rgba(255,240,140,.3) 58%,transparent 70%);background-size:260% 100%;animation:sheen 3s ease-in-out infinite;pointer-events:none}
-.card.cf-diamant::before{content:"✦";position:absolute;right:12%;bottom:7%;font-size:calc(var(--cw)*.2);line-height:1;color:#fff;text-shadow:0 0 6px #fff,0 0 12px #9be7ff;animation:twinkle 1.8s ease-in-out infinite}
+.card.cf-diamant::after{content:"";position:absolute;inset:0 auto 0 0;width:260%;border-radius:inherit;background:linear-gradient(115deg,transparent 30%,rgba(255,120,200,.3) 42%,rgba(120,220,255,.35) 50%,rgba(255,240,140,.3) 58%,transparent 70%);background-size:100% 100%;animation:cfx-reflet 3s ease-in-out infinite;pointer-events:none}
+.card.cf-diamant::before{content:"✦";position:absolute;right:12%;bottom:7%;font-size:calc(var(--cw)*.2);line-height:1;color:#fff;text-shadow:0 0 6px #fff,0 0 12px #9be7ff;animation:cfx-etoile 1.8s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
 @media (prefers-reduced-motion:reduce){.card.cf-lave,.card.cf-lave::before,.card.cf-lave::after,.card.cf-gold::after,.card.cf-aurore,.card.cf-diamant::after,.card.cf-diamant::before{animation:none}}
 @media (prefers-reduced-motion:reduce){.card.back.cb-or{animation:none}}
@@ -818,7 +829,7 @@ details.list li b{color:var(--gold)}
 .card.sp.f-v{--sc:#ff6a3a}.card.sp.f-d{--sc:#4fd8ff}.card.sp.f-r{--sc:#b26bff}.card.sp.f-a{--sc:#f2b84b}
 .card.sp{box-shadow:0 0 0 2px var(--sc),0 0 14px -2px var(--sc),0 3px 10px rgba(0,0,0,.35)!important}
 .spb{position:absolute;right:6%;bottom:4%;z-index:2;font-size:calc(var(--cw)*.24);line-height:1;color:var(--sc);text-shadow:0 0 6px var(--sc)}
-.card.bo{background:radial-gradient(circle at 50% 40%,#3a0a0a,#0a0303 70%);color:#ff3b30;box-shadow:0 0 0 2px #ff3b30,0 0 22px -2px #ff3b30,0 3px 10px rgba(0,0,0,.5);animation:bopulse 1.6s ease-in-out infinite alternate}
+.card.bo{background:radial-gradient(circle at 50% 40%,#3a0a0a,#0a0303 70%);color:#ff3b30;box-shadow:0 0 0 2px #ff3b30,0 0 22px -2px #ff3b30,0 3px 10px rgba(0,0,0,.5)}
 .card.bo .cs{font-family:var(--display);font-size:calc(var(--cw)*.46);text-shadow:0 0 10px #ff3b30}
 .card.bo .bo-t{position:absolute;left:0;right:0;bottom:6%;text-align:center;font-family:var(--display);font-size:calc(var(--cw)*.11);letter-spacing:.04em;color:#ff6b60}
 .mini .card.bo .bo-t,.seat .card.bo .bo-t,.fz-peek .card.bo .bo-t{display:none}

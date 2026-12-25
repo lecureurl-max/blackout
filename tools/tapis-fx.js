@@ -6,13 +6,15 @@ var st=document.createElement('style');st.id='tapis-css';st.textContent=":root{-
 var HOSTS='.dealer-zone,.table,.wt-felt,.ch-felt,.vfelt,.drap,.fz-velours,.bgx-tf';
 var TPL='<tf-a><tf-m></tf-m></tf-a><tf-b><tf-m></tf-m></tf-b><tf-c><tf-m></tf-m></tf-c><tf-r><tf-m></tf-m></tf-r>';
 /* toutes les animations de tapis partent de la même horloge : un écran redessiné reprend exactement où il en était */
-function sync(){try{document.getAnimations().forEach(function(a){if(a.animationName&&a.animationName.indexOf('tfx-')===0&&a.startTime!==0)a.startTime=0})}catch(e){}}
+function sync(){try{document.getAnimations().forEach(function(a){if(a.animationName&&/^(tfx|cfx)-/.test(a.animationName)&&a.startTime!==0)a.startTime=0})}catch(e){}}
 function deco(e){
   if(!/(^| )(tf-[a-z]+|fd-[a-z]+|fz-velours)( |$)/.test(e.getAttribute('class')||'')||e.style.visibility==='hidden')return 0;
   for(var c=e.lastElementChild;c;c=c.previousElementSibling)if(c.tagName==='TF-FX')return 0;
   var f=document.createElement('tf-fx');f.setAttribute('aria-hidden','true');f.innerHTML=TPL;e.classList.add('has-tfx');e.appendChild(f);return 1}
-function scan(){var n=0;document.querySelectorAll(HOSTS).forEach(function(e){n+=deco(e)});if(n)sync()}
+function scan(m){var n=0;document.querySelectorAll(HOSTS).forEach(function(e){n+=deco(e)});
+  if(!n&&m&&m.some)n=m.some(function(r){return Array.prototype.some.call(r.addedNodes,function(x){return x.nodeType===1&&(x.classList.contains('card')||x.querySelector('.card'))})});
+  if(n)sync()}
 new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
-document.addEventListener('animationstart',function(ev){if(ev.animationName.indexOf('tfx-')===0)sync()},true);
+document.addEventListener('animationstart',function(ev){if(/^(tfx|cfx)-/.test(ev.animationName))sync()},true);
 scan();
 })();
