@@ -231,7 +231,7 @@ html:not(.embed) .card.back.cb-or::after{border-radius:inherit;background:radial
 
 /* pioche et question */
 .dock{position:sticky;bottom:0;display:grid;gap:14px;padding:12px 0 calc(4px + env(safe-area-inset-bottom,0px));z-index:5;isolation:isolate}
-.dock::before{content:"";position:absolute;inset:22px 24px -8px;z-index:-1;background:rgba(15,10,29,.78);box-shadow:0 0 44px 32px rgba(15,10,29,.78);border-radius:40px;pointer-events:none}
+.dock::before{content:"";position:absolute;top:-20px;bottom:-40px;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;pointer-events:none;background:linear-gradient(rgba(15,10,29,0),rgba(15,10,29,.7) 40%,rgba(15,10,29,.82));box-shadow:0 60px 0 rgba(15,10,29,.82)}
 .ask{text-align:center;display:grid;gap:4px}
 .ask p{margin:0}
 .ask .q{font-weight:800;font-size:17px}
@@ -383,6 +383,10 @@ html:not(.embed) .card.back.cb-or::after{border-radius:inherit;background:radial
 .hm-spacer{height:92px;flex:none}
 
 /* barre d'onglets flottante, verre sombre et bord néon (comme BLACKOUT) */
+/* bords de l'écran : pas de rebond, et ce qui passe sous la barre du bas s'efface en douceur */
+html,body{overscroll-behavior:none}
+.hm-sheet-body{overscroll-behavior:contain}
+.hm-tabbar::before{content:"";position:absolute;left:0;right:0;top:-18px;bottom:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(15,10,29,0),rgba(15,10,29,.82) 48%,rgba(15,10,29,.97))}
 .hm-tabbar{box-sizing:border-box;position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;justify-content:center;pointer-events:none;
   padding:0 max(14px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
 .hm-tabbar nav{pointer-events:auto;position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;width:100%;max-width:480px;padding:7px;border-radius:26px;
