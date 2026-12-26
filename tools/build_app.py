@@ -86,6 +86,8 @@ shutil.copy(os.path.join(ROOT, 'tools', 'sb-shim.js'), os.path.join(OUT, 'sb-shi
 shutil.copy(os.path.join(ROOT, 'tools', 'tapis-fx.js'), os.path.join(OUT, 'tapis-fx.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'sons-cartes.js'), os.path.join(OUT, 'sons-cartes.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'privacy.html'), os.path.join(OUT, 'privacy.html'))
+# logo de Coupure de courant (jeu intégré à la page principale)
+shutil.copy(os.path.join(ROOT, 'tools', 'games', 'coupure-logo.png'), os.path.join(OUT, 'icons', 'coupure.png'))
 # autres jeux de l'appli : Pyramide, Le Vagon et Poker, chacun dans son dossier, + le pont profil/collection
 shutil.copy(os.path.join(ROOT, 'tools', 'games-bridge.js'), os.path.join(OUT, 'games-bridge.js'))
 shutil.copy(os.path.join(ROOT, 'tools', 'games-online.js'), os.path.join(OUT, 'games-online.js'))
@@ -114,11 +116,11 @@ open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, 
 # 5. service worker : tout est mis en cache, la version change à chaque build
 files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
-        ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']] + \
+        ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png', 'coupure.png']] + \
         ['tapis-fx.js', 'sons-cartes.js', 'games-bridge.js', 'games-online.js', 'paysage.css', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'poker/', 'poker/index.html', 'pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png'] + \
         [g + '/i18n/' + f for g in ('pyramide', 'vagon', 'poker') for f in sorted(os.listdir(os.path.join(OUT, g, 'i18n')))]  # traductions des jeux, pour jouer sans connexion
 _games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'games-online.js', 'paysage.css', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html', 'poker/index.html'])
-_games += ''.join(hashlib.md5(open(os.path.join(OUT, f), 'rb').read()).hexdigest() for f in ['pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png'])
+_games += ''.join(hashlib.md5(open(os.path.join(OUT, f), 'rb').read()).hexdigest() for f in ['pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png', 'icons/coupure.png'])
 ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read() + open(os.path.join(ROOT, 'tools', 'tapis-fx.js'), encoding='utf-8').read() + open(os.path.join(ROOT, 'tools', 'sons-cartes.js'), encoding='utf-8').read() + _games).encode()).hexdigest()[:8]
 open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */
 const CACHE='blackout-{ver}';
