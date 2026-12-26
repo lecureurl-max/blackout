@@ -3,8 +3,9 @@
 (()=>{
   const up=()=>{try{return window.parent!==window?window.parent:null}catch(e){return null}};
   const shell=()=>{try{const p=up();return p&&p.BLKSHELL||null}catch(e){return null}};
-  /* dans l'appli, tous les jeux passent par les salons publics de BLACKOUT */
-  const root=()=>{try{const p=up();if(p&&p.BLKPUB)return p.BLKPUB}catch(e){}return window.BLKPUB||null};
+  /* dans l'appli, tous les jeux passent par les salons publics de BLACKOUT ;
+     sur claude.ai, la page principale n'en a pas : ni partie rapide ni salon public */
+  const root=()=>{try{const p=up();if(p&&p.BLKPUB)return p.BLKPUB;if(p&&p.claude)return null}catch(e){}return window.BLKPUB||null};
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const COL=['#ff4f9a','#4fd8ff','#8f6bff','#f2b84b','#5fd39a','#ff8a5c'];
   const seen={},sent={};
