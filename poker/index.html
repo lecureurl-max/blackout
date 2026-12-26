@@ -625,7 +625,7 @@ const recevoir=d=>{
     const meme=avant&&avant.h&&avant.j.main===P.j.main,a=meme?avant.h:null,som=l=>l.reduce((x,y)=>x+y,0);
     if(!meme){const nb=P.s.length;quandCaBouge('.main>span',()=>{for(let k=0;k<=nb;k++)sonCarte(k*.23)})}
     else{const c=P.h.table.length-a.table.length,m=som(P.h.mise)-som(a.mise);if(c>0)quandCaBouge('.volte',()=>{for(let k=0;k<c;k++)sonCarte(k*.25,'retourne')});if(m>0)sonJetons(m)}
-  }else if(avant&&P.v==='fin'&&avant.v!=='fin'&&P.h.res.g.includes(moi)){[523,659,784].forEach((f,k)=>son(f,.22,.4+k*.12))}
+  }else if(avant&&P.v==='fin'&&avant.v!=='fin'&&P.h.res.g.includes(moi)){[523,659,784].forEach((f,k)=>son(f,.22,.4+k*.12));const r=P.h.res;setTimeout(()=>{try{parent.BLKFETE({niveau:r.don?3:2,y:.3,tourne:tourne&&!PAYSAGE.matches})}catch(e){}},r.montre?1900:900)}
   if(avant&&avant.v==='fin'&&P.v==='fin'&&avant.h.res&&moi>=0){const a=avant.h.res,b=P.h.res,x=b.prend[moi]-(a.prend[moi]|0);if(x>0)sonJetons(x);if(b.ok&&!a.ok&&b.prend[moi])try{navigator.vibrate?.(90)}catch{}}
   gagnerXP();compter();render();
 };
@@ -939,6 +939,7 @@ const render=()=>{
   const mm=P&&P.j?P.hid+P.j.main:'';if(mm!==animMain){animMain=mm;ANIM.clear()}
   app.className=['table','abat','fin'].includes(v)?'':'app';
   app.innerHTML=fr(V[v]());
+  if(vue&&!memo&&!['table','abat','fin'].includes(v))try{parent.BLKENTRER(app,0,18)}catch(e){}
   if(!memo){scrollTo(0,0);if(v!=='accueil'&&document.hasFocus())app.querySelector('[tabindex="-1"]')?.focus({preventScroll:true})}else scrollTo(0,y);
   if(dy)app.querySelector(q).scrollTop=dy;
   if(saisie){const c=document.getElementById('code');if(c){c.focus();c.setSelectionRange(9,9)}}

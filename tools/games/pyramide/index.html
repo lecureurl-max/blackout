@@ -1565,6 +1565,32 @@ function save() {
   if (host && G) { for (const k of ['gid', 'seed', 'names', 'cols', 'me', 'gm', 'sober', 'opt', 'ph', 'round', 'ans', 'rdy', 'pi', 'acc', 'flash', 'vote', 'vote2', 'rev', 'claims', 'ev', 'evn']) pk[k] = G[k]; pk.players = G.players.map(p => ({ drank: p.drank, gave: p.gave, cs: p.cs })); Object.assign(pk, locOf(G)); }
   ls(NK, { t: Date.now(), tab: TAB, role: NET.role, code: NET.code, sid: NET.sid, cid: NET.cid, seats: host ? NET.seats : null, G: host && G ? pk : null, loc: locOf(G), L: S.L || null });
 }
+/* ---------- cartes qui glissent, petites et grandes fêtes, écrans qui arrivent en douceur ---------- */
+const blkFete = o => { try { parent.BLKFETE(o); } catch (e) {} };
+/* les cartes arrivent d'un paquet posé en haut du tapis */
+function donner(sel, delai) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const els = [...document.querySelectorAll(sel)]; if (!els.length) return;
+  const f = (els[0].closest('.py-felt') || $app).getBoundingClientRect(), sx = f.left + f.width / 2, sy = f.top - 20;
+  els.forEach((el, n) => { const r = el.getBoundingClientRect(); el.style.animation = 'none';
+    el.animate([{ translate: `${sx - r.left - r.width / 2}px ${sy - r.top - r.height / 2}px`, rotate: '-24deg', scale: .7, opacity: 0 }, { opacity: 1, offset: .2 }, { translate: '0px 0px', rotate: '0deg', scale: 1, opacity: 1 }], { duration: 520, delay: delai(el, n), easing: 'cubic-bezier(.2,.8,.3,1)', fill: 'backwards' }); });
+}
+let vuPhase = '';
+function feter(a) {
+  const G = S.G, avant = vuPhase; vuPhase = S.phase;
+  if (avant && avant !== S.phase && !['deal', 'memo', 'secret', 'hand', 'pyr', 'netwait'].includes(S.phase)) try { parent.BLKENTRER($app, 0, 18); } catch (e) {}
+  if (!G) return;
+  if (S.phase === 'memo' && avant !== 'memo') { donner('.py-mem .py-slot', (el, n) => n * 170); [0, 1, 2, 3].forEach(n => SND.carte('glisse', n * .17, .4)); }
+  if (a === 'deal') {
+    donner('.py-cards .py-slot.py-big', () => 0);
+    const r = G.res || (G.ans && G.ans[G.me]);
+    if (r && r.ok) setTimeout(() => { const e = document.querySelector('.py-cards .py-slot.py-big'); if (!e) return; const b = e.getBoundingClientRect(); blkFete({ niveau: 1, x: (b.left + b.width / 2) / innerWidth, y: (b.top + b.height / 2) / innerHeight }); }, 560);
+  }
+  /* bluff jamais fondé, mission réussie, Voyant trouvé, fin de partie */
+  const cle = S.phase !== 'deal' && document.querySelector('.focus.py-win') ? ['w', G.seed, S.phase, G.pi, G.claims.length, G.rev ? G.rev.k : ''].join('.') : S.phase === 'end' ? 'fin.' + G.seed : '';
+  if (cle && cle !== S.feteCle) { S.feteCle = cle; setTimeout(() => blkFete({ niveau: 2, y: S.phase === 'end' ? .3 : .42 }), 180); }
+}
+
 function render() {
   const GP = ['lobby', 'deal', 'memo', 'secret', 'hand', 'pyr', 'reveal', 'end'], a = S.anim;
   if (!S.G && GP.includes(S.phase) && !(NET.on && S.phase === 'lobby')) S.phase = 'setup';
@@ -1579,10 +1605,11 @@ function render() {
   S.anim = null; S.endNew = [];
   if (S.phase !== lastPhase) { if (lastPhase) scrollTo(0, 0); lastPhase = S.phase; }
   /* la pyramide se pose carte par carte, avec un bruit pour chacune */
+  if (a === 'build') donner('.py-deal .py-slot', el => (+el.style.getPropertyValue('--i') || 0) * 140);
   if (a === 'build') document.querySelectorAll('.py-deal .py-slot').forEach(el => requestAnimationFrame(() => { const go = () => setTimeout(() => { if (el.isConnected) SND.carte('glisse', 0, .4); }, (+el.style.getPropertyValue('--i') || 0) * 140), an = el.getAnimations ? el.getAnimations()[0] : null; an ? an.ready.then(go, () => {}) : go(); }));
   if (a) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('[data-to]').forEach(e => e.classList.toggle('up', e.dataset.to === 'up'))));
   if (S.editName) { const inp = document.getElementById('prof-name'); if (inp && document.activeElement !== inp) { inp.focus(); inp.select(); } }
-  applyBg(); syncLoops(); timer(); pubSync();
+  applyBg(); syncLoops(); timer(); pubSync(); feter(a);
 }
 
 /* ---------- actions ---------- */

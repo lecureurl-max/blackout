@@ -1034,6 +1034,31 @@ html,body{overscroll-behavior:none}
 .car-pill.on img{opacity:1}
 .car-pill.p-pyr{--pc:#f2b84b}.car-pill.p-vag{--pc:#4fd8ff}.car-pill.p-pok{--pc:#5fd39a}
 @media (prefers-reduced-motion:reduce){.car-card{transition:none}}
+/* célébration */
+.fete{position:fixed;inset:0;z-index:130;pointer-events:none;overflow:hidden}
+.fete.tourne{inset:auto;top:0;left:0;width:100vh;width:100dvh;height:100vw;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}
+.fete canvas{position:absolute;inset:0;width:100%;height:100%}
+.fete-mot{position:absolute;left:0;right:0;top:27%;display:grid;justify-items:center;gap:10px;padding:0 12px;text-align:center;animation:feteMot var(--dur) cubic-bezier(.2,.8,.3,1) both}
+.fete-mot i{position:absolute;left:50%;top:50%;width:440px;height:440px;margin:-220px;border-radius:50%;background:repeating-conic-gradient(rgba(255,214,120,.26) 0 10deg,transparent 10deg 24deg);-webkit-mask:radial-gradient(closest-side,#000 25%,transparent);mask:radial-gradient(closest-side,#000 25%,transparent);animation:feteRayons 9s linear infinite}
+.fete-mot b,.fete-mot small{position:relative}
+.fete-mot b{font-family:var(--display);font-weight:400;font-size:clamp(28px,9vw,50px);line-height:1.1;color:#ffd86b;text-shadow:0 4px 0 #a8641a,0 10px 30px rgba(0,0,0,.75),0 0 24px rgba(0,0,0,.5)}
+.fete-mot b.excl::after{content:"\00a0!"}
+.fete-mot small{max-width:100%;font-size:17px;font-weight:800;color:#fff;background:rgba(14,6,24,.8);border:1.5px solid rgba(255,216,107,.55);padding:6px 16px;border-radius:99px}
+@keyframes feteRayons{to{rotate:360deg}}
+@keyframes feteMot{0%{opacity:0;scale:.3}16%{opacity:1;scale:1.13}25%{scale:1}80%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -28px}}
+/* onglet Jouer : la carte choisie vit (reflet, logo qui flotte, éventail, bouton) */
+.car-card{transition:none}
+.car-card::after{content:"";position:absolute;top:0;bottom:0;left:0;width:48%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.22),transparent);translate:-110% 0;pointer-events:none}
+.car-card.on::after{animation:carReflet 4s ease-in-out infinite;animation-delay:var(--sync,0s)}
+.car-card.on .car-logo{animation:carFlotte 3.2s ease-in-out infinite;animation-delay:var(--sync,0s)}
+.car-card.on .hm-fan .hm-c{animation:carEventail 3.2s ease-in-out infinite;animation-delay:var(--sync,0s)}
+.car-card.on .hm-fan .hm-c:nth-child(1){--r:-7deg;--t:-2px}.car-card.on .hm-fan .hm-c:nth-child(2){--r:0deg;--t:-7px}.car-card.on .hm-fan .hm-c:nth-child(3){--r:7deg;--t:-2px}
+.car-card.on .car-play{animation:carAppel 2s ease-in-out infinite;animation-delay:var(--sync,0s)}
+@keyframes carReflet{0%,45%{translate:-110% 0}80%,100%{translate:330% 0}}
+@keyframes carFlotte{50%{translate:0 -7px;rotate:-4deg}}
+@keyframes carEventail{50%{rotate:var(--r,0deg);translate:0 var(--t,0px)}}
+@keyframes carAppel{50%{scale:1.035}}
+@media (prefers-reduced-motion:reduce){.car-card::after,.car-card.on::after,.car-card.on .car-logo,.car-card.on .hm-fan .hm-c,.car-card.on .car-play{animation:none}}
 /* écrans courts (petit téléphone, Safari avec ses barres) : tout doit tenir au-dessus de la barre du bas */
 @media (max-height:760px){
   .car-top{margin-bottom:-8px}
@@ -3349,6 +3374,7 @@ function render(){
   /* fenêtre du bas déjà ouverte (Paramètres…) : on garde sa position de défilement */
   const oldSh=document.querySelector('.hm-sheet .hm-sheet-body'),shKey=oldSh&&oldSh.closest('.hm-sheet').getAttribute('aria-label'),shTop=oldSh?oldSh.scrollTop:0;
   if(S.phase!=='collection'&&S.newShown&&S.newShown.size)S.newShown.clear();
+  if(S.phase==='hub')$app.style.setProperty('--sync',-(performance.now()/1000%64)+'s');
   $app.innerHTML=S.phase==='gframe'?'':S.phase==='hub'?renderHub():S.phase==='setup'?renderSetup():S.phase==='shop'?renderShop():S.phase==='players'?renderPlayers():S.phase==='lobby'?renderLobby():S.phase==='profile'?renderProfile():S.phase==='social'?renderSocial():S.phase==='ach'?renderAch():S.phase==='rank'?renderRank():S.phase==='collection'?renderCollection():S.phase==='rules'?renderRulesPage():S.phase==='netwait'?renderNetWait():S.phase==='end'?renderEnd():S.phase==='bet'?renderBet():renderTable();
   /* les passages de niveau s'affichent une fois la partie finie (bilan, menu, salon) */
   if(S.levelUp&&['end','setup','hub','lobby','profile'].includes(S.phase))$app.insertAdjacentHTML('beforeend',levelUpHTML());
@@ -3360,6 +3386,7 @@ function render(){
   if(oldSh&&shTop){const n=document.querySelector('.hm-sheet .hm-sheet-body');if(n&&n.closest('.hm-sheet').getAttribute('aria-label')===shKey)n.scrollTop=shTop}
   S.rvShown=!!document.querySelector('.rv');
   if(S.phase==='hub')hubInit();
+  transition();
   applyBg();
   try{pubSync()}catch(e){}
   netDecorate();
@@ -3951,6 +3978,7 @@ function gfShow(g,tab){
   GF.snap[g]=null;GF.soft[g]=null;
   for(const k in GF.frames)GF.frames[k].classList.toggle('on',k===g);
   S.game=g;S.sheet=null;S.phase='gframe';document.body.classList.add('gf-on');
+  if(!wasOn&&!matchMedia('(prefers-reduced-motion: reduce)').matches)f.animate([{opacity:0,scale:.9},{opacity:1,scale:1}],{duration:380,easing:'cubic-bezier(.2,.75,.3,1)'});
   if(tab)gfTab(f,tab);
   render();
 }
@@ -4037,7 +4065,12 @@ function hubScroll(k,smooth){const car=document.getElementById('car'),c=car&&car
   car.scrollTo({left:c.offsetLeft-(car.clientWidth-c.offsetWidth)/2,behavior:smooth?'smooth':'auto'});hubMark(k)}
 /* après chaque affichage : on revient sur le jeu choisi, et le glissement du doigt change la sélection */
 function hubInit(){const car=document.getElementById('car');if(!car)return;hubScroll(S.hubSel,false);
-  let t;car.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(!car.isConnected||!car.clientWidth)return;const mid=car.scrollLeft+car.clientWidth/2;
+  const calme=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let raf=0;const relief=()=>{raf=0;if(!car.isConnected||!car.clientWidth)return;const mid=car.scrollLeft+car.clientWidth/2;
+    car.querySelectorAll('.car-card').forEach(c=>{const o=Math.max(-1,Math.min(1,(c.offsetLeft+c.offsetWidth/2-mid)/(c.offsetWidth+12))),a=Math.abs(o);
+      c.style.transform=calme?'':`perspective(900px) rotateY(${(-o*24).toFixed(2)}deg) scale(${(1-a*.09).toFixed(3)})`;c.style.opacity=(1-a*.4).toFixed(3)})};
+  relief();
+  let t;car.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(relief);clearTimeout(t);t=setTimeout(()=>{if(!car.isConnected||!car.clientWidth)return;const mid=car.scrollLeft+car.clientWidth/2;
     let best=null,d=1e9;car.querySelectorAll('.car-card').forEach(c=>{const x=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(x<d){d=x;best=c}});if(best)hubMark(best.dataset.g)},90)},{passive:true})}
 function goHub(){inviteClose();gfHide();S.rulesFromModes=false;S.game='bo';S.phase='hub';S.sheet=null;S.opening=null;render();scrollTo(0,0)}
 /* boutons des cartes du carrousel */
@@ -5564,15 +5597,86 @@ const SND=(()=>{
   return {fx,pref,set,test,state,pistes};
 })();
 /* déclencheurs de bruitages selon ce qui change à l'écran */
+/* ---------- célébration : confettis et pièces quand on gagne ; elle ne bloque aucun bouton ----------
+   niveau 1 : petite gerbe au point (x,y) · 2 : victoire · 3 : gros coup (Blackjack, wagon traversé) */
+function fete(o){try{
+  const {niveau=2,titre='',excl=false,sous=[],noms='',x=.5,y=.45,tourne=false}=o||{};
+  document.querySelectorAll('.fete').forEach(e=>e.remove());
+  const calme=matchMedia('(prefers-reduced-motion: reduce)').matches,dur=[0,1100,2400,3100][niveau];
+  const d=document.createElement('div');d.className='fete'+(tourne?' tourne':'');d.setAttribute('aria-hidden','true');d.style.setProperty('--dur',dur+'ms');
+  if(titre){const m=document.createElement('div');m.className='fete-mot';m.innerHTML='<i></i><b></b><small></small>';
+    const b=m.querySelector('b'),sm=m.querySelector('small');b.textContent=titre;if(excl)b.className='excl';
+    for(const t of sous){const e=document.createElement('span');e.textContent=t;sm.append(e,' ')}
+    if(noms){const e=document.createElement('span');e.className='notr';e.textContent=noms;sm.append(e)}
+    if(!sm.childNodes.length)sm.remove();d.appendChild(m)}
+  document.body.appendChild(d);setTimeout(()=>d.remove(),dur+120);
+  if(calme)return;
+  const cv=document.createElement('canvas');d.prepend(cv);
+  const W=tourne?innerHeight:innerWidth,H=tourne?innerWidth:innerHeight,dpr=Math.min(2,devicePixelRatio||1);
+  cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);
+  const COL=['#ff4f9a','#4fd8ff','#f2b84b','#8f6bff','#5fd39a','#ffffff'],al=(a,b)=>a+Math.random()*(b-a),P=[];
+  const lance=(n,t,px,py,angle,ouv,v0,v1)=>{for(let i=0;i<n;i++){const a=angle+al(-ouv,ouv),v=al(v0,v1);
+    P.push({t,px,py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,k:t==='conf'?2:t==='piece'?.8:2.6,g:t==='etoile'?320:900,c:COL[i%6],w:al(6,11),h:al(10,16),a:al(0,6.3),va:al(-8,8),f:al(5,11),r:al(7,12),d:al(0,t==='conf'?.2:.1),vie:t==='etoile'?al(.6,1):9})}};
+  if(niveau===1)lance(28,'etoile',x*W,y*H,-Math.PI/2,Math.PI,130,430);
+  else{const k=Math.max(.6,H/850),n=niveau===3?70:44;
+    lance(n,'conf',-10,H*.92,-1.2,.3,900*k,2100*k);lance(n,'conf',W+10,H*.92,-1.94,.3,900*k,2100*k);
+    lance(niveau===3?28:12,'piece',x*W,y*H,-Math.PI/2,1.2,220,640);
+    if(niveau===3)lance(36,'etoile',x*W,y*H,-Math.PI/2,Math.PI,160,540)}
+  const t0=performance.now(),fin=dur/1000;
+  const pas=now=>{if(!cv.isConnected)return;const T=(now-t0)/1000;g.clearRect(0,0,W,H);
+    for(const q of P){const t=T-q.d;if(t<0||t>q.vie)continue;
+      const e=(1-Math.exp(-q.k*t))/q.k,px=q.px+q.vx*e+(q.t==='conf'?Math.sin(q.a+t*q.f)*7:0),py=q.py+q.vy*e+q.g/q.k*(t-e);
+      if(py>H+30)continue;
+      g.globalAlpha=Math.max(0,Math.min(1,(fin-T)/.45,(q.vie-t)/.3));
+      g.save();g.translate(px,py);
+      if(q.t==='conf'){g.rotate(q.a+q.va*t);g.scale(1,Math.cos(t*q.f));g.fillStyle=q.c;g.fillRect(-q.w/2,-q.h/2,q.w,q.h)}
+      else if(q.t==='piece'){g.scale(Math.max(.15,Math.abs(Math.cos(q.a+t*q.f))),1);g.fillStyle='#ffd86b';g.strokeStyle='#b8721d';g.lineWidth=2;
+        g.beginPath();g.arc(0,0,q.r,0,6.283);g.fill();g.stroke();g.beginPath();g.arc(0,0,q.r*.55,0,6.283);g.stroke()}
+      else{const r=q.r*.75;g.rotate(q.a+q.va*t*.3);g.fillStyle=q.c;g.beginPath();g.moveTo(0,-r);g.quadraticCurveTo(0,0,r,0);g.quadraticCurveTo(0,0,0,r);g.quadraticCurveTo(0,0,-r,0);g.quadraticCurveTo(0,0,0,-r);g.fill()}
+      g.restore()}
+    if(T<fin)requestAnimationFrame(pas)};
+  requestAnimationFrame(pas);
+}catch(e){}}
+window.BLKFETE=fete;
+/* fin de manche : on fête les gagnants (tous ceux autour du téléphone, ou moi seul en ligne) */
+function feteResultat(){
+  if(S.phase!=='result')return;
+  const qui=NET.on?(NET.mySeat>=0?[NET.mySeat]:[]):S.players.map((_,i)=>i);
+  const a=(i,r)=>S.players[i]&&S.players[i].hands.some(h=>h.result===r),gagne=qui.filter(i=>a(i,'win')||a(i,'bj'));
+  if(!gagne.length)return;
+  const bj=gagne.some(i=>a(i,'bj')),seul=qui.length===1,gain=seul&&!party()?S.players[gagne[0]].delta:0;
+  fete({niveau:bj?3:2,titre:bj?'Blackjack !':'Gagné',excl:!bj,sous:gain>0?['+'+fmt(gain),coinMode()?'pièces':'jetons']:[],noms:seul?'':gagne.map(i=>S.players[i].name).join(' · '),y:.36});
+}
+/* transition douce quand on change d'écran (pas à chaque réaffichage, ni pendant les étapes d'une manche) */
+function entrer(root,dx=0,dy=16,deja=0){try{
+  if(!root||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const w=root.ownerDocument.defaultView;
+  while(root.children.length===1&&root.firstElementChild.children.length>1)root=root.firstElementChild;
+  [...root.children].filter(e=>!e.matches('.hm-tabbar,.hm-spacer,.univ,.rv,.open,.handoff,.lvlup,.hm-sheet,.hm-sheet-bg,.dock,style,script')&&w.getComputedStyle(e).position!=='fixed')
+    .forEach((e,i)=>e.animate([{opacity:0,translate:dx+'px '+dy+'px'},{opacity:1,translate:'0px 0px'}],{duration:340,delay:Math.min(i,6)*35-deja,easing:'cubic-bezier(.2,.75,.3,1)',fill:'backwards'}))}catch(e){}}
+window.BLKENTRER=entrer;
+const ONGLETS=['shop','collection','hub','social','profile'],EN_JEU=['dealt','play','steal','dealer','result'];
+let ecranAvant='',trans=null;
+function transition(){
+  const a=ecranAvant,b=S.phase;ecranAvant=b;
+  /* même écran réaffiché pendant la transition (liste qui arrive…) : elle reprend où elle en était */
+  if(a===b){if(trans){const deja=performance.now()-trans.t;if(deja<500)entrer($app,trans.dx,trans.dy,deja);else trans=null}return}
+  trans=null;
+  if(!a||b==='gframe'||EN_JEU.includes(b))return;
+  const i=ONGLETS.indexOf(a),j=ONGLETS.indexOf(b);
+  const [dx,dy]=i>=0&&j>=0?[j>i?40:-40,0]:b==='hub'?[-40,0]:a==='hub'?[40,0]:[0,18];
+  trans={t:performance.now(),dx,dy};entrer($app,dx,dy);
+}
+
 function soundAfterRender(){
   const meIdx=NET.on?NET.mySeat:profileIndex();
   if(S.phase!==S.sndPhase){
     if(S.phase==='result'&&S.players[meIdx]){const me=S.players[meIdx];const rs=me.hands.map(h=>h.result);
       setTimeout(()=>{rs.includes('bj')?SND.fx.bj():rs.includes('win')?SND.fx.win():rs.includes('bust')?SND.fx.bust():rs.includes('lose')?SND.fx.lose():SND.fx.push()},250)}
+    if(S.phase==='result')setTimeout(feteResultat,250);
     S.sndPhase=S.phase;
   }
   const hp=S.handPause?`${S.round}:${S.handPause.p}:${S.handPause.h}`:'';
-  if(hp&&hp!==S.sndPause){({bust:SND.fx.bust,bj:SND.fx.bj,'21':SND.fx.win,stop:SND.fx.chip})[S.handPause.kind]()}S.sndPause=hp;
+  if(hp&&hp!==S.sndPause){({bust:SND.fx.bust,bj:SND.fx.bj,'21':SND.fx.win,stop:SND.fx.chip})[S.handPause.kind]();if(S.handPause.kind==='21')fete({niveau:1,y:.5})}S.sndPause=hp;
   const df=S.dealerFlash?S.round+S.dealerFlash:'';if(df&&df!==S.sndFlash)SND.fx.bj();S.sndFlash=df;
   pkoViser();
   const lu=!!document.querySelector('.lvlup');if(lu&&!S.sndLvl)SND.fx.levelup();S.sndLvl=lu;

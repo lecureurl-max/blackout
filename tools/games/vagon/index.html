@@ -1903,6 +1903,7 @@ function son(nom,delai=0,vol=.5){if(!EMBED||!SHELL.sfx()||!window.CARTES)return;
 function deal(){
   S.piles=draw(S.len).map(c=>[c]);S.seen=S.piles.map((_,i)=>i===0);S.pos=0;S.result=null;S.bet=null;S.give=null;S.screen='play';P().tf=0;P().joker=bonusOn();S.txp=0;
   busy=true;dealing=true;justDealt=true;render();justDealt=false;
+  donnerWagon();
   /* un bruit par carte, au moment où elle arrive */
   document.querySelectorAll('.deal .slot').forEach(el=>requestAnimationFrame(()=>{const go=()=>setTimeout(()=>{if(el.isConnected)son('glisse',0,.5)},(+el.style.getPropertyValue('--i')||0)*200),an=el.getAnimations?el.getAnimations()[0]:null;an?an.ready.then(go,()=>{}):go()}));
   setTimeout(()=>{const f=document.querySelector('.slot[data-i="0"] .flip');f&&(f.classList.add('up'),son('retourne',0,.5));
@@ -1955,7 +1956,7 @@ function guess(dir){
         st.wagons++;ps.wagons++;st.longest=Math.max(st.longest,S.len);if(!p.tf){st.perfect++;ps.perfect++}
         if(me){my.wagons++;my.longest=Math.max(my.longest,S.len);gainXP(XP_WAGON);if(!p.tf){my.perfect++;gainXP(XP_PERFECT);if(S.len===10)my.perfect10++;my['pw'+S.len]=(my['pw'+S.len]|0)+1;lbSoon()}achCheck()}
         busy=false;render();confetti();buzz([40,60,40]);say(`${p.name} a traversé le wagon !`);return}
-      S.pos=i+1;toast(d===0?'Égalité, ça passe !':'Bien vu !');if(colTxt&&!S.give)hsay(colTxt.slice(3));
+      S.pos=i+1;feteCarte(i);toast(d===0?'Égalité, ça passe !':'Bien vu !');if(colTxt&&!S.give)hsay(colTxt.slice(3));
       if(!S.seen[S.pos]){
         S.seen[S.pos]=true;flipAt=S.pos;render();son('retourne',.25);
         setTimeout(()=>{const f=document.querySelector(`.slot[data-i="${S.pos}"] .flip`);f&&f.classList.add('up');
@@ -1998,6 +1999,7 @@ function render(){
   document.body.dataset.cb=S.profile.cb||'std';
   applyLook();
   if(S.mode==='online'&&S.screen==='play')netProg();
+  {const cle=S.screen+'|'+(S.screen==='home'?S.tab:''),avant=vuEcran;vuEcran=cle;if(avant&&avant!==cle&&!['play','count','race'].includes(S.screen))try{parent.BLKENTRER(document.getElementById('app'),0,18)}catch(e){}}
   pubSync();
 }
 
@@ -2789,7 +2791,19 @@ function toast(t){const d=document.createElement('div');d.className='toast';d.te
 function hsay(m){let t=$('#hm-toast');if(!t){t=document.createElement('div');t.id='hm-toast';t.className='hm-toast';document.body.appendChild(t)}
   t.textContent=m;t.hidden=false;clearTimeout(hsay.tt);hsay.tt=setTimeout(()=>t.hidden=true,1800)}
 function say(t){$('#live').textContent=t}
+/* les fêtes sont dessinées par BLACKOUT, par-dessus le jeu (sans lui : les confettis d'avant) */
+const blkFete=o=>{try{if(parent!==window&&parent.BLKFETE){parent.BLKFETE(o);return true}}catch(e){}return false};
+function feteCarte(i){setTimeout(()=>{const e=document.querySelector(`.slot[data-i="${i}"]`);if(!e)return;const r=e.getBoundingClientRect();blkFete({niveau:1,x:(r.left+r.width/2)/innerWidth,y:(r.top+r.height/2)/innerHeight})},60)}
+/* le wagon se remplit avec des cartes qui glissent depuis la pioche */
+function donnerWagon(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const de=document.querySelector('.deck .card:last-of-type')||document.querySelector('.deck');if(!de)return;const a=de.getBoundingClientRect(),ax=a.left+a.width/2,ay=a.top+a.height/2;
+  document.querySelectorAll('.deal .slot').forEach(el=>{const b=el.getBoundingClientRect();el.style.animation='none';
+    el.animate([{translate:`${ax-b.left-b.width/2}px ${ay-b.top-b.height/2}px`,rotate:'-22deg',scale:.75,opacity:0},{opacity:1,offset:.2},{translate:'0px 0px',rotate:'0deg',scale:1,opacity:1}],{duration:520,delay:(+el.style.getPropertyValue('--i')||0)*200,easing:'cubic-bezier(.2,.8,.3,1)',fill:'backwards'})});
+}
+let vuEcran='';
 function confetti(){
+  if(blkFete({niveau:3,y:.34}))return;
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   const c=document.createElement('div');c.className='confetti';const col=['#f2b84b','#ff4f9a','#4fd8ff','#8f6bff','#5fd39a'];
   for(let i=0;i<70;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'vw';e.style.background=col[i%5];e.style.animationDuration=1.6+Math.random()*1.6+'s';e.style.animationDelay=Math.random()*.4+'s';c.appendChild(e)}
