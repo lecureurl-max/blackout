@@ -1008,10 +1008,17 @@ function renderEnd() {
   const P = G.players.map((p, i) => ({ i, ...p }));
   const best = (f, label, unit) => { const top = Math.max(...P.map(f)); if (top <= 0) return ''; const w = P.filter(p => f(p) === top); return `<div class="award"><span class="label" style="margin:0">${label}</span><b>${w.map(p => N(p.i)).join(', ')}</b><span class="num">${top} ${top > 1 ? unit[1] : unit[0]}</span></div>`; };
   const rank = [...P].sort((a, b) => (a.drank + (a.cs | 0) * 10) - (b.drank + (b.cs | 0) * 10) || b.gave - a.gave);
+  let pod = '';
+  try {
+    const titre = (f, label) => { const top = Math.max(...P.map(f)); return top > 0 ? { label, qui: P.filter(p => f(p) === top).map(p => p.name).join(', ') } : null; };
+    pod = parent.BLKPODIUM({ cle: 'pyr:' + G.seed, jeu: 'PYRAMIDE', titres: [titre(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé'), titre(p => p.gave, 'Le plus généreux')].filter(Boolean),
+      rangs: rank.map(p => ({ nom: p.name, val: p.drank, ex: p.drank + (p.cs | 0) * 10, mot: sober() ? (p.drank > 1 ? 'points' : 'point') : (p.drank > 1 ? 'pénalités' : 'pénalité'), coul: AV_COLS[(p.i === G.me ? S.profile.color : p.col == null ? p.i : p.col) % 6], photo: p.i === G.me && photoOK() ? photoStyle() : '' })) });
+  } catch (e) {}
   return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${G.gm && G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]}</span><span></span></div>
   <section class="end-hero"><h2>Bilan de la soirée</h2><p class="status">Pyramide de ${G.opt.size} cartes, ${G.n} joueurs${G.sober ? ', sans alcool' : ''}${xpTag}.${G.mode === 'host' ? ` Les ${U().many} des 4 manches de tes potes sont comptées sur leur téléphone.` : ''}</p></section>
+  ${pod}
+  <section class="awards${pod ? ' blk-titres' : ''}" style="--deja:${pod ? parent.BLKDEJA('pyr:' + G.seed) : 0}ms">${best(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé', [U().one + (sober() ? '' : ' bue'), U().many + (sober() ? '' : ' bues')])}${best(p => p.gave, 'Le plus généreux', [U().one + ' distribuée', U().many + ' distribuées'])}${sober() ? '' : best(p => p.cs | 0, 'Cul sec du sommet', ['cul sec', 'culs secs'])}</section>
   ${endHands()}
-  <section class="awards">${best(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé', [U().one + (sober() ? '' : ' bue'), U().many + (sober() ? '' : ' bues')])}${best(p => p.gave, 'Le plus généreux', [U().one + ' distribuée', U().many + ' distribuées'])}${sober() ? '' : best(p => p.cs | 0, 'Cul sec du sommet', ['cul sec', 'culs secs'])}</section>
   <section class="focus"><p class="label" style="margin:0">Classement (le moins de ${U().many} en tête)</p>
   <div class="scroll-x"><table class="end-table"><thead><tr><th>#</th><th>Joueur</th><th>${sober() ? 'Points' : 'Bues'}</th><th>Distrib.</th>${sober() ? '' : '<th>Cul sec</th>'}</tr></thead>
   <tbody>${rank.map((p, k) => `<tr><td>${k + 1}</td><td>${N(p.i)}</td><td>${p.drank}</td><td>${p.gave}</td>${sober() ? '' : `<td>${p.cs | 0}</td>`}</tr>`).join('')}</tbody></table></div></section>
@@ -1588,7 +1595,26 @@ function feter(a) {
   }
   /* bluff jamais fondé, mission réussie, Voyant trouvé, fin de partie */
   const cle = S.phase !== 'deal' && document.querySelector('.focus.py-win') ? ['w', G.seed, S.phase, G.pi, G.claims.length, G.rev ? G.rev.k : ''].join('.') : S.phase === 'end' ? 'fin.' + G.seed : '';
-  if (cle && cle !== S.feteCle) { S.feteCle = cle; setTimeout(() => blkFete({ niveau: 2, y: S.phase === 'end' ? .3 : .42 }), 180); }
+  if (cle && cle !== S.feteCle) { S.feteCle = cle; if (!(S.phase === 'end' && document.querySelector('.blk-pod'))) setTimeout(() => blkFete({ niveau: 2, y: S.phase === 'end' ? .3 : .42 }), 180); }
+}
+
+/* pénalités en grand : ce qui vient de s'ajouter à chacun */
+let penaVu = null, penaPartie = '';
+function penaSuivi() {
+  try {
+    const G = S.G; if (!G || !G.players || !parent.BLKPENA) { penaVu = null; return; }
+    const v = G.players.map(p => [p.drank | 0, p.cs | 0]), partie = G.seed + '|' + G.players.map(p => p.name).join('|');
+    const avant = penaVu && penaPartie === partie ? penaVu : null; penaVu = v; penaPartie = partie;
+    if (!avant) return;
+    const L = [];
+    G.players.forEach((p, i) => {
+      const n = v[i][0] - avant[i][0], cs = v[i][1] - avant[i][1], moi = i === G.me;
+      const j = { nom: p.name, coul: AV_COLS[(moi ? S.profile.color : p.col == null ? i : p.col) % 6], photo: moi && photoOK() ? photoStyle() : '' };
+      if (cs > 0) L.push({ ...j, gros: 'Cul sec !', mot: '' });
+      if (n > 0) L.push({ ...j, n, mot: sober() ? (n > 1 ? 'points' : 'point') : (n > 1 ? 'pénalités' : 'pénalité') });
+    });
+    if (L.length) parent.BLKPENA(L, { delai: 450 });
+  } catch (e) {}
 }
 
 function render() {
@@ -1609,7 +1635,7 @@ function render() {
   if (a === 'build') document.querySelectorAll('.py-deal .py-slot').forEach(el => requestAnimationFrame(() => { const go = () => setTimeout(() => { if (el.isConnected) SND.carte('glisse', 0, .4); }, (+el.style.getPropertyValue('--i') || 0) * 140), an = el.getAnimations ? el.getAnimations()[0] : null; an ? an.ready.then(go, () => {}) : go(); }));
   if (a) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('[data-to]').forEach(e => e.classList.toggle('up', e.dataset.to === 'up'))));
   if (S.editName) { const inp = document.getElementById('prof-name'); if (inp && document.activeElement !== inp) { inp.focus(); inp.select(); } }
-  applyBg(); syncLoops(); timer(); pubSync(); feter(a);
+  applyBg(); syncLoops(); timer(); pubSync(); penaSuivi(); feter(a);
 }
 
 /* ---------- actions ---------- */

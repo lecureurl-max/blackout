@@ -1986,6 +1986,22 @@ function nextPlayer(){
 function ranked(){const l=S.players.map(p=>({...p}));l.sort((a,b)=>sober()?a.sips-b.sips||a.fails-b.fails:b.sips-a.sips||b.fails-a.fails);return l}
 
 /* --- affichage --- */
+/* pénalités en grand : ce qui vient de s'ajouter à chacun */
+let penaVu=null,penaPartie='',finNo=0,finVu='';
+const vCoul=i=>i===0?((myAv()[3].match(/#[0-9a-fA-F]{6}/g)||[])[1]||AV_COLS[0]):avColor(i);
+function penaSuivi(){try{
+  if(!S.players||!S.players.length||!parent.BLKPENA){penaVu=null;return}
+  const v=S.players.map(p=>p.sips|0),partie=S.players.map(p=>p.name).join('|');
+  const avant=penaVu&&penaPartie===partie?penaVu:null;penaVu=v;penaPartie=partie;
+  if(!avant)return;
+  const L=[];S.players.forEach((p,i)=>{const n=v[i]-avant[i];if(n>0)L.push({nom:p.name,n,coul:vCoul(i),photo:i===0&&photo?`background:url(${photo}) center/cover`:'',mot:sober()?(n>1?'points':'point'):(n>1?'pénalités':'pénalité')})});
+  if(L.length)parent.BLKPENA(L,{delai:550});
+}catch(e){}}
+/* podium : ceux qui ont pris le moins de pénalités sont devant */
+function podVagon(cle,liste){try{
+  const rang=[...liste].sort((a,b)=>a.v-b.v||a.fails-b.fails);
+  return parent.BLKPODIUM({cle,jeu:'LE VAGON',rangs:rang.map(p=>({nom:p.name,val:p.v,ex:p.v,mot:sober()?(p.v>1?'points':'point'):(p.v>1?'pénalités':'pénalité'),coul:p.coul,photo:p.photo||''})),titres:[]})||''
+}catch(e){return ''}}
 function render(){
   if(!(S.screen==='home'&&S.tab==='collection'))newShown.clear();
   save();
@@ -1997,7 +2013,7 @@ function render(){
   $('#over').innerHTML=sheetHTML()+(!warnOk?warnHTML():(!S.univ||univOpen)?univHTML():'');
   $('#over').className=sheetAnim?'anim':'';sheetAnim=false;
   document.body.dataset.cb=S.profile.cb||'std';
-  applyLook();
+  applyLook();penaSuivi();
   if(S.mode==='online'&&S.screen==='play')netProg();
   {const cle=S.screen+'|'+(S.screen==='home'?S.tab:''),avant=vuEcran;vuEcran=cle;if(avant&&avant!==cle&&!['play','count','race'].includes(S.screen))try{parent.BLKENTRER(document.getElementById('app'),0,18)}catch(e){}}
   pubSync();
@@ -2772,8 +2788,10 @@ function endHTML(){
     :sober()?`<p class="label" style="margin:0">Manche ${S.round} · gagnant</p><h2>👑 <span>${esc(top.name)}</span></h2>`
     :top.sips===0?`<p class="label" style="margin:0">Manche ${S.round}</p><h2>Personne n’a bu</h2>`:`<p class="label" style="margin:0">Manche ${S.round} · a le plus bu</p><h2>🍻 <span>${esc(top.name)}</span></h2>`;
   const rows=list.map((p,k)=>`<div class="prk${k===0&&!solo?' top':''}"><span class="n">${k+1}</span><b>${esc(p.name)}<small>${plural(p.fails,'essai')} raté${p.fails>1?'s':''}</small></b><span class="v">${p.sips} <small>${unitW(p.sips)}</small></span></div>`).join('');
+  if(finVu!==S.screen+S.round){finVu=S.screen+S.round;finNo=Date.now()}
+  const pod=solo?'':podVagon('vag:'+finNo,S.players.map((p,i)=>({name:p.name,v:p.sips,fails:p.fails,coul:vCoul(i),photo:i===0&&photo?`background:url(${photo}) center/cover`:''})));
   return `${topbar()}
-  <div class="stage"><div class="end-h">${head}</div><section class="podium">${rows}</section></div>
+  <div class="stage"><div class="end-h">${head}</div>${pod}<section class="podium">${rows}</section></div>
   <div class="dock btns"><button class="primary" data-action="again">Manche suivante</button><button class="secondary" data-action="reset">Nouvelle partie</button><button class="secondary" data-action="home">Retour à l’accueil</button></div>`;
 }
 
@@ -2949,6 +2967,8 @@ function endRace(){
     PS().rounds++;S.txp=0;gainXP(XP_ROUND);
     if(me&&me.place===1){PS().raceWins++;gainXP(XP_RACE);confetti();buzz([40,60,40])}
     if(me&&(me.pen||(me.cs&&sober()))){const n=me.pen||CS_PTS;st.sips+=n;PS().sips+=n}
+    if(me&&(me.pen||me.cs)){const n=me.pen||(sober()?CS_PTS:0),j={nom:me.name,coul:AV_COLS[clampN(me.col,0,AV_COLS.length-1)],mot:n?(sober()?(n>1?'points':'point'):(n>1?'pénalités':'pénalité')):''};
+      try{parent.BLKPENA([n?{...j,n}:{...j,gros:'Cul sec !'}],{delai:700})}catch(e){}}
     achCheck();
   }
   render();window.scrollTo({top:0});
@@ -3082,7 +3102,7 @@ function raceHTML(){
     :`<button class="secondary" data-action="quit">Quitter la course</button>`;
   const watch=!end&&me&&me.done;
   return `${onlineTopbar().replace(/<div class="racebar"[\s\S]*<\/div>$/,'')}
-  <div class="stage${watch?' watching':''}"><div class="end-h">${head}</div>${watch?watchHTML(r):`<section class="podium">${rows}</section>`}</div>
+  <div class="stage${watch?' watching':''}"><div class="end-h">${head}</div>${end&&!watch?podVagon('vag:'+(r.code||'')+':'+r.round,list.map((p,i)=>({name:p.name,v:p.tot,fails:p.fails,coul:AV_COLS[clampN(p.col,0,AV_COLS.length-1)]}))):''}${watch?watchHTML(r):`<section class="podium">${rows}</section>`}</div>
   <div class="dock btns">${dock}</div>`;
 }
 

@@ -24,6 +24,10 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>BLACKOUT utilise l’appareil photo seulement quand tu choisis de prendre une photo pour ton profil.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>BLACKOUT ajoute une image à tes photos seulement quand tu choisis d’enregistrer le podium.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
