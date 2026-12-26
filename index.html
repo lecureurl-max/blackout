@@ -61,7 +61,15 @@ button:disabled{cursor:not-allowed;opacity:.35}
 .primary:active{transform:translateY(2px);box-shadow:0 2px 0 #9c6d18}
 .note{font-size:12px;color:var(--muted);margin:0}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.topbar .t{font-family:var(--display);font-size:16px}
+.topbar .t{font-family:var(--display);font-size:16px;min-width:0;overflow-wrap:anywhere}
+/* en-tête des pages : le retour et les pièces restent en haut quand on fait défiler, sans être rognés */
+.app>.topbar:has(.coins,.hm-back),.app>.hm-top,.app>.home>.hm-top,.app>.emb-back{position:sticky;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:11}
+html.tete body::after{display:none}
+#bande-fond{position:fixed;left:0;right:0;top:0;z-index:9;overflow:hidden;pointer-events:none;visibility:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 12px),transparent);mask-image:linear-gradient(#000 calc(100% - 12px),transparent)}#bande-fond>.bg{position:absolute;right:auto;bottom:auto;width:100vw;height:100vh;z-index:0}html.tete.defile #bande-fond{visibility:visible}
+/* dans un jeu, sur une page à en-tête : le jeu monte jusqu'en haut de l'écran, son fond passe sous l'heure */
+body.gf-on.gf-plein #gframes{top:0}
+html.ios-home body.gf-on.gf-plein #gframes{height:100vh}
+body.gf-on.gf-plein::after{display:none}
 .badge{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:999px;border:1px solid var(--gold);color:var(--gold)}
 .small-btn{font-size:13px;font-weight:600;color:var(--muted);padding:6px 10px;border-radius:8px;border:1px solid var(--line)}
 .small-btn.warn{color:var(--red);border-color:var(--red)}
@@ -928,7 +936,9 @@ body.gf-on::after{opacity:1;z-index:41;transition:none;height:calc(env(safe-area
 .hm-mode.lm .hm-chip{display:none}
 @media (prefers-reduced-motion:reduce){.hm-mode .hm-c,.hm-chip,.hm-mode .hm-c b,.hm-mode .hm-c i{animation:none!important}.hm-chip{display:none}}
 /* ---------- Accueil : le carrousel des jeux ---------- */
-.hm-back{display:flex;align-items:center;gap:4px;flex:none;min-height:44px;padding:0 14px 0 10px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);font-size:14px;font-weight:800;color:var(--ink)}
+.hm-back{display:flex;align-items:center;gap:5px;flex:none;min-height:50px;padding:0 19px 0 12px;border-radius:999px;background:var(--ink);border:0;font-size:17px;font-weight:800;color:#160f2b;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+.hm-back svg{width:24px;height:24px;stroke-width:3.4}
+.hm-back.seul{width:50px;justify-content:center;padding:0}
 /* écran des modes (après « Jouer ») : titre compact et modes resserrés, pour les voir tout de suite */
 .hm-gtitle{display:flex;align-items:center;justify-content:center;gap:12px;margin:-14px 0 -6px}
 .hm-gtitle img{width:46px;height:46px;border-radius:13px;object-fit:cover;flex:none}
@@ -1924,7 +1934,7 @@ body.gf-on::after{opacity:1;z-index:41;transition:none;height:calc(env(safe-area
 .univ h2{text-wrap:balance}
 
 /* ---------- Règles (refonte) ---------- */
-.rl-modes{position:sticky;top:calc(6px + env(safe-area-inset-top,0px));z-index:10;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:2px}
+.rl-modes{position:sticky;top:calc(70px + env(safe-area-inset-top,0px));z-index:10;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:2px}
 .rl-mode{display:grid;justify-items:center;gap:2px;padding:10px 4px 9px;border-radius:16px;border:1.5px solid var(--line);background:rgba(20,12,38,.94);box-shadow:0 6px 16px rgba(0,0,0,.3);color:var(--muted);font:inherit;cursor:pointer;transition:transform .15s,border-color .2s,background .2s}
 .rl-mode:active{transform:scale(.96)}
 .rl-mode .rl-me{font-size:22px;line-height:1.1;filter:grayscale(.6);opacity:.75;transition:.2s}
@@ -2327,6 +2337,23 @@ const DECKS=6, START_CHIPS=1000, MIN_BET=10, MAX_SIPS=5;
 const S={phase:'setup',mode:'party',names:['Joueur 1','Joueur 2','Joueur 3'],defBet:1,maxRounds:10,players:[],shoe:[],dealer:{cards:[],hidden:true,extra:null},
   round:0,order:[],turn:{p:-1,h:0},handoff:false,confirmQuit:false,r:null,lastRule:0,king:-1,custom:[],duel:-1,mirror:null,toast:'',timer:null,timerKey:'',busy:false};
 const $app=document.getElementById('app');
+/* en-tête des pages : ce qui défile passe sous une copie du fond animé, donc pas de bande sombre */
+const TETE='.app>.topbar:has(.coins,.hm-back),.app>.hm-top,.app>.home>.hm-top,.app>.emb-back';
+function bandeFond(doc,dansJeu){try{
+  const win=doc.defaultView,h=doc.documentElement,t=doc.querySelector(TETE),src=doc.getElementById('appbg');
+  h.classList.toggle('tete',!!(t&&src));if(dansJeu)h.classList.toggle('plein',!!(t&&src));
+  let b=doc.getElementById('bande-fond');
+  if(!t||!src){if(b)b.style.height='0';return}
+  if(!b){b=doc.createElement('div');b.id='bande-fond';b.setAttribute('aria-hidden','true');doc.body.appendChild(b)}
+  if(b._de!==src.innerHTML){b._de=src.innerHTML;const c=src.cloneNode(true);c.removeAttribute('id');b.replaceChildren(c)}
+  b.style.height=(parseFloat(win.getComputedStyle(t).top)||0)+t.offsetHeight+8+'px';
+  /* le même instant d'animation que le vrai fond */
+  for(const a of doc.getAnimations())if(a instanceof win.CSSAnimation&&a.effect.getTiming().iterations===Infinity&&a.startTime!==0)a.startTime=0}catch(e){}}
+function suivreTete(doc,dansJeu,apres){try{const win=doc.defaultView,maj=()=>{bandeFond(doc,dansJeu);if(apres)apres()},o=new win.MutationObserver(maj);
+  for(const id of ['app','appbg']){const e=doc.getElementById(id);if(e)o.observe(e,{childList:true})}
+  win.addEventListener('resize',maj);maj()}catch(e){}}
+suivreTete(document);
+function gfPlein(){const f=GF.frames[S.game];let oui=false;try{oui=f.contentDocument.documentElement.classList.contains('plein')}catch(e){}document.body.classList.toggle('gf-plein',oui)}
 if(navigator.standalone===true)document.documentElement.classList.add('ios-home');
 addEventListener('scroll',()=>document.documentElement.classList.toggle('defile',scrollY>4),{passive:true});
 const fmt=n=>n.toLocaleString(LOC());
@@ -3626,7 +3653,7 @@ function renderShop(){
       <span class="tag ${o.dup?'dup':'new'}">${o.dup?`Doublon · +${RAR[o.it.rar].dup} jetons`:'Nouveau !'}</span>`}</div></div></div>`).join('')}</div>
     ${op.out.some(o=>o.completed)?`<p class="shop-ok">Collection complète : le jeu ${op.out.filter(o=>o.completed).map(o=>o.it.name).join(', ')} est débloqué !</p>`:''}
     <p class="total">Solde : ${coinsHTML(w.coins)}</p><button class="primary" data-action="closePack">Continuer</button></div></div>`:'';
-  return `<div class="topbar"><button class="small-btn" data-action="shopBack">← Retour</button><span class="t">Boutique</span>${coinsHTML(w.coins)}</div>
+  return `<div class="topbar"><button class="hm-back" data-action="shopBack"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Retour</span></button><span class="t">Boutique</span>${coinsHTML(w.coins)}</div>
   <div class="stabs" role="tablist">${tabs}</div>${S.shopMsg?`<p class="shop-msg">${esc(S.shopMsg)}</p>`:''}${body}
   <p class="note">Gagne des jetons en montant de niveau : chaque niveau rapporte des jetons, et un Pack Soirée est offert tous les 5 niveaux. Jetons virtuels, aucun argent réel.</p>${tabbar('shop')}${overlay}`;
 }
@@ -3804,9 +3831,9 @@ function gfLoad(g){if(GF.frames[g])return GF.frames[g];let box=document.getEleme
 /* les autres jeux se chargent en arrière-plan peu après le lancement : ensuite, changer de jeu est immédiat */
 function gfPreload(){const idle=window.requestIdleCallback||(cb=>setTimeout(cb,200));
   setTimeout(()=>idle(()=>{gfLoad('pyr');setTimeout(()=>idle(()=>{gfLoad('vag');setTimeout(()=>idle(()=>gfLoad('pok')),2500)}),2500)}),2500)}
-function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px);visibility:hidden;pointer-events:none';document.body.appendChild(d);
-  const cs=getComputedStyle(d),r={b:d.offsetHeight,l:parseFloat(cs.paddingLeft)||0,r:parseFloat(cs.paddingRight)||0};d.remove();return r}
-function gfMarges(f){try{const st=f.contentDocument.documentElement.style,m=gfInsets();st.setProperty('--inb',m.b+'px');st.setProperty('--inl',m.l+'px');st.setProperty('--inr',m.r+'px');st.setProperty('--tbp',gfTabPad())}catch(e){}}
+function gfInsets(){const d=document.createElement('div');d.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:env(safe-area-inset-bottom,0px);padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px);box-sizing:content-box;visibility:hidden;pointer-events:none';document.body.appendChild(d);
+  const cs=getComputedStyle(d),r={t:parseFloat(cs.paddingTop)||0,b:parseFloat(cs.height)||0,l:parseFloat(cs.paddingLeft)||0,r:parseFloat(cs.paddingRight)||0};d.remove();return r}
+function gfMarges(f){try{const st=f.contentDocument.documentElement.style,m=gfInsets();st.setProperty('--inb',m.b+'px');st.setProperty('--int',m.t+'px');st.setProperty('--inl',m.l+'px');st.setProperty('--inr',m.r+'px');st.setProperty('--tbp',gfTabPad())}catch(e){}}
 /* on tourne le téléphone : les marges changent de côté */
 {let t=0;const maj=()=>{clearTimeout(t);t=setTimeout(()=>{if(typeof GF!=='undefined')for(const k in GF.frames)gfMarges(GF.frames[k])},250)};addEventListener('resize',maj);addEventListener('orientationchange',maj)}
 /* marge du bas de la barre de BLACKOUT, encoche comprise */
@@ -3830,7 +3857,8 @@ function gfLookCSS(){if(GF.lcss)return GF.lcss;let out='';
   return GF.lcss=out}
 function gfPrep(f){/* dans un cadre, les marges de l'encoche valent 0 : on les donne au jeu */
   try{const doc=f.contentDocument;if(!doc||doc.getElementById('gf-inset'))return;gfMarges(f);const st=doc.createElement('style');st.id='gf-inset';
-    st.textContent=gfShellCSS()+(f===GF.frames.vag?gfLookCSS():'')+`html.embed body{margin:0}.hm-tabbar{padding-bottom:var(--tbp)!important}.dock{padding-bottom:calc(6px + var(--inb,0px))!important}.hm-toast{bottom:calc(96px + var(--inb,0px))!important}.univ{padding-bottom:calc(20px + var(--inb,0px))!important}`;doc.head.appendChild(st)}catch(e){}}
+    const win=f.contentWindow;win.addEventListener('scroll',()=>doc.documentElement.classList.toggle('defile',win.scrollY>4),{passive:true});
+    st.textContent=gfShellCSS()+(f===GF.frames.vag?gfLookCSS():'')+`html.embed .app>.topbar:has(.coins,.hm-back),html.embed .app>.hm-top,html.embed .app>.home>.hm-top,html.embed .app>.emb-back{position:sticky!important;top:calc(var(--int,0px) + 6px)!important;z-index:11}@media (orientation:portrait){html.embed.plein .app{padding-top:calc(16px + var(--int,0px))!important}}html.embed.plein>body::before{display:none!important}html.embed.plein .rl-modes{top:calc(var(--int,0px) + 70px)!important}#bande-fond{position:fixed;left:0;right:0;top:0;z-index:9;overflow:hidden;pointer-events:none;visibility:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 12px),transparent);mask-image:linear-gradient(#000 calc(100% - 12px),transparent)}#bande-fond>.bg{position:absolute;right:auto;bottom:auto;width:100vw;height:100vh;z-index:0}html.tete.defile #bande-fond{visibility:visible}html.embed body{margin:0}.hm-tabbar{padding-bottom:var(--tbp)!important}.dock{padding-bottom:calc(6px + var(--inb,0px))!important}.hm-toast{bottom:calc(96px + var(--inb,0px))!important}.univ{padding-bottom:calc(20px + var(--inb,0px))!important}`;doc.head.appendChild(st);suivreTete(doc,true,gfPlein)}catch(e){}}
 function gfShow(g,tab){
   let box=document.getElementById('gframes');if(!box){box=document.createElement('div');box.id='gframes';document.body.appendChild(box)}
   const now=gfSnap(),soft=gfSnap(GF.SOFT),wasOn=document.body.classList.contains('gf-on');
@@ -3842,7 +3870,7 @@ function gfShow(g,tab){
   else if(GF.soft[g]&&GF.soft[g]!==soft){try{f.contentWindow.BLKEMBED.refresh()}catch(e){}}
   GF.snap[g]=null;GF.soft[g]=null;
   for(const k in GF.frames)GF.frames[k].classList.toggle('on',k===g);
-  S.game=g;S.sheet=null;S.phase='gframe';document.body.classList.add('gf-on');
+  S.game=g;S.sheet=null;S.phase='gframe';document.body.classList.add('gf-on');gfPlein();
   if(tab)gfTab(f,tab);
   render();
 }
@@ -3947,7 +3975,7 @@ function menuBarHTML(){return `<div class="hm-spacer"></div><div class="hm-tabba
 function backModesHTML(){return `<button class="hm-back" data-action="rulesBack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Retour</span></button>`}
 function modeHeadHTML(){return `<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-action="rulesOpen">Règles</button></div>`}
 function renderPlayers(){
-  return `<div class="topbar"><button class="small-btn" data-action="playersDone">← Retour</button><span class="t">Joueurs</span><span class="badge">${S.names.length}/6</span></div>
+  return `<div class="topbar"><button class="hm-back" data-action="playersDone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Retour</span></button><span class="t">Joueurs</span><span class="badge">${S.names.length}/6</span></div>
   <p class="status">Tu es le joueur 1, avec le pseudo de ton profil. Ajoute jusqu’à 5 potes : l’ordre de la liste est l’ordre de jeu autour de la table.</p>
   <div class="players">${S.names.map((n,i)=>i===0?`<div class="prow me-row">${avatarHTML(44)}<b class="me-name">${esc(S.profile.name)}</b><span class="pill-me">Toi</span><button class="small-btn" data-action="tab" data-v="profile">Profil</button></div>`:`<div class="prow"><span class="hm-av" style="background:${AV_COLS[i%6]}">${esc((n.trim()[0]||'?').toUpperCase())}</span><input id="pname-${i}" data-idx="${i}" value="${esc(n)}" maxlength="14" aria-label="Nom du joueur ${i+1}"><button class="icon-btn" data-action="rm" data-idx="${i}" aria-label="Retirer ${esc(n)}">×</button></div>`).join('')}
   ${S.names.length<6?`<button class="ghost" data-action="add">+ Ajouter un joueur</button>`:''}</div>
@@ -4637,7 +4665,7 @@ function renderAch(){
   const sp=a=>{const ok=!!P.ach.sp[a.id];return `<div class="ach${ok?' done':''}" style="--m:${ok?'#ff4f9a':'#5d566f'}"><span class="ach-med${ok?'':' lock'}">${a.ic}</span><div><div class="ach-t"><b>${a.n}</b><small style="color:#ff4f9a">Spécial</small></div><p>${a.d}</p>
     <div class="ach-rw"><span>${ok?'Débloqué ✓':a.id==='world'?`${P.ach.c.rules.length} / ${RULES.length} règles vues`:'Pas encore'}</span><em>+2 000 pièces + pack</em></div></div></div>`};
   const list=(tab==='Tous'||tab!=='Spéciaux'?ACH.filter(a=>tab==='Tous'||a.cat===tab).map(row).join(''):'')+(tab==='Tous'||tab==='Spéciaux'?ACH_SP.map(sp).join(''):'');
-  return `<div class="topbar"><button class="small-btn" data-action="achBack">← Profil</button><span class="t">Succès</span>${coinsHTML(S.wallet.coins)}</div>
+  return `<div class="topbar"><button class="hm-back" data-action="achBack"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Profil</span></button><span class="t">Succès</span>${coinsHTML(S.wallet.coins)}</div>
   ${achSummaryHTML().replace('data-action="achOpen"','tabindex="-1"').replace('<span class="ach-go">›</span>','')}
   <div class="ach-tabs" role="tablist">${cats.map(c=>`<button class="${tab===c?'on':''}" data-action="achTab" data-v="${c}" role="tab" aria-selected="${tab===c}">${c}</button>`).join('')}</div>
   <section class="ach-list">${list}</section>${tabbar('profile')}`;
@@ -4809,7 +4837,7 @@ function socProfileHTML(){
   const it=k=>ITEMS.find(i=>key(i)===k),eq=c&&c.eq?[['back',c.eq.back],['felt',c.eq.felt],['bg',c.eq.bg]].map(([cat,id])=>ITEMS.find(i=>i.cat===cat&&i.id===id)).filter(Boolean):[];
   const best=c&&Array.isArray(c.best)?c.best.map(it).filter(Boolean):[];
   const pc=c&&c.mt?Math.round(c.m/c.mt*100):0;
-  return `<div class="topbar"><button class="small-btn" data-action="socBackProfile">← Amis</button><span class="t">Profil</span><span></span></div>
+  return `<div class="topbar"><button class="hm-back" data-action="socBackProfile"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Amis</span></button><span class="t">Profil</span><span></span></div>
   <section class="phero fp-hero"><div class="fp-cover" aria-hidden="true">${bannerHTML(c&&c.bn,c&&typeof c.bi==='string'&&c.bi.length<40000&&PHOTO_RE.test(c.bi)?c.bi:'',c&&c.eq&&c.eq.bg)}<span class="pf-fade"></span></div><span class="soc-av fp-av${p.online?' on':''}" style="background:${AV_COLS[Math.abs(p.color|0)%6]};${photoCss(p.photo)}">${esc(((p.name||'?')[0]||'?').toUpperCase())}</span>
     <h2 class="pname">${esc(p.name)}</h2><span class="ptitle">Niveau ${l} · ${titleOf(l)}</span><small class="fp-st${p.online?' on':''}">${socSub(p)}</small>
     <div class="xf-btns" style="width:100%"><button class="primary" data-action="socChat" data-v="${p.uid}">💬 Écrire</button>${canInvite()?`<button class="ghost" data-action="socInvite" data-v="${p.uid}">🎲 Inviter</button>`:`<button class="ghost" data-action="socFromProfileMenu" data-v="${p.uid}">⋯ Options</button>`}</div></section>
@@ -4826,7 +4854,7 @@ function socChatHTML(){
   const bub=m=>{const me=m.sender===M.me,inv=invOf(m);
     if(inv)return `<div class="soc-inv${me?' me':''}"><b>🎲 Invitation à jouer</b><span>${me?'Tu as invité':esc(p.name)+' t’invite'} dans un salon ${esc(inv.g==='bo'?MODE_NAME[inv.mode]||'':GNAME[inv.g])}${inv.n?` · ${inv.n|0}/${inv.max|0||6} joueurs`:''}</span>${me?`<small>${socTime(m.created_at)}</small>`:`<button class="primary" data-action="socJoin" data-v="${inv.g}:${esc(inv.code)}">Rejoindre le salon ${esc(inv.code)}</button>`}</div>`;
     return `<div class="soc-b${me?' me':''}">${esc(m.body)}<small>${socTime(m.created_at)}${me&&m===lastMine&&m.read_at?' · Lu':''}</small></div>`};
-  return `<div class="soc-chat"><div class="soc-chead"><button class="small-btn" data-action="socBack" aria-label="Retour">←</button>${socAv(p,true)}<div class="soc-open" data-action="socProfile" data-v="${p.uid}" role="button" tabindex="0"><b>${esc(p.name)}</b><small class="${p.online?'on':''}">${socSub(p)}</small></div><button class="small-btn" data-action="socMenu" aria-label="Options">⋯</button></div>
+  return `<div class="soc-chat"><div class="soc-chead"><button class="hm-back seul" data-action="socBack" aria-label="Retour"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${socAv(p,true)}<div class="soc-open" data-action="socProfile" data-v="${p.uid}" role="button" tabindex="0"><b>${esc(p.name)}</b><small class="${p.online?'on':''}">${socSub(p)}</small></div><button class="small-btn" data-action="socMenu" aria-label="Options">⋯</button></div>
     ${T.menu?`<div class="soc-menu">${canInvite()?`<button class="ghost" data-action="socInvite" data-v="${p.uid}">🎲 Inviter dans mon salon</button>`:''}<button class="ghost" data-action="socRemove" data-v="${p.uid}" data-conf="1">Retirer des amis</button><button class="ghost" data-action="socBlock" data-v="${p.uid}">Bloquer</button><button class="ghost" data-action="socReport" data-v="${p.uid}">Signaler</button></div>`:''}
     ${T.msg?`<p class="xf-msg${T.ok?' ok':''}" role="status">${esc(T.msg)}</p>`:''}
     <div class="soc-msgs" id="soc-msgs">${L.length?L.map(bub).join(''):`<p class="note" style="text-align:center">Vous êtes amis : dis bonjour 👋</p>`}</div>

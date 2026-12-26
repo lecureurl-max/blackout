@@ -719,7 +719,7 @@ function renderSetup() {
 }
 function renderPlayers() {
   const m = maxP(S.opt.size);
-  return `<div class="topbar"><button class="small-btn" data-action="playersDone">← Retour</button><span class="t">Joueurs</span><span class="badge">${S.names.length}/${m}</span></div>
+  return `<div class="topbar"><button class="hm-back" data-action="playersDone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Retour</span></button><span class="t">Joueurs</span><span class="badge">${S.names.length}/${m}</span></div>
   <p class="status">Tu es le joueur 1, avec le pseudo de ton profil. Ajoute jusqu’à ${m - 1} potes : l’ordre de la liste est l’ordre de jeu autour de la table.</p>
   <div class="players">${S.names.map((n, i) => i === 0 ? `<div class="prow me-row">${avatarHTML(44)}<b class="me-name">${esc(meName())}</b><span class="pill-me">Toi</span><button class="small-btn" data-action="tab" data-v="profile">Profil</button></div>` : `<div class="prow"><span class="hm-av" style="background:${AV_COLS[i % 6]}">${esc((n.trim()[0] || '?').toUpperCase())}</span><input id="pname-${i}" data-idx="${i}" value="${esc(n)}" maxlength="14" aria-label="Nom du joueur ${i + 1}" placeholder="Joueur ${i + 1}"><button class="icon-btn" data-action="rm" data-idx="${i}" aria-label="Retirer ${esc(n || 'Joueur ' + (i + 1))}" ${S.names.length <= 2 ? 'disabled' : ''}>×</button></div>`).join('')}
   ${S.names.length < m ? `<button class="ghost" data-action="add">+ Ajouter un joueur</button>` : ''}</div>
@@ -1111,7 +1111,7 @@ function renderAch() {
       <div class="ach-rw"><span class="num">${fmt(v)} / ${next == null ? 'max' : fmt(next)}</span>${next == null ? '<em>Terminé ✓</em>' : `<em>+${TIER_XP[lvl]} XP${lvl === 3 ? ' + objet' : ''}</em>`}</div></div></div>`; };
   const sp = a => { const ok = !!P.ach.sp[a.id]; return `<div class="ach${ok ? ' done' : ''}" style="--m:${ok ? '#ff4f9a' : '#5d566f'}"><span class="ach-med${ok ? '' : ' lock'}">${a.ic}</span><div><div class="ach-t"><b>${a.n}</b><small style="color:#ff4f9a">Spécial</small></div><p>${a.d}</p><div class="ach-rw"><span>${ok ? 'Débloqué ✓' : 'Pas encore'}</span><em>+150 XP + objet</em></div></div></div>`; };
   const list = (tab !== 'Spéciaux' ? ACH.filter(a => tab === 'Tous' || a.cat === tab).map(row).join('') : '') + (tab === 'Tous' || tab === 'Spéciaux' ? ACH_SP.map(sp).join('') : '');
-  return `<div class="topbar"><button class="small-btn" data-action="achBack">← Profil</button><span class="t">Succès</span><span></span></div>
+  return `<div class="topbar"><button class="hm-back" data-action="achBack"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Profil</span></button><span class="t">Succès</span><span></span></div>
   ${achSummaryHTML().replace('data-action="achOpen"', 'tabindex="-1"').replace('<span class="ach-go">›</span>', '')}
   <div class="ach-tabs" role="tablist">${cats.map(c => `<button class="${tab === c ? 'on' : ''}" data-action="achTab" data-v="${c}" role="tab" aria-selected="${tab === c}">${c}</button>`).join('')}</div>
   <section class="ach-list">${list}</section>${tabbar('profile')}`;
