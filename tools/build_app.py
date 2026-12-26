@@ -78,7 +78,7 @@ body_start = s.index('</style>', s.index('<style>\n/* Layout')) + len('</style>'
 # en plein écran sur téléphone, le haut passe sous l'heure et la batterie : on décale le contenu
 s = s[:body_start] + '\n<style>.app{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.hm-spacer{height:calc(92px + env(safe-area-inset-bottom,0px))}.hm-tabbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);background:linear-gradient(rgba(15,10,29,.78),rgba(15,10,29,0));z-index:80;pointer-events:none}</style>' + s[body_start:]
 body_start = s.index('</style>', body_start + 10) + len('</style>')
-s = s[:body_start] + '\n</head>\n<body>\n<script src="tapis-fx.js"></script>\n<script src="sons-cartes.js"></script>\n<script src="vendor/supabase.js"></script>\n<script src="sb-shim.js"></script>\n' + s[body_start:] + sw + '\n</body>\n</html>\n'
+s = s[:body_start] + '\n</head>\n<body>\n<script src="tapis-fx.js"></script>\n<script src="sons-cartes.js"></script>\n<script src="vendor/supabase.js"></script>\n<script src="sb-shim.js"></script>\n<script src="games-online.js"></script>\n' + s[body_start:] + sw + '\n<link rel="stylesheet" href="paysage.css">\n</body>\n</html>\n'
 import shutil
 os.makedirs(os.path.join(OUT, 'vendor'), exist_ok=True)
 shutil.copy(os.path.join(ROOT, 'tools', 'vendor', 'supabase.js'), os.path.join(OUT, 'vendor', 'supabase.js'))
@@ -88,6 +88,8 @@ shutil.copy(os.path.join(ROOT, 'tools', 'sons-cartes.js'), os.path.join(OUT, 'so
 shutil.copy(os.path.join(ROOT, 'tools', 'privacy.html'), os.path.join(OUT, 'privacy.html'))
 # autres jeux de l'appli : Pyramide, Le Vagon et Poker, chacun dans son dossier, + le pont profil/collection
 shutil.copy(os.path.join(ROOT, 'tools', 'games-bridge.js'), os.path.join(OUT, 'games-bridge.js'))
+shutil.copy(os.path.join(ROOT, 'tools', 'games-online.js'), os.path.join(OUT, 'games-online.js'))
+shutil.copy(os.path.join(ROOT, 'tools', 'paysage.css'), os.path.join(OUT, 'paysage.css'))
 shutil.copy(os.path.join(ROOT, 'tools', 'games-i18n.js'), os.path.join(OUT, 'games-i18n.js'))
 import subprocess, sys
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'i18n', 'build_games.py')], check=True)
@@ -99,7 +101,7 @@ open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(s)
 # 4. manifeste
 manifest = {
     'name': 'BLACKOUT', 'short_name': 'BLACKOUT', 'description': 'Le blackjack des soirées entre potes',
-    'lang': 'fr', 'start_url': './', 'scope': './', 'display': 'standalone', 'orientation': 'portrait',
+    'lang': 'fr', 'start_url': './', 'scope': './', 'display': 'standalone', 'orientation': 'any',
     'background_color': '#0f0a1d', 'theme_color': '#0f0a1d',
     'icons': [
         {'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
@@ -113,9 +115,9 @@ open(os.path.join(OUT, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, 
 files = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'vendor/supabase.js', 'sb-shim.js'] + \
         ['fonts/' + f for f in sorted(os.listdir(os.path.join(OUT, 'fonts'))) if f.endswith('.woff2')] + \
         ['icons/' + f for f in ['icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']] + \
-        ['tapis-fx.js', 'sons-cartes.js', 'games-bridge.js', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'vagon/lib/peerjs.min.js', 'poker/', 'poker/index.html', 'pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png'] + \
+        ['tapis-fx.js', 'sons-cartes.js', 'games-bridge.js', 'games-online.js', 'paysage.css', 'games-i18n.js', 'pyramide/', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/', 'vagon/index.html', 'poker/', 'poker/index.html', 'pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png'] + \
         [g + '/i18n/' + f for g in ('pyramide', 'vagon', 'poker') for f in sorted(os.listdir(os.path.join(OUT, g, 'i18n')))]  # traductions des jeux, pour jouer sans connexion
-_games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html', 'poker/index.html'])
+_games = ''.join(open(os.path.join(OUT, f), encoding='utf-8').read() for f in ['games-bridge.js', 'games-online.js', 'paysage.css', 'pyramide/index.html', 'pyramide/blackout.css', 'vagon/index.html', 'poker/index.html'])
 _games += ''.join(hashlib.md5(open(os.path.join(OUT, f), 'rb').read()).hexdigest() for f in ['pyramide/logo.png', 'vagon/logo.png', 'poker/logo.png'])
 ver = hashlib.md5((s + open(os.path.join(ROOT, 'tools', 'sb-shim.js')).read() + open(os.path.join(ROOT, 'tools', 'tapis-fx.js'), encoding='utf-8').read() + open(os.path.join(ROOT, 'tools', 'sons-cartes.js'), encoding='utf-8').read() + _games).encode()).hexdigest()[:8]
 open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors connexion. Version {ver} */

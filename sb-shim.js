@@ -153,20 +153,23 @@
     unsubscribe(){if(this._sub){try{client().removeChannel(this._sub)}catch(e){}this._sub=null}}
   };
   window.BLKSOC=SOC;
-  /* parties publiques : un canal de présence où les hôtes annoncent leur salon */
-  const PUB={ch:null,ready:null,cbs:[],mine:null,at:0,timer:0,
+  /* parties publiques : un canal de présence par jeu, où les hôtes annoncent leur salon */
+  const mkPub=topic=>({ch:null,ready:null,cbs:[],mine:null,at:0,timer:0,list:[],
     /* au plus une annonce toutes les 8 s (limite de Supabase sur la présence) : on envoie la dernière en date */
     push(){if(this.timer||!this.ch)return;this.timer=setTimeout(()=>{this.timer=0;this.at=Date.now();this.ch.track(this.mine||{w:1}).catch(()=>{})},Math.max(0,this.at+8000-Date.now()))},
     join(){if(this.ready)return this.ready;const c=client();const key=Math.random().toString(36).slice(2);
-      this.ch=c.channel('public-lobbies',{config:{presence:{key}}});
-      const emit=()=>{const st=this.ch.presenceState(),L=[];for(const k in st)for(const p of st[k])if(p&&/^[A-Z0-9]{4}$/.test(p.code||''))L.push({code:p.code,mode:p.mode,n:Math.max(1,Math.min(6,p.n|0)),sb:p.sb?1:0,name:String(p.name||'Joueur').slice(0,14),c:p.c|0});
-        const seen=new Set(),U=L.filter(r=>!seen.has(r.code)&&seen.add(r.code));this.cbs.forEach(f=>{try{f(U)}catch(e){}})};
+      this.ch=c.channel(topic,{config:{presence:{key}}});
+      const emit=()=>{const st=this.ch.presenceState(),L=[];for(const k in st)for(const p of st[k])if(p&&/^[A-Z0-9]{4}$/.test(p.code||''))L.push({code:p.code,mode:p.mode,n:Math.max(1,Math.min(10,p.n|0)),sb:p.sb?1:0,max:Math.max(2,Math.min(10,p.max|0||6)),name:String(p.name||'Joueur').slice(0,14),c:p.c|0});
+        const seen=new Set(),U=L.filter(r=>!seen.has(r.code)&&seen.add(r.code));this.list=U;this.cbs.forEach(f=>{try{f(U)}catch(e){}})};
       this.ch.on('presence',{event:'sync'},emit);
       this.ready=new Promise(res=>{this.ch.subscribe(st=>{if(st==='SUBSCRIBED'){res();/* il faut être présent soi-même pour recevoir la liste */this.push()}})});return this.ready},
-    async watch(cb){this.cbs.push(cb);await this.join()},
+    async watch(cb){this.cbs.push(cb);await this.join();cb(this.list)},
     async announce(info){this.mine=info;await this.join();this.push()},
     async stop(){this.mine=null;this.push()}
-  };
+  });
+  /* BLACKOUT garde son canal d'origine ; les autres jeux ont chacun le leur */
+  const PUB=mkPub('public-lobbies'),PUBS={bo:PUB};
+  PUB.game=g=>PUBS[g]||(PUBS[g]=mkPub('public-lobbies-'+String(g).replace(/[^a-z]/g,'')));
   window.BLKPUB=PUB;
   /* suppression du compte (obligatoire sur l'App Store) : efface le compte et ses données sur le serveur */
   window.BLKDEL=async()=>{const c=client();if(!c)throw {code:'not_granted'};await auth();

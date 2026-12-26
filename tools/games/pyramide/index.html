@@ -114,8 +114,10 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 .py-jic{flex:none;margin:0;background:linear-gradient(135deg,#4fb8ff,#3b4fd1);color:#fff}
 .rl-modes{grid-template-columns:1fr 1fr!important}
 .code2-tiles.sm{gap:6px}.code2-tiles.sm span{box-sizing:border-box}
-.py-hands .card{--cw:34px}
-.py-hands .cards{--cw:34px;padding-right:0;min-height:auto;gap:4px}
+.py-turn{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.py-turn .card.back{box-shadow:0 0 0 2px var(--gold),0 6px 14px rgba(0,0,0,.35)}
+.py-endrow .py-mname .py-all{margin-left:auto}
+.py-endrow>.py-all{justify-self:center}
 .embed .hm-tabbar nav{grid-template-columns:repeat(5,minmax(0,1fr))!important}
 .emb-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .gsw{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);flex:none}
@@ -132,6 +134,7 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 <script src="../vendor/supabase.js"></script>
 <script src="../sb-shim.js"></script>
 <script src="../games-bridge.js"></script>
+<script src="../games-online.js"></script>
 <script>
 /* dans l'appli BLACKOUT, ce jeu tourne dans un cadre : la barre du bas et la Boutique sont celles de BLACKOUT */
 const EMBED=(()=>{try{return /[?&]embed=1/.test(location.search)&&window.parent!==window&&!!window.parent.BLKSHELL}catch(e){return false}})();
@@ -281,7 +284,7 @@ const ITEMS=[
 ];
 
 /* ---------- état ---------- */
-const S = { phase: 'setup', where: 'local', sheet: null, sheetFresh: false, names: [], opt: { ace: 'high', size: 15, grow: 1, memo: 30, gm: 'pyr' }, join: { code: '', seat: -1 }, G: null, confirmQuit: false, editName: false, levelUp: null, achQueue: [], rulesTab: 'jeu', colTab: 'back', rankTab: 'drank', statTab: null, achTab: 'Tous', anim: null };
+const S = { phase: 'setup', where: 'local', sheet: null, sheetFresh: false, names: [], opt: { ace: 'high', size: 15, grow: 1, memo: 30, gm: 'pyr' }, join: { code: '', seat: -1 }, G: null, confirmQuit: false, editName: false, levelUp: null, achQueue: [], rulesTab: 'jeu', colTab: 'back', rankTab: 'drank', statTab: null, achTab: 'Tous', anim: null, endNew: [] };
 const PK = 'pyramide.profile', WK = 'pyramide.wallet', GK = 'pyramide.game', BK = 'pyramide.board';
 S.warnOk = !!ls('pyramide.warn'); S.univ = ls('pyramide.univ') || ''; S.sober = S.univ === 's';
 const sober = () => S.G ? !!S.G.sober : NET.on && NET.role === 'client' && NET.lob ? NET.lob.sb : !!S.sober; // en partie, c'est la version choisie par l'hôte qui compte
@@ -696,6 +699,7 @@ function renderSetup() {
     <button class="on-act host" data-action="netCreate" ${NET.busy || ROOM === null ? 'disabled' : ''}><span class="on-ic">＋</span><b>Créer un salon</b><small>Tu reçois un code à partager</small></button>
     <button class="on-act join" data-action="sheet" data-v="join" ${NET.busy || ROOM === null ? 'disabled' : ''}><span class="on-ic">#</span><b>Rejoindre</b><small>Avec le code de l’hôte</small></button>
   </section>
+  ${window.BLKON && BLKON.on() && ROOM !== null ? BLKON.quickHTML(BLKON.list('pyr', pubRedraw), { a: 'data-action', v: 'data-v', sober: sober(), busy: NET.busy }) : ''}
   ${S.resume ? `<section class="hm-players"><span class="on-ic py-jic" aria-hidden="true">↻</span><div class="hm-ptxt"><b>Salon ${esc(S.resume.code)}</b><small>Ta partie est peut-être encore ouverte</small></div><button class="hm-edit" data-action="resumeNet">Reprendre</button></section>` : ''}
   <p class="on-note">Chacun joue sur son téléphone · jusqu’à ${MAX_P} joueurs par salon · ton pseudo : ${esc(meName())}</p>`
   : `<section class="hm-players" aria-label="Joueurs"><div class="hm-avatars">${avs}</div>
@@ -919,7 +923,7 @@ function pyrBoard() {
   const deal = S.anim === 'build';
   const pyr = `<div class="py-pyr${deal ? ' py-deal' : ''}" style="--n:${L[0]}" aria-label="Pyramide">${rows.map(r => `<div class="py-row">${r.map(k => card(G.pyr[k], { down: k > i, cls: k === i ? 'cur' : k < i ? 'done' : '', anim: k === i && S.anim === 'pyr' ? 'in' : '', st: deal ? `--i:${k}` : '' })).join('')}</div>`).join('')}</div>`;
   const fl = i < 0 ? -1 : floorOf(i);
-  const floors = `<div class="py-floors">${L.map((_, f) => `<span class="${f === fl ? 'on' : ''}">Étage ${f + 1} · ${f === L.length - 1 ? (sober() ? '5 pts' : 'cul sec') : (G.opt.grow ? f + 1 : 1) + (sober() ? ' pt' : ' g.')}</span>`).join('')}</div>`;
+  const floors = `<div class="py-floors">${L.map((_, f) => `<span class="${f === fl ? 'on' : ''}">Étage ${f + 1} · ${f === L.length - 1 ? (sober() ? '5 pts' : 'cul sec') : (G.opt.grow ? f + 1 : 1) + (sober() ? ' pt' : G.opt.grow && f ? ' pénalités' : ' pénalité')}</span>`).join('')}</div>`;
   return pyr + floors;
 }
 function renderPyr() {
@@ -960,7 +964,7 @@ function renderPyr() {
       dock = shown ? `<button class="primary" data-action="okshown">Continuer</button>` : `<button class="small-btn" data-action="cancel">Annuler</button>`;
     }
   }
-  return `${topbar(i < 0 ? 'La pyramide' : `Carte ${i + 1}/${n}`)}${scores}${focus}${G.vote ? '' : `<section class="dealer-zone py-felt tf-${S.wallet.eq.felt}">${pyrBoard()}</section>`}<div class="dock">${dock}</div>`;
+  return `${topbar(i < 0 ? 'La pyramide' : `Carte ${i + 1}/${n}`)}${scores}${focus}${G.vote ? '' : `<section class="dealer-zone py-felt py-jeu tf-${S.wallet.eq.felt}">${pyrBoard()}</section>`}<div class="dock">${dock}</div>`;
 }
 function renderReveal() {
   const G = S.G, R = G.rev, k = R.k, m = misOf(k), ok = misOK(k), used = Object.values(R.give).reduce((a, b) => a + b, 0), left = MIS_WIN - used;
@@ -971,13 +975,33 @@ function renderReveal() {
   <div class="dock">${ok ? `<div class="actions">${G.players.map((x, q) => q === k ? '' : `<button class="act sec" data-action="revGive" data-v="${q}" ${left ? '' : 'disabled'}>${N(q)}${R.give[q] ? `<b class="py-plus">+${R.give[q]}</b>` : ''}</button>`).join('')}</div>` : ''}
     <button class="primary" data-action="revNext" ${ok && left ? 'disabled' : ''}>${nx}</button>${ok && used ? '<button class="small-btn" data-action="revReset">Recommencer la distribution</button>' : ''}</div>`;
 }
+/* à la fin, les cartes sont face cachée : chacun les retourne pour vérifier ce qu'il a retenu (en ligne, seulement les siennes) */
+const endMask = i => (S.G.shown && S.G.shown[i]) | 0;
+function turnCard(i, k) { const G = S.G; G.shown = G.shown || []; const old = G.shown[i] | 0, now = old | (k === 'all' ? 15 : 1 << (k | 0)); G.shown[i] = now; return now & ~old; }
+function showTurned(i, bits) { if (!bits) return; for (let k = 0; k < 4; k++) if (bits >> k & 1) S.endNew.push(i + '.' + k); S.anim = 'endCard'; SND.carte('retourne'); }
+function endHands() {
+  const G = S.G, one = G.mode === 'guest', mine = i => !live() || i === G.me;
+  const who = one ? [G.me] : live() ? [G.me, ...G.players.map((_, i) => i).filter(i => i !== G.me)] : G.players.map((_, i) => i);
+  const rows = who.map(i => {
+    const m = endMask(i);
+    const cards = G.hands[i].map((c, k) => {
+      const up = m >> k & 1, anim = S.endNew.includes(i + '.' + k) ? 'in' : '';
+      const inner = `${card(c, { down: !up, anim })}<i>${ord(k)}</i>`;
+      return !up && mine(i) ? `<button class="py-num py-turn" data-action="endShow" data-v="${i}.${k}" aria-label="Retourner la ${ord(k)} carte">${inner}</button>` : `<span class="py-num">${inner}</span>`;
+    }).join('');
+    const all = m !== 15 && mine(i) ? `<button class="small-btn py-all" data-action="endShow" data-v="${i}.all">Tout voir</button>` : '';
+    return `<div class="py-mrow py-endrow">${one ? '' : `<div class="py-mname">${pav(i)}<span>${N(i)}</span>${all}</div>`}<div class="py-cards${mine(i) && (one || live()) ? ' big' : ''}">${cards}</div>${one ? all : ''}</div>`;
+  }).join('');
+  return `<section class="focus"><h2>Qui a bien <em>retenu ?</em></h2><p class="status">${live() || one ? 'Annonce tes cartes, puis touche-les pour vérifier.' : 'Chacun annonce ses cartes, puis les retourne pour vérifier.'}</p></section>
+  <section class="dealer-zone py-felt tf-${S.wallet.eq.felt}"><div class="py-mem">${rows}</div></section>`;
+}
 function renderEnd() {
   const G = S.G, xpTag = G.xp ? ` · +${G.xp} XP` : '';
   if (G.mode === 'guest') {
     const me = G.players[G.me];
     return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${G.gm && G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]}</span><span></span></div>
     <section class="end-hero"><h2>Tes cartes</h2><p class="status">Les ${U().many} de la pyramide sont comptées sur le téléphone de l’hôte${xpTag}.</p></section>
-    <section class="dealer-zone py-felt tf-${S.wallet.eq.felt}"><div class="py-cards big">${G.hands[G.me].map((c, k) => `<span class="py-num">${card(c, { anim: S.anim === 'end' ? 'in' : '' })}<i>${ord(k)}</i></span>`).join('')}</div></section>
+    ${endHands()}
     <section class="awards"><div class="award"><span class="label" style="margin:0">Bonnes réponses</span><b>${G.good}/4</b><span class="num">aux manches</span></div><div class="award"><span class="label" style="margin:0">${cap(U().many)} ${sober() ? 'prises' : 'bues'}</span><b>${me.drank}</b><span class="num">aux manches</span></div><div class="award"><span class="label" style="margin:0">Distribuées</span><b>${me.gave}</b><span class="num">aux manches</span></div></section>
     <div class="dock"><button class="primary" data-action="menu">Retour au menu</button></div>`;
   }
@@ -986,13 +1010,13 @@ function renderEnd() {
   const rank = [...P].sort((a, b) => (a.drank + (a.cs | 0) * 10) - (b.drank + (b.cs | 0) * 10) || b.gave - a.gave);
   return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${G.gm && G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]}</span><span></span></div>
   <section class="end-hero"><h2>Bilan de la soirée</h2><p class="status">Pyramide de ${G.opt.size} cartes, ${G.n} joueurs${G.sober ? ', sans alcool' : ''}${xpTag}.${G.mode === 'host' ? ` Les ${U().many} des 4 manches de tes potes sont comptées sur leur téléphone.` : ''}</p></section>
+  ${endHands()}
   <section class="awards">${best(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé', [U().one + (sober() ? '' : ' bue'), U().many + (sober() ? '' : ' bues')])}${best(p => p.gave, 'Le plus généreux', [U().one + ' distribuée', U().many + ' distribuées'])}${sober() ? '' : best(p => p.cs | 0, 'Cul sec du sommet', ['cul sec', 'culs secs'])}</section>
   <section class="focus"><p class="label" style="margin:0">Classement (le moins de ${U().many} en tête)</p>
   <div class="scroll-x"><table class="end-table"><thead><tr><th>#</th><th>Joueur</th><th>${sober() ? 'Points' : 'Bues'}</th><th>Distrib.</th>${sober() ? '' : '<th>Cul sec</th>'}</tr></thead>
   <tbody>${rank.map((p, k) => `<tr><td>${k + 1}</td><td>${N(p.i)}</td><td>${p.drank}</td><td>${p.gave}</td>${sober() ? '' : `<td>${p.cs | 0}</td>`}</tr>`).join('')}</tbody></table></div></section>
   ${G.gm === 'mis' ? `<section class="focus"><p class="label" style="margin:0">Les missions</p><ul class="py-mis">${G.players.map((p, k) => `<li>${pav(k)}<span><b>${N(k)}</b><small>${misT(misOf(k))}</small></span><span class="${misOK(k) ? 'ok' : 'ko'}">${misOK(k) ? 'Réussie' : 'Ratée'}</span></li>`).join('')}</ul></section>` : ''}
   ${G.gm === 'voy' ? `<section class="focus"><h2>Le Voyant : <em>${N(G.voy)}</em></h2><p class="status">${G.vote2 === G.voy ? 'Pas de chance cette fois.' : `Bien joué, c’est ${N(G.vote2)} qui ${sober() ? 'a pris les 5 points' : 'a fini son verre'}.`}</p></section>` : ''}
-  <section class="focus py-hands"><p class="label" style="margin:0">Les mains</p>${G.players.map((p, i) => `<div class="hand-meta"><b style="min-width:6em;color:var(--ink)">${N(i)}</b><div class="cards">${G.hands[i].map(c => faceHTML(c)).join('')}</div></div>`).join('')}</section>
   <div class="dock">${live() ? (NET.role === 'host' ? '<button class="primary" data-action="toLobby">Retour au salon</button>' : waitP('L’hôte peut relancer une partie') + '<button class="small-btn" data-action="netLeave">Quitter le salon</button>') : `<button class="primary" data-action="replay">${G.mode === 'host' ? 'Nouvelle partie en ligne' : 'Rejouer avec les mêmes joueurs'}</button><button class="small-btn" data-action="menu">Retour au menu</button>`}</div>`;
 }
 
@@ -1153,7 +1177,7 @@ const seatOff = i => !!(NET.seats[i] && NET.seats[i].off);
 
 function netReset() {
   try { if (NET.room) NET.room.leave(); } catch (e) {}
-  clearTimeout(NET.joinT);
+  clearTimeout(NET.joinT); S.pub = false;
   Object.assign(NET, { on: false, role: null, code: '', sid: '', room: null, host: null, seats: [], me: -1, n: 0, q: [], busy: false, lost: false, lob: null, sig: '' });
   S.L = null; ls(NK, null);
 }
@@ -1219,7 +1243,7 @@ function hostPeers(ch) {
 function changed() { if (live()) { liveSeen(); S.phase = livePhase(); } else S.phase = 'lobby'; save(); push(); render(); }
 function snapshot() {
   const G = S.G, st = { c: NET.code, ph: G ? G.ph : 'lobby', gm: G ? G.gm : S.opt.gm, sb: (G ? G.sober : S.sober) ? 1 : 0, opt: { ace: O2().ace, size: O2().size, grow: O2().grow ? 1 : 0, memo: O2().memo }, seats: NET.seats.map(s => [s.cid, s.name, s.col, s.lv, s.off ? 1 : 0, s.ack]) };
-  if (G) Object.assign(st, { gid: G.gid, seed: G.seed, rd: G.round, ans: G.ans, P: G.players.map(p => [p.drank, p.gave, p.cs | 0]), rdy: G.rdy, pi: G.pi, acc: G.acc, vote: G.vote || null, v2: G.vote2 == null ? -1 : G.vote2, rev: G.rev || null, cl: packClaims(G.claims), fl: G.flash, ev: G.ev.slice(-5) });
+  if (G) Object.assign(st, { sh: G.shown, gid: G.gid, seed: G.seed, rd: G.round, ans: G.ans, P: G.players.map(p => [p.drank, p.gave, p.cs | 0]), rdy: G.rdy, pi: G.pi, acc: G.acc, vote: G.vote || null, v2: G.vote2 == null ? -1 : G.vote2, rev: G.rev || null, cl: packClaims(G.claims), fl: G.flash, ev: G.ev.slice(-5) });
   while (new Blob([JSON.stringify(st)]).size > 3800 && st.cl) st.cl = st.cl.slice(st.cl.indexOf('_', 60) + 1 || st.cl.length); // une présence tient en 4 Ko
   return st;
 }
@@ -1238,7 +1262,7 @@ function liveBase(d) {
     hands: d.names.map((_, p) => [0, 1, 2, 3].map(r => deck[r * n + p])), pyr: deck.slice(4 * n, 4 * n + opt.size),
     ph: 'deal', round: 0, turn: d.me, ans: Array(n).fill(null), rdy: zero(), pi: -1, acc: null, flash: '', vote: null, rev: null, claims: [], ev: [], evn: 0,
     memoLeft: opt.memo, memoTotal: opt.memo, memoDone: false, sec: 'new', inSec: false, xp: 0, recorded: false, good: 0, pick: false };
-  for (const k of ['ph', 'round', 'ans', 'rdy', 'pi', 'acc', 'flash', 'vote', 'vote2', 'rev', 'claims', 'ev', 'evn', ...LOC]) if (d[k] !== undefined) G[k] = d[k];
+  for (const k of ['ph', 'round', 'ans', 'rdy', 'pi', 'acc', 'flash', 'vote', 'vote2', 'rev', 'claims', 'ev', 'evn', 'shown', ...LOC]) if (d[k] !== undefined) G[k] = d[k];
   if (d.players) d.players.forEach((p, i) => Object.assign(G.players[i], { drank: p.drank | 0, gave: p.gave | 0, cs: p.cs | 0 }));
   dealSecrets(G);
   return G;
@@ -1296,6 +1320,8 @@ function hostDo(s, a, raw) {
       else if (G.gm === 'voy' && G.pi === top - 1) G.vote = { step: 'pick', v: Array(n).fill(-1) };
       else G.pi++;
     }
+  } else if (G.ph === 'end') {
+    const [i, k] = v.split('.'); if (a === 'endShow' && +i === s && /^([0-3]|all)$/.test(k)) turnCard(s, k);
   } else if (G.ph === 'reveal') {
     const R = G.rev, ok = misOK(R.k), used = Object.values(R.give).reduce((p, q) => p + q, 0), mine = s === R.k;
     if (a === 'revGive' && mine && ok && other && used < MIS_WIN) R.give[x] = (R.give[x] | 0) + 1;
@@ -1341,11 +1367,11 @@ function applySnap(d, force) {
   const cell = (a, f) => Array.from({ length: N9 }, (_, i) => f(Array.isArray(a) ? a[i] : null));
   S.G = liveBase({ gid: String(d.gid), seed: d.seed | 0, names: NET.seats.map(s => s.name), cols: NET.seats.map(s => s.col), me: NET.me, gm, sober: !!d.sb, opt,
     ph: ['deal', 'memo', 'pyr', 'reveal', 'end'].includes(d.ph) ? d.ph : 'deal', round: Math.min(4, d.rd | 0), ans: cell(d.ans, a => a || null), rdy: cell(d.rdy, r => r ? 1 : 0), pi: Math.max(-1, Math.min(opt.size - 1, d.pi | 0)),
-    acc: d.acc || null, vote: d.vote || null, vote2: d.v2 >= 0 ? d.v2 : undefined, rev: d.rev || null, claims: openClaims(d.cl), flash: String(d.fl || '').slice(0, 120), ev: Array.isArray(d.ev) ? d.ev : [],
+    acc: d.acc || null, vote: d.vote || null, vote2: d.v2 >= 0 ? d.v2 : undefined, rev: d.rev || null, claims: openClaims(d.cl), shown: cell(d.sh, x => x | 0), flash: String(d.fl || '').slice(0, 120), ev: Array.isArray(d.ev) ? d.ev : [],
     players: cell(d.P, p => ({ drank: p ? p[0] : 0, gave: p ? p[1] : 0, cs: p ? p[2] : 0 })), ...old });
   liveSeen(); S.phase = livePhase(); save(); render();
 }
-function send(a, v) { if (NET.q.length && a !== 'revGive') return; NET.n++; NET.q.push([NET.n, a, v == null ? '' : String(v)]); NET.q = NET.q.slice(-10); push(); }
+function send(a, v) { if (NET.q.length && a !== 'revGive' && a !== 'endShow') return; NET.n++; NET.q.push([NET.n, a, v == null ? '' : String(v)]); NET.q = NET.q.slice(-10); push(); }
 
 /* ----- ce que ce téléphone découvre : animations, sons, pénalités reçues, statistiques ----- */
 function liveSeen() {
@@ -1370,6 +1396,7 @@ function liveSeen() {
   if (G.acc) G.pick = false;
   const sh = !!(G.acc && G.acc.step === 'shown') || !!(G.vote && G.vote.step === 'shown');
   if (sh && !L.sh) { if (G.acc) { S.anim = 'hand'; G.acc.ok ? SND.fx.win() : SND.fx.lose(); } else SND.fx.pop(); } L.sh = sh;
+  if (G.ph === 'end') { L.sm = L.sm || []; G.players.forEach((_, i) => { showTurned(i, endMask(i) & ~(L.sm[i] | 0)); L.sm[i] = endMask(i); }); }
   if (G.ph === 'end' && !L.end) { L.end = true; endGame(); }
 }
 function showGift() {
@@ -1386,7 +1413,7 @@ function showGift() {
 }
 
 /* ----- actions ----- */
-const LIVE_ACTS = new Set(['ch', 'give', 'okr', 'ready', 'claim', 'drink', 'liar', 'pos', 'okshown', 'cancel', 'vote', 'voteEnd', 'revGive', 'revReset', 'revNext', 'flip', 'skip']);
+const LIVE_ACTS = new Set(['ch', 'give', 'okr', 'ready', 'claim', 'drink', 'liar', 'pos', 'okshown', 'cancel', 'vote', 'voteEnd', 'revGive', 'revReset', 'revNext', 'flip', 'skip', 'endShow']);
 function netIntercept(a, v) {
   if (!NET.on) return false;
   if (a === 'netLeave' || a === 'menu') { netLeave(); save(); render(); return true; }
@@ -1400,6 +1427,27 @@ function netIntercept(a, v) {
   if (a === 'lobbyMode' && GM[v] && !S.G) { S.opt.gm = v; changed(); return true; }
   if (a === 'stOpt' && !S.G) { const [k, x] = v.split(':'); S.opt[k] = k === 'ace' ? x : +x; changed(); return true; }
   return false;
+}
+
+/* ----- partie rapide, salons publics et invitations (module commun games-online.js) ----- */
+const pubRedraw = () => { if (S.phase === 'setup' && S.where === 'online' && !S.sheet) render(); };
+function pubSync() {
+  if (!window.BLKON) return;
+  const lob = NET.on && S.phase === 'lobby' && !S.G, mx = maxP(S.opt.size);
+  BLKON.announce('pyr', lob && NET.role === 'host' && S.pub && NET.seats.length < mx ? { code: NET.code, mode: S.opt.gm, n: NET.seats.length, max: mx, sb: sober() ? 1 : 0, name: meName(), c: S.profile.color | 0 } : null);
+  if (S.invOpen && !lob) { S.invOpen = false; BLKON.inviteClose(); }
+}
+async function quickPlay() {
+  if (NET.on || NET.busy || !window.BLKON) return;
+  const L = BLKON.open(BLKON.list('pyr', pubRedraw), sober());
+  if (L.length) { netJoin(L[0].code); return; }
+  S.pub = true; await netCreate();
+  if (NET.on) { S.pub = true; render(); hsay('Salon public ouvert : des joueurs vont pouvoir te rejoindre'); }
+}
+function leaveLobby() { if (NET.on && !S.G) { netLeave(); save(); render(); } }
+function joinInvite(code) {
+  if (NET.on) { if (NET.code === code) { render(); return; } if (S.G) { hsay('Quitte d’abord ta partie en cours'); return; } netLeave(); }
+  S.G = null; S.sheet = null; S.where = 'online'; S.phase = 'setup'; netJoin(code); scrollTo(0, 0);
 }
 
 /* ----- écrans ----- */
@@ -1419,7 +1467,8 @@ function renderLiveLobby() {
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host ? 'Fermer' : 'Quitter'}</button><span class="t">Salon</span><span class="lb2-live"><i></i>En ligne</span></div>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}
   <section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles" aria-label="Code ${esc(NET.code)}">${[...NET.code].map(c => `<span>${esc(c)}</span>`).join('')}</div>
     <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button></div></section>
-  <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${mx}</span></div><div class="seat-grid">${seats}</div></section>
+  ${host && window.BLKON && BLKON.on() ? BLKON.segHTML(S.pub, { a: 'data-action', v: 'data-v' }) : ''}
+  <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${mx}</span></div><div class="seat-grid">${seats}</div>${window.BLKON ? BLKON.inviteHTML({ a: 'data-action' }) : ''}</section>
   ${host ? `<section class="lobby-set lb2-card"><p class="label">Mode</p><div class="lm2-modes" role="radiogroup" aria-label="Mode de jeu">${GMK.map(k => `<button class="lm2 md-${GM[k].md}${gm === k ? ' on' : ''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${gm === k}">${gm === k ? '<span class="lm2-ok">✓</span>' : ''}<b>${GM[k].n}</b><small>Dès ${GM[k].min} joueurs</small></button>`).join('')}</div><p class="note">${GM[gm].long}</p></section>${gameOpts(o.size, true)}`
     : `<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><p class="note">${GM[gm].long}</p><div class="lb2-chips"><span class="md-${GM[gm].md}">${GM[gm].n}</span><span>${LAY[o.size].length} étages</span><span>${o.grow ? 'Ça monte' : 'Toujours 1'}</span><span>As ${o.ace === 'high' ? 'fort' : 'faible'}</span><span>${o.memo} s</span><span>${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'}</span></div></section>`}
   <div class="dock">${host ? `<button class="primary" data-action="netStart" ${n < mn || n > mx ? 'disabled' : ''}>${n < mn ? `En attente · ${n}/${mn}` : n > mx ? `${mx} joueurs maximum` : `Lancer · ${n} joueurs`}</button>` : waitP('En attente que l’hôte lance la partie')}</div>`;
@@ -1484,7 +1533,7 @@ function renderLivePyr() {
       dock = shown ? (mine || me === a.to || host ? `<button class="primary" data-action="okshown">Continuer</button>` : waitP('On continue dans un instant')) : mine ? '' : waitP(`${N(a.from)} cherche sa carte`) + (host ? '<button class="small-btn" data-action="cancel">Annuler cette attaque</button>' : '');
     }
   }
-  return `${topbar(i < 0 ? 'La pyramide' : `Carte ${i + 1}/${n}`)}${liveChips()}${focus}${felt ? `<section class="dealer-zone py-felt tf-${S.wallet.eq.felt}">${pyrBoard()}</section>` : ''}${dock ? `<div class="dock">${dock}</div>` : ''}`;
+  return `${topbar(i < 0 ? 'La pyramide' : `Carte ${i + 1}/${n}`)}${liveChips()}${focus}${felt ? `<section class="dealer-zone py-felt py-jeu tf-${S.wallet.eq.felt}">${pyrBoard()}</section>` : ''}${dock ? `<div class="dock">${dock}</div>` : ''}`;
 }
 function renderLiveReveal() {
   const G = S.G, R = G.rev, k = R.k, m = misOf(k), ok = misOK(k), mine = k === G.me, used = Object.values(R.give).reduce((a, b) => a + b, 0), left = MIS_WIN - used, host = NET.role === 'host';
@@ -1527,13 +1576,13 @@ function render() {
   if (S.phase === 'setup' && !S.warnOk) $app.insertAdjacentHTML('beforeend', warnHTML());
   else if (S.phase === 'setup' && (!S.univ || S.univOpen)) $app.insertAdjacentHTML('beforeend', univHTML());
   if (oldSh && shTop) { const n = document.querySelector('.hm-sheet .hm-sheet-body'); if (n) n.scrollTop = shTop; }
-  S.anim = null;
+  S.anim = null; S.endNew = [];
   if (S.phase !== lastPhase) { if (lastPhase) scrollTo(0, 0); lastPhase = S.phase; }
   /* la pyramide se pose carte par carte, avec un bruit pour chacune */
   if (a === 'build') document.querySelectorAll('.py-deal .py-slot').forEach(el => requestAnimationFrame(() => { const go = () => setTimeout(() => { if (el.isConnected) SND.carte('glisse', 0, .4); }, (+el.style.getPropertyValue('--i') || 0) * 140), an = el.getAnimations ? el.getAnimations()[0] : null; an ? an.ready.then(go, () => {}) : go(); }));
   if (a) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('[data-to]').forEach(e => e.classList.toggle('up', e.dataset.to === 'up'))));
   if (S.editName) { const inp = document.getElementById('prof-name'); if (inp && document.activeElement !== inp) { inp.focus(); inp.select(); } }
-  applyBg(); syncLoops(); timer();
+  applyBg(); syncLoops(); timer(); pubSync();
 }
 
 /* ---------- actions ---------- */
@@ -1554,6 +1603,10 @@ function act(a, v, ds) {
     case 'rm': if (S.names.length > 2) S.names.splice(+ds.idx, 1); break;
     case 'stOpt': { const [k, x] = v.split(':'); S.opt[k] = k === 'ace' ? x : +x; break; }
     case 'start': S.opt.size = +v; newGame('solo'); break;
+    case 'blkQuick': quickPlay(); return;
+    case 'blkJoin': if (!NET.on && !NET.busy) netJoin(v); return;
+    case 'blkPub': S.pub = v === '1'; break;
+    case 'blkInvite': S.invOpen = true; BLKON.invite({ g: 'pyr', code: NET.code, n: NET.seats.length, max: maxP((NET.role === 'host' ? S.opt : NET.lob.opt).size) }); return;
     case 'netCreate': netCreate(); return;
     case 'netJoin': if (seatOK()) netJoin(S.join.code); return;
     case 'copyCode': { const cd = NET.on ? NET.code : G.code; try { navigator.clipboard.writeText(cd).then(() => hsay('Code copié'), () => hsay('Code : ' + cd)); } catch (e) { hsay('Code : ' + cd); } return; }
@@ -1581,6 +1634,7 @@ function act(a, v, ds) {
     case 'revNext': { const R = G.rev, p = G.players[R.k];
       if (misOK(R.k)) Object.entries(R.give).forEach(([k, n]) => { G.players[k].drank += n; p.gave += n; }); else p.drank += MIS_LOSE;
       R.k++; R.give = {}; if (R.k >= G.n) { R.k = G.n - 1; S.phase = 'end'; endGame(); } break; }
+    case 'endShow': { const [i, k] = v.split('.'); showTurned(+i, turnCard(+i, k)); break; }
     case 'toHand': S.phase = 'hand'; if (G.sec === 'shown') G.sec = 'seen'; break;
     case 'finish': S.phase = 'end'; S.anim = 'end'; endGame(); break;
     case 'flip': G.acc = null; G.flash = '';
@@ -1632,7 +1686,9 @@ function act(a, v, ds) {
 }
 
 /* la coquille BLACKOUT change d'onglet (seulement depuis un écran qui a la barre du bas) */
-window.BLKEMBED = { tab(v) { if (!document.querySelector('.hm-tabbar')) return; act('tab', v, {}); scrollTo(0, 0); },
+window.BLKEMBED = { tab(v) { const j = /^join:([A-Z0-9]{4})$/.exec(v); if (j) { joinInvite(j[1]); return; }
+    if (!document.querySelector('.hm-tabbar')) return; act('tab', v, {}); scrollTo(0, 0); },
+  leaveLobby,
   /* profil ou collection changés dans BLACKOUT : on les relit sans recharger la page */
   refresh() { try { const id = BLKID.get(); if (id) { if (id.name) S.profile.name = id.name.slice(0, 14); S.profile.color = id.color; S.profile.photo = id.photo || ''; S.names[0] = S.profile.name; }
     const c = BLKCOL.get(); if (c) { S.wallet.owned = Array.from(new Set([...S.wallet.owned, ...c.owned])); for (const [k, v] of Object.entries(c.eq)) if (ITEMS.some(i => i.cat === k && i.id === v && S.wallet.owned.includes(k + ':' + v))) S.wallet.eq[k] = v; }
@@ -1682,5 +1738,6 @@ window.claude?.hot?.snapshot?.(() => ({ phase: S.phase, where: S.where, names: S
 (!EMBED && window.claude?.hot?.ready) ? window.claude.hot.ready(start) : start(EMBED ? null : (window.claude?.hot?.data ?? null));
 }
 </script>
+<link rel="stylesheet" href="../paysage.css">
 </body>
 </html>

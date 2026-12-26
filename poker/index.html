@@ -287,6 +287,7 @@ dialog.tourne{position:fixed;top:50%;left:50%;margin:0;width:min(92dvh,620px);ma
 <script src="../vendor/supabase.js"></script>
 <script src="../sb-shim.js"></script>
 <script src="../games-bridge.js"></script>
+<script src="../games-online.js"></script>
 <script>
 /* dans l'appli BLACKOUT, ce jeu tourne dans un cadre : barre, pièces, profil, collection et Boutique sont ceux de BLACKOUT */
 const SHELL=window.parent.BLKSHELL;
@@ -663,8 +664,32 @@ const connecter=async code=>{
   });
   eveil();
 };
+/* partir d'un salon : un message peut se perdre, on prévient plusieurs fois */
+const partir=()=>{const s=NET.sal,m=NET.role==='hote'?['etat',{hid:H&&H.hid,v:'ferme'}]:['hello',{bye:1,id:ID}];
+  if(s)[0,250,500,750].forEach(t=>setTimeout(()=>s.emit(...m).catch(()=>{}),t));
+  quitter();NET.err=''};
+/* partie rapide, salons publics et invitations (module commun games-online.js) */
+const pubRedraw=()=>{if(!NET.role&&!NET.occupe&&S.page==='setup'&&!S.fen)render()};
+const pubSync=()=>{
+  if(!window.BLKON)return;
+  const lob=!!(NET.role&&!NET.solo&&P&&moi>=0&&P.v==='salon'),n=lob?P.s.filter(x=>!x.b).length:0,m=lob?ident():null;
+  BLKON.announce('pok',lob&&NET.role==='hote'&&S.pub&&n<MAXJ?{code:NET.code,mode:P.ra?'rapide':'complet',n,max:MAXJ,sb:P.al?0:1,name:m.n,c:m.c}:null);
+  if(S.invOpen&&!lob){S.invOpen=false;BLKON.inviteClose()}
+};
+const quickPlay=()=>{
+  if(NET.occupe||NET.role||!window.BLKON)return;
+  const L=BLKON.open(BLKON.list('pok',pubRedraw),sobre());
+  if(L.length){S.cree=false;rejoindre(L[0].code);return}
+  S.cree=true;S.pub=true;creer(null,!!lire(LS,'poker.rapide')).then(()=>{if(NET.role==='hote'){S.pub=true;render();dire1('Salon public ouvert : des joueurs vont pouvoir te rejoindre')}});
+};
+const leaveLobby=()=>{if(NET.role&&!NET.solo&&(!P||P.v==='salon')){partir();render()}};
+const joinInvite=code=>{
+  if(NET.role){if(NET.code===code)return;if(enJeu())return dire1('Quitte d’abord ta partie en cours');partir()}
+  if(NET.occupe)return;
+  Object.assign(S,{page:'setup',ou:'ligne',fen:null,cree:false,deModes:false});render();scrollTo(0,0);rejoindre(code);
+};
 const oublier=()=>{ecrire(SS,'poker.salon',null);ecrire(SS,'poker.hote',null)};
-const quitter=()=>{const s=NET.sal;clearInterval(NET.tic);if(s)setTimeout(()=>s.leave().catch(()=>{}),1000);Object.assign(NET,{role:null,code:'',sal:null,peer:null,hid:null,hp:null,att:null,perdu:false,occupe:false,solo:false});H=P=mes=null;moi=-1;signature='';tourne=false;oublier()};
+const quitter=()=>{const s=NET.sal;clearInterval(NET.tic);if(s)setTimeout(()=>s.leave().catch(()=>{}),1000);Object.assign(NET,{role:null,code:'',sal:null,peer:null,hid:null,hp:null,att:null,perdu:false,occupe:false,solo:false});S.pub=false;H=P=mes=null;moi=-1;signature='';tourne=false;oublier()};
 const essayer=async f=>{NET.occupe=true;NET.err='';render();try{await f()}catch(e){quitter();NET.err=dire(e)}NET.occupe=false;signature='';render()};
 const reprise=()=>{
   const t=Date.now();if(H.v==='table')debutTour();H.etape=t+1500;
@@ -806,7 +831,8 @@ setup:()=>{const r=lire(SS,'poker.salon'),bots=S.ou==='bots';return `<div class=
   :`<section class="on-acts">
     <button class="on-act host" data-a="creer" ${NET.occupe?'disabled':''}><span class="on-ic" aria-hidden="true">＋</span><b>Créer un salon</b><small>${NET.occupe&&S.cree?'Connexion…':'Tu reçois un code à partager'}</small></button>
     <button class="on-act join" data-a="fenetre" data-x="rejoindre" ${NET.occupe?'disabled':''}><span class="on-ic" aria-hidden="true">#</span><b>Rejoindre</b><small>${NET.occupe&&!S.cree?'Connexion…':'Avec le code de l’hôte'}</small></button>
-  </section>`}
+  </section>
+  ${window.BLKON&&BLKON.on()?BLKON.quickHTML(BLKON.list('pok',pubRedraw),{a:'data-a',v:'data-x',sober:sobre(),busy:NET.occupe}):''}`}
   <p class="on-note">${bots?'Pour s’entraîner : rien n’est compté dans le classement.':`Chacun joue sur son téléphone · jusqu’à ${MAXJ} joueurs par salon · ton pseudo : ${esc(ident().n)}`}</p>
   ${legal()}${menuBas()}`},
 
@@ -855,10 +881,12 @@ salon:()=>{const ho=NET.role==='hote',n=P.s.length,al=AL();
 const joueur=(x,i)=>`<div class="sg ${i===moi?'me':''} ${x.o?'off':''}">${i||P.so?'':'<span class="sg-crown" role="img" aria-label="Hôte">👑</span>'}${ho&&x.b?`<button class="sg-x" data-a="virer" data-x="${i}" aria-label="Enlever ce bot">×</button>`:''}${av(i)}<b class="notr">${esc(x.n)}</b><small>${x.b?CARACTERE[x.b-1].t:i===moi?'Toi':i?'Prêt':'Hôte'}</small></div>`;
 const ligne=(e,c,t,s,k,l,v)=>`<div class="st-row"><span class="st-ic" style="--c:${c}" aria-hidden="true">${e}</span><span class="st-tx"><b>${t}</b><small>${s}</small></span>${seg(k,l,v)}</div>`;
 return `<div class="topbar">${btnQuitter(ho&&!P.so?'Fermer':'Quitter')}<h1 class="t" tabindex="-1" style="margin:0;font-weight:400">Salon</h1><span class="lb2-live">${P.so?'<span>🤖 Contre des bots</span>':'<i></i><span>En ligne</span>'}</span></div>${perdu()}
-${P.so?'':`<section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles notr" role="img" aria-label="${esc([...NET.code].join(' '))}">${[...NET.code].map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="code2-btns"><button class="c2b" data-a="copier">⧉ Copier</button><button class="c2b pk" data-a="inviter">Inviter</button></div></section>`}
+${P.so?'':`<section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles notr" role="img" aria-label="${esc([...NET.code].join(' '))}">${[...NET.code].map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="code2-btns"><button class="c2b" data-a="copier">⧉ Copier</button><button class="c2b pk" data-a="inviter">↗︎ Partager le lien</button></div></section>`}
+${ho&&!P.so&&window.BLKON&&BLKON.on()?BLKON.segHTML(S.pub,{a:'data-a',v:'data-x'}):''}
 ${P.msg?`<p class="shop-msg">${esc(P.msg)}</p>`:''}
 <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${MAXJ}</span></div><div class="seat-grid ${n>5?'q4':''}">${P.s.map(joueur).join('')}${n>=MAXJ?'':ho?'<button class="sg inv" data-a="bot"><span class="hm-av" aria-hidden="true">＋</span><b>Ajouter</b><small>un bot</small></button>':'<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>'}</div>
-${n>5?'<p class="note">À plus de 5, un bouton doré tourne la table : elle prend tout l’écran.</p>':''}</section>
+${n>5?'<p class="note">À plus de 5, un bouton doré tourne la table : elle prend tout l’écran.</p>':''}
+${!P.so&&window.BLKON?BLKON.inviteHTML({a:'data-a'}):''}</section>
 ${ho?`<section class="lb2-card"><p class="label">Mode</p><div class="lm2-modes deux" role="radiogroup" aria-label="Mode de jeu">${[[false,'classic','Complet','4 tours de mise'],[true,'party','Rapide','2 tours de mise']].map(([v,c,t,s])=>`<button class="lm2 md-${c}${P.ra===v?' on':''}" data-a="regle" data-x='["rapide",${v}]' role="radio" aria-checked="${P.ra===v}">${P.ra===v?'<span class="lm2-ok">✓</span>':''}<b>${t}</b><small>${s}</small></button>`).join('')}</div></section>
 <section class="lb2-card pk-set"><p class="label">Réglages</p>
 <div class="st-row st-col"><span class="st-ic" style="--c:${P.al?'#f2b84b':'#5fd39a'}" aria-hidden="true">${P.al?'🍺':'🥤'}</span><span class="st-tx"><b>Version du jeu</b><small>${P.al?'Le gagnant fait boire qui il veut. 18 ans et plus.':'On joue aux points. Celui qui en a le plus à la fin fait un gage.'}</small></span>${seg('alcool',[[true,'🍺 Avec alcool'],[false,'🥤 Sans alcool']],P.al)}</div>
@@ -907,7 +935,7 @@ const render=()=>{
   if(!memo){scrollTo(0,0);if(v!=='accueil'&&document.hasFocus())app.querySelector('[tabindex="-1"]')?.focus({preventScroll:true})}else scrollTo(0,y);
   if(dy)app.querySelector(q).scrollTop=dy;
   if(saisie){const c=document.getElementById('code');if(c){c.focus();c.setSelectionRange(9,9)}}
-  vue=cle;temps();
+  vue=cle;temps();pubSync();
 };
 let bip=0;
 const temps=()=>{
@@ -935,15 +963,16 @@ const A={
   fermer:()=>aide.close(),
   muet(){SHELL.setSfx(muet());document.querySelectorAll('[data-a=muet]').forEach(e=>{e.classList.toggle('on',!muet());e.setAttribute('aria-checked',!muet())});sonJetons(2)},
   creer(){if(NET.occupe)return;S.cree=true;creer(null,!!lire(LS,'poker.rapide'))},
+  blkQuick(){quickPlay()},
+  blkJoin(x){if(!NET.occupe&&!NET.role){S.cree=false;rejoindre(x)}},
+  blkPub(x){S.pub=x==='1';render()},
+  blkInvite(){if(!NET.role||!P)return;S.invOpen=true;BLKON.invite({g:'pok',code:NET.code,n:P.s.length,max:MAXJ})},
   rejoindre(){S.code=S.code.toUpperCase().replace(/[^A-Z0-9]/g,'');if(S.code.length!==4){S.errCode='Le code du salon fait 4 caractères.';return render()}S.fen=null;S.cree=false;rejoindre(S.code)},
   solo:x=>solo(null,!!x),bot(){if(H.s.length<MAXJ){H.s.push(siegeBot());change()}},virer(x){if(H.s[x]&&H.s[x].bot){H.s.splice(+x,1);change()}},
   reprendre(){const r=lire(SS,'poker.salon'),h=lire(SS,'poker.hote');if(!r)return render();S.cree=r.role==='hote';if(r.solo)return h?solo(h):(oublier(),render());if(r.role==='hote'&&h)creer(h);else rejoindre(r.code)},
   quitter(_,b){
     if(!b.dataset.ok){const t=b.textContent;b.dataset.ok=1;b.classList.add('warn');b.textContent='Sûr ?';setTimeout(()=>{if(b.isConnected){delete b.dataset.ok;b.classList.remove('warn');b.textContent=t}},2500);return}
-    // un message peut se perdre : on prévient plusieurs fois avant de partir
-    const s=NET.sal,m=NET.role==='hote'?['etat',{hid:H.hid,v:'ferme'}]:['hello',{bye:1,id:ID}];
-    if(s)[0,250,500,750].forEach(t=>setTimeout(()=>s.emit(...m).catch(()=>{}),t));
-    quitter();NET.err='';render()},
+    partir();render()},
   copier(){navigator.clipboard.writeText(NET.code).then(()=>dire1('Code copié'),()=>dire1('Code du salon : '+NET.code))},
   async inviter(){const t=LX(`Rejoins mon poker BLACKOUT 🃏 (salon ${NET.code}) : https://lecureurl-max.github.io/blackout/?poker=${NET.code}`);
     if(navigator.share)try{return await navigator.share({text:t})}catch(e){if(e&&e.name==='AbortError')return}
@@ -964,13 +993,16 @@ app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='code')A.re
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&NET.role){eveil();if(NET.role==='hote'){H.s.forEach(x=>x.vu=Date.now());diffuser()}else bonjour()}});
 /* l'appli BLACKOUT change de page ici (jamais pendant une partie), ou ouvre une invitation « join:CODE » */
 window.BLKEMBED={
-  tab(v){const m=/^join:([A-Z0-9]{4})$/.exec(v);if(NET.role||NET.occupe)return;
-    if(m)Object.assign(S,{page:'setup',ou:'ligne',fen:'rejoindre',fenNeuve:true,code:m[1],errCode:''});else if(PAGES[v])Object.assign(S,{page:v,fen:null});else return;
+  tab(v){const m=/^join:([A-Z0-9]{4})$/.exec(v);if(m){joinInvite(m[1]);return}
+    if(NET.role||NET.occupe)return;
+    if(PAGES[v])Object.assign(S,{page:v,fen:null});else return;
     S.deModes=false;render();scrollTo(0,0)},
-  refresh(){render()}
+  refresh(){render()},
+  leaveLobby:()=>leaveLobby()
 };
 render();
 }
 </script>
+<link rel="stylesheet" href="../paysage.css">
 </body>
 </html>

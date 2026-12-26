@@ -1,0 +1,93 @@
+/* Téléphone couché (paysage) : même feuille pour BLACKOUT et les trois jeux ouverts dedans.
+   Dans les cadres des jeux les marges de l'encoche valent 0 : BLACKOUT les donne avec --inl, --inr et --inb.
+   « html:root » : passe devant les styles de BLACKOUT recopiés dans les jeux. */
+@media (orientation:landscape) and (max-height:540px){
+  html:root{--sl:var(--inl,env(safe-area-inset-left,0px));--sr:var(--inr,env(safe-area-inset-right,0px));--sb:var(--inb,env(safe-area-inset-bottom,0px));
+    --col:clamp(230px,34vw,300px);--rail:86px}
+
+  /* la barre du bas devient une colonne à gauche : toute la hauteur reste au jeu */
+  html:root .hm-tabbar{top:0;bottom:0;left:0;right:auto;width:auto;flex-direction:column;justify-content:center;align-items:flex-start;
+    padding:0 0 var(--sb) calc(var(--sl) + 6px)!important}
+  html:root .hm-tabbar::before{display:none}
+  html:root .hm-tabbar nav{width:auto;grid-template-columns:72px!important;gap:2px!important;padding:5px!important;border-radius:24px}
+  html:root .hm-tb{min-height:48px!important;padding:4px 0!important;font-size:10px!important}
+  html:root .hm-tb.on::after{bottom:1px}
+
+  /* le bouton « Menu » des jeux : petit, en bas à gauche */
+  html:root .hm-tabbar.hm-menubar{justify-content:flex-end;padding:0 0 calc(var(--sb) + 6px) calc(var(--sl) + 8px)!important}
+  html:root .hm-menubar .hm-menu{min-width:0;min-height:44px;padding:0 14px;gap:7px;font-size:13px}
+
+  html:root .hm-spacer{height:4px}
+  html:root .hm-toast{bottom:calc(var(--sb) + 14px)!important}
+
+  /* pages : une colonne au milieu, entre la barre de gauche et le bord droit */
+  html:root .app{max-width:min(520px,calc(100% - 2 * (var(--sl) + var(--rail))));padding-left:12px;padding-right:12px;gap:14px}
+
+  /* écrans avec des boutons de jeu : la table à gauche, les boutons dans une colonne à droite */
+  html:root .app:has(> .dock){max-width:none;margin:0;padding-left:calc(var(--sl) + 16px);padding-right:calc(var(--sr) + var(--col) + 28px)}
+  html:root .app:has(> .dock) > .dock{position:fixed;top:0;bottom:0;left:auto;right:calc(var(--sr) + 12px);width:var(--col);margin:0;
+    display:flex;flex-direction:column;gap:10px;padding:10px 0 calc(var(--sb) + 8px)!important;overflow-y:auto;overscroll-behavior:contain;z-index:6}
+  html:root .app:has(> .dock) > .dock::before{display:none}
+  html:root .app:has(> .dock) > .dock > *{flex:none}
+  html:root .app:has(> .dock) > .dock > :first-child{margin-top:auto}
+  html:root .app:has(> .dock) > .dock > :last-child{margin-bottom:auto}
+  html:root .app:has(> .dock) .hm-spacer{display:none}
+
+  /* fenêtres du bas : presque toute la hauteur */
+  html:root .hm-sheet{max-height:calc(100vh - 10px);gap:8px}
+
+  /* carrousel des jeux : la carte s'étale en largeur pour tenir dans la hauteur */
+  html:root .app .car-top{margin-bottom:-8px}
+  html:root .app .car-title{display:none}
+  html:root .app .car{padding-bottom:6px;margin-bottom:0;padding-left:max(24px,calc(50% - 220px));padding-right:max(24px,calc(50% - 220px))}
+  html:root .app .car-card{display:grid;grid-template-columns:52px minmax(0,1.5fr) minmax(0,1fr);column-gap:10px;align-content:start;max-width:440px;padding:12px 16px;border-radius:24px}
+  html:root .app .car-logo{grid-column:1;grid-row:1;width:52px;height:52px;border-radius:15px}
+  html:root .app .car-name{grid-column:2 / -1;grid-row:1;align-self:center;margin:0;font-size:24px}
+  html:root .app .car-desc{grid-column:1 / -1;margin-top:8px;font-size:13px;line-height:1.3}
+  html:root .app .car-meta{grid-column:1 / -1;margin:6px 0 10px;font-size:12px}
+  html:root .app .car-row{grid-column:1 / 3;margin:0}
+  html:root .app .car-play{grid-column:3;margin:0;min-height:44px;font-size:16px}
+  html:root .app .car-sub{min-height:44px}
+  html:root .app .car-card .hm-fan{top:6px;right:14px;transform:scale(.6);transform-origin:top right}
+  html:root .app .car-pills{margin-top:0}
+  html:root .app .car-pill{min-height:34px}
+  html:root .app .car-pill img{display:none}
+
+  /* BLACKOUT à table : croupier et cartes plus petits pour voir aussi les joueurs */
+  html:root .app:has(> .dealer-zone){gap:10px}
+  html:root .app > .dealer-zone:not(.py-felt){--cw:44px;gap:6px;padding:8px 12px 10px}
+  html:root .app > .dealer-zone:not(.py-felt):has(.d21){padding-bottom:62px}
+
+  /* ton tour : la main tient sous le croupier sans faire défiler */
+  html:root .app:has(.du-body){gap:8px;padding-top:8px}
+  html:root .app .du-main{gap:4px}
+  html:root .app .du-dealer{--cw:38px;padding:6px 10px!important;gap:4px}
+  html:root .app .du-me{--cw:46px;gap:6px;padding:8px 10px}
+  html:root .app .du-me h2{font-size:14px}
+  html:root .app .du-me .seats{gap:6px}
+  html:root .app .du-me .hand{padding:2px;gap:4px}
+  html:root .app .du-rail{top:8px;gap:8px;padding:6px 4px}
+  html:root .app:has(.fz-mat){gap:8px}
+  html:root .app .fz-mat{--cw:42px;margin-inline:0;padding:6px 16px 14px;border-radius:14px}
+  html:root .app .fz-big{--cw:52px}
+  html:root .app .fz-total{font-size:30px}
+
+  /* Pyramide en jeu : la pyramide à gauche, la carte annoncée et les boutons à droite */
+  html:root .app:has(> .py-jeu){display:grid;grid-template-columns:minmax(0,1fr) var(--col);grid-template-rows:auto auto repeat(5,max-content) 1fr;column-gap:14px;row-gap:10px;align-content:start;padding-right:calc(var(--sr) + 12px)}
+  html:root .app:has(> .py-jeu) > *{grid-column:2;min-width:0;margin-block:0}
+  html:root .app:has(> .py-jeu) > .topbar,html:root .app:has(> .py-jeu) > .py-scores{grid-column:1 / -1}
+  html:root .app:has(> .py-jeu) > .py-jeu{grid-column:1;grid-row:3 / -1;align-self:start;padding:10px 6px}
+  /* la pyramide entière tient dans la hauteur, les étages sur le côté */
+  html:root .app:has(> .py-jeu){gap:8px;padding-top:10px}
+  html:root .app:has(> .py-jeu) > .py-jeu{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 6px}
+  html:root .py-jeu .py-pyr{--gap:5px;--cw:min(44px,calc((100vh - 150px - (var(--n) - 1) * 5px) / (var(--n) * 1.4)))}
+  html:root .py-jeu .py-floors{flex-direction:column;align-items:flex-start;margin:0}
+  html:root .app:has(> .py-jeu) > .focus,html:root .app:has(> .py-jeu) > .rulecard{padding:12px}
+  html:root .app:has(> .py-jeu) > .focus h2,html:root .app:has(> .py-jeu) > .rulecard h3{font-size:17px}
+  html:root .app:has(> .py-jeu) > .dock{position:sticky;top:8px;bottom:auto;right:auto;width:auto;align-self:start;padding:0 0 calc(var(--sb) + 6px)!important;overflow:visible}
+  html:root .app:has(> .py-jeu) > .dock > :first-child,html:root .app:has(> .py-jeu) > .dock > :last-child{margin-top:0;margin-bottom:0}
+
+  /* annonce d'une nouvelle règle : la carte à gauche, l'explication à droite */
+  html:root .rv-box{max-width:min(680px,100%);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px}
+  html:root .rv-kicker{grid-column:1 / -1}
+}
