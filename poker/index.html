@@ -939,7 +939,7 @@ const penaSuivi=()=>{try{
   if(!P||!P.j||!P.j.tot||!parent.BLKPENA){penaVu=null;return}
   const v=P.j.tot.map(x=>x|0),partie=P.hid+'|'+P.s.map(x=>x.n).join('|'),avant=penaVu&&penaPartie===partie?penaVu:null;penaVu=v;penaPartie=partie;
   if(!avant)return;
-  const L=[];v.forEach((x,i)=>{const n=x-(avant[i]|0);if(n>0)L.push({nom:nom(i),n,coul:col(i),photo:i===moi&&ident().ph?`background:${col(i)} url(${ident().ph}) center/cover no-repeat`:'',mot:AL()?(n>1?'pénalités':'pénalité'):(n>1?'points':'point')})});
+  const L=[];v.forEach((x,i)=>{const n=x-(avant[i]|0);if(n>0&&i===moi)L.push({nom:nom(i),n,coul:col(i),photo:i===moi&&ident().ph?`background:${col(i)} url(${ident().ph}) center/cover no-repeat`:'',mot:AL()?(n>1?'pénalités':'pénalité'):(n>1?'points':'point')})});
   if(L.length)parent.BLKPENA(L,{delai:500,tourne:tourne&&!PAYSAGE.matches});
 }catch(e){}};
 /* podium du bilan : moins de pénalités d'abord, puis le plus de mains gagnées */

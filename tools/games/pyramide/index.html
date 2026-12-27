@@ -1609,6 +1609,7 @@ function penaSuivi() {
     const L = [];
     G.players.forEach((p, i) => {
       const n = v[i][0] - avant[i][0], cs = v[i][1] - avant[i][1], moi = i === G.me;
+      if (live() && !moi) return; // en ligne : chacun ne voit que les siennes
       const j = { nom: p.name, coul: AV_COLS[(moi ? S.profile.color : p.col == null ? i : p.col) % 6], photo: moi && photoOK() ? photoStyle() : '' };
       if (cs > 0) L.push({ ...j, gros: 'Cul sec !', mot: '' });
       if (n > 0) L.push({ ...j, n, mot: sober() ? (n > 1 ? 'points' : 'point') : (n > 1 ? 'pénalités' : 'pénalité') });
