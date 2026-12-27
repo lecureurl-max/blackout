@@ -498,6 +498,8 @@ const achLevel = (a, P) => { const v = a.v(P) | 0; return achT(a).filter(x => v 
 const medalCount = P => ACH.reduce((n, a) => n + Math.min(4, P.ach.t[a.id] | 0), 0) + ACH_SP.filter(x => P.ach.sp[x.id]).length;
 const medalTotal = () => ACH.length * 4 + ACH_SP.length;
 function addXP(n) {
+  /* les XP gagnées en jouant montent aussi le niveau du Profil (les bonus de succès, ajoutés ailleurs, restent ici) */
+  if (SHELL && SHELL.xp && n > 0) { const niv = SHELL.xp(n); if (niv) setTimeout(() => hsay(`Profil · Niveau ${niv}`), 900); }
   const P = S.profile, before = myLevel(); P.xp += n; if (S.G) S.G.xp = (S.G.xp | 0) + n;
   const after = myLevel();
   if (after > before) {

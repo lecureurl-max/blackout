@@ -1652,7 +1652,9 @@ const myAvStyle=()=>photo?`background:url(${photo}) center/cover`:avStyle(myAv()
 function avatarHTML(size,cls=''){const l=myLevel();return `<span class="pav ${tierOf(l)} ${cls}" style="--s:${size}px"><span class="pav-in"><span class="pav-face" style="${myAvStyle()}">${photo?'':initial(meName())}</span></span><span class="pav-lvl">${l}</span></span>`}
 function xpBar(){const L=levelOf(S.profile.xp);return `<div class="xpbar"><i style="width:${L.lvl>=MAX_LVL?100:L.into/L.need*100}%"></i></div>`}
 
-function gainXP(n){
+function gainXP(n,succes){
+  /* les XP gagnées en jouant montent aussi le niveau du Profil (pas les bonus de succès, comme au blackjack) */
+  if(!succes&&SHELL&&SHELL.xp&&n>0){const niv=SHELL.xp(n);if(niv)setTimeout(()=>badge('⭐','Profil',`Niveau ${niv}`,'#ffd86b'),1200)}
   const before=myLevel();S.profile.xp+=n;S.txp=(S.txp||0)+n;const after=myLevel();
   if(after>before){
     const unl=[];for(let l=before+1;l<=after;l++)unl.push(...giftsAt(l).map(giftName));
@@ -1663,7 +1665,7 @@ function achCheck(){
   const t=totals();
   for(const [id,ic,name,desc,get,goal] of ACH){
     if(S.profile.ach[id]||get(t)<goal)continue;
-    S.profile.ach[id]=Date.now();badge(ic,'Succès débloqué',`${name} · +${XP_ACH} XP`,'#f2b84b');gainXP(XP_ACH);
+    S.profile.ach[id]=Date.now();badge(ic,'Succès débloqué',`${name} · +${XP_ACH} XP`,'#f2b84b');gainXP(XP_ACH,true);
   }
 }
 const badgeQ=[];
