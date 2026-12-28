@@ -105,6 +105,15 @@
       try{await t.auth.signOut({scope:'local'})}catch(e){}
       const r=await c.auth.signInWithPassword({email,password:pw});if(r.error)throw r.error;
       authP=Promise.resolve(r.data.user);RANKS.refresh();return r.data.user},
+    /* mot de passe oublié : Supabase envoie un code par e-mail, qu'on échange contre un nouveau mot de passe */
+    async sendReset(email){const c=client();if(!c)throw {code:'not_granted'};const {error}=await c.auth.resetPasswordForEmail(email);if(error)throw error},
+    async reset(email,code,pw){
+      /* à part, pour ne rien changer sur ce téléphone si le code est faux */
+      const t=window.supabase.createClient(URL,KEY,{auth:{persistSession:false,autoRefreshToken:false,storageKey:'blackout.sb.check'}});
+      const v=await t.auth.verifyOtp({email,token:code,type:'recovery'});if(v.error)throw v.error;
+      const u=await t.auth.updateUser({password:pw});if(u.error)throw u.error;
+      try{await t.auth.signOut({scope:'local'})}catch(e){}
+      return this.signIn(email,pw)},
     async signOut(){const c=client();try{await c.auth.signOut()}catch(e){}authP=null;const u=await auth();RANKS.refresh();return u}
   };
   /* Social : profils publics, amis, messages (tables players, friendships, messages, reports) */

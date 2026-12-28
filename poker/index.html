@@ -32,6 +32,7 @@ h1:focus{outline:0}
 .lb2-live{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:var(--muted)}
 .lb2-live i{width:8px;height:8px;border-radius:50%;background:var(--win);box-shadow:0 0 9px var(--win)}
 .c2b{min-height:44px;padding:0 18px;font-size:14px}
+.code2-btns .c2b{padding:0 11px;font-size:13px}
 .sg small{font-size:12px}.sg .hm-av,.sg b{font-style:normal}
 button.sg.inv{border:1.5px dashed rgba(255,79,154,.5);background:none}
 .sg-x{position:absolute;top:0;right:0;width:44px;height:44px;font-size:19px;line-height:1;color:var(--muted);display:grid;place-items:start end;padding:7px 10px}
@@ -291,7 +292,7 @@ div.hm-mode.pick:active{transform:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="lu" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></linearGradient>
 </defs></svg>
-<div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+<div class="bg" id="appbg" aria-hidden="true"><div class="bgx bgx-base"></div></div>
 <div class="app" id="app"></div>
 <dialog id="aide" aria-labelledby="aide-t"></dialog>
 <script src="../vendor/supabase.js"></script>
@@ -906,7 +907,7 @@ attente:()=>`<div class="topbar">${btnQuitter('Annuler')}<span class="t">Salon <
 salon:()=>{const ho=NET.role==='hote',n=P.s.length,al=AL();
 const joueur=(x,i)=>`<div class="sg ${i===moi?'me':''} ${x.o?'off':''}">${i||P.so?'':'<span class="sg-crown" role="img" aria-label="Hôte">👑</span>'}${ho&&x.b?`<button class="sg-x" data-a="virer" data-x="${i}" aria-label="Enlever ce bot">×</button>`:''}${av(i)}<b class="notr">${esc(x.n)}</b><small>${x.b?CARACTERE[x.b-1].t:i===moi?'Toi':i?'Prêt':'Hôte'}</small></div>`;
 return `<div class="topbar">${btnQuitter(ho&&!P.so?'Fermer':'Quitter')}<h1 class="t" tabindex="-1" style="margin:0;font-weight:400">Salon</h1><span class="lb2-live">${P.so?'<span>🤖 Contre des bots</span>':'<i></i><span>En ligne</span>'}</span></div>${perdu()}
-${P.so?'':`<section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles notr" role="img" aria-label="${esc([...NET.code].join(' '))}">${[...NET.code].map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="code2-btns"><button class="c2b" data-a="copier">⧉ Copier</button><button class="c2b pk" data-a="inviter">↗︎ Partager le lien</button></div></section>`}
+${P.so?'':`<section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles notr" role="img" aria-label="${esc([...NET.code].join(' '))}">${[...NET.code].map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="code2-btns"><button class="c2b" data-a="copier">⧉ Copier</button><button class="c2b pk" data-a="inviter">↗︎ Partager le lien</button>${(window.parent!==window&&parent.BLKQR&&parent.BLKSOC)?'<button class="c2b" data-a="qr">▦ QR code</button>':''}</div></section>`}
 ${ho&&!P.so&&window.BLKON&&BLKON.on()?BLKON.segHTML(S.pub,{a:'data-a',v:'data-x'}):''}
 ${P.msg?`<p class="shop-msg">${esc(P.msg)}</p>`:''}
 <section class="lb-choix"><p class="label">${ho?'Choisis ton mode':'Mode'}</p><div class="hm-modes hm-compact"${ho?' role="radiogroup" aria-label="Mode de jeu"':''}>${MODES.filter(m=>ho||m[0]===!!P.ra).map(m=>{const on=m[0]===!!P.ra,t=ho?'button':'div';return `<${t} class="hm-mode ${m[1]} pick${on?' on':''}"${ho?` data-a="regle" data-x='["rapide",${m[0]}]' role="radio" aria-checked="${on}"`:''}>${carteMode(m,P.so?'1 joueur + bots':'2 à 8 joueurs',!al)}${on?'<span class="pick-ok" aria-hidden="true">✓</span>':''}</${t}>`}).join('')}</div></section>
@@ -1012,6 +1013,7 @@ const A={
   quitter(_,b){
     if(!b.dataset.ok){const t=b.textContent;b.dataset.ok=1;b.classList.add('warn');b.textContent='Sûr ?';setTimeout(()=>{if(b.isConnected){delete b.dataset.ok;b.classList.remove('warn');b.textContent=t}},2500);return}
     partir();render()},
+  qr(){parent.BLKQR('poker='+NET.code,NET.code)},
   copier(){navigator.clipboard.writeText(NET.code).then(()=>dire1('Code copié'),()=>dire1('Code du salon : '+NET.code))},
   async inviter(){const t=LX(`Rejoins mon poker BLACKOUT 🃏 (salon ${NET.code}) : https://lecureurl-max.github.io/blackout/?poker=${NET.code}`);
     if(navigator.share)try{return await navigator.share({text:t})}catch(e){if(e&&e.name==='AbortError')return}

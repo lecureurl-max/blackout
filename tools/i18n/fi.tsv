@@ -1346,3 +1346,18 @@
 1403	: kaikki ajavat loppuun, viimeinen {0}.
 1404	Nyt mennään!
 1405	Valitset pelimuodon huoneessa ja asetukset pelin alkaessa.
+1406	Unohditko salasanan?
+1407	Kirjoita sähköpostisi: saat koodin, jolla valitset uuden salasanan.
+1408	Lähetä koodi
+1409	Jos tili on olemassa osoitteella
+1410	sinne lähti juuri koodi sähköpostitse. Katso myös roskapostista.
+1411	Sähköpostiin tullut koodi
+1412	Uusi salasana
+1413	Lähetä uusi koodi
+1414	Salasana vaihdettu! Tervetuloa takaisin, {0}.
+1415	Sähköpostien lähetys ei ole vielä käytössä. Yritä myöhemmin.
+1416	Odota minuutti ennen uuden koodin pyytämistä.
+1417	Väärä tai vanhentunut koodi.
+1418	Se on jo salasanasi: kirjaudu sillä.
+1419	Kirjoita sähköpostin koodi (numerot).
+1420	Skannaa ja liity

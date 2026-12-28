@@ -1346,3 +1346,18 @@
 1403	: mindenki a végéig megy, az utolsó {0}.
 1404	Indulhat!
 1405	A módot a szobában választod ki, a beállításokat pedig indításkor.
+1406	Elfelejtetted a jelszavad?
+1407	Írd be az e-mail-címed: kapsz egy kódot, amellyel új jelszót választhatsz.
+1408	Kérek egy kódot
+1409	Ha van fiók ezzel a címmel:
+1410	most küldtünk rá egy kódot e-mailben. Nézd meg a spamek között is.
+1411	Az e-mailben kapott kód
+1412	Új jelszó
+1413	Új kód küldése
+1414	A jelszó megváltozott! Üdv újra, {0}.
+1415	Az e-mail-küldés még nincs bekapcsolva. Próbáld később.
+1416	Várj egy percet, mielőtt új kódot kérsz.
+1417	Hibás vagy lejárt kód.
+1418	Ez már a jelszavad: jelentkezz be vele.
+1419	Írd be az e-mailben kapott kódot (számok).
+1420	Olvasd be a csatlakozáshoz

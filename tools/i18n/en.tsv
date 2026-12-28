@@ -1345,3 +1345,18 @@
 1403	: everyone goes to the end, the last {0}.
 1404	Let’s go!
 1405	You’ll choose the mode in the room, then the settings when you start.
+1406	Forgot your password?
+1407	Enter your email: you’ll get a code to choose a new password.
+1408	Send me a code
+1409	If an account exists for
+1410	a code has just been sent by email. Check your spam folder too.
+1411	Code from the email
+1412	New password
+1413	Send a new code
+1414	Password changed! Welcome back, {0}.
+1415	Sending emails isn’t switched on yet. Try again later.
+1416	Wait a minute before asking for another code.
+1417	Wrong or expired code.
+1418	That’s already your password: sign in with it.
+1419	Type the code from the email (digits).
+1420	Scan to join

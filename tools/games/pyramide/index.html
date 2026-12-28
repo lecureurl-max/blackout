@@ -138,7 +138,7 @@ div.hm-mode.pick:active{transform:none}
 </style>
 </head>
 <body>
-<div class="bg" id="appbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+<div class="bg" id="appbg" aria-hidden="true"><div class="bgx bgx-base"></div></div>
 <div class="app" id="app"></div>
 <script src="../vendor/supabase.js"></script>
 <script src="../sb-shim.js"></script>
@@ -414,7 +414,7 @@ function bgMarkup0(id,small){
   if(id==='trophy'){let x=53;const r=()=>(x=x*16807%2147483647)/2147483647;let h='';
     for(let i=0;i<(small?8:22);i++)h+=`<i class="sp" style="left:${(r()*96).toFixed(1)}%;top:${(r()*92).toFixed(1)}%;--d:${(1.2+r()*1.8).toFixed(1)}s;--dl:-${(r()*3).toFixed(1)}s"></i>`;
     return `<div class="bgx bgx-trophy"><div class="rays"></div><svg class="cup" viewBox="0 0 120 140"><defs><linearGradient id="tg${small?'s':'l'}" x1="0" x2="1"><stop offset="0" stop-color="#8a5a12"/><stop offset=".35" stop-color="#ffe9a8"/><stop offset=".6" stop-color="#f2b84b"/><stop offset="1" stop-color="#8a5a12"/></linearGradient></defs><path d="M30 10h60v28c0 20-13 36-30 38-17-2-30-18-30-38Z" fill="url(#tg${small?'s':'l'})"/><path d="M30 18H14c0 18 8 28 20 30M90 18h16c0 18-8 28-20 30" fill="none" stroke="url(#tg${small?'s':'l'})" stroke-width="6"/><rect x="54" y="76" width="12" height="22" fill="url(#tg${small?'s':'l'})"/><rect x="38" y="98" width="44" height="10" rx="2" fill="url(#tg${small?'s':'l'})"/><rect x="30" y="108" width="60" height="14" rx="3" fill="#2a1a08" stroke="#f2b84b" stroke-width="2"/><text x="60" y="49" text-anchor="middle" font-family="Rubik Mono One,sans-serif" font-size="16" fill="#5a3a08">21</text></svg>${h}</div>`}
-  return small?'<div class="bgx bgx-base"></div>':'<i></i><i></i><i></i><i></i><i></i><b></b>';
+  return '<div class="bgx bgx-base"></div>';
 }
 /* ---------- Fonds d'appli : couches en plus ---------- */
 const bgRng=s=>{let x=s;return()=>(x=x*16807%2147483647)/2147483647};
@@ -424,7 +424,7 @@ function bgBokeh(seed,n,cols,small,top=0,h=100){const r=bgRng(seed);let o='';for
 function bgInj(h,back,front){if(back)h=h.replace(/^(<div class="bgx[^>]*>)/,'$1'+back);if(front)h=h.replace(/<\/div>$/,front+'</div>');return h}
 function bgMarkup(id,small){
   let h=bgMarkup0(id,small);const S_=small,k=small?.4:1;
-  if(id==='base'){const st=bgStars(3,small?10:28,0,100,'#fff',S_);return small?bgInj(h,'',st):h+`<div class="bgx bgx-plus">${st}</div>`}
+  if(id==='base')return h;
   if(id==='neon'){const r=bgRng(5),C=['#fff','#ff9ac6','#8fe9ff','#c9b8ff'];let d='';
     for(let i=0;i<(small?24:60);i++){const a=r()*360,rad=8+r()*70;d+=`<i style="left:${(50+Math.cos(a)*rad).toFixed(1)}%;top:${(50+Math.sin(a)*rad).toFixed(1)}%;--c:${C[i%4]};--z:${((small?1.5:3)+r()*(small?1.5:3.5)).toFixed(1)}px;--d:${(1+r()*2).toFixed(1)}s;--dl:-${(r()*3).toFixed(1)}s"></i>`}
     return bgInj(h,`<div class="nglow"></div>`,`<div class="ndots">${d}</div><div class="nfog"></div><div class="nfog f2"></div><div class="nstage"></div>`)}
@@ -1449,6 +1449,7 @@ function netIntercept(a, v) {
   if (a === 'toSecret' && live()) { S.G.inSec = true; S.G.sec = 'new'; S.phase = 'secret'; save(); render(); return true; }
   if (NET.role !== 'host') return false;
   if (a === 'netStart') { netStart(); return true; }
+  if (a === 'showQR') { parent.BLKQR('pyr=' + NET.code, NET.code); return true; }
   if (a === 'toLobby') { S.G = null; changed(); return true; }
   if (a === 'lobbyMode' && GM[v] && !S.G) { S.opt.gm = v; changed(); return true; }
   if (a === 'stOpt' && !S.G) { const [k, x] = v.split(':'); S.opt[k] = k === 'ace' ? x : +x; changed(); return true; }
@@ -1495,7 +1496,7 @@ function renderLiveLobby() {
   const choix = `<section class="lb-choix"><p class="label">${host ? 'Choisis ton mode' : 'Mode'}</p><div class="hm-modes hm-compact"${host ? ' role="radiogroup" aria-label="Mode de jeu"' : ''}>${(host ? GMK : [gm]).map(carte).join('')}</div><p class="note">${GM[gm].long}</p></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host ? 'Fermer' : 'Quitter'}</button><span class="t">Salon</span><span class="lb2-live"><i></i>En ligne</span></div>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}
   <section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles" aria-label="Code ${esc(NET.code)}">${[...NET.code].map(c => `<span>${esc(c)}</span>`).join('')}</div>
-    <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button></div></section>
+    <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button>${(window.parent!==window&&parent.BLKQR&&parent.BLKSOC) ? '<button class="c2b" data-action="showQR">▦ QR code</button>' : ''}</div></section>
   ${host && window.BLKON && BLKON.on() ? BLKON.segHTML(S.pub, { a: 'data-action', v: 'data-v' }) : ''}
   ${choix}
   <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${mx}</span></div><div class="seat-grid">${seats}</div>${window.BLKON ? BLKON.inviteHTML({ a: 'data-action' }) : ''}</section>

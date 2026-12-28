@@ -1,5 +1,6 @@
 import SwiftUI
 import Capacitor
+import WebKit
 
 public struct CapacitorView: UIViewControllerRepresentable {
     public func makeUIViewController(context: Context) -> CAPBridgeViewController {
@@ -12,8 +13,17 @@ public struct CapacitorView: UIViewControllerRepresentable {
 /// Depuis iOS 26, le système floute les bords des zones qui défilent : sous l'heure, les titres
 /// et les pièces paraissaient flous et comme mordus. L'appli dessine déjà son haut de page,
 /// on coupe donc cet effet partout, y compris dans les pages des jeux.
-class BlackoutViewController: CAPBridgeViewController {
+class BlackoutViewController: CAPBridgeViewController, WKScriptMessageHandler {
     private var veille: Timer?
+
+    override func capacitorDidLoad() {
+        // le jeu prévient quand une partie ou un salon est ouvert : l'iPhone ne se met alors pas en veille
+        webView?.configuration.userContentController.add(self, name: "ecran")
+    }
+
+    func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
+        UIApplication.shared.isIdleTimerDisabled = (message.body as? Bool) ?? false
+    }
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
