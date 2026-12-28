@@ -1189,3 +1189,4 @@
 1212	No room found with code {0}. Check it with the host.
 1213	This room is full: 8 players maximum.
 1214	They hand out the losers’ bets to anyone they like, even to those who folded.
+1215	The all-in caps the hand: nobody gets more than this maximum, plus any bonus. The host sets it at the start.

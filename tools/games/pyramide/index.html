@@ -798,6 +798,13 @@ function sheetHTML() {
     cta = `<button class="primary" id="join-go" data-action="netJoin" ${seatOK() ? '' : 'disabled'}>Rejoindre</button>`;
   } 
   else if (S.sheet === 'settings') { title = 'Paramètres'; body = settingsHTML(); }
+  else if (S.sheet === 'launch') {
+    if (!NET.on || NET.role !== 'host' || S.phase !== 'lobby') return '';
+    const nb = NET.seats.length, mn = GM[S.opt.gm].min, mx = maxP(S.opt.size);
+    title = 'Les règles de la partie';
+    body = `<div class="lb2-chips"><span class="md-${GM[S.opt.gm].md}">${GM[S.opt.gm].n}</span></div>${gameOpts(S.opt.size, true)}`;
+    cta = `<button class="primary" data-action="netStart" ${nb < mn || nb > mx ? 'disabled' : ''}>${nb < mn ? `En attente · ${nb}/${mn}` : nb > mx ? `${mx} joueurs maximum` : 'C’est parti !'}</button>`;
+  }
   else if (S.sheet === 'ban') {
     const cur = banId();
     title = 'Bannière';
@@ -1290,6 +1297,7 @@ function netStart() {
   NET.seats = NET.seats.filter((s, i) => i === 0 || !s.off);
   Object.assign(NET.seats[0], { name: meName(), col: S.profile.color | 0, lv: myLevel() });
   const n = NET.seats.length; if (n < GM[S.opt.gm].min || n > maxP(S.opt.size)) return;
+  S.sheet = null;
   S.G = liveBase({ gid: rid(6), seed: Math.floor(Math.random() * SEEDS), names: NET.seats.map(s => s.name), cols: NET.seats.map(s => s.col), me: 0, gm: S.opt.gm, sober: !!S.sober, opt: { ace: S.opt.ace, size: S.opt.size, grow: S.opt.grow, memo: S.opt.memo } });
   changed();
 }
@@ -1491,9 +1499,9 @@ function renderLiveLobby() {
   ${host && window.BLKON && BLKON.on() ? BLKON.segHTML(S.pub, { a: 'data-action', v: 'data-v' }) : ''}
   ${choix}
   <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${mx}</span></div><div class="seat-grid">${seats}</div>${window.BLKON ? BLKON.inviteHTML({ a: 'data-action' }) : ''}</section>
-  ${host ? `${gameOpts(o.size, true)}`
+  ${host ? ''
     : `<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><div class="lb2-chips"><span class="md-${GM[gm].md}">${GM[gm].n}</span><span>${LAY[o.size].length} étages</span><span>${o.grow ? 'Ça monte' : 'Toujours 1'}</span><span>As ${o.ace === 'high' ? 'fort' : 'faible'}</span><span>${o.memo} s</span><span>${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'}</span></div></section>`}
-  <div class="dock">${host ? `<button class="primary" data-action="netStart" ${n < mn || n > mx ? 'disabled' : ''}>${n < mn ? `En attente · ${n}/${mn}` : n > mx ? `${mx} joueurs maximum` : `Lancer · ${n} joueurs`}</button>` : waitP('En attente que l’hôte lance la partie')}</div>`;
+  <div class="dock">${host ? `<button class="primary" data-action="sheet" data-v="launch" ${n < mn || n > mx ? 'disabled' : ''}>${n < mn ? `En attente · ${n}/${mn}` : n > mx ? `${mx} joueurs maximum` : `Lancer · ${n} joueurs`}</button>` : waitP('En attente que l’hôte lance la partie')}</div>${host && S.sheet === 'launch' ? sheetHTML() : ''}`;
 }
 function renderLiveDeal() {
   const G = S.G, me = G.me, r = Math.min(3, G.round), a = G.ans[me], h = G.hands[me], cnt = a ? r + 1 : r;

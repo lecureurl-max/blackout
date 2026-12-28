@@ -1545,6 +1545,7 @@ div.hm-mode.pick:active{transform:none}
 .lb-choix{display:grid;gap:10px}
 .lb-choix>.label{margin:0}
 .lb-choix>.note{margin:0}
+.hm-sheet-body .panel .rq{margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -2341,6 +2342,11 @@ function sheetHTML(){
     cta=`<button class="primary" data-action="closeSheet">Valider</button>`;
   }else if(S.sheet==='create'||S.sheet==='mode-marathon'||S.sheet==='mode-sprint'){
     ({title,body,cta}=onlineSheet(S.sheet==='mode-sprint'?'sprint':'marathon'));
+  }else if(S.sheet==='launch'){
+    const r=NET&&NET.room;if(!r||!NET.host||S.screen!=='lobby')return '';
+    title='Les règles de la partie';
+    body=`<p class="launch-mode"><b>${r.color?'🎨 Rouge ou noir':endInfo(r.end).ic+' '+endInfo(r.end).name}</b></p>${courseHTML(r,true)}`;
+    cta=`<button class="primary" data-action="netStart"${r.players.filter(p=>!p.left).length<2?' disabled':''}>C’est parti !</button>`;
   }else if(S.sheet==='join'){
     ({title,body,cta}=joinSheet());
   }else if(S.sheet.startsWith('mode-')){
@@ -3063,7 +3069,8 @@ Object.assign(A,{
   blkJoin(e){netJoin(e.dataset.v)},
   blkPub(e){S.pub=e.dataset.v==='1';render()},
   blkInvite(){if(!NET||!NET.room)return;S.invOpen=true;BLKON.invite({g:'vag',code:NET.code,n:NET.room.players.length,max:NET_MAX})},
-  netSet(e){if(!NET||!NET.host||NET.room.phase!=='lobby')return;const r=NET.room,k=e.dataset.k,v=e.dataset.v;
+  netSet(e){if(!NET||!NET.host||NET.room.phase!=='lobby')return;
+    const bac=$('.hm-sheet-body'),haut=bac?bac.scrollTop:0;if(bac)setTimeout(()=>{const nv=$('.hm-sheet-body');if(nv)nv.scrollTop=haut});const r=NET.room,k=e.dataset.k,v=e.dataset.v;
     if(k==='len'){r.len=clampN(v,MIN_LEN,MAX_LEN);S.olen=String(r.len)}
     else if(k==='pick'){r.end=v==='first'?'first':'all';r.color=v==='color';S.oend=r.end;S.ocolor=r.color}
     else if(k==='colorN'){r.colorN=clampN(v,1,5);S.colorN=String(r.colorN)}save();hostSet(r)},
@@ -3071,7 +3078,7 @@ Object.assign(A,{
     if(q){const d={round:NET.room.round,to};if(NET.host)hostGive(NET.id,d);else NET.sal.emit('give',d).catch(()=>{});hsay(`Tu as donné ${unit(n)} à ${q.name}`);say(`Tu as donné ${unit(n)} à ${q.name}.`)}
     render()},
   netStart(){if(!NET||!NET.host)return;const r=NET.room;if(r.players.filter(p=>!p.left).length<2){hsay('Il faut au moins 2 joueurs');return}
-    r.players=r.players.filter(p=>!p.left);r.players.forEach(p=>Object.assign(p,{pos:0,sips:0,fails:0,done:false,rank:0,pen:0,cs:false,w:[],dp:[],m:-1,recu:0,de:''}));
+    S.sheet=null;r.players=r.players.filter(p=>!p.left);r.players.forEach(p=>Object.assign(p,{pos:0,sips:0,fails:0,done:false,rank:0,pen:0,cs:false,w:[],dp:[],m:-1,recu:0,de:''}));
     r.round++;r.done=0;r.phase='race';hostSet(r)},
   netAgain(){if(!NET||!NET.host)return;const r=NET.room;r.players=r.players.filter(p=>!p.left);
     r.players.forEach(p=>Object.assign(p,{pos:0,sips:0,fails:0,done:false,rank:0,pen:0,cs:false,w:[],dp:[],m:-1,recu:0,de:''}));r.phase='lobby';r.done=0;hostSet(r)},
@@ -3099,11 +3106,21 @@ function racebarInner(){
   return raceRank(r).map(p=>{const me=p.id===NET.id, pos=me&&S.screen==='play'&&r.phase==='race'?(S.result?.type==='win'?S.len:S.pos):p.pos;
     return `<span class="rb${me?' me':''}${p.done?' ok':''}${p.left?' gone':''}"><b>${esc(p.name)}</b><i style="--p:${pos/r.len}"></i><em>${p.done?(p.rank===1?'🏁':p.rank+'ᵉ'):pos+'/'+r.len}</em></span>`}).join('');
 }
+/* les réglages de la course : dans la fenêtre de lancement pour l'hôte, affichés dans le salon pour les autres */
+function courseHTML(r,host){
+  const segN=(k,items,cur)=>`<div class="seg">${items.map(([v,t])=>`<button class="${String(cur)===String(v)?'on':''}" data-action="netSet" data-k="${k}" data-v="${v}"${host?'':' disabled'} aria-pressed="${String(cur)===String(v)}">${t}</button>`).join('')}</div>`;
+  const lens=[];for(let k=MIN_LEN;k<=MAX_LEN;k++)lens.push([k,k]);
+  const nb=r.colorN, rouge=`<div class="end-c color"><span class="ec-ic" aria-hidden="true">🎨</span><h4>Rouge ou noir · le pari en plus</h4><ul><li><strong>Avant chaque carte</strong>, parie sur la couleur si tu veux.</li><li>Bonne couleur : tu ${sober()?'donnes':'distribues'} <strong>${unit(nb)}</strong> à un autre joueur.</li><li>Mauvaise couleur : tu ${sober()?'prends':'bois'} <strong>${unit(nb)}</strong>.</li></ul><p class="ec-ex">Pour le reste, comme le Marathon : tout le monde finit son wagon.</p></div>`;
+  return `<section class="panel"><p class="label">Course${host?'':' · réglée par l’hôte'}</p>
+      <div class="row stack"><span>Cartes dans le wagon</span>${segN('len',lens,r.len).replace('class="seg"','class="seg six"')}</div>
+      ${r.color?(host?colorQ('Le pari couleur vaut…','netSet').replace(/<p class="rq-help">.*?<\/p>/,''):'')+rouge:endCard(r.end)}
+      <div class="lob-fin">
+        <p class="ends-common"><b>Le premier au bout gagne</b> · chaque raté = <b>${unit(r.stake)}</b> + retour au début.</p></div>
+    </section>`;
+}
 function lobbyHTML(){
   const r=NET&&NET.room;if(!r)return `${onlineTopbar()}<div class="stage"><div class="empty"><b>Connexion…</b></div></div>`;
   const host=NET.host, live=r.players.filter(p=>!p.left), n=live.length;
-  const segN=(k,items,cur)=>`<div class="seg">${items.map(([v,t])=>`<button class="${String(cur)===String(v)?'on':''}" data-action="netSet" data-k="${k}" data-v="${v}"${host?'':' disabled'} aria-pressed="${String(cur)===String(v)}">${t}</button>`).join('')}</div>`;
-  const lens=[];for(let k=MIN_LEN;k<=MAX_LEN;k++)lens.push([k,k]);
   const pris=r.color?'color':r.end;
   const carte=([v,k,desc,fan,blob])=>{const m=MODES[k],on=v===pris,t=host?'button':'div';
     return `<${t} class="hm-mode ${k} pick${on?' on':''}"${host?` data-action="netSet" data-k="pick" data-v="${v}" role="radio" aria-checked="${on}"`:''}><span class="hm-blob" style="${blob}"></span>
@@ -3112,7 +3129,6 @@ function lobbyHTML(){
     ['first','sprint','',[['Q','♦'],['back'],['back']],'width:140px;height:140px;right:-40px;bottom:-70px'],
     ['color','rn','Comme le Marathon, mais tu peux aussi parier sur la couleur de la carte piochée.',[['A','♥'],['J','♠'],['back']],'width:150px;height:150px;right:-30px;top:-70px']];
   const choix=`<section class="lb-choix"><p class="label">${host?'Choisis ton mode':'Mode'}</p><div class="hm-modes hm-compact"${host?' role="radiogroup" aria-label="Mode de jeu"':''}>${cartes.filter(c=>host||c[0]===pris).map(carte).join('')}</div></section>`;
-  const nb=r.colorN, rouge=`<div class="end-c color"><span class="ec-ic" aria-hidden="true">🎨</span><h4>Rouge ou noir · le pari en plus</h4><ul><li><strong>Avant chaque carte</strong>, parie sur la couleur si tu veux.</li><li>Bonne couleur : tu ${sober()?'donnes':'distribues'} <strong>${unit(nb)}</strong> à un autre joueur.</li><li>Mauvaise couleur : tu ${sober()?'prends':'bois'} <strong>${unit(nb)}</strong>.</li></ul><p class="ec-ex">Pour le reste, comme le Marathon : tout le monde finit son wagon.</p></div>`;
   return `${onlineTopbar()}
   <div class="stage lobby">
     <div class="lob-head"><p class="label">Code de la partie</p>${codeCards(r.code)}
@@ -3123,14 +3139,9 @@ function lobbyHTML(){
     <section class="panel"><p class="label">Joueurs · ${n}/${NET_MAX}</p><div class="lob-list">${live.map(p=>`<div class="lob-p">${netAv(p)}<b>${esc(p.name)}</b>${p.host?'<small>Hôte</small>':''}${p.id===NET.id?'<small class="me">Toi</small>':''}</div>`).join('')}
       ${n<2?'<p class="note" style="margin:4px 0 0">En attente d’au moins un autre joueur…</p>':''}</div>${window.BLKON?BLKON.inviteHTML({a:'data-action'}):''}</section>
     ${window.BLKON&&BLKON.canInvite()?'':lobbyInviteHTML()}
-    <section class="panel"><p class="label">Course${host?'':' · réglée par l’hôte'}</p>
-      <div class="row stack"><span>Cartes dans le wagon</span>${segN('len',lens,r.len).replace('class="seg"','class="seg six"')}</div>
-      ${r.color?(host?colorQ('Le pari couleur vaut…','netSet').replace(/<p class="rq-help">.*?<\/p>/,''):'')+rouge:endCard(r.end)}
-      <div class="lob-fin">
-        <p class="ends-common"><b>Le premier au bout gagne</b> · chaque raté = <b>${unit(r.stake)}</b> + retour au début.</p></div>
-    </section>
+    ${host?'':courseHTML(r,false)}
   </div>
-  <div class="dock">${host?`<button class="primary" data-action="netStart"${n<2?' disabled':''}>${n<2?'En attente de joueurs':'Lancer la course'}</button>`:`<p class="lob-wait"><span class="dot"></span>En attente de l’hôte…</p>`}</div>`;
+  <div class="dock">${host?`<button class="primary" data-action="sheet" data-v="launch"${n<2?' disabled':''}>${n<2?'En attente de joueurs':'Lancer la course'}</button>`:`<p class="lob-wait"><span class="dot"></span>En attente de l’hôte…</p>`}</div>`;
 }
 function countHTML(){
   return `${onlineTopbar()}<div class="stage count"><p class="label">Tout le monde en même temps</p><div class="cd" aria-live="assertive">${cdN>0?cdN:'GO'}</div><p class="note">Wagon de ${S.len} cartes · le premier au bout gagne</p>${NET&&NET.room?`<p class="cd-rule">${NET.room.color?'🎨':endInfo(NET.room.end).ic} <b>${NET.room.color?'Rouge ou noir':endInfo(NET.room.end).name}</b> : ${NET.room.end==='first'?`dès que quelqu’un finit, c’est fini. Les autres ${sober()?'prennent':'boivent'} 1 par carte restante.`:`tout le monde va au bout, le dernier ${sober()?`prend ${CS_PTS} points`:'boit un cul-sec'}.`}</p>`:''}</div>`;
@@ -3208,7 +3219,7 @@ function lenQ(){const n=clampN(S.olen,MIN_LEN,MAX_LEN),L=[];for(let k=MIN_LEN;k<
     <p class="rq-help">Le même wagon pour tout le monde · ${n<=6?'course rapide':n>=9?'longue course':'course moyenne'}</p></section>`}
 function onlineSheet(k){const m=MODES[k];
   const me=`<section class="wp"><p class="rq-title" style="margin:0">Qui joue ?</p><div class="hm-players wp-row"><span class="wp-avs"><span class="hm-av" style="${myAvStyle()}">${photo?'':initial(meName())}</span><span class="hm-av more">+</span></span><div class="hm-ptxt"><b>Toi + tes potes</b><small>2 à ${NET_MAX} téléphones · tu joues sous ${esc(meName())}</small></div></div></section>`;
-  return {title:m.name,body:`<p>${m.desc}</p>${onlineStepsHTML(m)}${me}${lenQ()}`,
+  return {title:m.name,body:`<p>${m.desc}</p>${onlineStepsHTML(m)}${me}`,
     cta:`<button class="primary" data-action="netHost" data-v="${m.end}"${netBusy?' disabled':''}>${netBusy?'Connexion…':'Créer le salon'}</button>`};
 }
 function joinSheet(){

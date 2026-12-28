@@ -248,4 +248,5 @@
 "Ce téléphone ne sait pas cacher les cartes en ligne. Mets-le à jour, ou joue contre des bots.",
 "Aucun salon trouvé avec le code {0}. Vérifie-le avec l’hôte.",
 "Ce salon est plein : 8 joueurs maximum.",
-"Il distribue les mises des perdants à qui il veut, même à ceux qui se sont couchés."]
+"Il distribue les mises des perdants à qui il veut, même à ceux qui se sont couchés.",
+"Le tapis limite la main : personne ne reçoit plus que ce maximum, bonus en plus. L’hôte le règle au lancement."]
