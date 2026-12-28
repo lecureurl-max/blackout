@@ -1332,3 +1332,14 @@
 1390	Perdi: prendi la tua puntata. Vinci: la distribuisci. Blackjack: distribuisci il doppio. Pareggio: niente.
 1391	Puntata massima: {0} punti. 20 secondi per decidere a ogni turno.
 1392	Blackjack normale, ma 34 carte hanno un potere: 2 copie di ciascuna delle 17 carte speciali. Il potere appartiene al giocatore che ha la carta in mano a fine round. Le carte speciali del croupier non hanno effetto. Una penalità = punti che vengono da un potere. Le carte speciali escono solo tra le prime 2 carte dei giocatori, mai pescando né al croupier. Non si può avere una Donna (difesa) e un Fante (attacco) nella stessa mano.
+1393	Come la Maratona, ma puoi anche scommettere sul colore della carta pescata.
+1394	Prima di ogni carta
+1395	, scommetti sul colore se vuoi.
+1396	a un altro giocatore.
+1397	Colore sbagliato: bevi
+1398	Colore sbagliato: prendi
+1399	Per il resto, come la Maratona: tutti finiscono il proprio vagone.
+1400	{0} ti dà {1}
+1401	Hai dato {0} a {1}
+1402	Nessuno
+1403	: tutti vanno fino alla fine, l’ultimo {0}.

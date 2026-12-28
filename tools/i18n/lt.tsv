@@ -1333,3 +1333,13 @@
 1390	Pralaimėjus: gauni savo statymą. Laimėjus: jį išdalini. Blackjack: išdalini dvigubai. Lygiosios: nieko.
 1391	Didžiausias statymas: {0} taškų. 20 sekundžių sprendimui kiekvieną ėjimą.
 1392	Įprastas blackjack, bet 34 kortos turi galią: po 2 kiekvienos iš 17 specialių kortų. Galia priklauso žaidėjui, kuris raundo pabaigoje laiko kortą rankoje. Dalintojo specialios kortos neveikia. Bauda = taškai, kilę iš galios. Specialios kortos patenka tik tarp pirmų 2 žaidėjų kortų, niekada imant ir niekada dalintojui. Vienoje rankoje negali būti Damos (gynyba) ir Valeto (ataka).
+1393	Kaip Maratonas, tik dar gali lažintis dėl ištrauktos kortos spalvos.
+1394	Prieš kiekvieną kortą
+1395	, jei nori, spėk spalvą.
+1396	kitam žaidėjui.
+1397	Neteisinga spalva: geri
+1398	Neteisinga spalva: gauni
+1399	Visa kita kaip Maratone: visi baigia savo vagoną.
+1400	{0} tau duoda: {1}
+1401	Atiduota: {0} → {1}
+1402	Niekas

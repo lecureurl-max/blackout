@@ -1332,3 +1332,14 @@
 1390	Perdes: levas a tua aposta. Ganhas: distribui-la. Blackjack: distribuis o dobro. Empate: nada.
 1391	Aposta máxima: {0} pontos. 20 segundos para decidir em cada vez.
 1392	Blackjack normal, mas 34 cartas têm um poder: 2 exemplares de cada uma das 17 cartas especiais. O poder pertence ao jogador que tem a carta na mão no fim da ronda. As cartas especiais do croupier não têm efeito. Uma penalização = pontos que vêm de um poder. As cartas especiais só saem nas 2 primeiras cartas dos jogadores, nunca ao pedir nem no croupier. Não se pode ter uma Dama (defesa) e um Valete (ataque) na mesma mão.
+1393	Como a Maratona, mas também podes apostar na cor da carta tirada.
+1394	Antes de cada carta
+1395	, aposta na cor se quiseres.
+1396	a outro jogador.
+1397	Cor errada: bebes
+1398	Cor errada: levas
+1399	De resto, como a Maratona: todos terminam o seu vagão.
+1400	{0} dá-te {1}
+1401	Deste {0} a {1}
+1402	Ninguém
+1403	: todos vão até ao fim, o último {0}.

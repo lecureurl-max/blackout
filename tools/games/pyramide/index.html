@@ -126,6 +126,15 @@ button.py-pick:active .py-slot{transform:translateY(-4px)}
 .gsw-b.on{opacity:1;box-shadow:0 0 0 2px #fff}
 .gsw-b:active{transform:scale(.92)}
 .g-back{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 12px;box-sizing:border-box;border-radius:999px;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font:800 13px var(--body,sans-serif);white-space:nowrap}.g-back b{font-family:var(--display,sans-serif);font-weight:400;font-size:11px;letter-spacing:.02em}.g-back b span{color:var(--pink)}.g-back i{font-style:normal;font-size:18px;line-height:1;color:var(--muted)}
+
+/* salon en ligne : les mêmes grandes cartes de mode, celle choisie est entourée */
+.hm-mode.pick{box-sizing:border-box;width:100%;opacity:.86;transition:opacity .2s,transform .15s}
+.hm-mode.pick.on{opacity:1;outline:3px solid #fff;outline-offset:2px}
+.pick-ok{position:absolute;top:8px;right:8px;z-index:3;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#140b26;font:900 15px Manrope,sans-serif;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+div.hm-mode.pick:active{transform:none}
+.lb-choix{display:grid;gap:10px}
+.lb-choix>.label{margin:0}
+.lb-choix>.note{margin:0}
 </style>
 </head>
 <body>
@@ -1473,13 +1482,17 @@ function renderNetWait() {
 function renderLiveLobby() {
   const host = NET.role === 'host', o = host ? S.opt : NET.lob.opt, gm = host ? S.opt.gm : NET.lob.gm, n = NET.seats.length, mx = maxP(o.size), mn = GM[gm].min;
   const seats = NET.seats.map((s, i) => `<div class="sg${s.off ? ' off' : ''}${i === NET.me ? ' me' : ''}">${i === 0 ? '<span class="sg-crown" aria-label="Hôte">👑</span>' : ''}<span class="hm-av" style="${i === NET.me && photoOK() ? photoStyle() : `background:${AV_COLS[s.col % 6]}`}">${i === NET.me && photoOK() ? '' : esc(ini(s.name))}</span><b>${esc(s.name)}</b><small>${i === NET.me ? 'Toi · ' : ''}niv. ${s.lv || 1}</small></div>`).join('') + (n < mx ? '<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>' : '');
+  const carte = k => { const g = GM[k], on = gm === k, t = host ? 'button' : 'div';
+    return `<${t} class="hm-mode ${g.card} pick${on ? ' on' : ''}"${host ? ` data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${on}"` : ''}><span class="hm-blob" style="${g.blob}"></span><span class="hm-txt"><span class="hm-tag${k === 'pyr' ? '' : ' hot'}">${g.lab}</span><h2>${g.n}</h2><p>${g.home}</p><span class="hm-meta"><span>Dès ${g.min} joueurs</span><span>${sober() ? 'Points' : 'Pénalités'}</span></span></span>${fanHTML(g.fan)}${on ? '<span class="pick-ok" aria-hidden="true">✓</span>' : ''}</${t}>`; };
+  const choix = `<section class="lb-choix"><p class="label">${host ? 'Choisis ton mode' : 'Mode'}</p><div class="hm-modes hm-compact"${host ? ' role="radiogroup" aria-label="Mode de jeu"' : ''}>${(host ? GMK : [gm]).map(carte).join('')}</div><p class="note">${GM[gm].long}</p></section>`;
   return `<div class="topbar"><button class="small-btn" data-action="netLeave">${host ? 'Fermer' : 'Quitter'}</button><span class="t">Salon</span><span class="lb2-live"><i></i>En ligne</span></div>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}
   <section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles" aria-label="Code ${esc(NET.code)}">${[...NET.code].map(c => `<span>${esc(c)}</span>`).join('')}</div>
     <div class="code2-btns"><button class="c2b" data-action="copyCode">⧉ Copier</button></div></section>
   ${host && window.BLKON && BLKON.on() ? BLKON.segHTML(S.pub, { a: 'data-action', v: 'data-v' }) : ''}
+  ${choix}
   <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${mx}</span></div><div class="seat-grid">${seats}</div>${window.BLKON ? BLKON.inviteHTML({ a: 'data-action' }) : ''}</section>
-  ${host ? `<section class="lobby-set lb2-card"><p class="label">Mode</p><div class="lm2-modes" role="radiogroup" aria-label="Mode de jeu">${GMK.map(k => `<button class="lm2 md-${GM[k].md}${gm === k ? ' on' : ''}" data-action="lobbyMode" data-v="${k}" role="radio" aria-checked="${gm === k}">${gm === k ? '<span class="lm2-ok">✓</span>' : ''}<b>${GM[k].n}</b><small>Dès ${GM[k].min} joueurs</small></button>`).join('')}</div><p class="note">${GM[gm].long}</p></section>${gameOpts(o.size, true)}`
-    : `<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><p class="note">${GM[gm].long}</p><div class="lb2-chips"><span class="md-${GM[gm].md}">${GM[gm].n}</span><span>${LAY[o.size].length} étages</span><span>${o.grow ? 'Ça monte' : 'Toujours 1'}</span><span>As ${o.ace === 'high' ? 'fort' : 'faible'}</span><span>${o.memo} s</span><span>${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'}</span></div></section>`}
+  ${host ? `${gameOpts(o.size, true)}`
+    : `<section class="lobby-set lb2-card"><p class="label">Réglages de l’hôte</p><div class="lb2-chips"><span class="md-${GM[gm].md}">${GM[gm].n}</span><span>${LAY[o.size].length} étages</span><span>${o.grow ? 'Ça monte' : 'Toujours 1'}</span><span>As ${o.ace === 'high' ? 'fort' : 'faible'}</span><span>${o.memo} s</span><span>${sober() ? '🥤 Sans alcool' : '🍺 Avec alcool'}</span></div></section>`}
   <div class="dock">${host ? `<button class="primary" data-action="netStart" ${n < mn || n > mx ? 'disabled' : ''}>${n < mn ? `En attente · ${n}/${mn}` : n > mx ? `${mx} joueurs maximum` : `Lancer · ${n} joueurs`}</button>` : waitP('En attente que l’hôte lance la partie')}</div>`;
 }
 function renderLiveDeal() {

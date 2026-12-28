@@ -1333,3 +1333,13 @@
 1390	Poraz: dobivaš svoj ulog. Pobjeda: dijeliš ga. Blackjack: dijeliš dvostruko. Neriješeno: ništa.
 1391	Najveći ulog: {0} bodova. 20 sekundi za odluku u svakom potezu.
 1392	Normalan blackjack, ali 34 karte imaju moć: po 2 primjerka svake od 17 posebnih karata. Moć pripada igraču koji ima kartu u ruci na kraju runde. Posebne karte djelitelja nemaju učinka. Kazna = bodovi koji dolaze od moći. Posebne karte padaju samo među prve 2 karte igrača, nikad pri vučenju ni kod djelitelja. Ne možeš imati Damu (obrana) i Dečka (napad) u istoj ruci.
+1393	Kao Maraton, ali možeš se i kladiti na boju izvučene karte.
+1394	Prije svake karte
+1395	, okladi se na boju ako želiš.
+1396	drugom igraču.
+1397	Pogrešna boja: piješ
+1398	Pogrešna boja: dobivaš
+1399	Inače kao Maraton: svi završavaju svoj vagon.
+1400	{0} ti daje {1}
+1401	Podijeljeno: {0} → {1}
+1402	Nitko

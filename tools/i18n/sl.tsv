@@ -1333,3 +1333,13 @@
 1390	Poraz: dobiš svojo stavo. Zmaga: jo razdeliš. Blackjack: razdeliš dvojno. Neodločeno: nič.
 1391	Največja stava: {0} točk. 20 sekund za odločitev v vsaki potezi.
 1392	Običajen blackjack, a 34 kart ima moč: po 2 izvoda vsake od 17 posebnih kart. Moč pripada igralcu, ki ima karto v roki na koncu kroga. Delilčeve posebne karte nimajo učinka. Kazen = točke, ki prihajajo iz moči. Posebne karte padejo samo med prvi 2 karti igralcev, nikoli pri vlečenju in nikoli delilcu. V isti roki ne moreš imeti Dame (obramba) in Fanta (napad).
+1393	Kot Maraton, le da lahko staviš tudi na barvo izvlečene karte.
+1394	Pred vsako karto
+1395	, če želiš, stavi na barvo.
+1396	drugemu igralcu.
+1397	Napačna barva: piješ
+1398	Napačna barva: dobiš
+1399	Sicer kot Maraton: vsi dokončajo svoj vagon.
+1400	{0} ti da {1}
+1401	Razdeljeno: {0} → {1}
+1402	Nihče

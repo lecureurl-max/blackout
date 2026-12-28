@@ -1333,3 +1333,13 @@
 1390	Zaudējums: tu saņem savu likmi. Uzvara: tu to izdali. Blackjack: tu izdali divkārši. Neizšķirts: nekas.
 1391	Maksimālā likme: {0} punkti. 20 sekundes lēmumam katrā gājienā.
 1392	Parasts blackjack, bet 34 kārtīm ir spēja: pa 2 eksemplāriem no katras no 17 īpašajām kārtīm. Spēja pieder spēlētājam, kuram kārts ir rokā raunda beigās. Dīlera īpašajām kārtīm nav ietekmes. Sods = punkti, kas nāk no spējas. Īpašās kārtis nonāk tikai starp spēlētāju pirmajām 2 kārtīm, nekad ņemot un nekad pie dīlera. Vienā rokā nevar būt Dāma (aizsardzība) un Kalps (uzbrukums).
+1393	Kā Maratons, bet vari arī likt likmi uz izvilktās kārts krāsu.
+1394	Pirms katras kārts
+1395	, ja vēlies, liec uz krāsu.
+1396	citam spēlētājam.
+1397	Nepareiza krāsa: tu dzer
+1398	Nepareiza krāsa: tu saņem
+1399	Citādi kā Maratonā: visi pabeidz savu vagonu.
+1400	{0} tev dod: {1}
+1401	Atdots: {0} → {1}
+1402	Neviens

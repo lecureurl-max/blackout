@@ -1333,3 +1333,14 @@
 1390	Pierzi: îți primești miza. Câștigi: o împarți. Blackjack: împarți dublul. Egalitate: nimic.
 1391	Miză maximă: {0} puncte. 20 de secunde pentru decizie la fiecare tură.
 1392	Blackjack normal, dar 34 de cărți au o putere: câte 2 exemplare din fiecare dintre cele 17 cărți speciale. Puterea aparține jucătorului care are cartea în mână la finalul rundei. Cărțile speciale ale crupierului nu au efect. O penalizare = puncte care vin de la o putere. Cărțile speciale cad doar în primele 2 cărți ale jucătorilor, niciodată la tras și niciodată la crupier. Nu poți avea o Damă (apărare) și un Valet (atac) în aceeași mână.
+1393	Ca la Maraton, dar poți paria și pe culoarea cărții trase.
+1394	Înainte de fiecare carte
+1395	, pariază pe culoare dacă vrei.
+1396	altui jucător.
+1397	Culoare greșită: bei
+1398	Culoare greșită: iei
+1399	În rest, ca la Maraton: toți își termină vagonul.
+1400	{0} îți dă {1}
+1401	Ai dat {0} lui {1}
+1402	Nimeni
+1403	: toți merg până la capăt, ultimul {0}.

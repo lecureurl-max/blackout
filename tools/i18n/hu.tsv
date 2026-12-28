@@ -1333,3 +1333,14 @@
 1390	Vesztés: megkapod a tétedet. Nyerés: kiosztod. Blackjack: a duplát osztod ki. Döntetlen: semmi.
 1391	Maximális tét: {0} pont. Minden körben 20 másodperc a döntésre.
 1392	Normál blackjack, de 34 lapnak ereje van: a 17 különleges lap mindegyikéből 2 példány. Az erő annak a játékosnak jár, akinél a kör végén a lap van. Az osztó különleges lapjainak nincs hatása. Büntetés = egy erőből származó pontok. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek, húzáskor és az osztónál soha. Nem lehet egy kézben Dáma (védekezés) és Bubi (támadás).
+1393	Mint a Maraton, de a húzott lap színére is fogadhatsz.
+1394	Minden lap előtt
+1395	: ha akarsz, fogadj a színre.
+1396	egy másik játékosnak.
+1397	Rossz szín: iszol
+1398	Rossz szín: kapsz
+1399	Egyébként olyan, mint a Maraton: mindenki befejezi a saját vagonját.
+1400	{0} ad neked: {1}
+1401	Kiosztva: {0} → {1}
+1402	Senki
+1403	: mindenki a végéig megy, az utolsó {0}.

@@ -1333,3 +1333,14 @@
 1390	Prohra: dostaneš svou sázku. Výhra: rozdáš ji. Blackjack: rozdáš dvojnásobek. Remíza: nic.
 1391	Maximální sázka: {0} bodů. 20 sekund na rozhodnutí v každém tahu.
 1392	Normální blackjack, ale 34 karet má sílu: po 2 kusech od každé ze 17 speciálních karet. Síla patří hráči, který má kartu v ruce na konci kola. Speciální karty krupiéra nemají účinek. Trest = body, které pochází ze síly. Speciální karty padají jen mezi první 2 karty hráčů, nikdy při tažení ani krupiérovi. Nejde mít v jedné ruce Dámu (obrana) a Kluka (útok).
+1393	Jako Maraton, ale můžeš si vsadit i na barvu tažené karty.
+1394	Před každou kartou
+1395	, vsaď si na barvu, jestli chceš.
+1396	jinému hráči.
+1397	Špatná barva: piješ
+1398	Špatná barva: bereš
+1399	Jinak jako Maraton: všichni dokončí svůj vagon.
+1400	{0} ti dává {1}
+1401	Rozdáno: {0} → {1}
+1402	Nikdo
+1403	: všichni jedou do konce, poslední {0}.

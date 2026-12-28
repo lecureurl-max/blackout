@@ -1333,3 +1333,14 @@
 1390	Förlust: du får din insats. Vinst: du delar ut den. Blackjack: du delar ut dubbelt. Oavgjort: inget.
 1391	Maxinsats: {0} poäng. 20 sekunder att bestämma sig varje tur.
 1392	Vanlig blackjack, men 34 kort har en kraft: 2 exemplar av vart och ett av de 17 specialkorten. Kraften tillhör spelaren som har kortet på hand i slutet av rundan. Dealerns specialkort har ingen effekt. Ett straff = poäng som kommer från en kraft. Specialkort hamnar bara bland spelarnas 2 första kort, aldrig när man drar och aldrig hos dealern. Man kan inte ha en Dam (försvar) och en Knekt (attack) i samma hand.
+1393	Som Maraton, men du kan också satsa på färgen på det dragna kortet.
+1394	Före varje kort
+1395	: satsa på färgen om du vill.
+1396	till en annan spelare.
+1397	Fel färg: du dricker
+1398	Fel färg: du får
+1399	Annars som Maraton: alla kör klart sin vagn.
+1400	{0} ger dig {1}
+1401	Du gav {0} till {1}
+1402	Ingen
+1403	: alla kör till slutet, den sista {0}.

@@ -1333,3 +1333,13 @@
 1390	Kaotus: saad oma panuse. Võit: jagad selle. Blackjack: jagad topelt. Viik: mitte midagi.
 1391	Maksimaalne panus: {0} punkti. Igal käigul 20 sekundit otsustamiseks.
 1392	Tavaline blackjack, aga 34 kaardil on võime: 17 erikaardist igaühest 2 eksemplari. Võime kuulub mängijale, kelle käes kaart vooru lõpus on. Diileri erikaartidel pole mõju. Karistus = võimest tulevad punktid. Erikaardid satuvad ainult mängijate esimese 2 kaardi hulka, mitte kunagi võttes ega diilerile. Samas käes ei saa olla Emandat (kaitse) ja Soldatit (rünnak).
+1393	Nagu Maraton, aga saad panustada ka tõmmatud kaardi värvile.
+1394	Enne iga kaarti
+1395	: kui soovid, panusta värvile.
+1396	teisele mängijale.
+1397	Vale värv: sa jood
+1398	Vale värv: sa saad
+1399	Muidu nagu Maraton: kõik sõidavad oma vaguni lõpuni.
+1400	{0} annab sulle: {1}
+1401	Jagatud: {0} → {1}
+1402	Mitte keegi

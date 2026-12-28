@@ -1332,3 +1332,14 @@
 1390	Lose: you take your bet. Win: you hand it out. Blackjack: you hand out double. Tie: nothing.
 1391	Max bet: {0} points. 20 seconds to decide each turn.
 1392	Normal blackjack, but 34 cards have a power: 2 copies of each of the 17 special cards. The power belongs to the player holding the card at the end of the round. The dealer's special cards have no effect. An attack = points coming from a power. Special cards only show up in the players' first 2 cards, never when hitting nor for the dealer. You can't have a Queen (defence) and a Jack (attack) in the same hand.
+1393	Like Marathon, but you can also bet on the colour of the card you draw.
+1394	Before each card
+1395	, bet on the colour if you want.
+1396	to another player.
+1397	Wrong colour: you drink
+1398	Wrong colour: you take
+1399	Otherwise it’s like Marathon: everyone finishes their wagon.
+1400	{0} gives you {1}
+1401	You gave {0} to {1}
+1402	Nobody
+1403	: everyone goes to the end, the last {0}.

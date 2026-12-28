@@ -1390,4 +1390,15 @@
 "Mise de 1 à {0} points, réglée par l’hôte. Les cartes viennent d’un sabot de {1} jeux de 52 cartes, remélangé quand il en reste moins d’un quart.",
 "Perdu : tu prends ta mise. Gagné : tu la distribues. Blackjack : tu distribues le double. Égalité : rien.",
 "Mise maximale : {0} points. 20 secondes pour décider à chaque tour.",
-"Blackjack normal, mais 34 cartes ont un pouvoir : 2 exemplaires de chacune des 17 cartes spéciales. Le pouvoir appartient au joueur qui a la carte dans sa main à la fin de la manche. Les cartes spéciales du croupier n’ont pas d’effet. Une attaque = des points venant d’un pouvoir. Les cartes spéciales n’arrivent que dans les 2 premières cartes des joueurs, jamais en tirant ni chez le croupier. On ne peut pas avoir une Dame (défense) et un Valet (attaque) dans la même main."]
+"Blackjack normal, mais 34 cartes ont un pouvoir : 2 exemplaires de chacune des 17 cartes spéciales. Le pouvoir appartient au joueur qui a la carte dans sa main à la fin de la manche. Les cartes spéciales du croupier n’ont pas d’effet. Une attaque = des points venant d’un pouvoir. Les cartes spéciales n’arrivent que dans les 2 premières cartes des joueurs, jamais en tirant ni chez le croupier. On ne peut pas avoir une Dame (défense) et un Valet (attaque) dans la même main.",
+"Comme le Marathon, mais tu peux aussi parier sur la couleur de la carte piochée.",
+"Avant chaque carte",
+", parie sur la couleur si tu veux.",
+"à un autre joueur.",
+"Mauvaise couleur : tu bois",
+"Mauvaise couleur : tu prends",
+"Pour le reste, comme le Marathon : tout le monde finit son wagon.",
+"{0} te donne {1}",
+"Tu as donné {0} à {1}",
+"Personne",
+": tout le monde va au bout, le dernier {0}."]

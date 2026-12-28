@@ -1333,3 +1333,14 @@
 1390	Häviö: saat panoksesi. Voitto: jaat sen. Blackjack: jaat tuplasti. Tasapeli: ei mitään.
 1391	Maksimipanos: {0} pistettä. 20 sekuntia päätösaikaa joka vuorolla.
 1392	Tavallinen blackjack, mutta 34 kortilla on voima: 2 kappaletta kutakin 17 erikoiskorttia. Voima kuuluu pelaajalle, jolla kortti on kädessä kierroksen lopussa. Jakajan erikoiskorteilla ei ole vaikutusta. Rangaistus = voimasta tulevat pisteet. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin, ei koskaan nostettaessa eikä jakajalle. Samassa kädessä ei voi olla Rouvaa (puolustus) ja Jätkää (hyökkäys).
+1393	Kuten Maraton, mutta voit lyödä vetoa myös nostetun kortin väristä.
+1394	Ennen jokaista korttia
+1395	: veikkaa väriä, jos haluat.
+1396	toiselle pelaajalle.
+1397	Väärä väri: juot
+1398	Väärä väri: saat
+1399	Muuten kuten Maratonissa: kaikki ajavat vaununsa loppuun.
+1400	{0} antaa sinulle: {1}
+1401	Annettu: {0} → {1}
+1402	Ei kukaan
+1403	: kaikki ajavat loppuun, viimeinen {0}.

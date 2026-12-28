@@ -1333,3 +1333,14 @@
 1390	Verloren: du bekommst deinen Einsatz. Gewonnen: du verteilst ihn. Blackjack: du verteilst das Doppelte. Unentschieden: nichts.
 1391	Höchsteinsatz: {0} Punkte. 20 Sekunden Bedenkzeit pro Zug.
 1392	Normales Blackjack, aber 34 Karten haben eine Kraft: je 2 Exemplare der 17 Spezialkarten. Die Kraft gehört dem Spieler, der die Karte am Rundenende auf der Hand hat. Spezialkarten des Dealers haben keine Wirkung. Eine Strafe = Punkte aus einer Kraft. Spezialkarten kommen nur bei den ersten 2 Karten der Spieler, nie beim Ziehen und nie beim Dealer. Man kann nicht gleichzeitig eine Dame (Verteidigung) und einen Buben (Angriff) auf der Hand haben.
+1393	Wie Marathon, aber du kannst auch auf die Farbe der gezogenen Karte wetten.
+1394	Vor jeder Karte
+1395	: Wette auf die Farbe, wenn du willst.
+1396	an einen anderen Spieler.
+1397	Falsche Farbe: Du trinkst
+1398	Falsche Farbe: Du bekommst
+1399	Sonst wie beim Marathon: Alle fahren ihren Wagen zu Ende.
+1400	{0} gibt dir {1}
+1401	Du hast {1} {0} gegeben
+1402	Niemand
+1403	: alle gehen bis zum Ende, der Letzte {0}.

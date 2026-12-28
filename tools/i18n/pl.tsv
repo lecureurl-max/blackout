@@ -1332,3 +1332,14 @@
 1390	Przegrana: dostajesz swoją stawkę. Wygrana: rozdajesz ją. Blackjack: rozdajesz podwójnie. Remis: nic.
 1391	Maksymalna stawka: {0} punktów. 20 sekund na decyzję w każdej turze.
 1392	Zwykły blackjack, ale 34 karty mają moc: po 2 egzemplarze każdej z 17 kart specjalnych. Moc należy do gracza, który ma kartę w ręce na koniec rundy. Karty specjalne krupiera nie działają. Kara = punkty pochodzące z mocy. Karty specjalne trafiają tylko do 2 pierwszych kart graczy, nigdy przy dobieraniu ani do krupiera. Nie można mieć w jednej ręce Damy (obrona) i Waleta (atak).
+1393	Jak Maraton, ale możesz też obstawiać kolor wyciągniętej karty.
+1394	Przed każdą kartą
+1395	, jeśli chcesz, obstaw kolor.
+1396	innemu graczowi.
+1397	Zły kolor: pijesz
+1398	Zły kolor: dostajesz
+1399	Poza tym jak w Maratonie: każdy kończy swój wagon.
+1400	{0} daje ci {1}
+1401	Rozdane: {0} → {1}
+1402	Nikt
+1403	: wszyscy idą do końca, ostatni {0}.

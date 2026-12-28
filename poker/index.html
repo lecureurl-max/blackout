@@ -276,6 +276,15 @@ box-shadow:inset 0 2px 2px rgba(255,255,255,.28),inset 0 -4px 8px rgba(0,0,0,.75
 dialog.tourne{position:fixed;top:50%;left:50%;margin:0;width:min(92dvh,620px);max-width:none;max-height:92dvw;translate:-50% -50%;rotate:90deg}
 @media(max-width:430px){.topbar:has(.tourneur) .cs2{display:none}}
 @media(prefers-reduced-motion:reduce){.jeu *{animation:none!important}}
+
+/* salon en ligne : les mêmes grandes cartes de mode, celle choisie est entourée */
+.hm-mode.pick{box-sizing:border-box;width:100%;opacity:.86;transition:opacity .2s,transform .15s}
+.hm-mode.pick.on{opacity:1;outline:3px solid #fff;outline-offset:2px}
+.pick-ok{position:absolute;top:8px;right:8px;z-index:3;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#140b26;font:900 15px Manrope,sans-serif;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+div.hm-mode.pick:active{transform:none}
+.lb-choix{display:grid;gap:10px}
+.lb-choix>.label{margin:0}
+.lb-choix>.note{margin:0}
 </style>
 </head>
 <body>
@@ -824,6 +833,10 @@ const menuBas=()=>`<div class="hm-spacer"></div><div class="hm-tabbar hm-menubar
 const eventail=(cs,x='')=>`<span class="hm-fan" aria-hidden="true">${x}${cs.map(([r,s])=>r==='back'?'<span class="hm-c back"></span>':`<span class="hm-c${s==='♥'||s==='♦'?' red':''}"><b class="notr">${r}</b><i>${s}</i></span>`).join('')}</span>`;
 const legal=()=>`<p class="hm-legal">${sobre()?'Version sans alcool : on joue aux points.':'L’abus d’alcool est dangereux pour la santé, à consommer avec modération.'}</p>`;
 const MODES=[[false,'classic','hot','Pour commencer','POKER','4 tours de mise. Relance, bluffe, et garde ton sang-froid.',[['A','♠'],['K','♥']],'<em class="hm-chip"><i>+1</i></em>'],[true,'party','','Plus court','POKER RAPIDE','2 tours de mise : les cartes tombent vite, et les mises aussi.',[['Q','♦'],['J','♣'],['10','♥']],'']];
+/* le contenu d'une carte de mode : le même contre des bots et dans le salon en ligne */
+const carteMode=([ra,c,hot,tag,n,d,cs,jet],qui,sec)=>`<span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
+      <span class="hm-txt"><span class="hm-tag ${hot}">${tag}</span><h2><span class="notr">POKER</span>${ra?' <span>RAPIDE</span>':''}</h2><p>${d}</p><span class="hm-meta"><span>${qui}</span><span>${sec?'Points':'Pénalités'}</span></span></span>
+      ${eventail(cs,jet)}`;
 const PAGES={
 setup:()=>{const r=lire(SS,'poker.salon'),bots=S.ou==='bots';return `<div class="hm-top"><div class="hm-right"><button class="hm-me" data-a="appli" data-x="profile" aria-label="Ton profil">${SHELL.avatar?SHELL.avatar(42):''}</button>${SHELL.coins()}<button class="hm-ibtn" data-a="fenetre" data-x="reglages" aria-label="Paramètres">${SHELL.icon('gear')}</button></div></div>
   <header class="hm-gtitle"><img src="logo.png" alt="" width="46" height="46"><h1 class="notr">POKER</h1></header>
@@ -832,9 +845,7 @@ setup:()=>{const r=lire(SS,'poker.salon'),bots=S.ou==='bots';return `<div class=
   ${NET.err?`<p class="shop-msg" role="alert">${esc(NET.err)}</p>`:''}
   ${r&&!NET.occupe&&!!r.solo===bots?`<section class="hm-players"><span class="on-ic pk-jic" aria-hidden="true">↻</span><div class="hm-ptxt"><b>${r.solo?'Partie contre les bots':`Salon ${esc(r.code)}`}</b><small>${r.solo?'Elle t’attend où tu l’as laissée':'Ta partie est peut-être encore ouverte'}</small></div><button class="hm-edit" data-a="reprendre">Reprendre</button></section>`:''}
   ${bots?`<div class="hm-modehead"><p class="label">Choisis ton mode</p><button class="hm-rlink" data-a="reglesModes">Règles</button></div>
-  <section class="hm-modes hm-compact">${MODES.map(([ra,c,hot,tag,n,d,cs,jet])=>`<button class="hm-mode ${c}" data-a="solo" data-x="${ra?1:''}"><span class="hm-blob" style="width:160px;height:160px;right:-50px;top:-60px"></span>
-      <span class="hm-txt"><span class="hm-tag ${hot}">${tag}</span><h2><span class="notr">POKER</span>${ra?' <span>RAPIDE</span>':''}</h2><p>${d}</p><span class="hm-meta"><span>1 joueur + bots</span><span>${sobre()?'Points':'Pénalités'}</span></span></span>
-      ${eventail(cs,jet)}</button>`).join('')}</section>`
+  <section class="hm-modes hm-compact">${MODES.map(m=>`<button class="hm-mode ${m[1]}" data-a="solo" data-x="${m[0]?1:''}">${carteMode(m,'1 joueur + bots',sobre())}</button>`).join('')}</section>`
   :`<section class="on-acts">
     <button class="on-act host" data-a="creer" ${NET.occupe?'disabled':''}><span class="on-ic" aria-hidden="true">＋</span><b>Créer un salon</b><small>${NET.occupe&&S.cree?'Connexion…':'Tu reçois un code à partager'}</small></button>
     <button class="on-act join" data-a="fenetre" data-x="rejoindre" ${NET.occupe?'disabled':''}><span class="on-ic" aria-hidden="true">#</span><b>Rejoindre</b><small>${NET.occupe&&!S.cree?'Connexion…':'Avec le code de l’hôte'}</small></button>
@@ -891,11 +902,11 @@ return `<div class="topbar">${btnQuitter(ho&&!P.so?'Fermer':'Quitter')}<h1 class
 ${P.so?'':`<section class="code2"><span class="code2-k">Code du salon</span><div class="code2-tiles notr" role="img" aria-label="${esc([...NET.code].join(' '))}">${[...NET.code].map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="code2-btns"><button class="c2b" data-a="copier">⧉ Copier</button><button class="c2b pk" data-a="inviter">↗︎ Partager le lien</button></div></section>`}
 ${ho&&!P.so&&window.BLKON&&BLKON.on()?BLKON.segHTML(S.pub,{a:'data-a',v:'data-x'}):''}
 ${P.msg?`<p class="shop-msg">${esc(P.msg)}</p>`:''}
+<section class="lb-choix"><p class="label">${ho?'Choisis ton mode':'Mode'}</p><div class="hm-modes hm-compact"${ho?' role="radiogroup" aria-label="Mode de jeu"':''}>${MODES.filter(m=>ho||m[0]===!!P.ra).map(m=>{const on=m[0]===!!P.ra,t=ho?'button':'div';return `<${t} class="hm-mode ${m[1]} pick${on?' on':''}"${ho?` data-a="regle" data-x='["rapide",${m[0]}]' role="radio" aria-checked="${on}"`:''}>${carteMode(m,P.so?'1 joueur + bots':'2 à 8 joueurs',!al)}${on?'<span class="pick-ok" aria-hidden="true">✓</span>':''}</${t}>`}).join('')}</div></section>
 <section class="lb2-card"><div class="lb2-head"><p class="label">Joueurs</p><span class="lb2-n num">${n}/${MAXJ}</span></div><div class="seat-grid ${n>5?'q4':''}">${P.s.map(joueur).join('')}${n>=MAXJ?'':ho?'<button class="sg inv" data-a="bot"><span class="hm-av" aria-hidden="true">＋</span><b>Ajouter</b><small>un bot</small></button>':'<div class="sg empty"><span class="hm-av">＋</span><small>Libre</small></div>'}</div>
 ${n>5?'<p class="note">À plus de 5, un bouton doré tourne la table : elle prend tout l’écran.</p>':''}
 ${!P.so&&window.BLKON?BLKON.inviteHTML({a:'data-a'}):''}</section>
-${ho?`<section class="lb2-card"><p class="label">Mode</p><div class="lm2-modes deux" role="radiogroup" aria-label="Mode de jeu">${[[false,'classic','Complet','4 tours de mise'],[true,'party','Rapide','2 tours de mise']].map(([v,c,t,s])=>`<button class="lm2 md-${c}${P.ra===v?' on':''}" data-a="regle" data-x='["rapide",${v}]' role="radio" aria-checked="${P.ra===v}">${P.ra===v?'<span class="lm2-ok">✓</span>':''}<b>${t}</b><small>${s}</small></button>`).join('')}</div></section>
-<section class="lb2-card pk-set"><p class="label">Réglages</p>
+${ho?`<section class="lb2-card pk-set"><p class="label">Réglages</p>
 <div class="st-row st-col"><span class="st-ic" style="--c:${P.al?'#f2b84b':'#5fd39a'}" aria-hidden="true">${P.al?'🍺':'🥤'}</span><span class="st-tx"><b>Version du jeu</b><small>${P.al?'Le gagnant fait boire qui il veut. 18 ans et plus.':'On joue aux points. Celui qui en a le plus à la fin fait un gage.'}</small></span>${seg('alcool',[[true,'🍺 Avec alcool'],[false,'🥤 Sans alcool']],P.al)}</div>
 ${ligne('🪙','#ff4f9a','Tapis',al?'Pénalités maximum par main':'Points maximum par main','cap',caps(P.al).map(k=>[k,k]),P.cap)}</section>
 <p class="pk-sum">Le gagnant distribue les mises des autres <b>à qui il veut</b>.</p>`

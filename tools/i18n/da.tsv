@@ -1332,3 +1332,14 @@
 1390	Tab: du får din indsats. Sejr: du deler den ud. Blackjack: du deler det dobbelte ud. Uafgjort: intet.
 1391	Maks. indsats: {0} point. 20 sekunder til at beslutte sig hver tur.
 1392	Almindelig blackjack, men 34 kort har en kraft: 2 eksemplarer af hvert af de 17 specialkort. Kraften tilhører den spiller, der har kortet på hånden i slutningen af runden. Dealerens specialkort har ingen effekt. En straf = point, der kommer fra en kraft. Specialkort lander kun blandt spillernes 2 første kort, aldrig når man trækker og aldrig hos dealeren. Man kan ikke have en Dame (forsvar) og en Knægt (angreb) i samme hånd.
+1393	Som Maraton, men du kan også satse på farven på det trukne kort.
+1394	Før hvert kort
+1395	: sats på farven, hvis du vil.
+1396	til en anden spiller.
+1397	Forkert farve: du drikker
+1398	Forkert farve: du får
+1399	Ellers som Maraton: alle kører deres vogn færdig.
+1400	{0} giver dig {1}
+1401	Du gav {0} til {1}
+1402	Ingen
+1403	: alle kører til slut, den sidste {0}.
