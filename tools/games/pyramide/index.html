@@ -148,6 +148,8 @@ div.hm-mode.pick:active{transform:none}
 /* dans l'appli BLACKOUT, ce jeu tourne dans un cadre : la barre du bas et la Boutique sont celles de BLACKOUT */
 const EMBED=(()=>{try{return /[?&]embed=1/.test(location.search)&&window.parent!==window&&!!window.parent.BLKSHELL}catch(e){return false}})();
 const SHELL=EMBED?window.parent.BLKSHELL:null;
+const boutonSon=()=>SHELL&&SHELL.son?SHELL.son():'';
+const vibre=g=>{if(SHELL&&SHELL.vibre)SHELL.vibre(g)};
 const embSoc=()=>{try{return EMBED&&!!window.parent.BLKSOC}catch(e){return false}};
 if(EMBED){
   document.documentElement.classList.add('embed');
@@ -477,6 +479,7 @@ const SND = {
 /* vrais enregistrements de cartes (../sons-cartes.js) */
 SND.carte = (nom, at = 0, v = .48) => { if (!SND.pref.sfx || !window.CARTES) return; const c = SND.ac(); if (c) CARTES.jouer(c, nom, at, v); };
 SND.fx = { flip: () => SND.carte('retourne', 0, .48), win: () => { SND.tone(523, .12, 'triangle'); SND.tone(659, .12, 'triangle', .07, .1); SND.tone(784, .2, 'triangle', .07, .2); }, lose: () => { SND.tone(220, .25, 'sawtooth', .04); SND.tone(165, .3, 'sawtooth', .04, .15); }, pop: () => SND.tone(880, .07, 'square', .03), levelup: () => { [523, 659, 784, 1046].forEach((f, i) => SND.tone(f, .16, 'triangle', .06, i * .09)); } };
+for (const [n, v] of [['win', 'succes'], ['flip', 'leger'], ['levelup', 'succes']]) { const f = SND.fx[n]; SND.fx[n] = (...a) => { vibre(v); return f(...a); }; }
 /* dans BLACKOUT, le réglage « Bruitages » est le même partout */
 if (EMBED) Object.defineProperty(SND.pref, 'sfx', { enumerable: true, configurable: true, get: () => SHELL.sfx(), set: v => SHELL.setSfx(v) });
 
@@ -852,8 +855,8 @@ function levelUpHTML() {
 /* ---------- écrans de jeu ---------- */
 function topbar(t) {
   const G = S.G;
-  return `<div class="topbar"><span class="t">${t}</span><span class="badge">${G.mode === 'host' && (S.phase === 'deal' || S.phase === 'memo') ? fmtCode(G.code) : (G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]) + (G.sober ? ' · 🥤' : '')}</span>
-  <span class="tb-r"><button class="small-btn${S.confirmQuit ? ' warn' : ''}" data-action="quit">${live() && NET.role === 'host' ? (S.confirmQuit ? 'Arrêter ?' : 'Menu') : S.confirmQuit ? 'Quitter ?' : live() ? 'Quitter' : 'Menu'}</button></span></div>${live() ? `<span class="net-pill">En ligne · ${esc(NET.code)}</span>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}` : ''}`;
+  return `<div class="topbar"><span class="tb-l"><span class="t">${t}</span><span class="badge">${G.mode === 'host' && (S.phase === 'deal' || S.phase === 'memo') ? fmtCode(G.code) : (G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]) + (G.sober ? ' · 🥤' : '')}</span></span>
+  <span class="tb-r">${boutonSon()}<button class="small-btn${S.confirmQuit ? ' warn' : ''}" data-action="quit">${live() && NET.role === 'host' ? (S.confirmQuit ? 'Arrêter ?' : 'Menu') : S.confirmQuit ? 'Quitter ?' : live() ? 'Quitter' : 'Menu'}</button></span></div>${live() ? `<span class="net-pill">En ligne · ${esc(NET.code)}</span>${NET.lost ? waitP('Le téléphone de l’hôte ne répond plus…') : ''}` : ''}`;
 }
 function renderLobby() {
   const G = S.G;
@@ -1433,7 +1436,7 @@ function showGift() {
   el.querySelector('.gift-av').textContent = ini(P ? P.name : '?');
   el.querySelector('.gift-t').textContent = q.cs ? `${P ? P.name : 'Quelqu’un'} t’a choisi !` : `${P ? P.name : 'Quelqu’un'} t’a donné ${g(q.n)}`;
   el.querySelector('small').textContent = sober() ? '' : 'Santé !';
-  document.body.appendChild(el); SND.fx.pop(); try { navigator.vibrate && navigator.vibrate([40, 30, 80]); } catch (e) {}
+  document.body.appendChild(el); SND.fx.pop(); vibre('moyen');
   const end = () => { if (!el.isConnected) return; el.classList.add('out'); setTimeout(() => { el.remove(); S.giftOn = false; showGift(); }, 350); };
   el.addEventListener('click', end); setTimeout(end, 2600);
 }

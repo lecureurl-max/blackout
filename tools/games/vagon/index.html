@@ -1553,6 +1553,7 @@ div.hm-mode.pick:active{transform:none}
 /* dans l'appli BLACKOUT, ce jeu tourne dans un cadre : la barre du bas et la Boutique sont celles de BLACKOUT */
 const EMBED=(()=>{try{return /[?&]embed=1/.test(location.search)&&window.parent!==window&&!!window.parent.BLKSHELL}catch(e){return false}})();
 const SHELL=EMBED?window.parent.BLKSHELL:null;
+const boutonSon=()=>SHELL&&SHELL.son?SHELL.son():'';
 const embSoc=()=>{try{return EMBED&&!!window.parent.BLKSOC}catch(e){return false}};
 if(EMBED){
   document.documentElement.classList.add('embed');
@@ -1913,7 +1914,10 @@ document.addEventListener('keydown',e=>{
   if(S.screen==='play'&&!S.result&&!S.give&&!busy&&!S.sheet){if(e.key==='ArrowUp')guess(1);if(e.key==='ArrowDown')guess(-1)}
 });
 function readNames(){if(!document.querySelector('.hm-sheet .players'))return;const ins=document.querySelectorAll('.hm-sheet .prow input');S.names=[meName(),...[...ins].map(i=>i.value.slice(0,20))];save()}
-function buzz(ms){if(S.vibe)try{navigator.vibrate?.(ms)}catch(e){}}
+/* dans BLACKOUT, c'est le réglage « Vibrations » commun qui décide */
+function buzz(ms){
+  if(SHELL&&SHELL.vibre){SHELL.vibre(Array.isArray(ms)?(ms[0]>=60?'alerte':'succes'):ms>=150?'erreur':ms>=50?'moyen':'leger');return}
+  if(S.vibe)try{navigator.vibrate?.(ms)}catch(e){}}
 /* bruits de cartes (../sons-cartes.js) : dans BLACKOUT, avec le réglage « Bruitages » commun */
 let AC=null;
 function son(nom,delai=0,vol=.5){if(!EMBED||!SHELL.sfx()||!window.CARTES)return;
@@ -1978,7 +1982,7 @@ function guess(dir){
         busy=false;render();confetti();buzz([40,60,40]);say(`${p.name} a traversé le wagon !`);return}
       S.pos=i+1;feteCarte(i);toast(d===0?'Égalité, ça passe !':'Bien vu !');if(colTxt&&!S.give)hsay(colTxt.slice(3));
       if(!S.seen[S.pos]){
-        S.seen[S.pos]=true;flipAt=S.pos;render();son('retourne',.25);
+        S.seen[S.pos]=true;flipAt=S.pos;render();son('retourne',.25);buzz(20);
         setTimeout(()=>{const f=document.querySelector(`.slot[data-i="${S.pos}"] .flip`);f&&f.classList.add('up');
           setTimeout(()=>{flipAt=-1;busy=false;render()},450)},250);
         return;
@@ -2287,7 +2291,7 @@ function settingsHTML(){
   </section>
   <p class="rq-title">Les règles de la partie</p>${tieQ()}${aceQ()}${colorQ('Le pari couleur (Rouge ou noir) vaut…')}
   <section class="panel"><p class="label">Téléphone</p>
-    <div class="row"><span>Vibrations</span><div class="seg"><button class="${S.vibe?'on':''}" data-action="vibe" data-v="1" aria-pressed="${S.vibe}">Oui</button><button class="${!S.vibe?'on':''}" data-action="vibe" data-v="0" aria-pressed="${!S.vibe}">Non</button></div></div>
+    ${SHELL&&SHELL.vibre?'':`<div class="row"><span>Vibrations</span><div class="seg"><button class="${S.vibe?'on':''}" data-action="vibe" data-v="1" aria-pressed="${S.vibe}">Oui</button><button class="${!S.vibe?'on':''}" data-action="vibe" data-v="0" aria-pressed="${!S.vibe}">Non</button></div></div>`}
     <p class="note">Pour l’avoir comme une appli : dans le navigateur, Partager puis « Sur l’écran d’accueil ». Elle marche ensuite sans connexion.</p>
   </section>
   <button class="secondary warn" data-action="sheet" data-v="wipe">Remettre les stats ${sober()?'sans alcool':'avec alcool'} à zéro</button>
@@ -2735,7 +2739,7 @@ function univHTML(){
 
 function topbar(){
   if(S.mode==='online')return onlineTopbar();
-  return `<div class="topbar">${WM}<span class="note" style="margin:0">${MODES[S.mode].name.toLowerCase().replace(/^./,c=>c.toUpperCase())} · manche ${S.round}</span><button class="small-btn" data-action="quit">Quitter</button></div>
+  return `<div class="topbar"><span class="tb-l">${WM}<span class="note" style="margin:0">${MODES[S.mode].name.toLowerCase().replace(/^./,c=>c.toUpperCase())} · manche ${S.round}</span></span><span class="tb-r">${boutonSon()}<button class="small-btn" data-action="quit">Quitter</button></span></div>
   ${S.players.length>1?`<div class="scores">${S.players.map((p,i)=>`<span class="sc${i===S.cur&&S.screen!=='end'?' on':''}${p.done&&(i!==S.cur||S.screen==='end')?' ok':''}">${esc(p.name)} <em>${short(p.sips)}</em></span>`).join('')}</div>`:''}`;
 }
 
@@ -3095,7 +3099,7 @@ function netAv(p,size=34){const me=NET&&p.id===NET.id, i=NET&&NET.room?Math.max(
 function codeCards(code){return `<div class="code-cards" aria-label="Code ${code}">${code.split('').map((c,i)=>`<span class="card code-c" style="--i:${i}">${c}</span>`).join('')}</div>`}
 function onlineTopbar(){
   const r=NET&&NET.room;
-  return `<div class="topbar">${WM}<span class="note" style="margin:0">${r?(r.color?'Rouge ou noir':r.end==='first'?'Sprint':'Marathon')+' · '+r.code:'En ligne'}</span><button class="small-btn" data-action="quit">Quitter</button></div>
+  return `<div class="topbar"><span class="tb-l">${WM}<span class="note" style="margin:0">${r?(r.color?'Rouge ou noir':r.end==='first'?'Sprint':'Marathon')+' · '+r.code:'En ligne'}</span></span><span class="tb-r">${boutonSon()}<button class="small-btn" data-action="quit">Quitter</button></span></div>
   ${r&&r.phase!=='lobby'?`<div class="racebar" id="racebar">${racebarInner()}</div>`:''}`;
 }
 function racebarInner(){

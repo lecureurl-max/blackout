@@ -19,10 +19,33 @@ class BlackoutViewController: CAPBridgeViewController, WKScriptMessageHandler {
     override func capacitorDidLoad() {
         // le jeu prévient quand une partie ou un salon est ouvert : l'iPhone ne se met alors pas en veille
         webView?.configuration.userContentController.add(self, name: "ecran")
+        // … et quand il faut vibrer : Safari ne sait pas le faire, l'appli s'en charge
+        webView?.configuration.userContentController.add(self, name: "vibre")
     }
 
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-        UIApplication.shared.isIdleTimerDisabled = (message.body as? Bool) ?? false
+        if message.name == "vibre" {
+            vibrer(message.body as? String ?? "")
+        } else {
+            UIApplication.shared.isIdleTimerDisabled = (message.body as? Bool) ?? false
+        }
+    }
+
+    private lazy var chocLeger = UIImpactFeedbackGenerator(style: .light)
+    private lazy var chocMoyen = UIImpactFeedbackGenerator(style: .medium)
+    private lazy var chocFort = UIImpactFeedbackGenerator(style: .heavy)
+    private lazy var signal = UINotificationFeedbackGenerator()
+
+    private func vibrer(_ genre: String) {
+        switch genre {
+        case "leger": chocLeger.impactOccurred()
+        case "moyen": chocMoyen.impactOccurred()
+        case "fort": chocFort.impactOccurred()
+        case "succes": signal.notificationOccurred(.success)
+        case "alerte": signal.notificationOccurred(.warning)
+        case "erreur": signal.notificationOccurred(.error)
+        default: break
+        }
     }
 
     override func viewDidAppear(_ animated: Bool) {
