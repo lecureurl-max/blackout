@@ -846,6 +846,8 @@ html,body{overscroll-behavior:none}
 /* Jouer : sur ce téléphone / en ligne (comme BLACKOUT) */
 .hm-where{display:grid;grid-template-columns:1fr 1fr;width:100%;box-sizing:border-box;padding:4px;gap:4px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
 .hm-where button{padding:10px 8px;border:0;font-size:14px}
+.seg.hm-where button.on{background:var(--ink);color:var(--bg)}
+.pg-t.rg{font-size:16px}
 .on-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .on-act{--c1:#ff6aae;--c2:#b0359a;position:relative;display:grid;justify-items:start;gap:3px;padding:14px;border-radius:20px;border:0;text-align:left;color:#fff;cursor:pointer;overflow:hidden;background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 14px 30px -16px var(--c1),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .12s}
 .on-act:active{transform:scale(.97)}
@@ -2258,7 +2260,7 @@ function statsHTML(){
 }
 
 function rulesHTML(){
-  return `${EMBED?`<div class="emb-back">${S.rulesFromModes?backModesHTML():backHubHTML()}</div>`:''}<header class="page-h"><h1>Règles</h1><p>Le plus ou moins, carte après carte.</p></header>
+  return `${EMBED?`<div class="topbar">${S.rulesFromModes?backModesHTML():backHubHTML()}<span class="pg-t rg">Règles</span></div>`:`<header class="page-h"><h1>Règles</h1><p>Le plus ou moins, carte après carte.</p></header>`}
   <div class="crules">
     <section class="panel"><h3>Le but</h3><p>Traverser ton wagon de cartes jusqu’au bout en devinant juste. Chaque erreur te renvoie au début… et se paie cash.</p></section>
     <section class="panel"><h3>Comment on joue</h3><ol>

@@ -1766,7 +1766,7 @@ html,body{overscroll-behavior:none}
 .univ h2{text-wrap:balance}
 
 /* ---------- Règles (refonte) ---------- */
-.rl-modes{position:sticky;top:calc(6px + env(safe-area-inset-top,0px));z-index:5;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:2px}
+.rl-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:2px}
 .rl-mode{display:grid;justify-items:center;gap:2px;padding:10px 4px 9px;border-radius:16px;border:1.5px solid var(--line);background:rgba(20,12,38,.94);box-shadow:0 6px 16px rgba(0,0,0,.3);color:var(--muted);font:inherit;cursor:pointer;transition:transform .15s,border-color .2s,background .2s}
 .rl-mode:active{transform:scale(.96)}
 .rl-mode .rl-me{font-size:22px;line-height:1.1;filter:grayscale(.6);opacity:.75;transition:.2s}
