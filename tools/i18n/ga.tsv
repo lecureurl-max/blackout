@@ -1226,3 +1226,110 @@
 1250	3 go 20 XP
 1251	Le Vagon, de réir do thurais
 1252	2 go 25 XP
+1254	Roinn na pointí
+1260	An líon pointí is mó
+1262	Faigheann
+1263	Tóg
+1264	Faighte
+1265	Imrímid ar phointí: má chailleann tú, faigheann tú do gheall i bpointí; má bhuann tú, roinneann tú é. Buann an líon is lú, agus faigheann an duine deireanach dúshlán.
+1276	· {0} faighte · {1} tugtha
+1277	Cailleann: faigheann tú
+1280	Cuireann gach imreoir pointí mar gheall. I d’aonar, cuireann tú do bhoinn.
+1281	I d’aonar, le do bhoinn
+1282	Buann an líon pointí is lú, agus faigheann an duine deireanach dúshlán.
+1285	Tusa in aghaidh an déileálaí, le do bhoinn.
+1286	I d’aonar
+1287	1 imreoir
+1288	🪙 {0} bonn
+1296	Na cluichí céanna ar phointí, do chách: buann an líon is lú, agus faigheann an duine deireanach dúshlán.
+1302	Déan aithris ar ainmhí go dtí go dtomhaiseann duine é.
+1303	Can curfá amhráin a roghnaíonn an buaiteoir.
+1304	Damhsaigh ar feadh 20 soicind gan cheol.
+1305	Déan mím ar scannán agus lig don bhord é a thomhas.
+1306	Labhair le tuin go dtí an chéad chluiche eile.
+1307	Tabhair “A Shoilse” ar an mbuaiteoir go dtí an chéad chluiche eile.
+1308	Tabhair moladh difriúil do gach imreoir.
+1309	Cum dán dhá líne faoin mbuaiteoir.
+1310	Siúil trasna an tseomra mar mhainicín.
+1311	Inis an scéal grinn is measa atá agat. Mura ndéanann aon duine gáire, inis ceann eile.
+1312	Déan aithris ar imreoir ag an mbord: tomhaiseann na daoine eile cé hé.
+1313	Abair an aibítir droim ar ais.
+1314	Seas ar leathchos ar feadh 30 soicind.
+1315	Déan 10 ngogaide agus comhair os ard.
+1316	Déan tráchtaireacht ar an gcéad bhabhta eile mar chluiche ar an teilifís.
+1317	Bí i do dhealbh ar feadh 30 soicind: déanann na daoine eile iarracht gáire a bhaint asat.
+1318	Inis faoin uair dheireanach a bhí náire ort.
+1319	Abair 3 huaire go han-tapa: “Seacht sicín ina seasamh sa sneachta.”
+1320	Déan fuaim rud sa teach: tomhaiseann na daoine eile é.
+1321	Díol stoca leis an mbuaiteoir amhail is gur stór é.
+1322	Dúshlán do
+1323	Dúshlán eile
+1324	Má bhuann imreoir eile ar an déileálaí, faigheann an sprioc 5 phointe.
+1325	Ní mór do gach duine a gheall a dhúbailt. Cailleann: faigheann an dúbailt. Buann: roinneann an dúbailt.
+1326	Ní mór don imreoir a tarraingíodh an déileálaí a bhualadh. Má theipeann air: 10 bpointe.
+1327	Téann beirt i gcoinne a chéile. Cumann an buaiteoir riail go deireadh an chluiche. Má dhéantar dearmad uirthi: 3 phointe.
+1328	Déantar rí nó banríon den imreoir is fearr sa bhabhta: slán ó phointí roinnte, ní ó ionsaithe. Go dtí go bhfillfidh an riail.
+1329	Tarraingítear uimhir rúnda idir 5 agus 21. Suim chruinn do chéad dá chárta: 8 bpointe le roinnt. Pointe amháin amú: 3.
+1330	Buann tú: faigheann do chomharsa ar chlé (an chéad imreoir eile) 3 phointe. Cailleann tú: faigheann tú 1 phointe. Comhscór: faic.
+1331	Déanann beirt foireann. Má bhuann an bheirt ar an déileálaí: 4 phointe an duine le roinnt.
+1332	Roghnaíonn an sealgaire sprioc. Buann sé: faigheann an sprioc 3 phointe. Cailleann sé: faigheann sé féin 3 phointe.
+1333	Buann an t-imreoir roghnaithe: cealaítear pointí uile an bhabhta. Cailleann sé: déantar iad a dhúbailt.
+1334	Roghnaíonn gach imreoir céile comhraic. Cuirtear na torthaí i gcomparáid: faigheann an cailliúnaí 3 phointe.
+1335	Ní fheiceann na himreoirí eile cártaí an imreora fholaithe. Cuirigí geall ar bhua nó ar chailliúint. Ceart: 2 le roinnt. Mícheart: faigheann tú 2.
+1336	An scór is fearr gan dul thar 21. Faigheann an cailliúnaí 4 phointe. Comhscór: faic.
+1337	Roghnaíonn imreoir céile comhraic. Ní áirítear ach an chéad dá chárta. Faigheann an cailliúnaí 3 phointe.
+1338	An dóchas deireanach: pointí curtha ar ceal
+1339	An dóchas deireanach: pointí dúbailte
+1340	Gill i bpointí (socraíonn an t-óstach iad)
+1341	a phointe féin
+1342	: ní féidir le duine ar bith pointí a fháil.
+1343	Pointe amháin níos lú do {0}
+1344	Pointe amháin sa bhreis do {0}
+1345	Is Rí/Banríon é {0}: ní féidir pointí roinnte a thabhairt dó.
+1346	Tá {0} cosanta ag a Bhanríon: ní féidir pointí roinnte a thabhairt dó.
+1347	Pointí a fuarthas faoi rún
+1348	Níl a fhios ag aon duine cé a thug na pointí dó: ní fheiceann sé ach cé mhéad a fuair sé.
+1349	Feiceann gach duine cé a thugann pointí dó.
+1350	Roinnt na bpointí
+1351	Má bhuann tú, faigheann imreoir roghnaithe 10 bpointe.
+1352	Cibé rud a tharlaíonn, faigheann imreoir roghnaithe 3 phointe.
+1353	Má bhuann tú, faigheann imreoir roghnaithe do gheall freisin.
+1354	Má bhuann tú, faigheann gach duine a chaill an babhta 3 phointe eile.
+1355	Cealaíonn sé do gheall caillte agus ionsaí amháin de 10 bpointe nó níos mó sa bhabhta seo.
+1356	Baineann sé 5 phointe ag deireadh an bhabhta.
+1357	Cealaíonn sé do gheall caillte agus an chéad ionsaí sa bhabhta, ansin tugann tú 5 phointe d’imreoir.
+1358	Má chailleann tú: +10 bpointe.
+1359	Dúblaíonn sé na pointí a fhaigheann tú sa bhabhta seo.
+1360	Má chailleann tú, faigheann imreoir roghnaithe 5 phointe.
+1361	Má chailleann tú: faigheann tú 10 bpointe agus faigheann imreoir roghnaithe 5.
+1362	Má fhaigheann tú Blackjack agus má bhuann tú, faigheann beirt roghnaithe 10 bpointe an duine.
+1363	Má bhuann tú, ní fhaigheann tú pointe ar bith sa bhabhta seo.
+1364	Má bhuann tú, gheobhaidh imreoir roghnaithe 10 bpointe an chéad uair eile a chaillfidh sé.
+1365	Má bhuann tú, faigheann gach duine eile 5 phointe.
+1366	Cárta mallaithe, fiú 3. Má chailleann tú: 20 pointe.
+1367	Aon ♥ Míorúilt: gan pointí sa bhabhta seo
+1368	Banríon ♥: 5 phointe bainte
+1369	Rí ♥: pointí dúbailte
+1370	is Rí/Banríon anois: slán ó phointí roinnte go dtí go bhfillfidh riail 13.
+1371	Is Rí/Banríon é {0}: slán ó phointí roinnte. Baineann na hionsaithe fós.
+1372	Tóg {0}
+1373	Thug {0} {1} {1|one:phointe|two:phointe|few:phointe|many:bpointe|other:pointe} duit
+1374	Pointí roinnte
+1375	pointe faighte
+1376	pointí faighte
+1377	pointe roinnte
+1378	pointí roinnte
+1379	Rangú (an líon pointí is lú ar dtús)
+1380	Cuireann gach imreoir pointí mar gheall.
+1381	Na pointí
+1382	Faigheann tú do gheall
+1383	Rialacha cumtha (dearmad = 3 phointe)
+1384	Cuimhnigh ar do chártaí, déan blufáil agus roinn pointí. Seachain “Bréagadóir!”.
+1385	Déan blufáil, ardaigh agus roinn pointí le cibé duine is mian leat.
+1386	tugtha
+1387	{0} i ngeall · {1} faighte, {2} tugtha ón tús
+1388	gan pointe amháin a fháil
+1389	Geall idir 1 agus {0} pointe, socraithe ag an óstach. Tagann na cártaí as bróg le {1} phaca de 52 chárta, a shuaitear arís nuair is lú ná ceathrú atá fágtha.
+1390	Cailliúint: faigheann tú do gheall. Bua: roinneann tú é. Blackjack: roinneann tú faoi dhó. Comhscór: dada.
+1391	Uasgheall: {0} pointe. 20 soicind le cinneadh gach seal.
+1392	Gnáth-blackjack, ach tá cumhacht ag 34 chárta: 2 chóip de gach ceann de na 17 gcárta speisialta. Is leis an imreoir a bhfuil an cárta ina lámh ag deireadh an bhabhta an chumhacht. Níl éifeacht ag cártaí speisialta an déileálaí. Pionós = pointí a thagann ó chumhacht. Ní thagann cártaí speisialta ach i measc an chéad 2 chárta ag na himreoirí, riamh agus cártaí á dtógáil ná ag an déileálaí. Ní féidir Banríon (cosaint) agus Cuireata (ionsaí) a bheith sa lámh chéanna.

@@ -1226,3 +1226,110 @@
 1250	3–20 XP
 1251	Le Vagon, az utad szerint
 1252	2–25 XP
+1254	Oszd ki a pontokat
+1260	A legtöbb pont
+1262	Kap
+1263	Kapsz
+1264	Kapott
+1265	Pontokra játszunk: ha veszítesz, a tétedet pontban kapod; ha nyersz, kiosztod. A legkevesebb pont nyer, az utolsó feladatot kap.
+1276	· {0} kapott · {1} adott
+1277	Vereség: kapsz
+1280	Minden játékos pontot tesz fel. Egyedül az érméidet teszed fel.
+1281	Egyedül, az érméiddel
+1282	A legkevesebb pont nyer, az utolsó feladatot kap.
+1285	Te az osztó ellen, az érméiddel.
+1286	Egyedül
+1287	1 játékos
+1288	🪙 {0} érme
+1296	Ugyanazok a játékok pontokra, mindenkinek: a legkevesebb pont nyer, az utolsó feladatot kap.
+1302	Utánozz egy állatot, amíg valaki ki nem találja, melyik.
+1303	Énekeld el a győztes által választott dal refrénjét.
+1304	Táncolj 20 másodpercig zene nélkül.
+1305	Mutogass el egy filmet, a többiek találják ki.
+1306	Beszélj akcentussal a következő játékig.
+1307	Szólítsd a győztest „Felség”-nek a következő játékig.
+1308	Mondj minden játékosnak más bókot.
+1309	Költs egy kétsoros verset a győztesről.
+1310	Vonulj végig a szobán, mint egy modell a kifutón.
+1311	Mondd el a legrosszabb viccedet. Ha senki sem nevet, mondj még egyet.
+1312	Utánozz egy játékost: a többiek kitalálják, kit.
+1313	Mondd el az ábécét visszafelé.
+1314	Állj fél lábon 30 másodpercig.
+1315	Csinálj 10 guggolást hangosan számolva.
+1316	Közvetítsd a következő kört, mint egy meccset a tévében.
+1317	Légy 30 másodpercig szobor: a többiek megpróbálnak megnevettetni.
+1318	Meséld el a legutóbbi kínos pillanatodat.
+1319	Mondd ki 3-szor nagyon gyorsan: „Sárga bögre, görbe bögre.”
+1320	Utánozd egy háztartási tárgy hangját: a többiek kitalálják.
+1321	Adj el egy zoknit a győztesnek, mintha kincs lenne.
+1322	Feladat neki:
+1323	Másik feladat
+1324	Ha egy másik játékos legyőzi az osztót, a célpont 5 pontot kap.
+1325	Mindenki köteles duplázni a tétet. Vereség: duplán kapod. Győzelem: duplán osztod ki.
+1326	A kisorsolt játékosnak le kell győznie az osztót. Ha nem sikerül: 10 pont.
+1327	Két játékos párbajozik. A győztes kitalál egy szabályt a játék végéig. Aki elfelejti: 3 pont.
+1328	A kör legjobbja király vagy királynő lesz: a kiosztott pontok nem érik, a támadások igen. Addig uralkodik, amíg a szabály vissza nem tér.
+1329	Kisorsolnak egy titkos számot 5 és 21 között. Az első két lapod pontos összege: 8 kiosztható pont. Egy eltérés: 3.
+1330	Nyersz: a bal oldali szomszédod (a következő) 3 pontot kap. Veszítesz: 1 pontot kapsz. Döntetlen: semmi.
+1331	Két játékos párt alkot. Ha mindketten legyőzik az osztót: fejenként 4 kiosztható pont.
+1332	A vadász célpontot választ. Ha nyer: a célpont 3 pontot kap. Ha veszít: ő kap 3 pontot.
+1333	A kijelölt játékos nyer: a kör összes pontja törlődik. Veszít: megduplázódnak.
+1334	Mindenki ellenfelet választ. Az eredmények összevetése: a vesztes 3 pontot kap.
+1335	A rejtett játékos lapjait a többiek nem látják. Fogadjatok a győzelmére vagy vereségére. Jó tipp: 2 kiosztható. Rossz: 2 pontot kapsz.
+1336	A legjobb érték 21 túllépése nélkül. A vesztes 4 pontot kap. Döntetlen: semmi.
+1337	Egy játékos ellenfelet választ. Csak az első két lap számít. A vesztes 3 pontot kap.
+1338	Utolsó remény: a pontok törölve
+1339	Utolsó remény: a pontok megduplázva
+1340	Tétek pontban (a házigazda állítja be)
+1341	a saját pontját
+1342	: senki sem kaphat pontot.
+1343	Eggyel kevesebb pont neki: {0}
+1344	Eggyel több pont neki: {0}
+1345	{0} Király/Királynő: nem kaphat kiosztott pontot.
+1346	{0} a Dáma védelme alatt áll: nem kaphat kiosztott pontot.
+1347	Titokban kapott pontok
+1348	Senki sem tudja, ki adta a pontjait: mindenki csak azt látja, mennyit kapott.
+1349	Mindenki látja, ki ad neki pontot.
+1350	Pontok kiosztása
+1351	Ha nyersz, egy választott játékos 10 pontot kap.
+1352	Bárhogy alakul, egy választott játékos 3 pontot kap.
+1353	Ha nyersz, egy választott játékos a tétedet is megkapja.
+1354	Ha nyersz, mindenki, aki veszített a körben, még 3 pontot kap.
+1355	Törli az elveszett tétedet és egy legalább 10 pontos támadást ebben a körben.
+1356	A kör végén 5 pontot levesz.
+1357	Törli az elveszett tétedet és a kör első támadását, majd 5 pontot adsz egy játékosnak.
+1358	Vereség esetén: +10 pont.
+1359	Megduplázza az ebben a körben kapott pontjaidat.
+1360	Vereség esetén egy választott játékos 5 pontot kap.
+1361	Vereség esetén: te 10 pontot kapsz, egy választott játékos 5-öt.
+1362	Ha Blackjacked van és nyersz, két választott játékos 10-10 pontot kap.
+1363	Ha nyersz, ebben a körben egy pontot sem kapsz.
+1364	Ha nyersz, egy választott játékos a következő vereségekor 10 pontot kap.
+1365	Ha nyersz, mindenki más 5 pontot kap.
+1366	Elátkozott lap, 3-at ér. Ha veszítesz: 20 pont.
+1367	Ász ♥ Csoda: ebben a körben nincs pont
+1368	Dáma ♥: 5 pont levéve
+1369	Király ♥: pontok megduplázva
+1370	Király/Királynő lesz: a kiosztott pontok nem érik, amíg a 13. szabály vissza nem tér.
+1371	{0} Király/Királynő: a kiosztott pontok nem érik. A támadások igen.
+1372	Kapsz {0}
+1373	{0} adott neked {1} pontot
+1374	Kiosztott pontok
+1375	kapott pont
+1376	kapott pont
+1377	kiosztott pont
+1378	kiosztott pont
+1379	Rangsor (a legkevesebb pont elöl)
+1380	Minden játékos pontot tesz fel.
+1381	A pontok
+1382	Megkapod a tétedet
+1383	Kitalált szabályok (felejtés = 3 pont)
+1384	Jegyezd meg a lapjaidat, blöffölj, és ossz ki pontokat. Vigyázz a „Hazudsz!” kiáltással.
+1385	Blöffölj, emelj, és oszd ki a pontokat, akinek akarod.
+1386	adott
+1387	{0} a tét · {1} kapott, {2} adott a kezdetek óta
+1388	egyetlen pont nélkül
+1389	Tét 1-től {0} pontig, a házigazda állítja be. A lapok {1} darab 52 lapos pakliból álló sabotból jönnek, amit újrakevernek, ha kevesebb mint negyede marad.
+1390	Vesztés: megkapod a tétedet. Nyerés: kiosztod. Blackjack: a duplát osztod ki. Döntetlen: semmi.
+1391	Maximális tét: {0} pont. Minden körben 20 másodperc a döntésre.
+1392	Normál blackjack, de 34 lapnak ereje van: a 17 különleges lap mindegyikéből 2 példány. Az erő annak a játékosnak jár, akinél a kör végén a lap van. Az osztó különleges lapjainak nincs hatása. Büntetés = egy erőből származó pontok. A különleges lapok csak a játékosok első 2 lapja közé kerülhetnek, húzáskor és az osztónál soha. Nem lehet egy kézben Dáma (védekezés) és Bubi (támadás).

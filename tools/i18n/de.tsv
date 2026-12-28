@@ -1226,3 +1226,110 @@
 1250	3 bis 20 XP
 1251	Le Vagon, je nach deiner Fahrt
 1252	2 bis 25 XP
+1254	Punkte verteilen
+1260	Die meisten Punkte
+1262	Bekommt
+1263	Nimm
+1264	Bekommen
+1265	Wir spielen um Punkte: Verloren, du bekommst deinen Einsatz als Punkte; gewonnen, du verteilst ihn. Wer die wenigsten Punkte hat, gewinnt, der Letzte bekommt eine Aufgabe.
+1276	· {0} bekommen · {1} verteilt
+1277	Verloren: du bekommst
+1280	Jeder Spieler setzt Punkte. Allein setzt du deine Münzen.
+1281	Allein, mit deinen Münzen
+1282	Die wenigsten Punkte gewinnen, und der Letzte bekommt eine Aufgabe.
+1285	Du gegen den Dealer, mit deinen Münzen.
+1286	Allein
+1287	1 Spieler
+1288	🪙 {0} Münzen
+1296	Dieselben Spiele um Punkte, für alle: Die wenigsten Punkte gewinnen, und der Letzte bekommt eine Aufgabe.
+1302	Mach ein Tier nach, bis jemand errät, welches.
+1303	Sing den Refrain eines Liedes, das der Sieger aussucht.
+1304	Tanze 20 Sekunden ohne Musik.
+1305	Spiel einen Film pantomimisch und lass die Runde raten.
+1306	Sprich bis zum nächsten Spiel mit Akzent.
+1307	Nenne den Sieger bis zum nächsten Spiel „Eure Majestät“.
+1308	Mach jedem Spieler ein anderes Kompliment.
+1309	Dichte zwei Zeilen über den Sieger.
+1310	Lauf wie ein Model durch den Raum.
+1311	Erzähl deinen schlechtesten Witz. Lacht niemand, erzähl noch einen.
+1312	Mach einen Mitspieler nach: die anderen raten, wen.
+1313	Sag das Alphabet rückwärts auf.
+1314	Steh 30 Sekunden auf einem Bein.
+1315	Mach 10 Kniebeugen und zähl laut mit.
+1316	Kommentiere die nächste Runde wie ein Spiel im Fernsehen.
+1317	Steh 30 Sekunden still wie eine Statue: die anderen wollen dich zum Lachen bringen.
+1318	Erzähl von deinem letzten peinlichen Moment.
+1319	Sag 3-mal ganz schnell: „Fischers Fritz fischt frische Fische.“
+1320	Mach das Geräusch eines Haushaltsgegenstands: die anderen raten.
+1321	Verkauf dem Sieger eine Socke, als wäre sie ein Schatz.
+1322	Aufgabe für
+1323	Andere Aufgabe
+1324	Schlägt ein anderer Spieler den Dealer, bekommt das Ziel 5 Punkte.
+1325	Alle müssen ihren Einsatz verdoppeln. Verloren: doppelt bekommen. Gewonnen: doppelt verteilen.
+1326	Der ausgeloste Spieler muss den Dealer schlagen. Scheitert er: 10 Punkte.
+1327	Zwei Spieler duellieren sich. Der Sieger erfindet eine Regel bis zum Spielende. Wer sie vergisst: 3 Punkte.
+1328	Der beste Spieler der Runde wird König oder Königin: immun gegen verteilte Punkte, nicht gegen Angriffe. Die Herrschaft dauert, bis diese Regel wiederkommt.
+1329	Eine geheime Zahl zwischen 5 und 21 wird gezogen. Genaue Summe deiner ersten zwei Karten: 8 Punkte verteilen. Um eins daneben: 3.
+1330	Du gewinnst: dein linker Nachbar (der nächste Spieler) bekommt 3 Punkte. Du verlierst: du bekommst 1 Punkt. Unentschieden: nichts.
+1331	Zwei Spieler bilden ein Team. Schlagen beide den Dealer: jeder verteilt 4 Punkte.
+1332	Der Jäger wählt ein Ziel. Jäger gewinnt: das Ziel bekommt 3 Punkte. Jäger verliert: er bekommt 3 Punkte.
+1333	Gewinnt der ausgewählte Spieler, werden alle Punkte der Runde gestrichen. Verliert er, werden sie verdoppelt.
+1334	Jeder wählt einen Gegner. Die Ergebnisse werden verglichen: der Verlierer bekommt 3 Punkte.
+1335	Die Karten des versteckten Spielers sehen die anderen nicht. Wettet auf Sieg oder Niederlage. Richtig: 2 verteilen. Falsch: 2 bekommen.
+1336	Beste Punktzahl ohne über 21. Der Verlierer bekommt 4 Punkte. Unentschieden: nichts.
+1337	Ein Spieler wählt einen Gegner. Nur die ersten zwei Karten zählen. Der Verlierer bekommt 3 Punkte.
+1338	Letzte Hoffnung: Punkte gestrichen
+1339	Letzte Hoffnung: Punkte verdoppelt
+1340	Einsätze in Punkten (vom Host festgelegt)
+1341	seinen Punkt
+1342	: niemand kann Punkte bekommen.
+1343	Ein Punkt weniger für {0}
+1344	Ein Punkt mehr für {0}
+1345	{0} ist König/Königin: kann keine verteilten Punkte bekommen.
+1346	{0} ist durch die Dame geschützt: kann keine verteilten Punkte bekommen.
+1347	Heimlich erhaltene Punkte
+1348	Niemand weiß, wer ihm die Punkte gegeben hat: man sieht nur, wie viele es sind.
+1349	Jeder sieht, wer ihm Punkte gibt.
+1350	Punkte verteilen
+1351	Wenn du gewinnst, bekommt ein gewählter Spieler 10 Punkte.
+1352	Egal wie es ausgeht, ein gewählter Spieler bekommt 3 Punkte.
+1353	Wenn du gewinnst, bekommt ein gewählter Spieler zusätzlich deinen Einsatz.
+1354	Wenn du gewinnst, bekommt jeder, der die Runde verloren hat, 3 Punkte extra.
+1355	Hebt deinen verlorenen Einsatz und einen Angriff von 10 Punkten oder mehr in dieser Runde auf.
+1356	Entfernt am Rundenende 5 Punkte.
+1357	Hebt deinen verlorenen Einsatz und den ersten Angriff der Runde auf, dann gibst du einem Spieler 5 Punkte.
+1358	Bei Niederlage: +10 Punkte.
+1359	Verdoppelt die Punkte, die du in dieser Runde bekommst.
+1360	Bei Niederlage bekommt ein gewählter Spieler 5 Punkte.
+1361	Bei Niederlage: du bekommst 10 Punkte und ein gewählter Spieler 5.
+1362	Wenn du mit Blackjack gewinnst, bekommen zwei gewählte Spieler je 10 Punkte.
+1363	Wenn du gewinnst, bekommst du in dieser Runde keinen Punkt.
+1364	Wenn du gewinnst, bekommt ein gewählter Spieler bei seiner nächsten Niederlage 10 Punkte.
+1365	Wenn du gewinnst, bekommen alle anderen 5 Punkte.
+1366	Verfluchte Karte, zählt 3. Wenn du verlierst: 20 Punkte.
+1367	Ass ♥ Wunder: keine Punkte in dieser Runde
+1368	Dame ♥: 5 Punkte entfernt
+1369	König ♥: Punkte verdoppelt
+1370	wird König/Königin: immun gegen verteilte Punkte, bis Regel 13 wiederkommt.
+1371	{0} ist König/Königin: immun gegen verteilte Punkte. Angriffe gelten weiterhin.
+1372	Nimm {0}
+1373	{0} hat dir {1} {1|one:Punkt|other:Punkte} gegeben
+1374	Verteilte Punkte
+1375	Punkt bekommen
+1376	Punkte bekommen
+1377	Punkt verteilt
+1378	Punkte verteilt
+1379	Rangliste (wenigste Punkte zuerst)
+1380	Jeder Spieler setzt Punkte.
+1381	Die Punkte
+1382	Du bekommst deinen Einsatz
+1383	Erfundene Regeln (vergessen = 3 Punkte)
+1384	Merk dir deine Karten, bluffe und verteile die Punkte. Achtung vor „Lügner!“.
+1385	Bluffe, erhöhe und verteile die Punkte, an wen du willst.
+1386	verteilt
+1387	{0} im Einsatz · {1} bekommen, {2} verteilt seit Beginn
+1388	ohne einen einzigen Punkt
+1389	Einsatz von 1 bis {0} Punkten, vom Host festgelegt. Die Karten kommen aus einem Schlitten mit {1} Decks à 52 Karten, neu gemischt, wenn weniger als ein Viertel übrig ist.
+1390	Verloren: du bekommst deinen Einsatz. Gewonnen: du verteilst ihn. Blackjack: du verteilst das Doppelte. Unentschieden: nichts.
+1391	Höchsteinsatz: {0} Punkte. 20 Sekunden Bedenkzeit pro Zug.
+1392	Normales Blackjack, aber 34 Karten haben eine Kraft: je 2 Exemplare der 17 Spezialkarten. Die Kraft gehört dem Spieler, der die Karte am Rundenende auf der Hand hat. Spezialkarten des Dealers haben keine Wirkung. Eine Strafe = Punkte aus einer Kraft. Spezialkarten kommen nur bei den ersten 2 Karten der Spieler, nie beim Ziehen und nie beim Dealer. Man kann nicht gleichzeitig eine Dame (Verteidigung) und einen Buben (Angriff) auf der Hand haben.

@@ -1226,3 +1226,110 @@
 1250	3–20 XP
 1251	Le Vagon, sinu teekonna järgi
 1252	2–25 XP
+1254	Jaga punktid
+1260	Kõige rohkem punkte
+1262	Saab
+1263	Võta
+1264	Saadud
+1265	Mängime punktidele: kaotad, saad panuse punktidena; võidad, jagad selle. Võidab kõige vähem punkte, viimane saab ülesande.
+1276	· {0} saadud · {1} antud
+1277	Kaotus: saad
+1280	Iga mängija panustab punkte. Üksi panustad oma münte.
+1281	Üksi, oma müntidega
+1282	Võidab kõige vähem punkte ja viimane saab ülesande.
+1285	Sina diileri vastu, oma müntidega.
+1286	Üksi
+1287	1 mängija
+1288	🪙 {0} münti
+1296	Samad mängud punktidele, kõigile: võidab kõige vähem punkte ja viimane saab ülesande.
+1302	Jäljenda looma, kuni keegi arvab ära, millist.
+1303	Laula võitja valitud laulu refrääni.
+1304	Tantsi 20 sekundit ilma muusikata.
+1305	Näita filmi pantomiimis ja lase laual ära arvata.
+1306	Räägi aktsendiga järgmise mänguni.
+1307	Kutsu võitjat „Teie Majesteet” järgmise mänguni.
+1308	Tee igale mängijale erinev kompliment.
+1309	Mõtle välja kaherealine luuletus võitjast.
+1310	Kõnni läbi toa nagu modell laval.
+1311	Räägi oma halvim nali. Kui keegi ei naera, räägi veel üks.
+1312	Jäljenda kedagi lauas: teised arvavad, keda.
+1313	Ütle tähestik tagurpidi.
+1314	Seisa 30 sekundit ühel jalal.
+1315	Tee 10 kükki, lugedes valjusti.
+1316	Kommenteeri järgmist vooru nagu telemängu.
+1317	Ole 30 sekundit kuju: teised püüavad sind naerma ajada.
+1318	Räägi oma viimasest piinlikust hetkest.
+1319	Ütle 3 korda väga kiiresti: „Kuuuurija töööö.”
+1320	Tee mõne koduse eseme häält: teised arvavad.
+1321	Müü võitjale sokk, nagu see oleks aare.
+1322	Ülesanne:
+1323	Teine ülesanne
+1324	Kui teine mängija võidab diilerit, saab märklaud 5 punkti.
+1325	Kõik peavad panuse kahekordistama. Kaotus: saad topelt. Võit: jagad topelt.
+1326	Loosiga valitud mängija peab diilerit võitma. Kui ei õnnestu: 10 punkti.
+1327	Kahe mängija duell. Võitja mõtleb välja reegli mängu lõpuni. Kes selle unustab: 3 punkti.
+1328	Vooru parim saab kuningaks või kuningannaks: immuunne jagatud punktide, kuid mitte rünnakute vastu. Kuni reegel naaseb.
+1329	Loositakse salajane arv 5 kuni 21. Sinu kahe esimese kaardi täpne summa: 8 punkti jagamiseks. Ühe võrra mööda: 3.
+1330	Võidad: vasak naaber (järgmine) saab 3 punkti. Kaotad: saad 1 punkti. Viik: mitte midagi.
+1331	Kaks mängijat on paar. Kui mõlemad võidavad diilerit: kumbki jagab 4 punkti.
+1332	Jahimees valib märklaua. Jahimees võidab: märklaud saab 3 punkti. Kaotab: tema saab 3 punkti.
+1333	Valitud mängija võidab: kõik vooru punktid tühistatakse. Kaotab: need kahekordistuvad.
+1334	Igaüks valib vastase. Tulemusi võrreldakse: kaotaja saab 3 punkti.
+1335	Peidetud mängija kaarte teised ei näe. Panustage võidule või kaotusele. Õige: 2 jagada. Vale: saad 2.
+1336	Parim tulemus ilma 21 ületamata. Kaotaja saab 4 punkti. Viik: mitte midagi.
+1337	Mängija valib vastase. Loevad ainult kaks esimest kaarti. Kaotaja saab 3 punkti.
+1338	Viimane lootus: punktid tühistatud
+1339	Viimane lootus: punktid kahekordistatud
+1340	Panused punktides (määrab võõrustaja)
+1341	oma punkti
+1342	: keegi ei saa punkte.
+1343	Üks punkt vähem: {0}
+1344	Üks punkt rohkem: {0}
+1345	{0} on Kuningas/Kuninganna: ei saa jagatud punkte.
+1346	{0} on Emanda kaitse all: ei saa jagatud punkte.
+1347	Salaja saadud punktid
+1348	Keegi ei tea, kes talle punktid andis: näha on ainult nende arv.
+1349	Kõik näevad, kes neile punkte annab.
+1350	Punktide jagamine
+1351	Kui võidad, saab valitud mängija 10 punkti.
+1352	Mis ka juhtuks, saab valitud mängija 3 punkti.
+1353	Kui võidad, saab valitud mängija ka sinu panuse.
+1354	Kui võidad, saab iga vooru kaotaja veel 3 punkti.
+1355	Tühistab kaotatud panuse ja ühe vähemalt 10-punktise rünnaku selles voorus.
+1356	Eemaldab vooru lõpus 5 punkti.
+1357	Tühistab kaotatud panuse ja vooru esimese rünnaku, seejärel annad mängijale 5 punkti.
+1358	Kaotuse korral: +10 punkti.
+1359	Kahekordistab punktid, mis sa selles voorus saad.
+1360	Kaotuse korral saab valitud mängija 5 punkti.
+1361	Kaotuse korral: sina saad 10 punkti ja valitud mängija 5.
+1362	Kui saad Blackjacki ja võidad, saavad kaks valitud mängijat kumbki 10 punkti.
+1363	Kui võidad, ei saa sa selles voorus ühtegi punkti.
+1364	Kui võidad, saab valitud mängija järgmisel kaotusel 10 punkti.
+1365	Kui võidad, saavad kõik teised 5 punkti.
+1366	Neetud kaart, väärt 3. Kui kaotad: 20 punkti.
+1367	Äss ♥ Ime: selles voorus punkte pole
+1368	Emand ♥: 5 punkti eemaldatud
+1369	Kuningas ♥: punktid kahekordistatud
+1370	saab Kuningaks/Kuningannaks: immuunne jagatud punktide vastu, kuni 13. reegel naaseb.
+1371	{0} on Kuningas/Kuninganna: immuunne jagatud punktide vastu. Rünnakud kehtivad.
+1372	Võta {0}
+1373	{0} andis sulle {1} {1|one:punkti|other:punkti}
+1374	Jagatud punktid
+1375	saadud punkt
+1376	saadud punkti
+1377	jagatud punkt
+1378	jagatud punkti
+1379	Edetabel (kõige vähem punkte ees)
+1380	Iga mängija panustab punkte.
+1381	Punktid
+1382	Saad oma panuse
+1383	Väljamõeldud reeglid (unustamine = 3 punkti)
+1384	Jäta kaardid meelde, bluffi ja jaga punkte. Ettevaatust: „Valetaja!”.
+1385	Bluffi, tõsta ja jaga punkte, kellele tahad.
+1386	antud
+1387	{0} mängus · {1} saadud, {2} antud algusest peale
+1388	saamata ühtegi punkti
+1389	Panus 1 kuni {0} punkti, määrab võõrustaja. Kaardid tulevad kingast, kus on {1} 52-kaardilist pakki, ja see segatakse uuesti, kui alles on vähem kui veerand.
+1390	Kaotus: saad oma panuse. Võit: jagad selle. Blackjack: jagad topelt. Viik: mitte midagi.
+1391	Maksimaalne panus: {0} punkti. Igal käigul 20 sekundit otsustamiseks.
+1392	Tavaline blackjack, aga 34 kaardil on võime: 17 erikaardist igaühest 2 eksemplari. Võime kuulub mängijale, kelle käes kaart vooru lõpus on. Diileri erikaartidel pole mõju. Karistus = võimest tulevad punktid. Erikaardid satuvad ainult mängijate esimese 2 kaardi hulka, mitte kunagi võttes ega diilerile. Samas käes ei saa olla Emandat (kaitse) ja Soldatit (rünnak).

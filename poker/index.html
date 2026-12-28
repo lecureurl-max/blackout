@@ -946,8 +946,8 @@ const penaSuivi=()=>{try{
 const podPoker=()=>{try{
   const t=P.j.tot,g=P.j.gagne,o=t.map((_,i)=>i).sort((a,b)=>t[a]-t[b]||g[b]-g[a]);
   const haut=(f,label)=>{const m=Math.max(...o.map(f));return m>0?{label,qui:o.filter(i=>f(i)===m).map(nom).join(', ')}:null};
-  return parent.BLKPODIUM({cle:'pok:'+P.hid+':'+P.j.main,jeu:'POKER',titres:[haut(i=>g[i],'Le plus chanceux'),haut(i=>t[i],AL()?'Le plus assoiffé':'Le plus de points')].filter(Boolean),
-    rangs:o.map(i=>({nom:nom(i),val:t[i],ex:t[i],mot:AL()?(t[i]>1?'pénalités':'pénalité'):(t[i]>1?'points':'point'),coul:col(i),photo:i===moi&&ident().ph?`background:${col(i)} url(${ident().ph}) center/cover no-repeat`:''}))})||''
+  return parent.BLKPODIUM({cle:'pok:'+P.hid+':'+P.j.main,sobre:!AL(),enLigne:!!(NET.role&&!NET.solo),jeu:'POKER',titres:[haut(i=>g[i],'Le plus chanceux'),haut(i=>t[i],AL()?'Le plus assoiffé':'Le plus de points')].filter(Boolean),
+    rangs:o.map(i=>({bot:!!(P.s[i]&&P.s[i].b),nom:nom(i),val:t[i],ex:t[i],mot:AL()?(t[i]>1?'pénalités':'pénalité'):(t[i]>1?'points':'point'),coul:col(i),photo:i===moi&&ident().ph?`background:${col(i)} url(${ident().ph}) center/cover no-repeat`:''}))})||''
 }catch(e){return ''}};
 const render=()=>{
   LOOK=SHELL.look();if(LOOK.bg!==fond){fond=LOOK.bg;document.getElementById('appbg').innerHTML=SHELL.bgHTML(fond)}

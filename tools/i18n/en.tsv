@@ -1225,3 +1225,110 @@
 1250	3 to 20 XP
 1251	Le Vagon, based on your run
 1252	2 to 25 XP
+1254	Hand out the points
+1260	Most points
+1262	Takes
+1263	Take
+1264	Taken
+1265	We play for points: lose and you take your bet in points; win and you hand it out. Fewest points wins, and last place gets a dare.
+1276	· {0} taken · {1} given
+1277	Lose: you take
+1280	Each player bets points. Solo, you bet your coins.
+1281	Solo, with your coins
+1282	Fewest points wins, and last place gets a dare.
+1285	You against the dealer, with your coins.
+1286	Alone
+1287	1 player
+1288	🪙 {0} coins
+1296	The same games played for points, for everyone: fewest points wins, and last place gets a dare.
+1302	Imitate an animal until someone guesses which one.
+1303	Sing the chorus of a song picked by the winner.
+1304	Dance for 20 seconds with no music.
+1305	Mime a film and let the table guess it.
+1306	Talk with an accent until the next game.
+1307	Call the winner “Your Majesty” until the next game.
+1308	Give every player a different compliment.
+1309	Make up a two-line poem about the winner.
+1310	Strut across the room like a fashion model.
+1311	Tell your worst joke. If nobody laughs, tell another one.
+1312	Imitate a player at the table: the others guess who.
+1313	Say the alphabet backwards.
+1314	Stand on one leg for 30 seconds.
+1315	Do 10 squats, counting out loud.
+1316	Commentate the next round like a match on TV.
+1317	Freeze like a statue for 30 seconds while the others try to make you laugh.
+1318	Tell us about your latest embarrassing moment.
+1319	Say 3 times really fast: “She sells seashells by the seashore.”
+1320	Make the sound of a household object: the others guess it.
+1321	Sell a sock to the winner as if it were a treasure.
+1322	Dare for
+1323	Another dare
+1324	If another player beats the dealer, the target takes 5 points.
+1325	Every player must double their bet. Lose: take double. Win: hand out double.
+1326	The randomly picked player must beat the dealer. If they fail: 10 points.
+1327	Two players face off. The winner invents a rule that lasts until the end of the game. Forget it: 3 points.
+1328	The round's best player becomes king or queen: immune to handed-out points, not to attacks. Their reign lasts until this rule comes back.
+1329	A secret number between 5 and 21 is drawn. Exact total of your first two cards: 8 points to hand out. One point off: 3.
+1330	You win: your left neighbour (the next player) takes 3 points. You lose: you take 1 point. Tie: nothing.
+1331	Two players team up. If both beat the dealer: 4 points each to hand out.
+1332	The hunter picks a target. Hunter wins: the target takes 3 points. Hunter loses: the hunter takes 3 points.
+1333	The chosen player wins: all points taken this round are cancelled. They lose: they're doubled.
+1334	Each player picks an opponent. Results are compared: the loser takes 3 points.
+1335	The hidden player's cards are invisible to the others. Bet on their win or loss. Good bet: 2 to hand out. Bad: 2 to take.
+1336	Best score without going over 21. The loser takes 4 points. Tie: nothing.
+1337	A player picks an opponent. Only the first two cards count. The loser takes 3 points.
+1338	Last hope: points cancelled
+1339	Last hope: points doubled
+1340	Bets in points (set by the host)
+1341	their point
+1342	: nobody can receive points.
+1343	One point less for {0}
+1344	One point more for {0}
+1345	{0} is King/Queen: can't receive handed-out points.
+1346	{0} is protected by their Queen: can't receive handed-out points.
+1347	Points received in secret
+1348	Nobody knows who gave them their points: everyone only sees how many they got.
+1349	Everyone sees who gives them points.
+1350	Handing out points
+1351	If you win, a chosen player takes 10 points.
+1352	Whatever happens, a chosen player takes 3 points.
+1353	If you win, a chosen player also takes your bet.
+1354	If you win, every player who lost the round takes 3 extra points.
+1355	Cancels your lost bet and one attack of 10 points or more received this round.
+1356	Removes 5 points at the end of the round.
+1357	Cancels your lost bet and the first attack received this round, then you give 5 points to a player.
+1358	If you lose: +10 points.
+1359	Doubles the points you have to take this round.
+1360	If you lose, a chosen player takes 5 points.
+1361	If you lose: you take 10 points and a chosen player takes 5.
+1362	If you get Blackjack and win, two chosen players take 10 points each.
+1363	If you win, you take no points this round.
+1364	If you win, a chosen player will take 10 points on their next loss.
+1365	If you win, all the other players take 5 points.
+1366	Cursed card, worth 3. If you lose: 20 points.
+1367	Ace ♥ Miracle: no points this round
+1368	Queen ♥: 5 points removed
+1369	King ♥: points doubled
+1370	becomes King/Queen: immune to handed-out points until rule 13 comes back.
+1371	{0} is King/Queen: immune to handed-out points. Attacks still apply.
+1372	Take {0}
+1373	{0} gave you {1} {1|one:point|other:points}
+1374	Points handed out
+1375	point taken
+1376	points taken
+1377	point handed out
+1378	points handed out
+1379	Ranking (fewest points taken first)
+1380	Each player bets points.
+1381	Points
+1382	You take your bet
+1383	Invented rules (forget = 3 points)
+1384	Memorize your cards, bluff and hand out points. Watch out for “Liar!”.
+1385	Bluff, raise, and hand out points to anyone you like.
+1386	given
+1387	{0} at stake · {1} taken, {2} given since the start
+1388	without taking a single point
+1389	Bet from 1 to {0} points, set by the host. Cards come from a shoe of {1} 52-card decks, reshuffled when less than a quarter is left.
+1390	Lose: you take your bet. Win: you hand it out. Blackjack: you hand out double. Tie: nothing.
+1391	Max bet: {0} points. 20 seconds to decide each turn.
+1392	Normal blackjack, but 34 cards have a power: 2 copies of each of the 17 special cards. The power belongs to the player holding the card at the end of the round. The dealer's special cards have no effect. An attack = points coming from a power. Special cards only show up in the players' first 2 cards, never when hitting nor for the dealer. You can't have a Queen (defence) and a Jack (attack) in the same hand.

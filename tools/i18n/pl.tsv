@@ -1225,3 +1225,110 @@
 1250	od 3 do 20 XP
 1251	Le Vagon, zależnie od twojej trasy
 1252	od 2 do 25 XP
+1254	Rozdaj punkty
+1260	Najwięcej punktów
+1262	Dostaje
+1263	Weź
+1264	Otrzymane
+1265	Gramy na punkty: przegrywasz, dostajesz stawkę w punktach; wygrywasz, rozdajesz ją. Wygrywa ten, kto ma najmniej punktów, a ostatni wykonuje zadanie.
+1276	· {0} otrzymane · {1} rozdane
+1277	Przegrana: dostajesz
+1280	Każdy gracz stawia punkty. Solo stawiasz swoje monety.
+1281	Solo, za twoje monety
+1282	Wygrywa najmniej punktów, a ostatni wykonuje zadanie.
+1285	Ty kontra krupier, za twoje monety.
+1286	Solo
+1287	1 gracz
+1288	🪙 {0} monet
+1296	Te same gry na punkty, dla wszystkich: wygrywa ten, kto ma najmniej, a ostatni wykonuje zadanie.
+1302	Naśladuj zwierzę, aż ktoś zgadnie, jakie.
+1303	Zaśpiewaj refren piosenki wybranej przez zwycięzcę.
+1304	Tańcz 20 sekund bez muzyki.
+1305	Pokaż film bez słów i daj zgadnąć reszcie.
+1306	Mów z akcentem do następnej gry.
+1307	Mów do zwycięzcy „Wasza Wysokość” do następnej gry.
+1308	Powiedz każdemu graczowi inny komplement.
+1309	Ułóż dwuwersowy wierszyk o zwycięzcy.
+1310	Przejdź przez pokój jak model na wybiegu.
+1311	Opowiedz swój najgorszy żart. Jeśli nikt się nie zaśmieje, opowiedz kolejny.
+1312	Naśladuj kogoś przy stole: reszta zgaduje kogo.
+1313	Powiedz alfabet od końca.
+1314	Stój na jednej nodze przez 30 sekund.
+1315	Zrób 10 przysiadów, licząc na głos.
+1316	Komentuj następną rundę jak mecz w telewizji.
+1317	Udawaj posąg przez 30 sekund: reszta próbuje cię rozśmieszyć.
+1318	Opowiedz o swojej ostatniej wpadce.
+1319	Powiedz 3 razy bardzo szybko: „W Szczebrzeszynie chrząszcz brzmi w trzcinie”.
+1320	Udaj dźwięk domowego przedmiotu: reszta zgaduje.
+1321	Sprzedaj zwycięzcy skarpetkę, jakby to był skarb.
+1322	Zadanie dla:
+1323	Inne zadanie
+1324	Jeśli inny gracz pokona krupiera, cel dostaje 5 punktów.
+1325	Każdy musi podwoić stawkę. Przegrana: dostajesz podwójnie. Wygrana: rozdajesz podwójnie.
+1326	Wylosowany gracz musi pokonać krupiera. Jeśli mu się nie uda: 10 punktów.
+1327	Pojedynek dwóch graczy. Zwycięzca wymyśla zasadę do końca gry. Kto o niej zapomni: 3 punkty.
+1328	Najlepszy w rundzie zostaje królem lub królową: odporny na rozdawane punkty, nie na ataki. Rządzi, aż zasada wróci.
+1329	Losowana jest tajna liczba od 5 do 21. Dokładna suma twoich dwóch pierwszych kart: 8 punktów do rozdania. Różnica o jeden: 3.
+1330	Wygrywasz: sąsiad z lewej (następny gracz) dostaje 3 punkty. Przegrywasz: dostajesz 1 punkt. Remis: nic.
+1331	Dwóch graczy tworzy parę. Jeśli obaj pokonają krupiera: po 4 punkty do rozdania.
+1332	Łowca wybiera cel. Łowca wygrywa: cel dostaje 3 punkty. Łowca przegrywa: on dostaje 3 punkty.
+1333	Wybrany gracz wygrywa: wszystkie punkty z rundy są anulowane. Przegrywa: są podwojone.
+1334	Każdy wybiera przeciwnika. Porównujemy wyniki: przegrany dostaje 3 punkty.
+1335	Kart ukrytego gracza nikt inny nie widzi. Obstawcie wygraną lub przegraną. Trafiony zakład: 2 do rozdania. Nietrafiony: dostajesz 2.
+1336	Najlepszy wynik bez przekroczenia 21. Przegrany dostaje 4 punkty. Remis: nic.
+1337	Gracz wybiera przeciwnika. Liczą się tylko dwie pierwsze karty. Przegrany dostaje 3 punkty.
+1338	Ostatnia nadzieja: punkty anulowane
+1339	Ostatnia nadzieja: punkty podwojone
+1340	Stawki w punktach (ustala gospodarz)
+1341	swój punkt
+1342	: nikt nie może dostać punktów.
+1343	Jeden punkt mniej dla: {0}
+1344	Jeden punkt więcej dla: {0}
+1345	{0} to Król/Królowa: nie może dostać rozdawanych punktów.
+1346	{0} ma ochronę Damy: nie może dostać rozdawanych punktów.
+1347	Punkty otrzymane po cichu
+1348	Nikt nie wie, kto dał mu punkty: widać tylko, ile ich jest.
+1349	Każdy widzi, kto daje mu punkty.
+1350	Rozdawanie punktów
+1351	Jeśli wygrasz, wybrany gracz dostaje 10 punktów.
+1352	Bez względu na wynik wybrany gracz dostaje 3 punkty.
+1353	Jeśli wygrasz, wybrany gracz dostaje też twoją stawkę.
+1354	Jeśli wygrasz, każdy, kto przegrał rundę, dostaje 3 punkty więcej.
+1355	Anuluje przegraną stawkę i jeden atak za 10 punktów lub więcej w tej rundzie.
+1356	Usuwa 5 punktów na koniec rundy.
+1357	Anuluje przegraną stawkę i pierwszy atak w rundzie, potem dajesz graczowi 5 punktów.
+1358	Przy przegranej: +10 punktów.
+1359	Podwaja punkty, które dostajesz w tej rundzie.
+1360	Przy przegranej wybrany gracz dostaje 5 punktów.
+1361	Przy przegranej: dostajesz 10 punktów, a wybrany gracz 5.
+1362	Jeśli masz Blackjacka i wygrasz, dwóch wybranych graczy dostaje po 10 punktów.
+1363	Jeśli wygrasz, nie dostajesz w tej rundzie żadnego punktu.
+1364	Jeśli wygrasz, wybrany gracz dostanie 10 punktów przy następnej przegranej.
+1365	Jeśli wygrasz, wszyscy pozostali dostają po 5 punktów.
+1366	Przeklęta karta, warta 3. Jeśli przegrasz: 20 punktów.
+1367	As ♥ Cud: żadnych punktów w tej rundzie
+1368	Dama ♥: 5 punktów mniej
+1369	Król ♥: punkty podwojone
+1370	zostaje Królem/Królową: odporność na rozdawane punkty, aż wróci zasada 13.
+1371	{0} to Król/Królowa: odporność na rozdawane punkty. Ataki nadal działają.
+1372	Weź {0}
+1373	{0} dał(a) ci {1} {1|one:punkt|few:punkty|many:punktów|other:punktu}
+1374	Rozdane punkty
+1375	otrzymany punkt
+1376	otrzymane punkty
+1377	rozdany punkt
+1378	rozdane punkty
+1379	Ranking (najmniej punktów na górze)
+1380	Każdy gracz stawia punkty.
+1381	Punkty
+1382	Dostajesz swoją stawkę
+1383	Wymyślone zasady (zapomnienie = 3 punkty)
+1384	Zapamiętaj swoje karty, blefuj i rozdawaj punkty. Uważaj na „Kłamca!”.
+1385	Blefuj, przebijaj i rozdawaj punkty, komu chcesz.
+1386	rozdane
+1387	{0} w grze · {1} otrzymane, {2} rozdane od początku
+1388	bez ani jednego punktu
+1389	Stawka od 1 do {0} punktów, ustala ją gospodarz. Karty pochodzą z sabotu {1} talii po 52 karty, tasowanego ponownie, gdy zostaje mniej niż ćwierć.
+1390	Przegrana: dostajesz swoją stawkę. Wygrana: rozdajesz ją. Blackjack: rozdajesz podwójnie. Remis: nic.
+1391	Maksymalna stawka: {0} punktów. 20 sekund na decyzję w każdej turze.
+1392	Zwykły blackjack, ale 34 karty mają moc: po 2 egzemplarze każdej z 17 kart specjalnych. Moc należy do gracza, który ma kartę w ręce na koniec rundy. Karty specjalne krupiera nie działają. Kara = punkty pochodzące z mocy. Karty specjalne trafiają tylko do 2 pierwszych kart graczy, nigdy przy dobieraniu ani do krupiera. Nie można mieć w jednej ręce Damy (obrona) i Waleta (atak).

@@ -2008,7 +2008,7 @@ function penaSuivi(){try{
 /* podium : ceux qui ont pris le moins de pénalités sont devant */
 function podVagon(cle,liste){try{
   const rang=[...liste].sort((a,b)=>a.v-b.v||a.fails-b.fails);
-  return parent.BLKPODIUM({cle,jeu:'LE VAGON',rangs:rang.map(p=>({nom:p.name,val:p.v,ex:p.v,mot:sober()?(p.v>1?'points':'point'):(p.v>1?'pénalités':'pénalité'),coul:p.coul,photo:p.photo||''})),titres:[]})||''
+  return parent.BLKPODIUM({cle,sobre:sober(),enLigne:!!NET,jeu:'LE VAGON',rangs:rang.map(p=>({nom:p.name,val:p.v,ex:p.v,mot:sober()?(p.v>1?'points':'point'):(p.v>1?'pénalités':'pénalité'),coul:p.coul,photo:p.photo||''})),titres:[]})||''
 }catch(e){return ''}}
 function render(){
   if(!(S.screen==='home'&&S.tab==='collection'))newShown.clear();
@@ -2598,7 +2598,7 @@ function lbBoard(E,myV){
 function lbHTML(){
   const f=LB.f,fr=LB.scope==='friends'&&!!SOC.model,key=(fr?'f':'w')+f,rows=LB.rows[key];
   if((!LB.at[key]||Date.now()-LB.at[key]>20000)&&!LB.busy)setTimeout(lbLoad,0);
-  const myV=lbMine()['w'+f],how=sober()?'sans prendre une pénalité':'sans boire une pénalité';
+  const myV=lbMine()['w'+f],how=sober()?'sans prendre un point':'sans boire une pénalité';
   const scope=SOC.model?`<div class="vr-scope" role="tablist">${[['world','🌍 Mondial'],['friends','👥 Entre amis']].map(([k,l])=>`<button class="${(fr?'friends':'world')===k?'on':''}" data-action="socLbScope" data-v="${k}" role="tab" aria-selected="${(fr?'friends':'world')===k}">${l}</button>`).join('')}</div>`:'';
   const tabs=`<nav class="vr-tabs" role="tablist" aria-label="Taille du wagon">${LB_LENS.map(n=>`<button class="${n===f?'on':''}" data-action="socLbLen" data-v="${n}" role="tab" aria-selected="${n===f}" aria-label="Wagon de ${n} cartes"><b>${n}</b><small>cartes</small></button>`).join('')}</nav>`;
   const hero=`<div class="vr-hero"><div><span class="vr-k">Wagon de ${f} cartes</span><b>Le plus de wagons traversés ${how}</b></div><div class="vr-mine"><b>${myV}</b><small>à toi</small></div></div>`;

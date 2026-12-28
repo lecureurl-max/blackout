@@ -1226,3 +1226,110 @@
 1250	3–20 XP
 1251	Le Vagon, matkasi mukaan
 1252	2–25 XP
+1254	Jaa pisteet
+1260	Eniten pisteitä
+1262	Saa
+1263	Ota
+1264	Saadut
+1265	Pelaamme pisteistä: häviät, saat panoksesi pisteinä; voitat, jaat sen. Vähiten pisteitä voittaa, ja viimeinen saa tehtävän.
+1276	· {0} saatu · {1} annettu
+1277	Häviö: saat
+1280	Jokainen pelaaja panostaa pisteitä. Yksin panostat kolikoitasi.
+1281	Yksin, kolikoillasi
+1282	Vähiten pisteitä voittaa, ja viimeinen saa tehtävän.
+1285	Sinä vastaan jakaja, kolikoillasi.
+1286	Yksin
+1287	1 pelaaja
+1288	🪙 {0} kolikkoa
+1296	Samat pelit pisteistä, kaikille: vähiten pisteitä voittaa, ja viimeinen saa tehtävän.
+1302	Matki eläintä, kunnes joku arvaa mikä se on.
+1303	Laula voittajan valitseman laulun kertosäe.
+1304	Tanssi 20 sekuntia ilman musiikkia.
+1305	Esitä elokuva pantomiimina ja anna pöydän arvata.
+1306	Puhu aksentilla seuraavaan peliin asti.
+1307	Kutsu voittajaa ”Teidän Majesteettinne” seuraavaan peliin asti.
+1308	Sano jokaiselle pelaajalle eri kehu.
+1309	Keksi kahden rivin runo voittajasta.
+1310	Kävele huoneen halki kuin malli lavalla.
+1311	Kerro huonoin vitsisi. Jos kukaan ei naura, kerro toinen.
+1312	Matki jotakuta pöydässä: muut arvaavat ketä.
+1313	Luettele aakkoset takaperin.
+1314	Seiso yhdellä jalalla 30 sekuntia.
+1315	Tee 10 kyykkyä ääneen laskien.
+1316	Selosta seuraava kierros kuin TV-ottelu.
+1317	Ole patsas 30 sekuntia: muut yrittävät naurattaa sinua.
+1318	Kerro viimeisin nolo hetkesi.
+1319	Sano 3 kertaa nopeasti: ”Appilan pappilan apupapin papupata.”
+1320	Matki kodin esineen ääntä: muut arvaavat.
+1321	Myy voittajalle sukka kuin se olisi aarre.
+1322	Tehtävä:
+1323	Toinen tehtävä
+1324	Jos toinen pelaaja voittaa jakajan, maalitaulu saa 5 pistettä.
+1325	Kaikkien on tuplattava panos. Häviö: saat tuplana. Voitto: jaat tuplana.
+1326	Arvotun pelaajan on voitettava jakaja. Jos ei onnistu: 10 pistettä.
+1327	Kaksi pelaajaa kaksintaistelee. Voittaja keksii säännön pelin loppuun. Jos unohtaa: 3 pistettä.
+1328	Kierroksen paras on kuningas tai kuningatar: immuuni jaetuille pisteille, ei hyökkäyksille. Kunnes sääntö palaa.
+1329	Arvotaan salainen luku 5–21. Kahden ensimmäisen korttisi tarkka summa: 8 pistettä jaettavana. Yhden päässä: 3.
+1330	Voitat: vasen naapurisi (seuraava) saa 3 pistettä. Häviät: saat 1 pisteen. Tasan: ei mitään.
+1331	Kaksi pelaajaa on pari. Jos molemmat voittavat jakajan: kumpikin jakaa 4 pistettä.
+1332	Metsästäjä valitsee maalitaulun. Voittaa: maalitaulu saa 3 pistettä. Häviää: hän saa 3 pistettä.
+1333	Valittu voittaa: kierroksen kaikki pisteet perutaan. Häviää: ne tuplataan.
+1334	Jokainen valitsee vastustajan. Tulokset verrataan: häviäjä saa 3 pistettä.
+1335	Piilotetun pelaajan kortteja muut eivät näe. Veikatkaa voittoa tai häviötä. Oikein: 2 jaettavaa. Väärin: saat 2.
+1336	Paras tulos ylittämättä 21:tä. Häviäjä saa 4 pistettä. Tasan: ei mitään.
+1337	Pelaaja valitsee vastustajan. Vain kaksi ensimmäistä korttia lasketaan. Häviäjä saa 3 pistettä.
+1338	Viimeinen toivo: pisteet peruttu
+1339	Viimeinen toivo: pisteet tuplattu
+1340	Panokset pisteinä (isäntä päättää)
+1341	oman pisteensä
+1342	: kukaan ei voi saada pisteitä.
+1343	Yksi piste vähemmän: {0}
+1344	Yksi piste lisää: {0}
+1345	{0} on kuningas/kuningatar: ei voi saada jaettuja pisteitä.
+1346	{0} on rouvan suojassa: ei voi saada jaettuja pisteitä.
+1347	Salaa saadut pisteet
+1348	Kukaan ei tiedä, keneltä pisteet tulivat: näkyy vain määrä.
+1349	Jokainen näkee, kuka antaa hänelle pisteitä.
+1350	Pisteiden jako
+1351	Jos voitat, valittu pelaaja saa 10 pistettä.
+1352	Kävi miten kävi, valittu pelaaja saa 3 pistettä.
+1353	Jos voitat, valittu pelaaja saa myös panoksesi.
+1354	Jos voitat, jokainen kierroksen hävinnyt saa 3 pistettä lisää.
+1355	Peruu hävityn panoksesi ja yhden vähintään 10 pisteen hyökkäyksen tällä kierroksella.
+1356	Poistaa 5 pistettä kierroksen lopussa.
+1357	Peruu hävityn panoksesi ja kierroksen ensimmäisen hyökkäyksen, sitten annat pelaajalle 5 pistettä.
+1358	Häviössä: +10 pistettä.
+1359	Tuplaa pisteet, jotka saat tällä kierroksella.
+1360	Häviössä valittu pelaaja saa 5 pistettä.
+1361	Häviössä: saat 10 pistettä ja valittu pelaaja 5.
+1362	Jos saat Blackjackin ja voitat, kaksi valittua saa kumpikin 10 pistettä.
+1363	Jos voitat, et saa yhtään pistettä tällä kierroksella.
+1364	Jos voitat, valittu pelaaja saa 10 pistettä seuraavassa häviössään.
+1365	Jos voitat, kaikki muut saavat 5 pistettä.
+1366	Kirottu kortti, arvo 3. Jos häviät: 20 pistettä.
+1367	Ässä ♥ Ihme: ei pisteitä tällä kierroksella
+1368	Rouva ♥: 5 pistettä poistettu
+1369	Kuningas ♥: pisteet tuplattu
+1370	on kuningas/kuningatar: immuuni jaetuille pisteille, kunnes sääntö 13 palaa.
+1371	{0} on kuningas/kuningatar: immuuni jaetuille pisteille. Hyökkäykset pätevät.
+1372	Ota {0}
+1373	{0} antoi sinulle {1} {1|one:pisteen|other:pistettä}
+1374	Jaetut pisteet
+1375	saatu piste
+1376	saatua pistettä
+1377	jaettu piste
+1378	jaettua pistettä
+1379	Sijoitukset (vähiten pisteitä ensin)
+1380	Jokainen pelaaja panostaa pisteitä.
+1381	Pisteet
+1382	Saat oman panoksesi
+1383	Keksityt säännöt (unohdus = 3 pistettä)
+1384	Paina korttisi mieleen, bluffaa ja jaa pisteitä. Varo huutoa ”Valehtelija!”.
+1385	Bluffaa, korota ja jaa pisteitä kenelle haluat.
+1386	annettu
+1387	{0} pelissä · {1} saatu, {2} annettu alusta asti
+1388	saamatta yhtään pistettä
+1389	Panos 1–{0} pistettä, isäntä päättää. Kortit tulevat kengästä, jossa on {1} 52 kortin pakkaa ja joka sekoitetaan uudelleen, kun jäljellä on alle neljännes.
+1390	Häviö: saat panoksesi. Voitto: jaat sen. Blackjack: jaat tuplasti. Tasapeli: ei mitään.
+1391	Maksimipanos: {0} pistettä. 20 sekuntia päätösaikaa joka vuorolla.
+1392	Tavallinen blackjack, mutta 34 kortilla on voima: 2 kappaletta kutakin 17 erikoiskorttia. Voima kuuluu pelaajalle, jolla kortti on kädessä kierroksen lopussa. Jakajan erikoiskorteilla ei ole vaikutusta. Rangaistus = voimasta tulevat pisteet. Erikoiskortteja tulee vain pelaajien kahteen ensimmäiseen korttiin, ei koskaan nostettaessa eikä jakajalle. Samassa kädessä ei voi olla Rouvaa (puolustus) ja Jätkää (hyökkäys).

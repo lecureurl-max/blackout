@@ -1226,3 +1226,110 @@
 1250	3–20 XP
 1251	Le Vagon, după parcursul tău
 1252	2–25 XP
+1254	Împarte punctele
+1260	Cele mai multe puncte
+1262	Primește
+1263	Ia
+1264	Primite
+1265	Jucăm pe puncte: pierzi, primești miza în puncte; câștigi, o împarți. Câștigă cel cu cele mai puține puncte, iar ultimul primește o pedeapsă amuzantă.
+1276	· {0} primite · {1} date
+1277	Pierzi: primești
+1280	Fiecare jucător mizează puncte. Singur, îți mizezi monedele.
+1281	Singur, cu monedele tale
+1282	Câștigă cele mai puține puncte, iar ultimul are o provocare.
+1285	Tu contra crupierului, cu monedele tale.
+1286	Singur
+1287	1 jucător
+1288	🪙 {0} monede
+1296	Aceleași jocuri pe puncte, pentru toți: câștigă cele mai puține puncte, iar ultimul are o provocare.
+1302	Imită un animal până ghicește cineva care.
+1303	Cântă refrenul unei melodii alese de câștigător.
+1304	Dansează 20 de secunde fără muzică.
+1305	Mimează un film și lasă masa să ghicească.
+1306	Vorbește cu accent până la următorul joc.
+1307	Spune-i câștigătorului „Majestatea Voastră” până la următorul joc.
+1308	Fă-i fiecărui jucător un alt compliment.
+1309	Inventează o poezie de două versuri despre câștigător.
+1310	Defilează prin cameră ca pe podium.
+1311	Spune cel mai prost banc al tău. Dacă nu râde nimeni, mai spune unul.
+1312	Imită un jucător de la masă: ceilalți ghicesc pe cine.
+1313	Spune alfabetul invers.
+1314	Stai într-un picior 30 de secunde.
+1315	Fă 10 genuflexiuni numărând cu voce tare.
+1316	Comentează runda următoare ca un meci la TV.
+1317	Fă pe statuia 30 de secunde: ceilalți încearcă să te facă să râzi.
+1318	Povestește ultimul tău moment jenant.
+1319	Spune de 3 ori foarte repede: „Capra neagră calcă piatra, piatra crapă-n patru”.
+1320	Imită sunetul unui obiect din casă: ceilalți ghicesc.
+1321	Vinde-i câștigătorului o șosetă ca pe o comoară.
+1322	Provocare pentru
+1323	Altă provocare
+1324	Dacă alt jucător îl bate pe crupier, ținta primește 5 puncte.
+1325	Fiecare jucător trebuie să-și dubleze miza. Pierde: primește dublu. Câștigă: împarte dublu.
+1326	Jucătorul tras la sorți trebuie să-l bată pe crupier. Dacă nu reușește: 10 puncte.
+1327	Doi jucători se înfruntă. Câștigătorul inventează o regulă valabilă până la final. Cine o uită: 3 puncte.
+1328	Cel mai bun din rundă devine rege sau regină: imun la punctele împărțite, nu și la atacuri. Domnește până revine regula.
+1329	Se trage un număr secret între 5 și 21. Totalul exact al primelor două cărți: 8 puncte de împărțit. La un punct distanță: 3.
+1330	Câștigi: vecinul din stânga (următorul) primește 3 puncte. Pierzi: primești 1 punct. Egal: nimic.
+1331	Doi jucători fac echipă. Dacă amândoi îl bat pe crupier: câte 4 puncte de împărțit.
+1332	Vânătorul alege o țintă. Câștigă vânătorul: ținta primește 3 puncte. Pierde: primește el 3 puncte.
+1333	Jucătorul ales câștigă: toate punctele din rundă se anulează. Pierde: se dublează.
+1334	Fiecare își alege un adversar. Se compară rezultatele: cel care pierde primește 3 puncte.
+1335	Cărțile jucătorului ascuns sunt invizibile pentru ceilalți. Pariați pe victorie sau înfrângere. Pariu bun: 2 de împărțit. Greșit: primești 2.
+1336	Cel mai bun scor fără a depăși 21. Cel care pierde primește 4 puncte. Egal: nimic.
+1337	Un jucător își alege un adversar. Contează doar primele două cărți. Cel care pierde primește 3 puncte.
+1338	Ultima speranță: puncte anulate
+1339	Ultima speranță: puncte dublate
+1340	Mize în puncte (stabilite de gazdă)
+1341	punctul său
+1342	: nimeni nu poate primi puncte.
+1343	Un punct în minus pentru {0}
+1344	Un punct în plus pentru {0}
+1345	{0} este Rege/Regină: nu poate primi puncte împărțite.
+1346	{0} este protejat de Dama sa: nu poate primi puncte împărțite.
+1347	Puncte primite în secret
+1348	Nimeni nu știe cine i-a dat punctele: fiecare vede doar câte a primit.
+1349	Fiecare vede cine îi dă puncte.
+1350	Împărțirea punctelor
+1351	Dacă câștigi, un jucător ales primește 10 puncte.
+1352	Orice s-ar întâmpla, un jucător ales primește 3 puncte.
+1353	Dacă câștigi, un jucător ales primește și miza ta.
+1354	Dacă câștigi, fiecare jucător care a pierdut runda primește încă 3 puncte.
+1355	Anulează miza pierdută și un atac de 10 puncte sau mai mult din această rundă.
+1356	Elimină 5 puncte la finalul rundei.
+1357	Anulează miza pierdută și primul atac din rundă, apoi dai 5 puncte unui jucător.
+1358	Dacă pierzi: +10 puncte.
+1359	Dublează punctele pe care le primești în această rundă.
+1360	Dacă pierzi, un jucător ales primește 5 puncte.
+1361	Dacă pierzi: primești 10 puncte și un jucător ales primește 5.
+1362	Dacă faci Blackjack și câștigi, doi jucători aleși primesc câte 10 puncte.
+1363	Dacă câștigi, nu primești niciun punct în runda asta.
+1364	Dacă câștigi, un jucător ales va primi 10 puncte la următoarea înfrângere.
+1365	Dacă câștigi, toți ceilalți primesc 5 puncte.
+1366	Carte blestemată, valorează 3. Dacă pierzi: 20 de puncte.
+1367	As ♥ Miracol: niciun punct în runda asta
+1368	Dama ♥: 5 puncte eliminate
+1369	Rege ♥: puncte dublate
+1370	devine Rege/Regină: imun la punctele împărțite până revine regula 13.
+1371	{0} este Rege/Regină: imun la punctele împărțite. Atacurile se aplică.
+1372	Ia {0}
+1373	{0} ți-a dat {1} {1|one:punct|few:puncte|other:de puncte}
+1374	Puncte împărțite
+1375	punct primit
+1376	puncte primite
+1377	punct împărțit
+1378	puncte împărțite
+1379	Clasament (cele mai puține puncte în frunte)
+1380	Fiecare jucător mizează puncte.
+1381	Punctele
+1382	Îți primești miza
+1383	Reguli inventate (uitare = 3 puncte)
+1384	Ține minte cărțile, blufează și împarte puncte. Atenție la „Mincinosule!”.
+1385	Blufează, plusează și împarte puncte cui vrei.
+1386	date
+1387	{0} în joc · {1} primite, {2} date de la început
+1388	fără să primești niciun punct
+1389	Miză de la 1 la {0} puncte, stabilită de gazdă. Cărțile vin dintr-un sabot de {1} pachete de 52 de cărți, reamestecat când rămâne mai puțin de un sfert.
+1390	Pierzi: îți primești miza. Câștigi: o împarți. Blackjack: împarți dublul. Egalitate: nimic.
+1391	Miză maximă: {0} puncte. 20 de secunde pentru decizie la fiecare tură.
+1392	Blackjack normal, dar 34 de cărți au o putere: câte 2 exemplare din fiecare dintre cele 17 cărți speciale. Puterea aparține jucătorului care are cartea în mână la finalul rundei. Cărțile speciale ale crupierului nu au efect. O penalizare = puncte care vin de la o putere. Cărțile speciale cad doar în primele 2 cărți ale jucătorilor, niciodată la tras și niciodată la crupier. Nu poți avea o Damă (apărare) și un Valet (atac) în aceeași mână.

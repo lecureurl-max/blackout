@@ -1225,3 +1225,110 @@
 1250	da 3 a 20 XP
 1251	Le Vagon, in base al tuo percorso
 1252	da 2 a 25 XP
+1254	Distribuire i punti
+1260	Chi ha più punti
+1262	Prende
+1263	Prendi
+1264	Presi
+1265	Si gioca a punti: se perdi, prendi la puntata in punti; se vinci, la distribuisci. Vince chi ha meno punti, e l’ultimo fa una penitenza.
+1276	· {0} presi · {1} dati
+1277	Perdi: prendi
+1280	Ogni giocatore punta dei punti. Da solo, punti le tue monete.
+1281	Da solo, con le tue monete
+1282	Vince chi ha meno punti, e l’ultimo fa una penitenza.
+1285	Tu contro il croupier, con le tue monete.
+1286	Da solo
+1287	1 giocatore
+1288	🪙 {0} monete
+1296	Gli stessi giochi a punti, per tutti: vince chi ha meno punti, e l’ultimo fa una penitenza.
+1302	Imita un animale finché qualcuno indovina quale.
+1303	Canta il ritornello di una canzone scelta dal vincitore.
+1304	Balla 20 secondi senza musica.
+1305	Mima un film e fallo indovinare al tavolo.
+1306	Parla con un accento fino alla prossima partita.
+1307	Chiama il vincitore «Vostra Maestà» fino alla prossima partita.
+1308	Fai un complimento diverso a ogni giocatore.
+1309	Inventa una poesia di due versi sul vincitore.
+1310	Sfila per la stanza come su una passerella.
+1311	Racconta la tua barzelletta peggiore. Se nessuno ride, raccontane un’altra.
+1312	Imita un giocatore del tavolo: gli altri indovinano chi.
+1313	Recita l’alfabeto al contrario.
+1314	Resta su un piede per 30 secondi.
+1315	Fai 10 squat contando ad alta voce.
+1316	Commenta il prossimo round come una partita in TV.
+1317	Fai la statua per 30 secondi: gli altri provano a farti ridere.
+1318	Racconta il tuo ultimo momento di imbarazzo.
+1319	Di’ 3 volte in fretta: «Sopra la panca la capra campa, sotto la panca la capra crepa».
+1320	Fai il rumore di un oggetto di casa: gli altri indovinano.
+1321	Vendi un calzino al vincitore come se fosse un tesoro.
+1322	Penitenza per
+1323	Altra penitenza
+1324	Se un altro giocatore batte il croupier, il bersaglio prende 5 punti.
+1325	Ogni giocatore deve raddoppiare la puntata. Se perde: prende il doppio. Se vince: distribuisce il doppio.
+1326	Il giocatore estratto deve battere il croupier. Se fallisce: 10 punti.
+1327	Due giocatori si sfidano. Il vincitore inventa una regola valida fino a fine partita. Chi la dimentica: 3 punti.
+1328	Il migliore del round diventa re o regina: immune ai punti distribuiti, non agli attacchi. Regna finché torna questa regola.
+1329	Si estrae un numero segreto tra 5 e 21. Totale esatto delle tue prime due carte: 8 punti da distribuire. Per un punto: 3.
+1330	Vinci: il vicino di sinistra (il giocatore dopo) prende 3 punti. Perdi: prendi 1 punto. Pareggio: niente.
+1331	Due giocatori fanno coppia. Se entrambi battono il croupier: 4 punti a testa da distribuire.
+1332	Il cacciatore sceglie un bersaglio. Se vince: il bersaglio prende 3 punti. Se perde: li prende lui, 3 punti.
+1333	Il prescelto vince: tutti i punti presi nel round sono annullati. Perde: raddoppiano.
+1334	Ogni giocatore sceglie un avversario. Si confrontano i risultati: chi perde prende 3 punti.
+1335	Le carte del giocatore nascosto sono invisibili agli altri. Scommettete se vince o perde. Indovinato: 2 da distribuire. Sbagliato: 2 da prendere.
+1336	Punteggio migliore senza superare 21. Chi perde prende 4 punti. Pareggio: niente.
+1337	Un giocatore sceglie un avversario. Contano solo le prime due carte. Chi perde prende 3 punti.
+1338	Ultima speranza: punti annullati
+1339	Ultima speranza: punti raddoppiati
+1340	Puntate in punti (decise dall’host)
+1341	il suo punto
+1342	: nessuno può ricevere punti.
+1343	Un punto in meno per {0}
+1344	Un punto in più per {0}
+1345	{0} è Re/Regina: non può ricevere punti distribuiti.
+1346	{0} è protetto dalla sua Donna: non può ricevere punti distribuiti.
+1347	Punti ricevuti in segreto
+1348	Nessuno sa chi gli ha dato i punti: ognuno vede solo quanti ne ha ricevuti.
+1349	Ognuno vede chi gli dà i punti.
+1350	Distribuzione dei punti
+1351	Se vinci, un giocatore scelto prende 10 punti.
+1352	Comunque vada, un giocatore scelto prende 3 punti.
+1353	Se vinci, un giocatore scelto prende anche la tua puntata.
+1354	Se vinci, ogni giocatore che ha perso il round prende 3 punti in più.
+1355	Annulla la puntata persa e un attacco di 10 punti o più ricevuto in questo round.
+1356	Toglie 5 punti a fine round.
+1357	Annulla la puntata persa e il primo attacco del round, poi dai 5 punti a un giocatore.
+1358	In caso di sconfitta: +10 punti.
+1359	Raddoppia i punti che devi prendere in questo round.
+1360	In caso di sconfitta, un giocatore scelto prende 5 punti.
+1361	In caso di sconfitta: prendi 10 punti e un giocatore scelto ne prende 5.
+1362	Se fai Blackjack e vinci, due giocatori scelti prendono 10 punti a testa.
+1363	Se vinci, non prendi nessun punto nel round.
+1364	Se vinci, un giocatore scelto prenderà 10 punti alla sua prossima sconfitta.
+1365	Se vinci, tutti gli altri prendono 5 punti.
+1366	Carta maledetta, vale 3. Se perdi: 20 punti.
+1367	Asso ♥ Miracolo: nessun punto in questo round
+1368	Donna ♥: 5 punti tolti
+1369	Re ♥: punti raddoppiati
+1370	diventa Re/Regina: immune ai punti distribuiti finché torna la regola 13.
+1371	{0} è Re/Regina: immune ai punti distribuiti. Gli attacchi valgono.
+1372	Prendi {0}
+1373	{0} ti ha dato {1} {1|one:punto|other:punti}
+1374	Punti distribuiti
+1375	punto preso
+1376	punti presi
+1377	punto distribuito
+1378	punti distribuiti
+1379	Classifica (meno punti in testa)
+1380	Ogni giocatore punta dei punti.
+1381	I punti
+1382	Prendi la tua puntata
+1383	Regole inventate (dimenticanza = 3 punti)
+1384	Memorizza le tue carte, bluffa e distribuisci i punti. Attento al «Bugiardo!».
+1385	Bluffa, rilancia e distribuisci i punti a chi vuoi.
+1386	dati
+1387	{0} in gioco · {1} presi, {2} dati dall’inizio
+1388	senza prendere neanche un punto
+1389	Puntata da 1 a {0} punti, decisa dall’host. Le carte escono da uno sabot di {1} mazzi da 52 carte, rimescolato quando ne resta meno di un quarto.
+1390	Perdi: prendi la tua puntata. Vinci: la distribuisci. Blackjack: distribuisci il doppio. Pareggio: niente.
+1391	Puntata massima: {0} punti. 20 secondi per decidere a ogni turno.
+1392	Blackjack normale, ma 34 carte hanno un potere: 2 copie di ciascuna delle 17 carte speciali. Il potere appartiene al giocatore che ha la carta in mano a fine round. Le carte speciali del croupier non hanno effetto. Una penalità = punti che vengono da un potere. Le carte speciali escono solo tra le prime 2 carte dei giocatori, mai pescando né al croupier. Non si può avere una Donna (difesa) e un Fante (attacco) nella stessa mano.

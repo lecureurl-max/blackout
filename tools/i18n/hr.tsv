@@ -1226,3 +1226,110 @@
 1250	3 do 20 XP
 1251	Le Vagon, prema tvom putu
 1252	2 do 25 XP
+1254	Podijeli bodove
+1260	Najviše bodova
+1262	Dobiva
+1263	Uzmi
+1264	Dobiveno
+1265	Igramo za bodove: izgubiš, dobivaš ulog u bodovima; pobijediš, dijeliš ga. Pobjeđuje najmanje bodova, a posljednji dobiva zadatak.
+1276	· {0} dobiveno · {1} podijeljeno
+1277	Poraz: dobivaš
+1280	Svaki igrač ulaže bodove. Sam ulažeš svoje novčiće.
+1281	Sam, sa svojim novčićima
+1282	Pobjeđuje najmanje bodova, a posljednji dobiva zadatak.
+1285	Ti protiv djelitelja, sa svojim novčićima.
+1286	Sam
+1287	1 igrač
+1288	🪙 {0} novčića
+1296	Iste igre za bodove, za sve: pobjeđuje najmanje bodova, a posljednji dobiva zadatak.
+1302	Oponašaj životinju dok netko ne pogodi koju.
+1303	Otpjevaj refren pjesme koju odabere pobjednik.
+1304	Pleši 20 sekundi bez glazbe.
+1305	Odglumi film pantomimom i pusti stol da pogodi.
+1306	Govori s naglaskom do sljedeće igre.
+1307	Zovi pobjednika „Vaše Veličanstvo“ do sljedeće igre.
+1308	Svakom igraču reci drugačiji kompliment.
+1309	Smisli pjesmicu od dva stiha o pobjedniku.
+1310	Prošetaj sobom kao model na pisti.
+1311	Ispričaj svoj najgori vic. Ako se nitko ne nasmije, ispričaj još jedan.
+1312	Oponašaj nekoga za stolom: ostali pogađaju koga.
+1313	Reci abecedu unatrag.
+1314	Stoj na jednoj nozi 30 sekundi.
+1315	Napravi 10 čučnjeva brojeći naglas.
+1316	Komentiraj sljedeću rundu kao utakmicu na TV-u.
+1317	Budi kip 30 sekundi: ostali te pokušavaju nasmijati.
+1318	Ispričaj svoj zadnji neugodan trenutak.
+1319	Reci 3 puta jako brzo: „Na vrh brda vrba mrda.“
+1320	Oponašaj zvuk predmeta iz kuće: ostali pogađaju.
+1321	Prodaj pobjedniku čarapu kao da je blago.
+1322	Zadatak za:
+1323	Drugi zadatak
+1324	Ako drugi igrač pobijedi djelitelja, meta dobiva 5 bodova.
+1325	Svatko mora udvostručiti ulog. Poraz: dobivaš duplo. Pobjeda: dijeliš duplo.
+1326	Izvučeni igrač mora pobijediti djelitelja. Ako ne uspije: 10 bodova.
+1327	Dvoboj dva igrača. Pobjednik smišlja pravilo do kraja igre. Tko ga zaboravi: 3 boda.
+1328	Najbolji u rundi postaje kralj ili kraljica: imun na podijeljene bodove, ne i na napade. Vlada dok se pravilo ne vrati.
+1329	Izvlači se tajni broj od 5 do 21. Točan zbroj tvoje prve dvije karte: 8 bodova za podjelu. Za jedan promašaj: 3.
+1330	Pobijediš: susjed slijeva (sljedeći) dobiva 3 boda. Izgubiš: dobivaš 1 bod. Neriješeno: ništa.
+1331	Dva igrača čine par. Ako oba pobijede djelitelja: svaki dijeli 4 boda.
+1332	Lovac bira metu. Lovac pobijedi: meta dobiva 3 boda. Lovac izgubi: on dobiva 3 boda.
+1333	Odabrani igrač pobijedi: svi bodovi iz runde se poništavaju. Izgubi: udvostručuju se.
+1334	Svatko bira protivnika. Uspoređuju se rezultati: gubitnik dobiva 3 boda.
+1335	Karte skrivenog igrača ostali ne vide. Kladite se na pobjedu ili poraz. Pogodak: 2 za podjelu. Promašaj: dobivaš 2.
+1336	Najbolji zbroj bez prelaska 21. Gubitnik dobiva 4 boda. Neriješeno: ništa.
+1337	Igrač bira protivnika. Broje se samo prve dvije karte. Gubitnik dobiva 3 boda.
+1338	Posljednja nada: bodovi poništeni
+1339	Posljednja nada: bodovi udvostručeni
+1340	Ulozi u bodovima (određuje domaćin)
+1341	svoj bod
+1342	: nitko ne može dobiti bodove.
+1343	Bod manje za: {0}
+1344	Bod više za: {0}
+1345	{0} je Kralj/Kraljica: ne može dobiti podijeljene bodove.
+1346	{0} štiti Dama: ne može dobiti podijeljene bodove.
+1347	Potajno primljeni bodovi
+1348	Nitko ne zna tko mu je dao bodove: vidi samo koliko ih je dobio.
+1349	Svatko vidi tko mu daje bodove.
+1350	Podjela bodova
+1351	Ako pobijediš, odabrani igrač dobiva 10 bodova.
+1352	Kako god završilo, odabrani igrač dobiva 3 boda.
+1353	Ako pobijediš, odabrani igrač dobiva i tvoj ulog.
+1354	Ako pobijediš, svatko tko je izgubio rundu dobiva još 3 boda.
+1355	Poništava izgubljeni ulog i jedan napad od 10 bodova ili više u ovoj rundi.
+1356	Uklanja 5 bodova na kraju runde.
+1357	Poništava izgubljeni ulog i prvi napad u rundi, zatim jednom igraču daješ 5 bodova.
+1358	Kod poraza: +10 bodova.
+1359	Udvostručuje bodove koje dobivaš u ovoj rundi.
+1360	Kod poraza odabrani igrač dobiva 5 bodova.
+1361	Kod poraza: dobivaš 10 bodova, a odabrani igrač 5.
+1362	Ako imaš Blackjack i pobijediš, dva odabrana igrača dobivaju po 10 bodova.
+1363	Ako pobijediš, u ovoj rundi ne dobivaš nijedan bod.
+1364	Ako pobijediš, odabrani igrač dobit će 10 bodova pri sljedećem porazu.
+1365	Ako pobijediš, svi ostali dobivaju 5 bodova.
+1366	Ukleta karta, vrijedi 3. Ako izgubiš: 20 bodova.
+1367	As ♥ Čudo: bez bodova u ovoj rundi
+1368	Dama ♥: uklonjeno 5 bodova
+1369	Kralj ♥: bodovi udvostručeni
+1370	postaje Kralj/Kraljica: imun na podijeljene bodove dok se ne vrati pravilo 13.
+1371	{0} je Kralj/Kraljica: imun na podijeljene bodove. Napadi vrijede.
+1372	Uzmi {0}
+1373	{0} ti je dao {1} {1|one:bod|few:boda|other:bodova}
+1374	Podijeljeni bodovi
+1375	dobiven bod
+1376	dobivenih bodova
+1377	podijeljen bod
+1378	podijeljenih bodova
+1379	Poredak (najmanje bodova na vrhu)
+1380	Svaki igrač ulaže bodove.
+1381	Bodovi
+1382	Dobivaš svoj ulog
+1383	Izmišljena pravila (zaborav = 3 boda)
+1384	Zapamti svoje karte, blefiraj i dijeli bodove. Pazi na „Lažeš!“.
+1385	Blefiraj, povisi i dijeli bodove kome želiš.
+1386	podijeljeno
+1387	{0} u igri · {1} dobiveno, {2} podijeljeno od početka
+1388	bez ijednog boda
+1389	Ulog od 1 do {0} bodova, određuje domaćin. Karte dolaze iz kutije sa {1} špilova od 52 karte, ponovno promiješane kad ostane manje od četvrtine.
+1390	Poraz: dobivaš svoj ulog. Pobjeda: dijeliš ga. Blackjack: dijeliš dvostruko. Neriješeno: ništa.
+1391	Najveći ulog: {0} bodova. 20 sekundi za odluku u svakom potezu.
+1392	Normalan blackjack, ali 34 karte imaju moć: po 2 primjerka svake od 17 posebnih karata. Moć pripada igraču koji ima kartu u ruci na kraju runde. Posebne karte djelitelja nemaju učinka. Kazna = bodovi koji dolaze od moći. Posebne karte padaju samo među prve 2 karte igrača, nikad pri vučenju ni kod djelitelja. Ne možeš imati Damu (obrana) i Dečka (napad) u istoj ruci.

@@ -1226,3 +1226,110 @@
 1250	3 až 20 XP
 1251	Le Vagon, podle tvé cesty
 1252	2 až 25 XP
+1254	Rozdej body
+1260	Nejvíc bodů
+1262	Dostane
+1263	Vezmi si
+1264	Získané
+1265	Hrajeme na body: prohraješ, dostaneš sázku v bodech; vyhraješ, rozdáš ji. Vyhrává nejméně bodů a poslední plní úkol.
+1276	· {0} získané · {1} rozdané
+1277	Prohra: dostaneš
+1280	Každý hráč sází body. Sólo sázíš své mince.
+1281	Sólo, o tvé mince
+1282	Vyhrává nejméně bodů a poslední plní úkol.
+1285	Ty proti krupiérovi, o tvé mince.
+1286	Sólo
+1287	1 hráč
+1288	🪙 {0} mincí
+1296	Stejné hry na body, pro všechny: vyhrává nejméně bodů a poslední plní úkol.
+1302	Napodobuj zvíře, dokud někdo neuhodne které.
+1303	Zazpívej refrén písně, kterou vybere vítěz.
+1304	Tancuj 20 sekund bez hudby.
+1305	Předveď film pantomimou a nech ostatní hádat.
+1306	Mluv s přízvukem až do další hry.
+1307	Oslovuj vítěze „Vaše Veličenstvo“ až do další hry.
+1308	Řekni každému hráči jiný kompliment.
+1309	Vymysli dvojverší o vítězi.
+1310	Projdi se po místnosti jako na přehlídkovém mole.
+1311	Řekni svůj nejhorší vtip. Když se nikdo nezasměje, řekni další.
+1312	Napodob někoho u stolu: ostatní hádají koho.
+1313	Řekni abecedu pozpátku.
+1314	Stůj 30 sekund na jedné noze.
+1315	Udělej 10 dřepů a počítej nahlas.
+1316	Komentuj další kolo jako zápas v televizi.
+1317	Dělej 30 sekund sochu: ostatní tě zkoušejí rozesmát.
+1318	Vyprávěj o svém posledním trapasu.
+1319	Řekni 3krát rychle: „Tři sta třicet tři stříbrných stříkaček.“
+1320	Napodob zvuk věci z domácnosti: ostatní hádají.
+1321	Prodej vítězi ponožku, jako by to byl poklad.
+1322	Úkol pro:
+1323	Jiný úkol
+1324	Když jiný hráč porazí krupiéra, terč dostane 5 bodů.
+1325	Každý musí zdvojnásobit sázku. Prohra: dostaneš dvojnásobek. Výhra: rozdáš dvojnásobek.
+1326	Vylosovaný hráč musí porazit krupiéra. Když neuspěje: 10 bodů.
+1327	Souboj dvou hráčů. Vítěz vymyslí pravidlo do konce hry. Kdo na něj zapomene: 3 body.
+1328	Nejlepší hráč kola se stane králem nebo královnou: imunní vůči rozdávaným bodům, ne vůči útokům. Vládne, dokud se pravidlo nevrátí.
+1329	Losuje se tajné číslo od 5 do 21. Přesný součet tvých prvních dvou karet: 8 bodů k rozdání. O jeden vedle: 3.
+1330	Vyhraješ: soused vlevo (další hráč) dostane 3 body. Prohraješ: dostaneš 1 bod. Remíza: nic.
+1331	Dva hráči tvoří pár. Když oba porazí krupiéra: každý rozdá 4 body.
+1332	Lovec si vybere terč. Lovec vyhraje: terč dostane 3 body. Lovec prohraje: 3 body dostane on.
+1333	Vybraný hráč vyhraje: všechny body z kola se ruší. Prohraje: zdvojnásobí se.
+1334	Každý si vybere soupeře. Porovnají se výsledky: poražený dostane 3 body.
+1335	Karty skrytého hráče ostatní nevidí. Vsaďte na výhru, nebo prohru. Správný tip: 2 k rozdání. Špatný: dostaneš 2.
+1336	Nejlepší skóre bez překročení 21. Poražený dostane 4 body. Remíza: nic.
+1337	Hráč si vybere soupeře. Počítají se jen první dvě karty. Poražený dostane 3 body.
+1338	Poslední naděje: body zrušeny
+1339	Poslední naděje: body zdvojnásobeny
+1340	Sázky v bodech (určuje hostitel)
+1341	svůj bod
+1342	: nikdo nemůže dostat body.
+1343	O bod méně pro: {0}
+1344	O bod více pro: {0}
+1345	{0} je Král/Královna: nemůže dostat rozdávané body.
+1346	{0} chrání Dáma: nemůže dostat rozdávané body.
+1347	Body přijaté potají
+1348	Nikdo neví, kdo mu dal body: vidí jen, kolik jich dostal.
+1349	Každý vidí, kdo mu dává body.
+1350	Rozdávání bodů
+1351	Když vyhraješ, vybraný hráč dostane 10 bodů.
+1352	Ať to dopadne jakkoli, vybraný hráč dostane 3 body.
+1353	Když vyhraješ, vybraný hráč dostane i tvou sázku.
+1354	Když vyhraješ, každý, kdo prohrál kolo, dostane 3 body navíc.
+1355	Ruší tvou prohranou sázku a jeden útok za 10 bodů nebo víc v tomto kole.
+1356	Na konci kola odebere 5 bodů.
+1357	Ruší tvou prohranou sázku a první útok v kole, pak dáš jednomu hráči 5 bodů.
+1358	Při prohře: +10 bodů.
+1359	Zdvojnásobí body, které v tomto kole dostaneš.
+1360	Při prohře vybraný hráč dostane 5 bodů.
+1361	Při prohře: dostaneš 10 bodů a vybraný hráč 5.
+1362	Když máš Blackjack a vyhraješ, dva vybraní hráči dostanou po 10 bodech.
+1363	Když vyhraješ, v tomhle kole nedostaneš ani bod.
+1364	Když vyhraješ, vybraný hráč dostane 10 bodů při příští prohře.
+1365	Když vyhraješ, všichni ostatní dostanou 5 bodů.
+1366	Prokletá karta, hodnota 3. Když prohraješ: 20 bodů.
+1367	Eso ♥ Zázrak: v tomto kole žádné body
+1368	Dáma ♥: 5 bodů odebráno
+1369	Král ♥: body zdvojnásobeny
+1370	je Král/Královna: imunní vůči rozdávaným bodům, dokud se nevrátí pravidlo 13.
+1371	{0} je Král/Královna: imunní vůči rozdávaným bodům. Útoky platí.
+1372	Vezmi si {0}
+1373	{0} ti dal {1} {1|one:bod|few:body|many:bodu|other:bodů}
+1374	Rozdané body
+1375	získaný bod
+1376	získané body
+1377	rozdaný bod
+1378	rozdané body
+1379	Pořadí (nejméně bodů nahoře)
+1380	Každý hráč sází body.
+1381	Body
+1382	Dostaneš svou sázku
+1383	Vymyšlená pravidla (zapomenutí = 3 body)
+1384	Pamatuj si karty, blafuj a rozdávej body. Pozor na „Lháři!“.
+1385	Blafuj, přihazuj a rozdávej body, komu chceš.
+1386	rozdané
+1387	{0} ve hře · {1} získané, {2} rozdané od začátku
+1388	bez jediného bodu
+1389	Sázka od 1 do {0} bodů, určuje hostitel. Karty jdou z boxu s {1} sadami po 52 kartách, znovu zamíchaného, když zbývá méně než čtvrtina.
+1390	Prohra: dostaneš svou sázku. Výhra: rozdáš ji. Blackjack: rozdáš dvojnásobek. Remíza: nic.
+1391	Maximální sázka: {0} bodů. 20 sekund na rozhodnutí v každém tahu.
+1392	Normální blackjack, ale 34 karet má sílu: po 2 kusech od každé ze 17 speciálních karet. Síla patří hráči, který má kartu v ruce na konci kola. Speciální karty krupiéra nemají účinek. Trest = body, které pochází ze síly. Speciální karty padají jen mezi první 2 karty hráčů, nikdy při tažení ani krupiérovi. Nejde mít v jedné ruce Dámu (obrana) a Kluka (útok).

@@ -1226,3 +1226,110 @@
 1250	3–20 XP
 1251	Le Vagon, pagal tavo kelią
 1252	2–25 XP
+1254	Išdalink taškus
+1260	Daugiausiai taškų
+1262	Gauna
+1263	Imk
+1264	Gauta
+1265	Žaidžiame taškais: pralaimi, gauni statymą taškais; laimi, jį išdalini. Laimi mažiausiai taškų turintis, o paskutinis atlieka užduotį.
+1276	· {0} gauta · {1} atiduota
+1277	Pralaimėjai: gauni
+1280	Kiekvienas žaidėjas stato taškus. Vienas statai savo monetas.
+1281	Vienas, su savo monetomis
+1282	Laimi mažiausiai taškų, o paskutinis atlieka užduotį.
+1285	Tu prieš dalintoją, su savo monetomis.
+1286	Vienas
+1287	1 žaidėjas
+1288	🪙 {0} monetų
+1296	Tie patys žaidimai taškais, visiems: laimi mažiausiai taškų, o paskutinis atlieka užduotį.
+1302	Mėgdžiok gyvūną, kol kas nors atspės, kokį.
+1303	Padainuok nugalėtojo parinktos dainos priedainį.
+1304	Šok 20 sekundžių be muzikos.
+1305	Parodyk filmą be žodžių ir leisk stalui atspėti.
+1306	Kalbėk su akcentu iki kito žaidimo.
+1307	Vadink nugalėtoją „Jūsų Didenybe“ iki kito žaidimo.
+1308	Pasakyk kiekvienam žaidėjui skirtingą komplimentą.
+1309	Sukurk dviejų eilučių eilėraštį apie nugalėtoją.
+1310	Praeik per kambarį kaip modelis ant podiumo.
+1311	Papasakok prasčiausią anekdotą. Jei niekas nesijuokia, papasakok dar vieną.
+1312	Pamėgdžiok žaidėją prie stalo: kiti spėja, ką.
+1313	Išvardyk abėcėlę atbulai.
+1314	Stovėk ant vienos kojos 30 sekundžių.
+1315	Padaryk 10 pritūpimų garsiai skaičiuodamas.
+1316	Komentuok kitą raundą kaip rungtynes per televiziją.
+1317	Būk statula 30 sekundžių: kiti bando tave prajuokinti.
+1318	Papasakok paskutinę nejaukią akimirką.
+1319	Pasakyk 3 kartus labai greitai: „Šešios žąsys su šešiais žąsyčiais.“
+1320	Pamėgdžiok namų daikto garsą: kiti spėja.
+1321	Parduok nugalėtojui kojinę, lyg tai būtų lobis.
+1322	Užduotis:
+1323	Kita užduotis
+1324	Jei kitas žaidėjas nugali dalintoją, taikinys gauna 5 taškus.
+1325	Visi privalo dvigubinti statymą. Pralaimėjai: gauni dvigubai. Laimėjai: dalini dvigubai.
+1326	Ištrauktas žaidėjas turi nugalėti dalintoją. Jei nepavyksta: 10 taškų.
+1327	Dviejų žaidėjų dvikova. Nugalėtojas sugalvoja taisyklę iki žaidimo pabaigos. Kas ją pamiršta: 3 taškai.
+1328	Geriausias raundo žaidėjas tampa karaliumi ar karaliene: imunitetas dalijamiems taškams, bet ne atakoms. Kol taisyklė sugrįš.
+1329	Traukiamas slaptas skaičius nuo 5 iki 21. Tiksli pirmų dviejų kortų suma: 8 taškai išdalinti. Vienu pro šalį: 3.
+1330	Laimi: kaimynas iš kairės (kitas žaidėjas) gauna 3 taškus. Pralaimi: gauni 1 tašką. Lygiosios: nieko.
+1331	Du žaidėjai tampa pora. Jei abu nugali dalintoją: po 4 taškus išdalinti.
+1332	Medžiotojas renkasi taikinį. Medžiotojas laimi: taikinys gauna 3 taškus. Pralaimi: 3 taškus gauna jis.
+1333	Parinktas žaidėjas laimi: visi raundo taškai anuliuojami. Pralaimi: jie dvigubinami.
+1334	Kiekvienas renkasi priešininką. Palyginami rezultatai: pralaimėjęs gauna 3 taškus.
+1335	Paslėpto žaidėjo kortų kiti nemato. Lažinkitės dėl pergalės ar pralaimėjimo. Atspėjai: 2 išdalinti. Ne: gauni 2.
+1336	Geriausias rezultatas neviršijant 21. Pralaimėjęs gauna 4 taškus. Lygiosios: nieko.
+1337	Žaidėjas renkasi priešininką. Skaičiuojamos tik dvi pirmos kortos. Pralaimėjęs gauna 3 taškus.
+1338	Paskutinė viltis: taškai anuliuoti
+1339	Paskutinė viltis: taškai padvigubinti
+1340	Statymai taškais (nustato šeimininkas)
+1341	savo tašką
+1342	: niekas negali gauti taškų.
+1343	Vienu tašku mažiau: {0}
+1344	Vienu tašku daugiau: {0}
+1345	{0} yra Karalius/Karalienė: negali gauti dalijamų taškų.
+1346	{0} saugo Dama: negali gauti dalijamų taškų.
+1347	Slapta gauti taškai
+1348	Niekas nežino, kas davė jam taškų: matyti tik, kiek jų gavo.
+1349	Visi mato, kas jiems duoda taškų.
+1350	Taškų dalijimas
+1351	Jei laimi, pasirinktas žaidėjas gauna 10 taškų.
+1352	Kad ir kaip baigtųsi, pasirinktas žaidėjas gauna 3 taškus.
+1353	Jei laimi, pasirinktas žaidėjas gauna ir tavo statymą.
+1354	Jei laimi, visi pralaimėję raundą gauna dar 3 taškus.
+1355	Panaikina pralaimėtą statymą ir vieną 10 taškų ar didesnę ataką šiame raunde.
+1356	Raundo pabaigoje nuima 5 taškus.
+1357	Panaikina pralaimėtą statymą ir pirmą raundo ataką, tada duodi žaidėjui 5 taškus.
+1358	Pralaimėjus: +10 taškų.
+1359	Padvigubina šiame raunde tavo gaunamus taškus.
+1360	Pralaimėjus pasirinktas žaidėjas gauna 5 taškus.
+1361	Pralaimėjus: tu gauni 10 taškų, pasirinktas žaidėjas 5.
+1362	Jei surenki Blackjack ir laimi, du pasirinkti žaidėjai gauna po 10 taškų.
+1363	Jei laimi, šiame raunde negauni nė taško.
+1364	Jei laimi, pasirinktas žaidėjas kitą kartą pralaimėjęs gaus 10 taškų.
+1365	Jei laimi, visi kiti gauna 5 taškus.
+1366	Prakeikta korta, verta 3. Jei pralaimi: 20 taškų.
+1367	Tūzas ♥ Stebuklas: šiame raunde jokių taškų
+1368	Dama ♥: nuimti 5 taškai
+1369	Karalius ♥: taškai padvigubinti
+1370	tampa Karaliumi/Karaliene: imunitetas dalijamiems taškams, kol grįš 13 taisyklė.
+1371	{0} yra Karalius/Karalienė: imunitetas dalijamiems taškams. Atakos galioja.
+1372	Imk {0}
+1373	{0} tau davė {1} {1|one:tašką|few:taškus|other:taškų}
+1374	Išdalinti taškai
+1375	gautas taškas
+1376	gauti taškai
+1377	išdalintas taškas
+1378	išdalinti taškai
+1379	Reitingas (mažiausiai taškų viršuje)
+1380	Kiekvienas žaidėjas stato taškus.
+1381	Taškai
+1382	Gauni savo statymą
+1383	Sugalvotos taisyklės (pamiršai = 3 taškai)
+1384	Įsimink savo kortas, blefuok ir dalink taškus. Saugokis „Melagis!“.
+1385	Blefuok, kelk ir dalink taškus, kam nori.
+1386	atiduota
+1387	{0} ant stalo · {1} gauta, {2} atiduota nuo pradžios
+1388	negavus nė vieno taško
+1389	Statymas nuo 1 iki {0} taškų, nustato šeimininkas. Kortos imamos iš dėžės su {1} kaladėmis po 52 kortas, permaišomos, kai lieka mažiau nei ketvirtis.
+1390	Pralaimėjus: gauni savo statymą. Laimėjus: jį išdalini. Blackjack: išdalini dvigubai. Lygiosios: nieko.
+1391	Didžiausias statymas: {0} taškų. 20 sekundžių sprendimui kiekvieną ėjimą.
+1392	Įprastas blackjack, bet 34 kortos turi galią: po 2 kiekvienos iš 17 specialių kortų. Galia priklauso žaidėjui, kuris raundo pabaigoje laiko kortą rankoje. Dalintojo specialios kortos neveikia. Bauda = taškai, kilę iš galios. Specialios kortos patenka tik tarp pirmų 2 žaidėjų kortų, niekada imant ir niekada dalintojui. Vienoje rankoje negali būti Damos (gynyba) ir Valeto (ataka).

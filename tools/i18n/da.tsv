@@ -1225,3 +1225,110 @@
 1250	3 til 20 XP
 1251	Le Vagon, efter din tur
 1252	2 til 25 XP
+1254	Del pointene ud
+1260	Flest point
+1262	Får
+1263	Tag
+1264	Fået
+1265	Vi spiller om point: taber du, får du din indsats i point; vinder du, deler du den ud. Færrest point vinder, og sidstepladsen får en udfordring.
+1276	· {0} fået · {1} givet
+1277	Tab: du får
+1280	Hver spiller satser point. Solo satser du dine mønter.
+1281	Solo, med dine mønter
+1282	Færrest point vinder, og sidstepladsen får en udfordring.
+1285	Dig mod dealeren, med dine mønter.
+1286	Alene
+1287	1 spiller
+1288	🪙 {0} mønter
+1296	De samme spil om point, for alle: færrest point vinder, og sidstepladsen får en udfordring.
+1302	Efterlign et dyr, til nogen gætter hvilket.
+1303	Syng omkvædet til en sang, vinderen vælger.
+1304	Dans i 20 sekunder uden musik.
+1305	Mim en film, og lad bordet gætte.
+1306	Tal med accent indtil næste spil.
+1307	Kald vinderen “Deres Majestæt” indtil næste spil.
+1308	Giv hver spiller sin egen kompliment.
+1309	Find på et digt på to linjer om vinderen.
+1310	Gå gennem stuen som en model på catwalken.
+1311	Fortæl din værste vittighed. Griner ingen, så fortæl en til.
+1312	Efterlign en ved bordet: de andre gætter hvem.
+1313	Sig alfabetet baglæns.
+1314	Stå på ét ben i 30 sekunder.
+1315	Lav 10 squats, mens du tæller højt.
+1316	Kommentér næste runde som en kamp i tv.
+1317	Leg statue i 30 sekunder: de andre prøver at få dig til at grine.
+1318	Fortæl om dit seneste pinlige øjeblik.
+1319	Sig 3 gange rigtig hurtigt: “Rødgrød med fløde.”
+1320	Lav lyden af en ting i hjemmet: de andre gætter.
+1321	Sælg en sok til vinderen, som var den en skat.
+1322	Udfordring til
+1323	Anden udfordring
+1324	Hvis en anden spiller slår dealeren, får målet 5 point.
+1325	Alle skal fordoble indsatsen. Tab: du får dobbelt. Gevinst: du deler dobbelt ud.
+1326	Den udtrukne spiller skal slå dealeren. Mislykkes det: 10 point.
+1327	To spillere duellerer. Vinderen opfinder en regel, der gælder resten af spillet. Glemmer man den: 3 point.
+1328	Rundens bedste bliver konge eller dronning: immun mod uddelte point, ikke mod angreb. Regerer, til reglen kommer igen.
+1329	Der trækkes et hemmeligt tal mellem 5 og 21. Præcis summen af dine to første kort: 8 point at dele ud. Én forkert: 3.
+1330	Du vinder: din venstre nabo (næste spiller) får 3 point. Du taber: du får 1 point. Uafgjort: intet.
+1331	To spillere danner par. Slår begge dealeren: 4 point hver at dele ud.
+1332	Jægeren vælger et mål. Jægeren vinder: målet får 3 point. Jægeren taber: jægeren får 3 point.
+1333	Den udvalgte vinder: alle rundens point annulleres. Taber: de fordobles.
+1334	Alle vælger en modstander. Resultaterne sammenlignes: taberen får 3 point.
+1335	Den skjulte spillers kort kan de andre ikke se. Sats på gevinst eller tab. Rigtigt: 2 at dele ud. Forkert: du får 2.
+1336	Bedste score uden at komme over 21. Taberen får 4 point. Uafgjort: intet.
+1337	En spiller vælger en modstander. Kun de to første kort tæller. Taberen får 3 point.
+1338	Sidste håb: point annulleret
+1339	Sidste håb: point fordoblet
+1340	Indsatser i point (bestemt af værten)
+1341	sit point
+1342	: ingen kan få point.
+1343	Et point mindre til {0}
+1344	Et point mere til {0}
+1345	{0} er Konge/Dronning: kan ikke få uddelte point.
+1346	{0} er beskyttet af sin Dame: kan ikke få uddelte point.
+1347	Point modtaget i hemmelighed
+1348	Ingen ved, hvem der gav dem point: man ser kun, hvor mange man har fået.
+1349	Alle kan se, hvem der giver dem point.
+1350	Uddeling af point
+1351	Hvis du vinder, får en valgt spiller 10 point.
+1352	Uanset udfaldet får en valgt spiller 3 point.
+1353	Hvis du vinder, får en valgt spiller også din indsats.
+1354	Hvis du vinder, får alle, der tabte runden, 3 point mere.
+1355	Annullerer din tabte indsats og ét angreb på 10 point eller mere i denne runde.
+1356	Fjerner 5 point ved rundens slutning.
+1357	Annullerer din tabte indsats og rundens første angreb, derefter giver du en spiller 5 point.
+1358	Ved tab: +10 point.
+1359	Fordobler de point, du får i denne runde.
+1360	Ved tab får en valgt spiller 5 point.
+1361	Ved tab: du får 10 point, og en valgt spiller får 5.
+1362	Hvis du får Blackjack og vinder, får to valgte spillere 10 point hver.
+1363	Hvis du vinder, får du ingen point i denne runde.
+1364	Hvis du vinder, får en valgt spiller 10 point ved sit næste tab.
+1365	Hvis du vinder, får alle andre 5 point.
+1366	Forbandet kort, 3 værd. Hvis du taber: 20 point.
+1367	Es ♥ Mirakel: ingen point i denne runde
+1368	Dame ♥: 5 point fjernet
+1369	Konge ♥: point fordoblet
+1370	bliver Konge/Dronning: immun mod uddelte point, til regel 13 kommer igen.
+1371	{0} er Konge/Dronning: immun mod uddelte point. Angreb gælder.
+1372	Tag {0}
+1373	{0} gav dig {1} point
+1374	Uddelte point
+1375	fået point
+1376	fået point
+1377	uddelt point
+1378	uddelte point
+1379	Stilling (færrest point forrest)
+1380	Hver spiller satser point.
+1381	Pointene
+1382	Du får din indsats
+1383	Opfundne regler (glemt = 3 point)
+1384	Husk dine kort, bluf og del point ud. Pas på “Løgner!”.
+1385	Bluf, forhøj og del point ud til hvem du vil.
+1386	givet
+1387	{0} på spil · {1} fået, {2} givet siden starten
+1388	uden at få et eneste point
+1389	Indsats fra 1 til {0} point, bestemt af værten. Kortene kommer fra en sko med {1} spil á 52 kort, der blandes igen, når der er under en fjerdedel tilbage.
+1390	Tab: du får din indsats. Sejr: du deler den ud. Blackjack: du deler det dobbelte ud. Uafgjort: intet.
+1391	Maks. indsats: {0} point. 20 sekunder til at beslutte sig hver tur.
+1392	Almindelig blackjack, men 34 kort har en kraft: 2 eksemplarer af hvert af de 17 specialkort. Kraften tilhører den spiller, der har kortet på hånden i slutningen af runden. Dealerens specialkort har ingen effekt. En straf = point, der kommer fra en kraft. Specialkort lander kun blandt spillernes 2 første kort, aldrig når man trækker og aldrig hos dealeren. Man kan ikke have en Dame (forsvar) og en Knægt (angreb) i samme hånd.

@@ -284,7 +284,7 @@ const ITEMS=[
 ];
 
 /* ---------- état ---------- */
-const S = { phase: 'setup', where: 'local', sheet: null, sheetFresh: false, names: [], opt: { ace: 'high', size: 15, grow: 1, memo: 30, gm: 'pyr' }, join: { code: '', seat: -1 }, G: null, confirmQuit: false, editName: false, levelUp: null, achQueue: [], rulesTab: 'jeu', colTab: 'back', rankTab: 'drank', statTab: null, achTab: 'Tous', anim: null, endNew: [] };
+const S = { phase: 'setup', where: 'local', sheet: null, sheetFresh: false, names: [], opt: { ace: 'high', size: 15, grow: 1, memo: 30, gm: 'pyr' }, join: { code: '', seat: -1 }, G: null, confirmQuit: false, editName: false, levelUp: null, achQueue: [], rulesTab: 'jeu', colTab: 'back', rankTab: null, statTab: null, achTab: 'Tous', anim: null, endNew: [] };
 const PK = 'pyramide.profile', WK = 'pyramide.wallet', GK = 'pyramide.game', BK = 'pyramide.board';
 S.warnOk = !!ls('pyramide.warn'); S.univ = ls('pyramide.univ') || ''; S.sober = S.univ === 's';
 const sober = () => S.G ? !!S.G.sober : NET.on && NET.role === 'client' && NET.lob ? NET.lob.sb : !!S.sober; // en partie, c'est la version choisie par l'hôte qui compte
@@ -1013,7 +1013,7 @@ function renderEnd() {
   let pod = '';
   try {
     const titre = (f, label) => { const top = Math.max(...P.map(f)); return top > 0 ? { label, qui: P.filter(p => f(p) === top).map(p => p.name).join(', ') } : null; };
-    pod = parent.BLKPODIUM({ cle: 'pyr:' + G.seed, jeu: 'PYRAMIDE', titres: [titre(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé'), titre(p => p.gave, 'Le plus généreux')].filter(Boolean),
+    pod = parent.BLKPODIUM({ cle: 'pyr:' + G.seed, sobre: sober(), enLigne: !!NET.on, jeu: 'PYRAMIDE', titres: [titre(p => p.drank, sober() ? 'Le plus de points' : 'Le plus assoiffé'), titre(p => p.gave, 'Le plus généreux')].filter(Boolean),
       rangs: rank.map(p => ({ nom: p.name, val: p.drank, ex: p.drank + (p.cs | 0) * 10, mot: sober() ? (p.drank > 1 ? 'points' : 'point') : (p.drank > 1 ? 'pénalités' : 'pénalité'), coul: AV_COLS[(p.i === G.me ? S.profile.color : p.col == null ? p.i : p.col) % 6], photo: p.i === G.me && photoOK() ? photoStyle() : '' })) });
   } catch (e) {}
   return `<div class="topbar"><span class="t">Fin de partie</span><span class="badge">${G.gm && G.gm !== 'pyr' ? GM[G.gm].tag : MODE_NAME['m' + G.opt.size]}</span><span></span></div>
@@ -1064,7 +1064,7 @@ function renderCollection() {
 /* ---------- classement (joueurs de ce téléphone) ---------- */
 function rkAv(r, cls) { return `<span class="hm-av ${cls || ''}" style="background:${AV_COLS[Math.abs(r.color | 0) % 6]};${r.ph || ''}">${esc(((r.name || '?')[0] || '?').toUpperCase())}</span>`; }
 function renderRank() {
-  const f = ['given', 'points'].includes(S.rankTab) ? S.rankTab : 'drank';
+  const f = ['drank', 'given', 'points'].includes(S.rankTab) ? S.rankTab : sober() ? 'points' : 'drank';
   const unit = v => f === 'points' ? (v > 1 ? 'points' : 'point') : (v > 1 ? 'pénalités' : 'pénalité');
   const tabs = `<nav class="rk2-tabs" role="tablist">${[['drank', '🍺', 'Assoiffés'], ['given', '🎁', 'Généreux'], ['points', '🥤', 'Sans alcool']].map(([k, e, l]) => `<button class="${f === k ? 'on' : ''}" data-action="rankTab" data-v="${k}" role="tab" aria-selected="${f === k}"><span>${e}</span>${l}</button>`).join('')}</nav>`;
   const meKey = meName().toLowerCase();

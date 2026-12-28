@@ -1226,3 +1226,110 @@
 1250	3 till 20 XP
 1251	Le Vagon, beroende på din resa
 1252	2 till 25 XP
+1254	Dela ut poängen
+1260	Flest poäng
+1262	Får
+1263	Ta
+1264	Fått
+1265	Vi spelar om poäng: förlorar du får du din insats i poäng; vinner du delar du ut den. Minst poäng vinner, och den sista får ett uppdrag.
+1276	· {0} fått · {1} gett
+1277	Förlust: du får
+1280	Varje spelare satsar poäng. Solo satsar du dina mynt.
+1281	Solo, med dina mynt
+1282	Minst poäng vinner, och den sista får ett uppdrag.
+1285	Du mot dealern, med dina mynt.
+1286	Ensam
+1287	1 spelare
+1288	🪙 {0} mynt
+1296	Samma spel om poäng, för alla: minst poäng vinner, och den sista får ett uppdrag.
+1302	Härma ett djur tills någon gissar vilket.
+1303	Sjung refrängen till en låt som vinnaren väljer.
+1304	Dansa i 20 sekunder utan musik.
+1305	Mima en film och låt bordet gissa.
+1306	Prata med brytning till nästa spel.
+1307	Kalla vinnaren ”Ers Majestät” till nästa spel.
+1308	Ge varje spelare en egen komplimang.
+1309	Hitta på en tvåradig dikt om vinnaren.
+1310	Gå genom rummet som en modell på catwalken.
+1311	Berätta ditt sämsta skämt. Skrattar ingen, berätta ett till.
+1312	Härma någon vid bordet: de andra gissar vem.
+1313	Säg alfabetet baklänges.
+1314	Stå på ett ben i 30 sekunder.
+1315	Gör 10 knäböj och räkna högt.
+1316	Referera nästa runda som en match på tv.
+1317	Stå staty i 30 sekunder: de andra försöker få dig att skratta.
+1318	Berätta om din senaste pinsamma stund.
+1319	Säg 3 gånger riktigt fort: ”Sju sjösjuka sjömän sköttes av sju sköna sjuksköterskor.”
+1320	Härma ljudet av en sak i hemmet: de andra gissar.
+1321	Sälj en strumpa till vinnaren som om den vore en skatt.
+1322	Uppdrag till
+1323	Annat uppdrag
+1324	Om en annan spelare slår dealern får måltavlan 5 poäng.
+1325	Alla måste dubbla insatsen. Förlust: du får dubbelt. Vinst: du delar ut dubbelt.
+1326	Den lottade spelaren måste slå dealern. Misslyckas den: 10 poäng.
+1327	Två spelare duellerar. Vinnaren hittar på en regel som gäller resten av spelet. Den som glömmer den: 3 poäng.
+1328	Rundans bästa blir kung eller drottning: immun mot utdelade poäng, inte mot attacker. Regerar tills regeln kommer tillbaka.
+1329	Ett hemligt tal mellan 5 och 21 dras. Exakt summan av dina två första kort: 8 poäng att dela ut. Ett ifrån: 3.
+1330	Du vinner: din vänstra granne (nästa spelare) får 3 poäng. Du förlorar: du får 1 poäng. Lika: inget.
+1331	Två spelare blir ett par. Slår båda dealern: 4 poäng var att dela ut.
+1332	Jägaren väljer en måltavla. Jägaren vinner: måltavlan får 3 poäng. Jägaren förlorar: jägaren får 3 poäng.
+1333	Den utvalda vinner: rundans alla poäng stryks. Förlorar: de dubblas.
+1334	Alla väljer en motståndare. Resultaten jämförs: förloraren får 3 poäng.
+1335	Den gömda spelarens kort syns inte för de andra. Satsa på vinst eller förlust. Rätt: 2 att dela ut. Fel: du får 2.
+1336	Bästa poängen utan att gå över 21. Förloraren får 4 poäng. Lika: inget.
+1337	En spelare väljer en motståndare. Bara de två första korten räknas. Förloraren får 3 poäng.
+1338	Sista hoppet: poängen strukna
+1339	Sista hoppet: poängen dubblade
+1340	Insatser i poäng (bestäms av värden)
+1341	sin poäng
+1342	: ingen kan få poäng.
+1343	En poäng mindre till {0}
+1344	En poäng mer till {0}
+1345	{0} är Kung/Drottning: kan inte få utdelade poäng.
+1346	{0} skyddas av sin Dam: kan inte få utdelade poäng.
+1347	Poäng mottagna i hemlighet
+1348	Ingen vet vem som gav dem poängen: man ser bara hur många man fått.
+1349	Alla ser vem som ger dem poäng.
+1350	Utdelning av poäng
+1351	Om du vinner får en vald spelare 10 poäng.
+1352	Hur det än går får en vald spelare 3 poäng.
+1353	Om du vinner får en vald spelare även din insats.
+1354	Om du vinner får alla som förlorade rundan 3 poäng till.
+1355	Tar bort din förlorade insats och en attack på 10 poäng eller mer den här rundan.
+1356	Tar bort 5 poäng i slutet av rundan.
+1357	Tar bort din förlorade insats och rundans första attack, sedan ger du en spelare 5 poäng.
+1358	Vid förlust: +10 poäng.
+1359	Dubblar poängen du får den här rundan.
+1360	Vid förlust får en vald spelare 5 poäng.
+1361	Vid förlust: du får 10 poäng och en vald spelare 5.
+1362	Om du får Blackjack och vinner får två valda spelare 10 poäng var.
+1363	Om du vinner får du inga poäng den här rundan.
+1364	Om du vinner får en vald spelare 10 poäng vid sin nästa förlust.
+1365	Om du vinner får alla andra 5 poäng.
+1366	Förbannat kort, värt 3. Om du förlorar: 20 poäng.
+1367	Ess ♥ Mirakel: inga poäng den här rundan
+1368	Dam ♥: 5 poäng borttagna
+1369	Kung ♥: poängen dubblade
+1370	blir Kung/Drottning: immun mot utdelade poäng tills regel 13 kommer tillbaka.
+1371	{0} är Kung/Drottning: immun mot utdelade poäng. Attacker gäller.
+1372	Ta {0}
+1373	{0} gav dig {1} poäng
+1374	Utdelade poäng
+1375	fått poäng
+1376	fått poäng
+1377	utdelad poäng
+1378	utdelade poäng
+1379	Ställning (minst poäng först)
+1380	Varje spelare satsar poäng.
+1381	Poängen
+1382	Du får din insats
+1383	Påhittade regler (glömska = 3 poäng)
+1384	Memorera dina kort, bluffa och dela ut poäng. Se upp för ”Lögnare!”.
+1385	Bluffa, höj och dela ut poäng till vem du vill.
+1386	gett
+1387	{0} på spel · {1} fått, {2} gett sedan start
+1388	utan att få en enda poäng
+1389	Insats från 1 till {0} poäng, bestäms av värden. Korten kommer från en sko med {1} lekar à 52 kort, som blandas om när mindre än en fjärdedel är kvar.
+1390	Förlust: du får din insats. Vinst: du delar ut den. Blackjack: du delar ut dubbelt. Oavgjort: inget.
+1391	Maxinsats: {0} poäng. 20 sekunder att bestämma sig varje tur.
+1392	Vanlig blackjack, men 34 kort har en kraft: 2 exemplar av vart och ett av de 17 specialkorten. Kraften tillhör spelaren som har kortet på hand i slutet av rundan. Dealerns specialkort har ingen effekt. Ett straff = poäng som kommer från en kraft. Specialkort hamnar bara bland spelarnas 2 första kort, aldrig när man drar och aldrig hos dealern. Man kan inte ha en Dam (försvar) och en Knekt (attack) i samma hand.

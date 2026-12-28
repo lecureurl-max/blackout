@@ -1226,3 +1226,110 @@
 1250	3 do 20 XP
 1251	Le Vagon, glede na tvojo pot
 1252	2 do 25 XP
+1254	Razdeli točke
+1260	Največ točk
+1262	Dobi
+1263	Vzemi
+1264	Prejeto
+1265	Igramo za točke: izgubiš, dobiš stavo v točkah; zmagaš, jo razdeliš. Zmaga, kdor ima najmanj točk, zadnji pa dobi nalogo.
+1276	· {0} prejeto · {1} razdeljeno
+1277	Poraz: dobiš
+1280	Vsak igralec stavi točke. Sam staviš svoje kovance.
+1281	Sam, s svojimi kovanci
+1282	Zmaga najmanj točk, zadnji pa dobi nalogo.
+1285	Ti proti delilcu, s svojimi kovanci.
+1286	Sam
+1287	1 igralec
+1288	🪙 {0} kovancev
+1296	Iste igre za točke, za vse: zmaga najmanj točk, zadnji pa dobi nalogo.
+1302	Oponašaj žival, dokler nekdo ne ugane katere.
+1303	Zapoj refren pesmi, ki jo izbere zmagovalec.
+1304	Pleši 20 sekund brez glasbe.
+1305	Odigraj film s pantomimo in naj miza ugane.
+1306	Govori z naglasom do naslednje igre.
+1307	Zmagovalca kliči „Vaše veličanstvo“ do naslednje igre.
+1308	Vsakemu igralcu povej drugačen kompliment.
+1309	Izmisli si dvovrstično pesmico o zmagovalcu.
+1310	Sprehodi se po sobi kot maneken po pisti.
+1311	Povej svojo najslabšo šalo. Če se nihče ne zasmeje, povej še eno.
+1312	Oponašaj nekoga za mizo: drugi ugibajo koga.
+1313	Povej abecedo nazaj.
+1314	Stoj na eni nogi 30 sekund.
+1315	Naredi 10 počepov in glasno štej.
+1316	Komentiraj naslednji krog kot tekmo na televiziji.
+1317	Bodi kip 30 sekund: drugi te poskušajo spraviti v smeh.
+1318	Povej o svojem zadnjem nerodnem trenutku.
+1319	Povej 3-krat zelo hitro: „Pri peči pečem pet pečenih piščancev.“
+1320	Oponašaj zvok hišnega predmeta: drugi ugibajo.
+1321	Zmagovalcu prodaj nogavico, kot da je zaklad.
+1322	Naloga za:
+1323	Druga naloga
+1324	Če drug igralec premaga delilca, tarča dobi 5 točk.
+1325	Vsak mora podvojiti stavo. Poraz: dobiš dvojno. Zmaga: razdeliš dvojno.
+1326	Izžrebani igralec mora premagati delilca. Če mu ne uspe: 10 točk.
+1327	Dvoboj dveh igralcev. Zmagovalec si izmisli pravilo do konca igre. Kdor ga pozabi: 3 točke.
+1328	Najboljši v krogu postane kralj ali kraljica: imun na razdeljene točke, ne pa na napade. Vlada, dokler se pravilo ne vrne.
+1329	Izžreba se skrivno število od 5 do 21. Natančna vsota tvojih prvih dveh kart: 8 točk za razdelitev. Za ena mimo: 3.
+1330	Zmagaš: levi sosed (naslednji) dobi 3 točke. Izgubiš: dobiš 1 točko. Neodločeno: nič.
+1331	Dva igralca sta par. Če oba premagata delilca: vsak razdeli 4 točke.
+1332	Lovec izbere tarčo. Lovec zmaga: tarča dobi 3 točke. Lovec izgubi: on dobi 3 točke.
+1333	Izbrani igralec zmaga: vse točke kroga se prekličejo. Izgubi: podvojijo se.
+1334	Vsak izbere nasprotnika. Primerjajo se rezultati: poraženec dobi 3 točke.
+1335	Kart skritega igralca drugi ne vidijo. Stavite na zmago ali poraz. Pravilno: 2 za razdelitev. Napačno: dobiš 2.
+1336	Najboljši seštevek brez preseganja 21. Poraženec dobi 4 točke. Neodločeno: nič.
+1337	Igralec izbere nasprotnika. Štejeta le prvi dve karti. Poraženec dobi 3 točke.
+1338	Zadnje upanje: točke preklicane
+1339	Zadnje upanje: točke podvojene
+1340	Stave v točkah (določi gostitelj)
+1341	svojo točko
+1342	: nihče ne more dobiti točk.
+1343	Točka manj za: {0}
+1344	Točka več za: {0}
+1345	{0} je Kralj/Kraljica: ne more dobiti razdeljenih točk.
+1346	{0} ščiti Dama: ne more dobiti razdeljenih točk.
+1347	Na skrivaj prejete točke
+1348	Nihče ne ve, kdo mu je dal točke: vidi le, koliko jih je dobil.
+1349	Vsak vidi, kdo mu daje točke.
+1350	Razdeljevanje točk
+1351	Če zmagaš, izbrani igralec dobi 10 točk.
+1352	Ne glede na izid izbrani igralec dobi 3 točke.
+1353	Če zmagaš, izbrani igralec dobi tudi tvojo stavo.
+1354	Če zmagaš, vsak, ki je izgubil krog, dobi še 3 točke.
+1355	Izniči izgubljeno stavo in en napad z 10 točkami ali več v tem krogu.
+1356	Na koncu kroga odstrani 5 točk.
+1357	Izniči izgubljeno stavo in prvi napad kroga, nato daš igralcu 5 točk.
+1358	Ob porazu: +10 točk.
+1359	Podvoji točke, ki jih dobiš v tem krogu.
+1360	Ob porazu izbrani igralec dobi 5 točk.
+1361	Ob porazu: dobiš 10 točk, izbrani igralec pa 5.
+1362	Če imaš Blackjack in zmagaš, dva izbrana igralca dobita po 10 točk.
+1363	Če zmagaš, v tem krogu ne dobiš nobene točke.
+1364	Če zmagaš, bo izbrani igralec ob naslednjem porazu dobil 10 točk.
+1365	Če zmagaš, vsi drugi dobijo 5 točk.
+1366	Prekleta karta, vredna 3. Če izgubiš: 20 točk.
+1367	As ♥ Čudež: v tem krogu brez točk
+1368	Dama ♥: odstranjenih 5 točk
+1369	Kralj ♥: točke podvojene
+1370	postane Kralj/Kraljica: imun na razdeljene točke, dokler se ne vrne pravilo 13.
+1371	{0} je Kralj/Kraljica: imun na razdeljene točke. Napadi veljajo.
+1372	Vzemi {0}
+1373	{0} ti je dal {1} {1|one:točko|two:točki|few:točke|other:točk}
+1374	Razdeljene točke
+1375	prejeta točka
+1376	prejetih točk
+1377	razdeljena točka
+1378	razdeljenih točk
+1379	Lestvica (najmanj točk na vrhu)
+1380	Vsak igralec stavi točke.
+1381	Točke
+1382	Dobiš svojo stavo
+1383	Izmišljena pravila (pozaba = 3 točke)
+1384	Zapomni si karte, blefiraj in deli točke. Pazi na „Lažnivec!“.
+1385	Blefiraj, višaj in deli točke, komur hočeš.
+1386	razdeljeno
+1387	{0} v igri · {1} prejeto, {2} razdeljeno od začetka
+1388	brez ene same točke
+1389	Stava od 1 do {0} točk, določi gostitelj. Karte prihajajo iz čevlja s {1} kompleti po 52 kart, ki se znova premeša, ko ostane manj kot četrtina.
+1390	Poraz: dobiš svojo stavo. Zmaga: jo razdeliš. Blackjack: razdeliš dvojno. Neodločeno: nič.
+1391	Največja stava: {0} točk. 20 sekund za odločitev v vsaki potezi.
+1392	Običajen blackjack, a 34 kart ima moč: po 2 izvoda vsake od 17 posebnih kart. Moč pripada igralcu, ki ima karto v roki na koncu kroga. Delilčeve posebne karte nimajo učinka. Kazen = točke, ki prihajajo iz moči. Posebne karte padejo samo med prvi 2 karti igralcev, nikoli pri vlečenju in nikoli delilcu. V isti roki ne moreš imeti Dame (obramba) in Fanta (napad).

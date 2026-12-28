@@ -1225,3 +1225,110 @@
 1250	3 a 20 XP
 1251	Le Vagon, conforme o teu percurso
 1252	2 a 25 XP
+1254	Distribuir os pontos
+1260	Mais pontos
+1262	Leva
+1263	Leva
+1264	Levados
+1265	Jogamos a pontos: se perdes, levas a aposta em pontos; se ganhas, distribui-la. Ganha quem tiver menos pontos, e o último cumpre um desafio.
+1276	· {0} levados · {1} dados
+1277	Perdes: levas
+1280	Cada jogador aposta pontos. A solo, apostas as tuas moedas.
+1281	A solo, com as tuas moedas
+1282	Ganha quem tiver menos pontos, e o último cumpre um desafio.
+1285	Tu contra o croupier, com as tuas moedas.
+1286	Sozinho
+1287	1 jogador
+1288	🪙 {0} moedas
+1296	Os mesmos jogos a pontos, para todos: ganha quem tiver menos pontos, e o último cumpre um desafio.
+1302	Imita um animal até alguém adivinhar qual é.
+1303	Canta o refrão de uma música escolhida pelo vencedor.
+1304	Dança 20 segundos sem música.
+1305	Faz a mímica de um filme e põe a mesa a adivinhar.
+1306	Fala com sotaque até ao próximo jogo.
+1307	Trata o vencedor por «Vossa Majestade» até ao próximo jogo.
+1308	Faz um elogio diferente a cada jogador.
+1309	Inventa um poema de dois versos sobre o vencedor.
+1310	Desfila pela sala como numa passerelle.
+1311	Conta a tua pior anedota. Se ninguém se rir, conta outra.
+1312	Imita um jogador da mesa: os outros adivinham quem.
+1313	Diz o alfabeto ao contrário.
+1314	Fica num só pé durante 30 segundos.
+1315	Faz 10 agachamentos a contar em voz alta.
+1316	Comenta a próxima ronda como um jogo na TV.
+1317	Faz de estátua 30 segundos: os outros tentam fazer-te rir.
+1318	Conta o teu último momento de vergonha.
+1319	Diz 3 vezes depressa: «O rato roeu a rolha da garrafa do rei da Rússia».
+1320	Faz o som de um objeto de casa: os outros adivinham.
+1321	Vende uma meia ao vencedor como se fosse um tesouro.
+1322	Desafio para
+1323	Outro desafio
+1324	Se outro jogador vencer o croupier, o alvo leva 5 pontos.
+1325	Cada jogador tem de duplicar a aposta. Perde: leva o dobro. Ganha: distribui o dobro.
+1326	O jogador sorteado tem de vencer o croupier. Se falhar: 10 pontos.
+1327	Dois jogadores enfrentam-se. O vencedor inventa uma regra até ao fim do jogo. Quem a esquecer: 3 pontos.
+1328	O melhor da ronda torna-se rei ou rainha: imune aos pontos distribuídos, não aos ataques. Reina até esta regra voltar.
+1329	É sorteado um número secreto entre 5 e 21. Total exato das tuas duas primeiras cartas: 8 pontos para distribuir. Por um: 3.
+1330	Ganhas: o vizinho da esquerda (o jogador seguinte) leva 3 pontos. Perdes: levas 1 ponto. Empate: nada.
+1331	Dois jogadores formam uma dupla. Se ambos vencerem o croupier: 4 pontos para cada um distribuir.
+1332	O caçador escolhe um alvo. Se ganhar: o alvo leva 3 pontos. Se perder: leva ele 3 pontos.
+1333	O escolhido ganha: todos os pontos da ronda são anulados. Perde: são duplicados.
+1334	Cada jogador escolhe um adversário. Comparam-se os resultados: quem perde leva 3 pontos.
+1335	As cartas do jogador escondido são invisíveis para os outros. Apostem se ganha ou perde. Acerto: 2 para distribuir. Erro: levas 2.
+1336	Melhor pontuação sem passar de 21. Quem perde leva 4 pontos. Empate: nada.
+1337	Um jogador escolhe um adversário. Só contam as duas primeiras cartas. Quem perde leva 3 pontos.
+1338	Última esperança: pontos anulados
+1339	Última esperança: pontos duplicados
+1340	Apostas em pontos (definidas pelo anfitrião)
+1341	o seu ponto
+1342	: ninguém pode receber pontos.
+1343	Menos um ponto para {0}
+1344	Mais um ponto para {0}
+1345	{0} é Rei/Rainha: não pode receber pontos distribuídos.
+1346	{0} está protegido pela Dama: não pode receber pontos distribuídos.
+1347	Pontos recebidos em segredo
+1348	Ninguém sabe quem lhe deu os pontos: cada um só vê quantos recebeu.
+1349	Cada um vê quem lhe dá os pontos.
+1350	Distribuição de pontos
+1351	Se ganhares, um jogador escolhido leva 10 pontos.
+1352	Aconteça o que acontecer, um jogador escolhido leva 3 pontos.
+1353	Se ganhares, um jogador escolhido leva também a tua aposta.
+1354	Se ganhares, cada jogador que perdeu a ronda leva mais 3 pontos.
+1355	Anula a aposta perdida e um ataque de 10 pontos ou mais nesta ronda.
+1356	Retira 5 pontos no fim da ronda.
+1357	Anula a aposta perdida e o primeiro ataque da ronda; depois dás 5 pontos a um jogador.
+1358	Se perderes: +10 pontos.
+1359	Duplica os pontos que tens de levar nesta ronda.
+1360	Se perderes, um jogador escolhido leva 5 pontos.
+1361	Se perderes: levas 10 pontos e um jogador escolhido leva 5.
+1362	Se fizeres Blackjack e ganhares, dois jogadores escolhidos levam 10 pontos cada.
+1363	Se ganhares, não levas nenhum ponto na ronda.
+1364	Se ganhares, um jogador escolhido levará 10 pontos na próxima derrota.
+1365	Se ganhares, todos os outros levam 5 pontos.
+1366	Carta amaldiçoada, vale 3. Se perderes: 20 pontos.
+1367	Ás ♥ Milagre: nenhum ponto nesta ronda
+1368	Dama ♥: 5 pontos retirados
+1369	Rei ♥: pontos duplicados
+1370	torna-se Rei/Rainha: imune aos pontos distribuídos até a regra 13 voltar.
+1371	{0} é Rei/Rainha: imune aos pontos distribuídos. Os ataques contam.
+1372	Leva {0}
+1373	{0} deu-te {1} {1|one:ponto|other:pontos}
+1374	Pontos distribuídos
+1375	ponto levado
+1376	pontos levados
+1377	ponto distribuído
+1378	pontos distribuídos
+1379	Classificação (menos pontos primeiro)
+1380	Cada jogador aposta pontos.
+1381	Os pontos
+1382	Levas a tua aposta
+1383	Regras inventadas (esquecimento = 3 pontos)
+1384	Memoriza as tuas cartas, faz bluff e distribui pontos. Cuidado com o «Mentiroso!».
+1385	Faz bluff, sobe e distribui os pontos a quem quiseres.
+1386	dados
+1387	{0} em jogo · {1} levados, {2} dados desde o início
+1388	sem levar um único ponto
+1389	Aposta de 1 a {0} pontos, definida pelo anfitrião. As cartas vêm de um sapato de {1} baralhos de 52 cartas, rebaralhado quando resta menos de um quarto.
+1390	Perdes: levas a tua aposta. Ganhas: distribui-la. Blackjack: distribuis o dobro. Empate: nada.
+1391	Aposta máxima: {0} pontos. 20 segundos para decidir em cada vez.
+1392	Blackjack normal, mas 34 cartas têm um poder: 2 exemplares de cada uma das 17 cartas especiais. O poder pertence ao jogador que tem a carta na mão no fim da ronda. As cartas especiais do croupier não têm efeito. Uma penalização = pontos que vêm de um poder. As cartas especiais só saem nas 2 primeiras cartas dos jogadores, nunca ao pedir nem no croupier. Não se pode ter uma Dama (defesa) e um Valete (ataque) na mesma mão.
