@@ -93,6 +93,8 @@ shutil.copy(os.path.join(ROOT, 'tools', 'paysage.css'), os.path.join(OUT, 'paysa
 shutil.copy(os.path.join(ROOT, 'tools', 'games-i18n.js'), os.path.join(OUT, 'games-i18n.js'))
 import subprocess, sys
 subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'i18n', 'build_games.py')], check=True)
+shutil.rmtree(os.path.join(OUT, 'musique'), ignore_errors=True)
+shutil.copytree(os.path.join(ROOT, 'tools', 'musique'), os.path.join(OUT, 'musique'))
 for g in ('pyramide', 'vagon', 'poker'):
     shutil.rmtree(os.path.join(OUT, g), ignore_errors=True)
     shutil.copytree(os.path.join(ROOT, 'tools', 'games', g), os.path.join(OUT, g))
@@ -124,13 +126,19 @@ open(os.path.join(OUT, 'sw.js'), 'w').write(f'''/* BLACKOUT : fonctionne hors co
 const CACHE='blackout-{ver}';
 const FILES={json.dumps(files)};
 self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))}});
-self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))}});
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==CACHE&&n!=='blackout-musique').map(n=>caches.delete(n)))).then(()=>self.clients.claim()))}});
 /* réseau d'abord (pour recevoir les mises à jour), cache si pas de connexion */
 self.addEventListener('fetch',e=>{{
   if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
+  if(new URL(e.request.url).pathname.includes('/musique/')){{e.respondWith(musique(e.request));return}}
   e.respondWith(fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok){{const cp=r.clone();caches.open(CACHE).then(c=>c.put(e.request,cp))}}return r}})
     /* la page d'accueil ne remplace que les pages : jamais un script ou une image manquante */
     .catch(()=>caches.match(e.request,{{ignoreSearch:true}}).then(r=>r||(e.request.mode==='navigate'?caches.match('index.html'):Response.error()))));
 }});
+/* les morceaux ne changent pas : pris dans le téléphone dès qu'ils y sont */
+async function musique(req){{
+  const c=await caches.open('blackout-musique'),r=await c.match(req.url);if(r)return r;
+  const n=await fetch(req.url);if(n.status===200)c.put(req.url,n.clone()).catch(()=>{{}});return n;
+}}
 ''')
 print('appli construite dans', OUT, '· version', ver)
