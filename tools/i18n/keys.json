@@ -674,7 +674,7 @@
 "Tu reçois un code à partager",
 "Rejoindre",
 "Avec le code de l’hôte",
-"Chacun joue sur son téléphone · jusqu’à 6 joueurs par salon",
+"Chacun joue sur son téléphone · jusqu’à 10 joueurs par salon",
 "Rejoins une partie ouverte",
 "Ouvre une partie publique",
 "{0} sur 6",
@@ -1420,4 +1420,6 @@
 "Recopie le code reçu par e-mail (des chiffres).",
 "Scanne pour rejoindre",
 "Musique",
-"Vibrations"]
+"Vibrations",
+"1 à 10 joueurs",
+"2 à 10 joueurs"]

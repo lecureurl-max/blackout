@@ -672,7 +672,7 @@
 673	Kapsz egy megosztható kódot
 674	Csatlakozás
 675	A házigazda kódjával
-676	Mindenki a saját telefonján játszik · szobánként legfeljebb 6 játékos
+676	Mindenki a saját telefonján játszik · szobánként legfeljebb 10 játékos
 677	Csatlakozz egy nyitott játékhoz
 678	Nyiss egy nyilvános játékot
 679	{0} / 6
@@ -1363,3 +1363,5 @@
 1420	Olvasd be a csatlakozáshoz
 1421	Zene
 1422	Rezgés
+1423	1–10 játékos
+1424	2–10 játékos

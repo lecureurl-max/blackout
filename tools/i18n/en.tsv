@@ -672,7 +672,7 @@
 673	You get a code to share
 674	Join
 675	With the host's code
-676	Everyone plays on their own phone · up to 6 players per room
+676	Everyone plays on their own phone · up to 10 players per room
 677	Join an open game
 678	Open a public game
 679	{0} of 6
@@ -1362,3 +1362,5 @@
 1420	Scan to join
 1421	Music
 1422	Vibrations
+1423	1 to 10 players
+1424	2 to 10 players

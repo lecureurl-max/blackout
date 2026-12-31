@@ -672,7 +672,7 @@
 673	Ricevi un codice da condividere
 674	Entra
 675	Con il codice dell’host
-676	Ognuno gioca sul suo telefono · fino a 6 giocatori per stanza
+676	Ognuno gioca sul suo telefono · fino a 10 giocatori per stanza
 677	Entra in una partita aperta
 678	Apri una partita pubblica
 679	{0} su 6
@@ -1362,3 +1362,5 @@
 1420	Scansiona per entrare
 1421	Musica
 1422	Vibrazione
+1423	Da 1 a 10 giocatori
+1424	Da 2 a 10 giocatori

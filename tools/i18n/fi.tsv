@@ -672,7 +672,7 @@
 673	Saat jaettavan koodin
 674	Liity
 675	Isännän koodilla
-676	Jokainen pelaa omalla puhelimellaan · enintään 6 pelaajaa huoneessa
+676	Jokainen pelaa omalla puhelimellaan · enintään 10 pelaajaa huoneessa
 677	Liity avoimeen peliin
 678	Avaa julkinen peli
 679	{0}/6
@@ -1363,3 +1363,5 @@
 1420	Skannaa ja liity
 1421	Musiikki
 1422	Värinä
+1423	1–10 pelaajaa
+1424	2–10 pelaajaa
